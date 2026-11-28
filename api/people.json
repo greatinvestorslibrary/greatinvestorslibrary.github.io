@@ -3890,6 +3890,414 @@
      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
     }
    ]
+  },
+  {
+   "id": "jobs",
+   "name": "Steve Jobs",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Started Apple in a garage, was fired from it at 30, and came back when it was close to collapse to cut it down to four products before the iMac, iPod and iPhone.",
+   "core_idea": "Focus. Decide what not to do; a few great products beat many average ones.",
+   "page": "https://alienspacex.com/jobs.html",
+   "markdown": "https://alienspacex.com/md/jobs.md",
+   "big_ideas": [
+    {
+     "title": "Adopted, curious, and a dropout",
+     "idea": "He was born in San Francisco in 1955 and adopted as a baby by Paul and Clara Jobs. He went to Reed College, dropped out after a semester, and stayed on to sit in on classes that interested him.",
+     "page": "https://alienspacex.com/ideas/jobs-01-adopted-curious-and-a-dropout.html"
+    },
+    {
+     "title": "Connecting the dots",
+     "idea": "At Reed he sat in on a calligraphy class for no practical reason. Ten years later its lessons shaped the fonts of the first Macintosh. His lesson: you cannot connect the dots looking forward, only backward.",
+     "page": "https://alienspacex.com/ideas/jobs-02-connecting-the-dots.html"
+    },
+    {
+     "title": "A garage, then fired",
+     "idea": "In 1976 he started Apple with Steve Wozniak in his parents' garage. Ten years later Apple's board fired him. He called it painful, and later one of the best things that happened to him.",
+     "page": "https://alienspacex.com/ideas/jobs-03-a-garage-then-fired.html"
+    },
+    {
+     "title": "1997: ninety days from insolvency",
+     "idea": "Apple bought NeXT and brought him back. In the year to September 1997, Apple lost $1.04 billion, and he later said it was 90 days from being insolvent. A year later it made a profit.",
+     "page": "https://alienspacex.com/ideas/jobs-04-1997-ninety-days-from-insolvency.html"
+    },
+    {
+     "title": "Which ones do I tell my friends to buy?",
+     "idea": "He found dozens of products and asked which ones he should tell his friends to buy. No one could say. He cut about 70% of them and drew a grid of four boxes: consumer or pro, desktop or portable. Anything outside it went.",
+     "page": "https://alienspacex.com/ideas/jobs-05-which-ones-do-i-tell-my-friends-to-buy.html"
+    },
+    {
+     "title": "The comeback products",
+     "idea": "With focus came the products: the iMac in 1998, the iPod in 2001, the iTunes Store in 2003, the iPhone in 2007 and the iPad in 2010. Each opened a new market.",
+     "page": "https://alienspacex.com/ideas/jobs-06-the-comeback-products.html"
+    },
+    {
+     "title": "Find what you love",
+     "idea": "His second Stanford story was about love and loss. Being fired forced him to start again, and he said the only thing that kept him going was loving what he did.",
+     "page": "https://alienspacex.com/ideas/jobs-07-find-what-you-love.html"
+    },
+    {
+     "title": "Death and urgency",
+     "idea": "His third Stanford story was about death. Diagnosed with pancreatic cancer about a year earlier, he told graduates that remembering you will die is the best way to avoid thinking you have something to lose.",
+     "page": "https://alienspacex.com/ideas/jobs-08-death-and-urgency.html"
+    },
+    {
+     "title": "A hard boss, and a hard lesson",
+     "idea": "He demanded the impossible and could be harsh with people. His record also has a blot: in 2001 Apple backdated stock options, including a large grant to him. Two former executives were charged; he was not.",
+     "page": "https://alienspacex.com/ideas/jobs-09-a-hard-boss-and-a-hard-lesson.html"
+    },
+    {
+     "title": "What he left behind",
+     "idea": "He died in 2011 with Apple among the most valuable companies in the world. His deepest lesson for any business: decide what not to do.",
+     "page": "https://alienspacex.com/ideas/jobs-10-what-he-left-behind.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Jobs's 2005 Stanford commencement address",
+     "url": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says"
+    },
+    {
+     "title": "Jobs tells 2005 graduates to stay hungry and stay foolish",
+     "url": "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+    },
+    {
+     "title": "How Steve Jobs saved Apple",
+     "url": "https://www.entrepreneur.com/growing-a-business/how-steve-jobs-saved-apple/220604"
+    },
+    {
+     "title": "How Steve Jobs saved Apple",
+     "url": "https://www.nbcnews.com/news/amp/wbna45095399"
+    },
+    {
+     "title": "Steve Jobs's seven key decisions",
+     "url": "https://www.macworld.com/article/219225/steve-jobs-s-seven-key-decisions.html"
+    },
+    {
+     "title": "Steve Jobs and the return to Apple",
+     "url": "https://www.theregister.co.uk/2011/10/06/steve_jobs_bio_1/?page=11"
+    },
+    {
+     "title": "When Steve Jobs returned to Apple",
+     "url": "https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/when-steve-jobs-returned-to-apple-transcript.pdf"
+    },
+    {
+     "title": "Steve Jobs",
+     "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+     "title": "Steve Jobs",
+     "url": "https://www.britannica.com/summary/Steve-Jobs"
+    },
+    {
+     "title": "Steve Jobs (1955–2011)",
+     "url": "https://www.nature.com/articles/479042a"
+    },
+    {
+     "title": "Apple co-founder Steve Jobs dies",
+     "url": "https://www.history.com/this-day-in-history/apple-founder-steve-jobs-dies"
+    },
+    {
+     "title": "TechRadar's obituary of Steve Jobs",
+     "url": "https://www.techradar.com/news/computing/apple/obituary-steve-jobs-1955-2011-1032165"
+    },
+    {
+     "title": "Steve Jobs' speech at Stanford University",
+     "url": "https://www.npr.org/transcripts/141122856"
+    },
+    {
+     "title": "SEC charges former Apple general counsel for illegal stock option backdating",
+     "url": "https://www.sec.gov/news/press/2007/2007-70.htm"
+    },
+    {
+     "title": "Former Apple CFO settles options backdating case with SEC",
+     "url": "https://www.cnbc.com/id/18285062"
+    },
+    {
+     "title": "Backdating investigation: what happened",
+     "url": "https://www.macworld.com/article/1057585/backdatingfollow.html"
+    },
+    {
+     "title": "Apple revenue, 1987 to 2025",
+     "url": "https://pro.macrotrends.net/stocks/charts/AAPL/apple/revenue"
+    }
+   ]
+  },
+  {
+   "id": "bezos",
+   "name": "Jeff Bezos",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and grew it into one of the largest companies in the world.",
+   "core_idea": "Regret minimisation. At 80, which choice would you regret not trying?",
+   "page": "https://alienspacex.com/bezos.html",
+   "markdown": "https://alienspacex.com/md/bezos.md",
+   "big_ideas": [
+    {
+     "title": "Princeton, then Wall Street",
+     "idea": "He was born in Albuquerque in 1964 and grew up in Houston and Miami. After studying electrical engineering and computer science at Princeton, he worked on Wall Street and became a senior vice president at the hedge fund D. E. Shaw.",
+     "page": "https://alienspacex.com/ideas/bezos-01-princeton-then-wall-street.html"
+    },
+    {
+     "title": "The regret minimisation framework",
+     "idea": "To decide whether to quit, he imagined himself at 80 looking back. He would not regret trying and failing; he would regret never trying. He called it, with a smile, a regret minimisation framework.",
+     "page": "https://alienspacex.com/ideas/bezos-02-the-regret-minimisation-framework.html"
+    },
+    {
+     "title": "A garage near Seattle",
+     "idea": "In 1994 he drove from New York to Seattle, founded the company that became Amazon, and worked from a rented house in Bellevue. Amazon.com opened as an online bookshop in July 1995.",
+     "page": "https://alienspacex.com/ideas/bezos-03-a-garage-near-seattle.html"
+    },
+    {
+     "title": "It's all about the long term",
+     "idea": "His first letter to shareholders, in 1997, said Amazon would judge itself by the value it created over the long term, even if that meant short-term losses. He attached it to every letter afterwards.",
+     "page": "https://alienspacex.com/ideas/bezos-04-its-all-about-the-long-term.html"
+    },
+    {
+     "title": "Losing money on purpose",
+     "idea": "Amazon lost money every year until 2003 while it spent to grow. In 2000, as the dot-com bubble burst, it lost $1.4 billion. Critics called it a bubble; he kept investing.",
+     "page": "https://alienspacex.com/ideas/bezos-05-losing-money-on-purpose.html"
+    },
+    {
+     "title": "Customers first",
+     "idea": "He repeated that Amazon should start with the customer and work backward, rather than start from its own strengths. Customers are never satisfied, he said, and that pushes you to invent.",
+     "page": "https://alienspacex.com/ideas/bezos-06-customers-first.html"
+    },
+    {
+     "title": "One-way and two-way doors",
+     "idea": "In his 2015 letter he split decisions into two kinds. A few are one-way doors: hard to undo, so decide slowly. Most are two-way doors: if you are wrong, you can walk back, so decide fast.",
+     "page": "https://alienspacex.com/ideas/bezos-07-one-way-and-two-way-doors.html"
+    },
+    {
+     "title": "Day 1 and Day 2",
+     "idea": "In 2016 an employee asked him what Day 2 looks like. His answer: Day 2 is stasis, then irrelevance, then decline. Staying at Day 1 means staying curious, fast and focused on customers, however big you get.",
+     "page": "https://alienspacex.com/ideas/bezos-08-day-1-and-day-2.html"
+    },
+    {
+     "title": "Big bets and failures",
+     "idea": "He argued that invention needs experiments, and most experiments fail. In business, unlike baseball, one hit can score a thousand runs, and a few big winners pay for many failures.",
+     "page": "https://alienspacex.com/ideas/bezos-09-big-bets-and-failures.html"
+    },
+    {
+     "title": "Stepping back, and the criticism",
+     "idea": "He handed the chief executive job to Andy Jassy on 5 July 2021, 27 years to the day after founding Amazon. Amazon's size has also brought criticism, including a 2023 US government lawsuit accusing it of abusing a monopoly.",
+     "page": "https://alienspacex.com/ideas/bezos-10-stepping-back-and-the-criticism.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Amazon's original 1997 letter to shareholders",
+     "url": "https://www.aboutamazon.com/md/news/company-news/amazons-original-1997-letter-to-shareholders"
+    },
+    {
+     "title": "What I learned after reading every Amazon shareholder letter",
+     "url": "https://qz.com/work/1135467/what-i-learned-from-jeff-bezos-after-reading-every-amazon-shareholder-letter"
+    },
+    {
+     "title": "20 years of wisdom from Amazon's Jeff Bezos",
+     "url": "https://www.fool.com/investing/2018/08/04/20-years-of-wisdom-from-amazons-jeff-bezos.aspx"
+    },
+    {
+     "title": "What I learned from reading every Amazon shareholder letter",
+     "url": "https://www.benzinga.com/z/10166987"
+    },
+    {
+     "title": "Jeff Bezos' 1997 shareholder letter is still relevant",
+     "url": "https://www.axios.com/jeff-bezos-shareholder-letter-amazon-day-one-2358876340.html"
+    },
+    {
+     "title": "Jeff Bezos explains how to avoid becoming a 'Day 2' company (full text)",
+     "url": "https://www.geekwire.com/2017/full-text-annual-letter-amazon-ceo-jeff-bezos-explains-avoid-becoming-day-2-company/"
+    },
+    {
+     "title": "Jeff Bezos's regret minimization framework",
+     "url": "https://fortune.com/2026/11/03/jeff-bezos-regret-framework-career-guidance-quit-wall-street-found-amazon-now-billionaire/"
+    },
+    {
+     "title": "Bezos on his 'regret minimization framework'",
+     "url": "https://www.benzinga.com/z/39666069"
+    },
+    {
+     "title": "Jeff Bezos became a billionaire after taking this leap of faith",
+     "url": "https://www.aol.com/finance/jeff-bezos-became-billionaire-taking-213558517.html"
+    },
+    {
+     "title": "Jeff Bezos",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+     "title": "Jeff Bezos",
+     "url": "https://www.britannica.com/biography/Jeff-Bezos"
+    },
+    {
+     "title": "Jeff Bezos",
+     "url": "https://www.biography.com/business-leaders/jeff-bezos"
+    },
+    {
+     "title": "What is Amazon without Jeff Bezos?",
+     "url": "https://fortune.com/2021/07/06/amazon-andy-jassy-new-ceo-jeff-bezos/amp/"
+    },
+    {
+     "title": "Amazon revenue, 1995 to 2025",
+     "url": "https://pro.macrotrends.net/stocks/charts/AMZN/amazon/revenue"
+    },
+    {
+     "title": "Amazon revenue and net income by year",
+     "url": "https://dazeinfo.com/2019/11/06/amazon-revenue-vs-net-income-by-year-graphfarm/?amp"
+    },
+    {
+     "title": "Amazon net income by year, 1996 to 2020",
+     "url": "https://dazeinfo.com/2019/11/06/amazon-net-income-by-year-graphfarm/"
+    },
+    {
+     "title": "U.S. sues Amazon in a monopoly case",
+     "url": "https://www.npr.org/2023/09/26/1191099421/amazon-ftc-lawsuit-antitrust-monopoly"
+    },
+    {
+     "title": "FTC and 17 states file antitrust lawsuit against Amazon",
+     "url": "https://news.justia.com/ftc-and-17-states-file-antitrust-lawsuit-against-amazon"
+    }
+   ]
+  },
+  {
+   "id": "ratantata",
+   "name": "Ratan Tata",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Started on the shop floor at Tata Steel, led the Tata Group for 21 years as India opened up, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.",
+   "core_idea": "Think big. An Indian group can compete with the best in the world.",
+   "page": "https://alienspacex.com/ratantata.html",
+   "markdown": "https://alienspacex.com/md/ratantata.md",
+   "big_ideas": [
+    {
+     "title": "An architect on the shop floor",
+     "idea": "He was born in Bombay in 1937 into the family that founded the Tata Group. He studied architecture at Cornell and, joining the group in 1962, started on the shop floor at Tata Steel.",
+     "page": "https://alienspacex.com/ideas/ratantata-01-an-architect-on-the-shop-floor.html"
+    },
+    {
+     "title": "A turnaround, then a collapse",
+     "idea": "In the 1970s he was put in charge of NELCO, a struggling electronics company in the group. He turned it around, only to see it collapse in an economic slowdown. It was an early lesson in how much is outside a manager's control.",
+     "page": "https://alienspacex.com/ideas/ratantata-02-a-turnaround-then-a-collapse.html"
+    },
+    {
+     "title": "1991: taking over as India opens",
+     "idea": "In 1991 he succeeded J. R. D. Tata as chairman, the same year India began opening its economy to foreign competition. The group was a loose collection of companies run by strong chiefs.",
+     "page": "https://alienspacex.com/ideas/ratantata-03-1991-taking-over-as-india-opens.html"
+    },
+    {
+     "title": "One group, one brand",
+     "idea": "He pulled the group together: a retirement age for chiefs, companies reporting to the group office, and each contributing profit to build one Tata brand. He did it without raising his own small personal stake.",
+     "page": "https://alienspacex.com/ideas/ratantata-04-one-group-one-brand.html"
+    },
+    {
+     "title": "Made in India: the Indica",
+     "idea": "In 1998 Tata Motors launched the Indica, India's first fully home-built passenger car. Many doubted an Indian truck maker could build a car; it sold about a million before it was retired in 2018.",
+     "page": "https://alienspacex.com/ideas/ratantata-05-made-in-india-the-indica.html"
+    },
+    {
+     "title": "Buying Britain: Tetley, Corus, Jaguar Land Rover",
+     "idea": "He set out to turn an India-focused group into a global one. Tata Tea bought Tetley in 2000, Tata Steel bought Corus in 2007, and Tata Motors bought Jaguar Land Rover from Ford in 2008.",
+     "page": "https://alienspacex.com/ideas/ratantata-06-buying-britain-tetley-corus-jaguar-land-rover.html"
+    },
+    {
+     "title": "The feather touch",
+     "idea": "After buying a foreign company, he did not send managers from India to take over. He kept the local team, invested, and let them run it. It worked at Tetley and Jaguar Land Rover; Corus, bought at the top of the steel cycle, struggled.",
+     "page": "https://alienspacex.com/ideas/ratantata-07-the-feather-touch.html"
+    },
+    {
+     "title": "The ₹1 lakh car",
+     "idea": "Seeing families of four riding one scooter in the rain, he set out to build a safe car for about ₹1 lakh. The Nano was unveiled in 2008, but after protests over its factory site and weak sales, it failed.",
+     "page": "https://alienspacex.com/ideas/ratantata-08-the-1-lakh-car.html"
+    },
+    {
+     "title": "Most of it belongs to charity",
+     "idea": "The Tata Group is unusual: about two-thirds of its holding company, Tata Sons, is owned by charitable trusts, which spend the dividends on health, education and more. He led the trusts as well as the companies.",
+     "page": "https://alienspacex.com/ideas/ratantata-09-most-of-it-belongs-to-charity.html"
+    },
+    {
+     "title": "Retirement, a court fight, and a farewell",
+     "idea": "He retired on his 75th birthday in 2012, handing over to Cyrus Mistry. Four years later the board removed Mistry and he returned briefly as interim chairman; India's Supreme Court upheld the removal in 2021. He died in 2024, mourned across India.",
+     "page": "https://alienspacex.com/ideas/ratantata-10-retirement-a-court-fight-and-a-farewell.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ratan N. Tata",
+     "url": "https://tata.com/management-team/rnt"
+    },
+    {
+     "title": "Ratan N. Tata and the Hoover Medal",
+     "url": "https://www.asme.org/About-ASME/Honors-Awards/Joint-Awards/Hoover-Awards/2022"
+    },
+    {
+     "title": "Ratan Tata ends 50-year career",
+     "url": "https://www.deccanherald.com/business/ratan-tata-ends-50-year-2381305"
+    },
+    {
+     "title": "Ratan Tata retires: from ₹14,000 crore to a $100 billion empire",
+     "url": "https://www.cardekho.com/india-car-news/ratan-tata-retires-a-journey-from-rs-14000-crore-to-100-billion-empire-9454.htm"
+    },
+    {
+     "title": "Tata Group's revenue journey from $4 billion to $100 billion",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/10/11/tata-group039s-remarkable-revenue-journey-from-us4bil-to-us100bil-under-the-enigmatic-ratan-tata"
+    },
+    {
+     "title": "Ratan Tata",
+     "url": "https://en.wikipedia.org/wiki/Ratan_Tata"
+    },
+    {
+     "title": "Ratan Tata (2022 version)",
+     "url": "https://web.archive.org/web/20220324194118/https://en.wikipedia.org/wiki/Ratan_Tata"
+    },
+    {
+     "title": "Ratan Tata dies at 86 (Bloomberg obituary)",
+     "url": "https://fortune.com/asia/2024/10/09/ratan-tata-chairman-patriarch-india-conglomerate-dies/"
+    },
+    {
+     "title": "Former Tata Group chairman Ratan Tata dies at 86",
+     "url": "https://arynews.tv/ratan-tata-former-tata-group-chairman-dies-at-age-86"
+    },
+    {
+     "title": "Ratan Tata passes away at 86: a look at his life",
+     "url": "https://www.business-standard.com/companies/news/ratan-tata-passes-away-at-86-a-look-at-his-life-and-enduring-legacy-124101000005_1.html"
+    },
+    {
+     "title": "India loses its Ratan",
+     "url": "https://www.tribuneindia.com/news/india/india-loses-its-ratan"
+    },
+    {
+     "title": "In memoriam Ratan N. Tata",
+     "url": "https://today.usc.edu/?p=58485"
+    },
+    {
+     "title": "Under Ratan Tata the group became a global giant",
+     "url": "https://www.deccanherald.com/business/under-ratan-tata-morphed-into-a-global-giant-3228105"
+    },
+    {
+     "title": "Tata and the art of global acquisition",
+     "url": "https://www.outlookindia.com/business/tata-and-the-art-of-global-acquisition"
+    },
+    {
+     "title": "Tata says hello to Land Rover and Jaguar",
+     "url": "https://www.euromoney.com/article/b1322g0m2bm716/ma-tata-says-hello-to-land-rover-and-jaguar"
+    },
+    {
+     "title": "Tata's recent takeovers",
+     "url": "https://www.oneindia.com/2008/03/26/tatas-recent-take-overs-1206541938.html"
+    },
+    {
+     "title": "Ratan Tata knew how to think big and bold",
+     "url": "https://www.aljazeera.com/economy/2024/10/11/indias-ratan-tata-the-man-who-knew-how-to-think-big-and-bold"
+    },
+    {
+     "title": "Supreme Court upholds Cyrus Mistry's removal",
+     "url": "https://www.businesstoday.in/current/economy-politics/big-win-for-tata-sons-supreme-court-upholds-cyrus-mistrys-removal/story/434955.html"
+    },
+    {
+     "title": "Supreme Court stands by Tata Sons' decision to remove Cyrus Mistry",
+     "url": "https://yourstory.com/2021/03/supreme-court-upholds-tata-sons-decision-remove-chairman-cyrus-mistry"
+    }
+   ]
   }
  ]
 }

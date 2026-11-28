@@ -1,4 +1,4 @@
-# The Alien's Guide to Earth: full text of every investor and trader page
+# The Alien's Guide to Earth: full text of every investor, trader and business leader page
 
 Site: https://alienspacex.com · Updated 2026-11-28 · Education only, not advice. Text is CC BY 4.0; please cite the page URL.
 
@@ -7138,4 +7138,714 @@ He was a speculator: he bet on prices going up or down, often with borrowed mone
 - Independent and unaffiliated: not endorsed by Jesse Livermore's heirs or estate, Project Gutenberg, the publishers of Reminiscences of a Stock Operator or How to Trade in Stocks, TIME, Advisor Perspectives, SEBI, or any publication named. All trademarks and copyrights belong to their owners.
 
 Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/livermore.html when you use it.
+
+
+---
+
+# Steve Jobs
+
+> Started Apple in a garage, was fired from it at 30, and came back when it was close to collapse to cut it down to four products before the iMac, iPod and iPhone.
+
+Source page: https://alienspacex.com/jobs.html · Section: the business leaders · Updated 2026-11-28
+
+## Core idea
+
+Focus. Decide what not to do; a few great products beat many average ones.
+
+## Summary
+
+Steve Jobs was adopted as a baby, dropped out of college, started Apple in his parents' garage at 21 and was fired from it at 30. He came back in 1997 when Apple was close to collapse, cut most of its products, and launched the iMac, iPod, iPhone and iPad. His trademark: focus. Say no to almost everything, so you can make a few things great.
+
+## Record at a glance
+
+- **2**: times he built Apple: from a garage in 1976, and again after 1997
+- **~70%**: of Apple's products he cut on his return
+- **4**: boxes in his product plan: consumer or pro, desktop or portable
+- **$108bn**: Apple's sales in his last year, against $7.1bn in 1997
+
+## Track record
+
+He did not publish a personal record, so we chart the company he led: Apple's sales in each financial year from his return in 1997 to 2011, the year he died. Products he launched are marked.
+
+- **$1.04bn** Apple's loss in the year to September 1997, when he says it was 90 days from insolvency
+- **$309m** profit one year later, after he cut about 70% of products
+- **$108bn** Apple's sales in the year to September 2011
+- **$25.9bn** Apple's profit in the year to September 2011
+
+| Year | Apple's sales each financial year ($ billion) |
+|---|---|
+| 1997 | 7.081 |
+| 1998 | 5.941 |
+| 1999 | 6.134 |
+| 2000 | 7.983 |
+| 2001 | 5.363 |
+| 2002 | 5.742 |
+| 2003 | 6.207 |
+| 2004 | 8.279 |
+| 2005 | 13.931 |
+| 2006 | 19.315 |
+| 2007 | 24.578 |
+| 2008 | 37.491 |
+| 2009 | 42.905 |
+| 2010 | 65.225 |
+| 2011 | 108.249 |
+
+Apple's financial year ends in late September. 2007 to 2009 are shown as Apple later restated them, after a 2009 accounting change in how iPhone sales were counted; the originally reported figures were lower. Product years are launch years.
+
+Sources: Sales: Macrotrends, from Apple's filings with the US SEC; the 1997 to 2000 changes match VCP Scanner and the 2011 figures match a second history table. 1997 loss, 1998 profit and 'Which ones do I tell my friends to buy?': Walter Isaacson's biography, as reported by Entrepreneur and NBC News. Product launches: Entrepreneur and The Register.
+
+## Big ideas
+
+### 1. Adopted, curious, and a dropout
+
+He was born in San Francisco in 1955 and adopted as a baby by Paul and Clara Jobs. He went to Reed College, dropped out after a semester, and stayed on to sit in on classes that interested him.
+
+- **Born 1955.** He was born on 24 February 1955 in San Francisco and adopted by Paul and Clara Jobs, whom he thought of as his real parents. (Nature, 2011 · History.com)
+- **Reed.** He enrolled at Reed College in 1972 and dropped out after one semester. (History.com · Britannica)
+- **Staying on.** He says he stayed around as a drop-in for about 18 months, taking only the classes he wanted. (Stanford, 2005)
+- **Atari.** He then worked for the video game company Atari. (Britannica)
+  Web page: https://alienspacex.com/ideas/jobs-01-adopted-curious-and-a-dropout.html
+
+### 2. Connecting the dots
+
+At Reed he sat in on a calligraphy class for no practical reason. Ten years later its lessons shaped the fonts of the first Macintosh. His lesson: you cannot connect the dots looking forward, only backward.
+
+- **Calligraphy.** He learned about typefaces and spacing in a calligraphy class he took out of curiosity. (Stanford, 2005)
+- **The Mac.** That class later helped shape the different fonts of the first Macintosh, he said. (Stanford News, 2005)
+- **Backward only.** You can only connect the dots looking backward, so you have to trust they will connect in your future. (Stanford News, 2005)
+- **Trust.** You have to trust in something: your gut, destiny, life, karma, whatever, he said. (Stanford, 2005)
+  Web page: https://alienspacex.com/ideas/jobs-02-connecting-the-dots.html
+
+### 3. A garage, then fired
+
+In 1976 he started Apple with Steve Wozniak in his parents' garage. Ten years later Apple's board fired him. He called it painful, and later one of the best things that happened to him.
+
+- **1976.** He and Wozniak started Apple in his parents' garage when he was 20. (Stanford, 2005 · History.com)
+- **Fired.** After a power struggle, Apple's board pushed him out in 1985. (Wikipedia · History.com)
+- **Starting over.** He founded NeXT the same year and bought the graphics company that became Pixar in 1986. (Wikipedia · Britannica)
+- **Pixar.** Pixar became so successful that he sold it to Disney in 2006 for $7.4 billion. (TechRadar, 2011)
+  Web page: https://alienspacex.com/ideas/jobs-03-a-garage-then-fired.html
+
+### 4. 1997: ninety days from insolvency
+
+Apple bought NeXT and brought him back. In the year to September 1997, Apple lost $1.04 billion, and he later said it was 90 days from being insolvent. A year later it made a profit.
+
+- **Back.** Apple bought NeXT, and with it Jobs, in 1996 to 1997. (Britannica · Wikipedia)
+- **The loss.** Apple lost $1.04 billion in the year to September 1997. (Entrepreneur, 2011)
+- **Ninety days.** He said Apple was 90 days from being insolvent. (Entrepreneur, 2011)
+- **The turn.** One year later Apple made a $309 million profit. (Entrepreneur, 2011)
+  Web page: https://alienspacex.com/ideas/jobs-04-1997-ninety-days-from-insolvency.html
+
+### 5. Which ones do I tell my friends to buy?
+
+He found dozens of products and asked which ones he should tell his friends to buy. No one could say. He cut about 70% of them and drew a grid of four boxes: consumer or pro, desktop or portable. Anything outside it went.
+
+- **The question.** Unable to see why so many products were needed, he asked his managers which ones to tell his friends to buy. (NBC News, 2011)
+- **Seventy per cent.** He then cut Apple's products by about 70%, including the Newton handheld. (NBC News, 2011 · Macworld)
+- **Four boxes.** A four-square grid: consumer and pro, desktop and portable. Anything that did not fit was cut. (Macworld)
+- **Fifteen to four.** Apple went from 15 computer platforms to four. (The Register, 2011 · Stanford eCorner)
+  Web page: https://alienspacex.com/ideas/jobs-05-which-ones-do-i-tell-my-friends-to-buy.html
+
+### 6. The comeback products
+
+With focus came the products: the iMac in 1998, the iPod in 2001, the iTunes Store in 2003, the iPhone in 2007 and the iPad in 2010. Each opened a new market.
+
+- **iMac.** The consumer desktop launched on 6 May 1998 and marked the turning point. (The Register, 2011)
+- **iPod and iTunes.** The iPod came in 2001 and the iTunes Store in 2003. (Entrepreneur, 2011)
+- **iPhone and iPad.** The iPhone arrived in 2007 and the iPad in 2010. (Entrepreneur, 2011)
+- **The numbers.** Apple's sales grew from $7.1 billion in 1997 to $108 billion in 2011. (Macrotrends)
+  Web page: https://alienspacex.com/ideas/jobs-06-the-comeback-products.html
+
+### 7. Find what you love
+
+His second Stanford story was about love and loss. Being fired forced him to start again, and he said the only thing that kept him going was loving what he did.
+
+- **Lucky early.** He said he was lucky to find what he loved to do early in life. (Stanford, 2005)
+- **Kept going.** He believed the only thing that kept him going after being fired was that he loved what he did. (Stanford, 2005)
+- **Don't settle.** If you have not found work you love, keep looking and don't settle, he told the graduates. (Stanford, 2005)
+- **Three stories.** The speech was three stories from his life: the dots, love and loss, and death. (Stanford News, 2005)
+  Web page: https://alienspacex.com/ideas/jobs-07-find-what-you-love.html
+
+### 8. Death and urgency
+
+His third Stanford story was about death. Diagnosed with pancreatic cancer about a year earlier, he told graduates that remembering you will die is the best way to avoid thinking you have something to lose.
+
+- **The diagnosis.** He gave the speech about a year after he was diagnosed with a rare form of pancreatic cancer. (NPR, 2011)
+- **Life's invention.** He called death very likely the single best invention of life, because it clears out the old to make way for the new. (NPR, 2011)
+- **Stay hungry.** He ended with a line from an old catalogue: Stay hungry. Stay foolish. (Stanford News, 2005)
+- **2011.** He died on 5 October 2011, aged 56. (Wikipedia · NPR, 2011)
+  Web page: https://alienspacex.com/ideas/jobs-08-death-and-urgency.html
+
+### 9. A hard boss, and a hard lesson
+
+He demanded the impossible and could be harsh with people. His record also has a blot: in 2001 Apple backdated stock options, including a large grant to him. Two former executives were charged; he was not.
+
+- **Backdating.** The SEC said Apple backdated two big option grants in 2001, including one of 7.5 million options to Jobs. (SEC, 2007)
+- **The cost.** On Jobs's grant, the SEC said about $20.3 million of expense went unreported. (CNBC, 2007)
+- **Who was charged.** The former general counsel was charged with fraud and the former finance chief settled; Jobs was not charged. (SEC, 2007 · CNBC, 2007)
+- **Apple.** Apple restated its results for 1997 to 2005, and the SEC took no action against the company, citing its cooperation. (Macworld, 2007)
+  Web page: https://alienspacex.com/ideas/jobs-09-a-hard-boss-and-a-hard-lesson.html
+
+### 10. What he left behind
+
+He died in 2011 with Apple among the most valuable companies in the world. His deepest lesson for any business: decide what not to do.
+
+- **Apple.** In his last full year, Apple made $108 billion in sales and $25.9 billion in profit. (Macrotrends)
+- **Pixar and Disney.** Selling Pixar to Disney made him Disney's largest shareholder. (TechRadar, 2011 · Wikipedia)
+- **Focus.** His 1997 rule, four boxes and nothing else, became a model for simplifying any company. (Macworld)
+- **The speech.** His Stanford speech remains one of the most quoted ever given. (Stanford News, 2005)
+  Web page: https://alienspacex.com/ideas/jobs-10-what-he-left-behind.html
+
+## Special section
+
+**Draw his four boxes** In 1997 Apple sold a tangle of products that even its managers could not explain. Tap to apply his rule: one consumer and one pro computer, each as a desktop and a portable. Everything else goes.
+
+- Consumer Desktop: iMac
+- Consumer Portable: iBook
+- Pro Desktop: Power Mac G3
+- Pro Portable: PowerBook G3
+
+**The comeback, step by step** Step through the products that took Apple from a $1 billion loss to $108 billion of sales.
+
+- 1997: He comes back ($1.04bn loss). Apple is losing money and, he says, 90 days from insolvency. He cuts about 70% of products.
+- 1998: iMac ($309m profit). The colourful all-in-one consumer desktop marks the turning point.
+- 2001: iPod ($5.4bn sales). A music player that puts a thousand songs in your pocket.
+- 2003: iTunes Store ($6.2bn sales). Songs to buy one at a time, legally, online.
+- 2007: iPhone ($24.6bn sales). A phone, an iPod and an internet device in one.
+- 2010: iPad ($65.2bn sales). A tablet that opens a new kind of computer.
+- 2011: His last year ($108bn sales). Apple's sales are 15 times what they were in 1997. He dies on 5 October.
+
+**Stanford, 2005: his three stories**
+
+- Connecting the dots. You cannot plan your life forward; trust that curiosity will connect later.
+- Love and loss. Being fired from Apple freed him to start again; keep looking for work you love.
+- Death. Remembering that life is short helps you follow your heart instead of fear.
+
+**An honest note.** He is admired as a builder and criticised as a person: many who worked with him described him as harsh and demanding. In 2001 Apple backdated stock options, including a grant of 7.5 million options to him; the SEC charged two former executives, Apple restated its accounts, and the former finance chief said he had relied on Jobs's assurances. Jobs was not charged and the SEC took no action against Apple. The company figures on this page are Apple's, not his personal record, and Apple's success was the work of thousands of people. We include this because the library puts integrity first.
+
+Nothing on this page is a recommendation to buy, sell or hold any share. Company figures are as published and are not audited by us.
+
+## In their own words (short quotes)
+
+- “Which ones do I tell my friends to buy?” (His question in 1997, from Walter Isaacson's biography, via NBC News)
+- “You can only connect them looking backward” (Stanford commencement, 2005)
+- “You've got to find what you love” (Stanford commencement, 2005)
+- “no one wants to die” (Stanford commencement, 2005, as quoted by NPR)
+
+## Read the originals
+
+Start with the full text of his 2005 Stanford commencement speech, then read about his 1997 return and the four-box product plan. For his life, read an obituary from October 2011.
+
+- [Jobs's 2005 Stanford commencement address](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says): Three stories: connecting the dots, love and loss, and death.
+- [Jobs tells 2005 graduates to stay hungry and stay foolish](https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish): The report of the day, with the line about connecting the dots looking backward.
+- [How Steve Jobs saved Apple](https://www.entrepreneur.com/growing-a-business/how-steve-jobs-saved-apple/220604): The four-product plan, the $1.04bn loss, '90 days from being insolvent' and the $309m profit a year later.
+- [How Steve Jobs saved Apple](https://www.nbcnews.com/news/amp/wbna45095399): 'Which ones do I tell my friends to buy?', and cutting Apple's products by 70%.
+- [Steve Jobs's seven key decisions](https://www.macworld.com/article/219225/steve-jobs-s-seven-key-decisions.html): The four-square grid, cancelling the Newton, and killing more than 70% of products.
+- [Steve Jobs and the return to Apple](https://www.theregister.co.uk/2011/10/06/steve_jobs_bio_1/?page=11): From 15 platforms to four, the G3s of November 1997 and the iMac of May 1998.
+- [When Steve Jobs returned to Apple](https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/when-steve-jobs-returned-to-apple-transcript.pdf): Apple in 1997, the products he cut, and paring it down to four computers.
+- [Steve Jobs](https://en.wikipedia.org/wiki/Steve_Jobs): Dates of his life, NeXT and Pixar, and his death in 2011.
+- [Steve Jobs](https://www.britannica.com/summary/Steve-Jobs): Adopted in infancy, Reed College, Atari, Apple in 1976, NeXT in 1985.
+- [Steve Jobs (1955–2011)](https://www.nature.com/articles/479042a): Adopted by Paul and Clara Jobs, one semester at Reed, ousted in 1985.
+- [Apple co-founder Steve Jobs dies](https://www.history.com/this-day-in-history/apple-founder-steve-jobs-dies): His birth, adoption, the garage in Los Altos, leaving in 1985 and his death.
+- [TechRadar's obituary of Steve Jobs](https://www.techradar.com/news/computing/apple/obituary-steve-jobs-1955-2011-1032165): Reed, the Homebrew club, the Apple II, and selling Pixar to Disney for $7.4 billion in 2006.
+- [Steve Jobs' speech at Stanford University](https://www.npr.org/transcripts/141122856): Dropping out, being fired and facing death, and his death after years of illness.
+- [SEC charges former Apple general counsel for illegal stock option backdating](https://www.sec.gov/news/press/2007/2007-70.htm): Backdated grants in 2001, including 7.5 million options to Jobs; charges against two former executives.
+- [Former Apple CFO settles options backdating case with SEC](https://www.cnbc.com/id/18285062): About $20.3 million of expense not reported on Jobs's grant, and the former CFO's statement.
+- [Backdating investigation: what happened](https://www.macworld.com/article/1057585/backdatingfollow.html): Apple's internal probe, its restatement of 1997 to 2005, and no SEC action against Apple.
+- [Apple revenue, 1987 to 2025](https://pro.macrotrends.net/stocks/charts/AAPL/apple/revenue): Apple's sales in every financial year.
+
+## Words to know
+
+- **Insolvent**: Unable to pay debts as they fall due.
+- **Product line**: All the products a company sells.
+- **Financial year**: The 12 months a company reports on; Apple's ends in late September.
+- **Stock options**: The right to buy shares later at a set price, often given to staff.
+- **Backdating**: Recording that options were granted on an earlier date, when the price was lower.
+- **Restatement**: Correcting earlier published accounts.
+
+## Sources and scope
+
+Sources: his Stanford speech (Stanford News); Walter Isaacson's biography as reported by Entrepreneur and NBC News; Macworld, The Register and Stanford eCorner on 1997; Wikipedia, Britannica, NPR, Nature and History.com on his life; the SEC on options backdating; Macrotrends for Apple's sales. Lessons are in our own words.
+
+He was a founder and chief executive, not an investor. His record here is Apple's business record while he led it. He was a demanding boss and is a contested figure. Read the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Not investment advice: this page describes a business leader's life, decisions and ideas for education. It is not a recommendation to buy, sell or hold shares in any company named, and company figures are shown only to tell the story.
+- Independent and unaffiliated: not endorsed by Steve Jobs's estate or family, Apple, Pixar, Disney, NeXT, Stanford University, Walter Isaacson, or any publication named. All trademarks and copyrights belong to their owners. Apple, iMac, iPod, iPhone and iPad are trademarks of Apple Inc.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/jobs.html when you use it.
+
+
+---
+
+# Jeff Bezos
+
+> Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and grew it into one of the largest companies in the world.
+
+Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-11-28
+
+## Core idea
+
+Regret minimisation. At 80, which choice would you regret not trying?
+
+## Summary
+
+Jeff Bezos left a well-paid Wall Street job at 30 to sell books online from a rented house near Seattle. He wrote to Amazon's shareholders every year from 1997, stayed losing money for years to grow, and built one of the largest companies in the world. His trademark: think long term, obsess over customers, and treat every day as Day 1.
+
+## Record at a glance
+
+- **24**: yearly shareholder letters, 1997 to 2020
+- **$148m → $386bn**: Amazon's sales from 1997 to 2020
+- **6**: years of losses before its first profitable year, 2003
+- **Day 1**: the idea he repeated every year: stay like a start-up
+
+## Track record
+
+He did not publish a personal record, so we chart the company he founded and ran: Amazon's sales every year from 1997, its first year as a listed company, to 2020, his last full year as chief executive. The scale multiplies by ten at each line, so steady growth looks like a straight line.
+
+- **$148m** Amazon's sales in 1997, the year it listed
+- **$1.41bn** its loss in 2000, at the bottom of the dot-com crash
+- **2003** its first profitable year ($35m)
+- **$386bn** its sales in 2020; profit $21.3bn
+
+| Year | Amazon's sales each year ($ million, scale ×10 per line) |
+|---|---|
+| 1997 | 148 |
+| 1998 | 610 |
+| 1999 | 1,640 |
+| 2000 | 2,762 |
+| 2001 | 3,122 |
+| 2002 | 3,933 |
+| 2003 | 5,264 |
+| 2004 | 6,921 |
+| 2005 | 8,490 |
+| 2006 | 10,711 |
+| 2007 | 14,835 |
+| 2008 | 19,166 |
+| 2009 | 24,509 |
+| 2010 | 34,204 |
+| 2011 | 48,077 |
+| 2012 | 61,093 |
+| 2013 | 74,452 |
+| 2014 | 88,988 |
+| 2015 | 107,006 |
+| 2016 | 135,987 |
+| 2017 | 177,866 |
+| 2018 | 232,887 |
+| 2019 | 280,522 |
+| 2020 | 386,064 |
+
+Calendar years. Sales grew about 2,600 times in 23 years, or roughly 41% a year on average. Profits came much later than sales: Amazon lost money every year until 2003.
+
+Sources: Sales: Macrotrends, from Amazon's SEC filings; 2019 and 2020 match Dazeinfo and GlobalData. Losses and profits: Dazeinfo, from Amazon's annual reports. IPO date and price: Benzinga. Growth rate: our arithmetic.
+
+## Big ideas
+
+### 1. Princeton, then Wall Street
+
+He was born in Albuquerque in 1964 and grew up in Houston and Miami. After studying electrical engineering and computer science at Princeton, he worked on Wall Street and became a senior vice president at the hedge fund D. E. Shaw.
+
+- **Born 1964.** He was born on 12 January 1964 in Albuquerque and raised in Houston and Miami. (Wikipedia)
+- **Princeton.** He graduated in 1986 in electrical engineering and computer science. (Wikipedia · Britannica)
+- **D. E. Shaw.** He joined the hedge fund D. E. Shaw in 1990 and was a senior vice president by 1994. (Britannica · Benzinga / AOL, 2025)
+- **The spark.** He saw a report that web usage was growing at 2,300% a year. (Benzinga / AOL, 2025)
+  Web page: https://alienspacex.com/ideas/bezos-01-princeton-then-wall-street.html
+
+### 2. The regret minimisation framework
+
+To decide whether to quit, he imagined himself at 80 looking back. He would not regret trying and failing; he would regret never trying. He called it, with a smile, a regret minimisation framework.
+
+- **The name.** He said only a nerd would call it a regret minimisation framework. (Fortune, 2026)
+- **Not carpe diem.** In 1999 he told 60 Minutes he did not go in for carpe diem, but for minimising regret. (Benzinga)
+- **The decision.** That framework is how he decided to leave Wall Street and start Amazon. (Benzinga · Fortune, 2026)
+- **The gamble.** Failing, he reckoned, would sting less than never trying. (Benzinga / AOL, 2025)
+  Web page: https://alienspacex.com/ideas/bezos-02-the-regret-minimisation-framework.html
+
+### 3. A garage near Seattle
+
+In 1994 he drove from New York to Seattle, founded the company that became Amazon, and worked from a rented house in Bellevue. Amazon.com opened as an online bookshop in July 1995.
+
+- **Founded.** He founded Amazon in mid-1994, on a road trip from New York City to Seattle. (Wikipedia)
+- **Opened.** Amazon.com opened to the public on 16 July 1995, when he was 31. (Biography.com)
+- **Early orders.** Within two months the online bookshop was taking $20,000 a week in orders. (Benzinga / AOL, 2025)
+- **Listed.** Amazon listed on the stock market on 15 May 1997 at $18 a share. (Benzinga / AOL, 2025)
+  Web page: https://alienspacex.com/ideas/bezos-03-a-garage-near-seattle.html
+
+### 4. It's all about the long term
+
+His first letter to shareholders, in 1997, said Amazon would judge itself by the value it created over the long term, even if that meant short-term losses. He attached it to every letter afterwards.
+
+- **The heading.** The 1997 letter's key section is titled It's All About the Long Term. (Letter, 1997)
+- **Every year.** He attached the 1997 letter to his letters for the next two decades. (Quartz · Benzinga)
+- **Long-term value.** He wrote that the fundamental measure of success would be shareholder value over the long term. (Letter, 1997 · Quartz)
+- **The growth.** Amazon's sales rose from $148 million in 1997 to $386 billion in 2020. (Macrotrends)
+  Web page: https://alienspacex.com/ideas/bezos-04-its-all-about-the-long-term.html
+
+### 5. Losing money on purpose
+
+Amazon lost money every year until 2003 while it spent to grow. In 2000, as the dot-com bubble burst, it lost $1.4 billion. Critics called it a bubble; he kept investing.
+
+- **Years of losses.** Amazon lost money every year from 1994 to 2002 while its sales grew fast. (Dazeinfo)
+- **2000.** Its loss in 2000 was $1.41 billion. (Dazeinfo)
+- **First profit.** In 2003 it made its first annual profit: $35 million. (Dazeinfo)
+- **2020.** In 2020 it made a record $21.3 billion. (Dazeinfo)
+  Web page: https://alienspacex.com/ideas/bezos-05-losing-money-on-purpose.html
+
+### 6. Customers first
+
+He repeated that Amazon should start with the customer and work backward, rather than start from its own strengths. Customers are never satisfied, he said, and that pushes you to invent.
+
+- **Customers or skills?** Asked whether to focus on its skills or its customers, his answer was customers, always. (Motley Fool, 2018)
+- **Day 1 defences.** In 2016 he named customer obsession as the first defence against becoming a Day 2 company. (GeekWire, 2017)
+- **Terrified of customers.** He told staff to wake up worried about customers, not competitors, his letters say. (Motley Fool, 2018 · Benzinga)
+- **Long-term trust.** On a long time scale, he argued, the interests of shareholders and customers line up. (Quartz)
+  Web page: https://alienspacex.com/ideas/bezos-06-customers-first.html
+
+### 7. One-way and two-way doors
+
+In his 2015 letter he split decisions into two kinds. A few are one-way doors: hard to undo, so decide slowly. Most are two-way doors: if you are wrong, you can walk back, so decide fast.
+
+- **One-way doors.** Consequential, irreversible decisions must be made carefully and slowly; he called them Type 1. (Motley Fool, 2018)
+- **Two-way doors.** Most decisions are changeable and reversible: Type 2, to be made quickly by small groups. (Motley Fool, 2018 · Benzinga)
+- **No one size.** Never use a one-size-fits-all decision process, he wrote in 2016. (Axios, 2017)
+- **The danger.** Big companies often treat every decision as Type 1, and slow to a crawl. (Benzinga)
+  Web page: https://alienspacex.com/ideas/bezos-07-one-way-and-two-way-doors.html
+
+### 8. Day 1 and Day 2
+
+In 2016 an employee asked him what Day 2 looks like. His answer: Day 2 is stasis, then irrelevance, then decline. Staying at Day 1 means staying curious, fast and focused on customers, however big you get.
+
+- **The question.** At an all-hands meeting he was asked what Day 2 looks like. (Axios, 2017 · GeekWire, 2017)
+- **The answer.** Day 2 is stasis, followed by irrelevance and a painful decline, he wrote. (GeekWire, 2017)
+- **Four defences.** Customer obsession, scepticism of proxies, adopting outside trends early, and fast decisions. (GeekWire, 2017)
+- **A building.** Day 1 was even the name of the building he worked in. (Motley Fool, 2018)
+  Web page: https://alienspacex.com/ideas/bezos-08-day-1-and-day-2.html
+
+### 9. Big bets and failures
+
+He argued that invention needs experiments, and most experiments fail. In business, unlike baseball, one hit can score a thousand runs, and a few big winners pay for many failures.
+
+- **A thousand runs.** In baseball you score at most four runs a hit; in business one bet can return a thousand, he wrote in 2015. (Benzinga)
+- **The winners.** A handful of big bets, such as AWS, Alexa and Prime, paid for many failures. (Benzinga)
+- **Invention.** His letters return again and again to experiments and accepting failure. (Motley Fool, 2018)
+- **Long-term lens.** Patience lets you place bets that take years to pay off. (Letter, 1997)
+  Web page: https://alienspacex.com/ideas/bezos-09-big-bets-and-failures.html
+
+### 10. Stepping back, and the criticism
+
+He handed the chief executive job to Andy Jassy on 5 July 2021, 27 years to the day after founding Amazon. Amazon's size has also brought criticism, including a 2023 US government lawsuit accusing it of abusing a monopoly.
+
+- **Handover.** He stepped down as chief executive on 5 July 2021 and became executive chair; Andy Jassy took over. (Fortune, 2021 · Wikipedia)
+- **Exactly 27 years.** The date marked exactly 27 years since he founded the company. (Fortune, 2021)
+- **The lawsuit.** In September 2023 the US Federal Trade Commission and 17 states sued Amazon, accusing it of illegally keeping monopoly power. (NPR, 2023 · Justia, 2023)
+- **Amazon's reply.** Amazon said the case would mean higher prices and slower deliveries, and showed a misunderstanding of retail. (Justia, 2023)
+  Web page: https://alienspacex.com/ideas/bezos-10-stepping-back-and-the-criticism.html
+
+## Special section
+
+**From a garage to Day 1, step by step** Step through the moments that shaped Amazon while he ran it.
+
+- 1994: Founded. He leaves Wall Street, drives to Seattle and starts the company from a rented house in Bellevue.
+- 1995: Open for business. Amazon.com opens to the public as an online bookshop on 16 July.
+- 1997: Listed, and the first letter ($148m sales). Amazon lists at $18 a share. His first letter says it's all about the long term.
+- 2000: The crash ($1.41bn loss). The dot-com bubble bursts; Amazon has its biggest loss.
+- 2003: First profit ($35m profit). After nine years, Amazon makes money for a full year.
+- 2016: Day 1, Day 2 ($136bn sales). Asked what Day 2 looks like, he answers: stasis, then irrelevance, then decline.
+- 2021: Steps back. On 5 July, 27 years after founding Amazon, he hands the chief executive role to Andy Jassy.
+
+**One-way or two-way door? Tap your answer**
+
+- Changing the colour of a button on a website. Answer: Two-way. Easy to undo: decide fast and learn.
+- Selling a factory you can never buy back. Answer: One-way. Hard to reverse: take your time.
+- Trying a new delivery option in one city for a month. Answer: Two-way. A small test you can stop: a two-way door.
+- Quitting your job to start a company. Answer: One-way. Hard to undo, so he used his regret test at 80.
+- A big company sends every small decision to a committee. Answer: Day 2. Treating two-way doors as one-way slows everything: a Day 2 sign.
+
+**Is your team still at Day 1? His four defences**
+
+- We start with what customers need and work backward
+- We check that our numbers and processes still serve the customer, not the other way round
+- We adopt big outside trends early instead of fighting them
+- We make most decisions fast, with about 70% of the information we would like
+
+**An honest note.** Amazon's growth came with criticism. In September 2023 the US Federal Trade Commission and 17 states sued it, accusing it of illegally keeping monopoly power; Amazon denies this and the case continues. Amazon lost money for its first nine years, and many of its bets failed. The figures on this page are Amazon's, not his personal record, and Amazon's success was the work of many people. We found no charge of personal wrongdoing against him. We include this because the library puts integrity first.
+
+Nothing on this page is a recommendation to buy, sell or hold any share. Company figures are as published and are not audited by us.
+
+## In their own words (short quotes)
+
+- “It's All About the Long Term” (Heading in his 1997 letter to shareholders)
+- “Many decisions are reversible, two-way doors.” (His 2016 letter to shareholders, as quoted by Axios)
+- “I don't go in for carpe diem.” (60 Minutes, 1999, as quoted by Benzinga)
+
+## Read the originals
+
+Start with his 1997 letter to shareholders, 'It's All About the Long Term', then the 2015 letter on one-way and two-way doors and the 2016 letter on Day 1 and Day 2.
+
+- [Amazon's original 1997 letter to shareholders](https://www.aboutamazon.com/md/news/company-news/amazons-original-1997-letter-to-shareholders): It's All About the Long Term: the principles he would repeat for 24 years.
+- [What I learned after reading every Amazon shareholder letter](https://qz.com/work/1135467/what-i-learned-from-jeff-bezos-after-reading-every-amazon-shareholder-letter): The 1997 manifesto, attached to every letter for 20 years.
+- [20 years of wisdom from Amazon's Jeff Bezos](https://www.fool.com/investing/2018/08/04/20-years-of-wisdom-from-amazons-jeff-bezos.aspx): One lesson from each letter, including customers over skills and two-way doors.
+- [What I learned from reading every Amazon shareholder letter](https://www.benzinga.com/z/10166987): Type 1 and Type 2 decisions, the 1997 letter attached each year, and big bets.
+- [Jeff Bezos' 1997 shareholder letter is still relevant](https://www.axios.com/jeff-bezos-shareholder-letter-amazon-day-one-2358876340.html): Why it is always Day 1, and many decisions as reversible two-way doors.
+- [Jeff Bezos explains how to avoid becoming a 'Day 2' company (full text)](https://www.geekwire.com/2017/full-text-annual-letter-amazon-ceo-jeff-bezos-explains-avoid-becoming-day-2-company/): The 2016 letter in full: what Day 2 looks like and how to fend it off.
+- [Jeff Bezos's regret minimization framework](https://fortune.com/2026/11/03/jeff-bezos-regret-framework-career-guidance-quit-wall-street-found-amazon-now-billionaire/): How he decided to quit his hedge fund job to start Amazon.
+- [Bezos on his 'regret minimization framework'](https://www.benzinga.com/z/39666069): Why he did not go in for carpe diem but for minimising regret.
+- [Jeff Bezos became a billionaire after taking this leap of faith](https://www.aol.com/finance/jeff-bezos-became-billionaire-taking-213558517.html): Princeton, D. E. Shaw, $20,000 a week of early orders, and the 1997 listing at $18.
+- [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos): Born in Albuquerque, Princeton in 1986, Amazon in 1994, stepping down as chief executive on 5 July 2021.
+- [Jeff Bezos](https://www.britannica.com/biography/Jeff-Bezos): His education and roles at D. E. Shaw and Amazon.
+- [Jeff Bezos](https://www.biography.com/business-leaders/jeff-bezos): Opening Amazon.com to the public on 16 July 1995, aged 31.
+- [What is Amazon without Jeff Bezos?](https://fortune.com/2021/07/06/amazon-andy-jassy-new-ceo-jeff-bezos/amp/): Handing the chief executive role to Andy Jassy, exactly 27 years after founding the company.
+- [Amazon revenue, 1995 to 2025](https://pro.macrotrends.net/stocks/charts/AMZN/amazon/revenue): Amazon's sales every year.
+- [Amazon revenue and net income by year](https://dazeinfo.com/2019/11/06/amazon-revenue-vs-net-income-by-year-graphfarm/?amp): Losses every year to 2002, the 2000 loss of $1.41 billion, and the first profit in 2003.
+- [Amazon net income by year, 1996 to 2020](https://dazeinfo.com/2019/11/06/amazon-net-income-by-year-graphfarm/): A record profit of $21.3 billion in 2020.
+- [U.S. sues Amazon in a monopoly case](https://www.npr.org/2023/09/26/1191099421/amazon-ftc-lawsuit-antitrust-monopoly): The FTC and states accuse Amazon of suffocating competitors and raising costs.
+- [FTC and 17 states file antitrust lawsuit against Amazon](https://news.justia.com/ftc-and-17-states-file-antitrust-lawsuit-against-amazon): The lawsuit, and Amazon's reply that it would mean higher prices and slower deliveries.
+
+## Words to know
+
+- **Shareholder letter**: A yearly letter from a company's leader to its owners.
+- **IPO**: Initial public offering: when a company first sells shares on a stock market.
+- **Net loss**: When a company's costs are bigger than its income for the year.
+- **Hedge fund**: An investment firm for wealthy investors and institutions, often using complex strategies.
+- **Antitrust**: Laws that stop companies from abusing a dominant market position.
+- **Executive chair**: The head of a company's board who keeps an active role.
+
+## Sources and scope
+
+Sources: his shareholder letters (Amazon; summarised by Quartz, The Motley Fool, Benzinga, Axios and GeekWire); his interviews as reported by Fortune and Benzinga; Wikipedia, Britannica and Biography.com on his life; Macrotrends and Dazeinfo for Amazon's figures; NPR and Justia on the 2023 FTC lawsuit. Lessons are in our own words.
+
+He was a founder and chief executive, not an investor. His record here is Amazon's business record while he ran it. Amazon has faced criticism and a major US antitrust lawsuit; read the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Not investment advice: this page describes a business leader's life, decisions and ideas for education. It is not a recommendation to buy, sell or hold shares in any company named, and company figures are shown only to tell the story.
+- Independent and unaffiliated: not endorsed by Jeff Bezos, Amazon, Blue Origin, The Washington Post, D. E. Shaw, or any publication named. All trademarks and copyrights belong to their owners. Amazon is a trademark of Amazon.com, Inc.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bezos.html when you use it.
+
+
+---
+
+# Ratan Tata
+
+> Started on the shop floor at Tata Steel, led the Tata Group for 21 years as India opened up, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
+
+Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-11-28
+
+## Core idea
+
+Think big. An Indian group can compete with the best in the world.
+
+## Summary
+
+Ratan Tata trained as an architect, started on the shop floor at Tata Steel, and in 1991 took over India's oldest business group as the economy opened up. He bought Tetley, Corus and Jaguar Land Rover, built India's own car, and grew the group about 40-fold in 21 years, while charitable trusts kept owning most of it. His trademark: think big and global, and make business serve a larger purpose.
+
+## Record at a glance
+
+- **21**: years as chairman, 1991 to 2012
+- **Over 40×**: growth in group revenue while he led it
+- **3**: big British buys: Tetley, Corus and Jaguar Land Rover
+- **About 66%**: of Tata Sons owned by charitable trusts
+
+## Track record
+
+He did not publish a personal record, and the Tata Group's figures for 1991 are reported differently by different sources. Here is what the group looked like when he took over and when he retired, as reported at the time.
+
+- **Over 40×** growth in group revenue in his 21 years, as widely reported
+- **$100bn** group revenue in 2011-12, his last year
+- **About 66%** of Tata Sons owned by charitable trusts
+- **$58bn** of that revenue earned outside India
+
+| | 1991 (₹ crore) | 2011-12 (₹ crore) |
+|---|---|---|
+| Group revenue | 10,000 | 475,721 |
+| Group market value | 7,943 | 462,000 |
+
+Rupee figures from the Press Trust of India in December 2012. Sources disagree on 1991 revenue: about ₹10,000 crore (PTI), ₹14,000 crore (CarDekho), about $4 billion (The Economic Times) or $6 billion (a business-school case). The bars use a scale that multiplies by ten at each step, so both years fit.
+
+Sources: 1991 and 2011-12 figures, and overseas revenue: Press Trust of India, via Deccan Herald, 28 December 2012. Over 40 times revenue and 50 times profit: Wikipedia and AM Naik of L&T, as reported in December 2012. Trust ownership: Bloomberg via Fortune, and Reuters, October 2024. The chart is our own drawing of these reported figures.
+
+## Big ideas
+
+### 1. An architect on the shop floor
+
+He was born in Bombay in 1937 into the family that founded the Tata Group. He studied architecture at Cornell and, joining the group in 1962, started on the shop floor at Tata Steel.
+
+- **Born 1937.** He was born on 28 December 1937 in Bombay. (Wikipedia)
+- **Cornell.** He trained as an architect at Cornell University. (Wikipedia)
+- **1962.** He joined the group in 1962 and worked on the shop floor of Tata Steel. (Wikipedia · The Star / ET, 2024)
+- **Fifty years.** He served the group in various roles for 50 years from 1962. (PTI, 2012)
+  Web page: https://alienspacex.com/ideas/ratantata-01-an-architect-on-the-shop-floor.html
+
+### 2. A turnaround, then a collapse
+
+In the 1970s he was put in charge of NELCO, a struggling electronics company in the group. He turned it around, only to see it collapse in an economic slowdown. It was an early lesson in how much is outside a manager's control.
+
+- **NELCO.** He achieved early success by turning around National Radio and Electronics. (Wikipedia (archived))
+- **The fall.** It then collapsed during an economic slowdown. (Wikipedia (archived))
+- **Tata Industries.** In 1981 he became chairman of Tata Industries, the group's other holding company. (Wikipedia)
+- **Doubters.** When he later took over the group, he faced stiff resistance from powerful company heads. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/ratantata-02-a-turnaround-then-a-collapse.html
+
+### 3. 1991: taking over as India opens
+
+In 1991 he succeeded J. R. D. Tata as chairman, the same year India began opening its economy to foreign competition. The group was a loose collection of companies run by strong chiefs.
+
+- **The succession.** He succeeded his uncle J. R. D. Tata as chairman of Tata Sons in 1991. (Wikipedia · ASME, 2022)
+- **Liberalisation.** 1991 was also the year India opened its markets to foreign competitors. (Al Jazeera, 2024 · The Star / ET, 2024)
+- **A loose group.** The group was a collection of semi-autonomous divisions under J. R. D. Tata's decentralised style. (The Star / ET, 2024)
+- **Small stakes.** Tata Sons held as little as 3% of some group companies, leaving them open to takeovers. (Al Jazeera, 2024)
+  Web page: https://alienspacex.com/ideas/ratantata-03-1991-taking-over-as-india-opens.html
+
+### 4. One group, one brand
+
+He pulled the group together: a retirement age for chiefs, companies reporting to the group office, and each contributing profit to build one Tata brand. He did it without raising his own small personal stake.
+
+- **New rules.** He brought in a retirement age and had subsidiaries report directly to the group office. (Wikipedia)
+- **The brand.** Each company had to contribute some of its profit to building the Tata brand. (Wikipedia)
+- **Control.** He increased the group's hold on its companies without personally increasing his small shareholding. (Al Jazeera, 2024)
+- **Global.** By the end of his tenure much of the group's revenue came from abroad: $58 billion. (PTI, 2012)
+  Web page: https://alienspacex.com/ideas/ratantata-04-one-group-one-brand.html
+
+### 5. Made in India: the Indica
+
+In 1998 Tata Motors launched the Indica, India's first fully home-built passenger car. Many doubted an Indian truck maker could build a car; it sold about a million before it was retired in 2018.
+
+- **1998.** He spearheaded the launch of the Indica, India's first fully domestic passenger car. (USC, 2024)
+- **A hit.** It sold about a million units before being discontinued in 2018. (USC, 2024)
+- **Innovation.** He pushed group companies to innovate and delegated more to younger talent. (Wikipedia)
+- **Big ideas.** A former director said he taught the group to think big. (CarDekho, 2012)
+  Web page: https://alienspacex.com/ideas/ratantata-05-made-in-india-the-indica.html
+
+### 6. Buying Britain: Tetley, Corus, Jaguar Land Rover
+
+He set out to turn an India-focused group into a global one. Tata Tea bought Tetley in 2000, Tata Steel bought Corus in 2007, and Tata Motors bought Jaguar Land Rover from Ford in 2008.
+
+- **Tetley, 2000.** Tata Tea bought the British tea company Tetley for £271 million, its first big leap abroad. (Deccan Herald, 2024 · UNI, 2008)
+- **Corus, 2007.** Tata Steel bought the Anglo-Dutch steelmaker Corus; reported prices range from $11.3 billion to $12.9 billion. (Deccan Herald, 2024 · Euromoney, 2008)
+- **Jaguar Land Rover, 2008.** Tata Motors bought Jaguar Land Rover from Ford for $2.3 billion in cash. (Outlook · Deccan Herald, 2024)
+- **The aim.** The buys aimed to turn Tata from a largely India-centric group into a global business. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/ratantata-06-buying-britain-tetley-corus-jaguar-land-rover.html
+
+### 7. The feather touch
+
+After buying a foreign company, he did not send managers from India to take over. He kept the local team, invested, and let them run it. It worked at Tetley and Jaguar Land Rover; Corus, bought at the top of the steel cycle, struggled.
+
+- **Feather touch.** Tata veterans describe his approach as the opposite of the big shake-ups usual after a takeover. (Outlook)
+- **No mass transfers.** People were not sent en masse from India to run the new companies. (Outlook)
+- **Jaguar Land Rover.** With models like the Range Rover Evoque, the British brands revived under Tata. (Outlook)
+- **Corus.** He admitted Tata had overpaid for Corus. (Euromoney, 2008)
+  Web page: https://alienspacex.com/ideas/ratantata-07-the-feather-touch.html
+
+### 8. The ₹1 lakh car
+
+Seeing families of four riding one scooter in the rain, he set out to build a safe car for about ₹1 lakh. The Nano was unveiled in 2008, but after protests over its factory site and weak sales, it failed.
+
+- **The idea.** The sight of a family of four drenched on a two-wheeler is said to have inspired the Nano. (Business Standard, 2024 · The Tribune, 2024)
+- **2008.** Tata unveiled the Nano in 2008, aiming for the world's most affordable car. (Business Standard, 2024)
+- **The factory.** After protests in West Bengal, Tata Motors moved the Nano plant to Sanand in Gujarat in October 2008. (Al Jazeera, 2024)
+- **The failure.** The Nano became one of his setbacks. (Fortune / Bloomberg, 2024)
+  Web page: https://alienspacex.com/ideas/ratantata-08-the-1-lakh-car.html
+
+### 9. Most of it belongs to charity
+
+The Tata Group is unusual: about two-thirds of its holding company, Tata Sons, is owned by charitable trusts, which spend the dividends on health, education and more. He led the trusts as well as the companies.
+
+- **The trusts.** Philanthropic trusts own about 66% of Tata Sons, which controls the major Tata companies. (Fortune / Bloomberg, 2024 · Reuters, 2024)
+- **Chairman of the trusts.** He chaired the Tata Trusts, among India's oldest philanthropic organisations. (ASME, 2022)
+- **Where the money goes.** The trusts use their dividends for work on poverty, education and health across India. (USC, 2024)
+- **A trustee's mindset.** With charity as the main owner, profits serve a larger purpose. (Tata Group)
+  Web page: https://alienspacex.com/ideas/ratantata-09-most-of-it-belongs-to-charity.html
+
+### 10. Retirement, a court fight, and a farewell
+
+He retired on his 75th birthday in 2012, handing over to Cyrus Mistry. Four years later the board removed Mistry and he returned briefly as interim chairman; India's Supreme Court upheld the removal in 2021. He died in 2024, mourned across India.
+
+- **2012.** He retired on 28 December 2012, with group revenue above $100 billion. (ASME, 2022 · PTI, 2012)
+- **2016.** Cyrus Mistry was removed as chairman on 24 October 2016 and Tata became interim chairman. (Wikipedia · YourStory, 2021)
+- **2021.** The Supreme Court upheld Mistry's removal on 26 March 2021. (Business Today, 2021 · YourStory, 2021)
+- **2024.** He died on 9 October 2024 in Mumbai, aged 86. (Fortune / Bloomberg, 2024 · The Tribune, 2024)
+  Web page: https://alienspacex.com/ideas/ratantata-10-retirement-a-court-fight-and-a-farewell.html
+
+## Special section
+
+**Going global, deal by deal** Step through the decisions that took the Tata Group from India to the world.
+
+- 1991: He takes over. He succeeds J. R. D. Tata as India opens its economy.
+- 1998: Indica. India's first fully home-built passenger car; about a million are sold.
+- 2000: Tetley (£271m). Tata Tea buys the British tea company: the group's first big leap abroad.
+- 2007: Corus ($11.3bn–$12.9bn). Tata Steel buys Corus. He later admits Tata overpaid.
+- Jan 2008: Nano (₹1 lakh). The cheapest car is unveiled; protests move its plant and it later fails.
+- Mar 2008: Jaguar Land Rover ($2.3bn). Tata Motors buys the British car brands from Ford, then leaves their teams to run them.
+- 2012: He retires ($100bn revenue). Group revenue tops $100 billion, $58 billion of it from abroad.
+
+**The Tata way? Tap your answer**
+
+- You buy a famous foreign company. Do you send your own managers to run it? Answer: Keep theirs. His 'feather touch': keep the local team, invest, let them run it.
+- A deal turns out to have cost too much. Answer: Admit it. He said publicly that Tata had overpaid for Corus.
+- Most of the profit goes to charitable trusts. Should the companies still aim to grow? Answer: Yes. Growth pays for the trusts' work on health and education.
+- Group companies each run their own way, with their own brands. Answer: Pull them together. He brought in one brand, a retirement age and reporting to the group office.
+
+**An honest note.** His record has misses as well as hits. He admitted Tata overpaid for Corus, which struggled. The Nano, his personal project, failed, and its first factory in West Bengal was abandoned after protests. His chosen successor, Cyrus Mistry, was removed in 2016 in a bitter fight; India's Supreme Court upheld the removal in 2021. Figures for the group in 1991 differ between sources, and the group's growth was the work of many companies and people. We found no finding of personal dishonesty against him. We include this because the library puts integrity first.
+
+Nothing on this page is a recommendation to buy, sell or hold any share. Figures are as reported by the press and companies, and are not audited by us.
+
+## In their own words (short quotes)
+
+
+## Read the originals
+
+Start with the Tata Group's profile of him, then read a report on his 2012 retirement and an account of how he ran global acquisitions with a 'feather touch'.
+
+- [Ratan N. Tata](https://tata.com/management-team/rnt): His roles across the group, and revenue of more than $100 billion in 2011-12.
+- [Ratan N. Tata and the Hoover Medal](https://www.asme.org/About-ASME/Honors-Awards/Joint-Awards/Hoover-Awards/2022): Chairman of Tata Sons from 1991 until 28 December 2012, and of the Tata Trusts.
+- [Ratan Tata ends 50-year career](https://www.deccanherald.com/business/ratan-tata-ends-50-year-2381305): Revenue from about ₹10,000 crore to ₹4,75,721 crore, market value from ₹7,943 crore, and $58 billion abroad.
+- [Ratan Tata retires: from ₹14,000 crore to a $100 billion empire](https://www.cardekho.com/india-car-news/ratan-tata-retires-a-journey-from-rs-14000-crore-to-100-billion-empire-9454.htm): A different 1991 figure, and AM Naik's 43 times sales and 50 times profit.
+- [Tata Group's revenue journey from $4 billion to $100 billion](https://www.thestar.com.my/aseanplus/aseanplus-news/2024/10/11/tata-group039s-remarkable-revenue-journey-from-us4bil-to-us100bil-under-the-enigmatic-ratan-tata): The group as semi-autonomous divisions under J. R. D. Tata, and the climb to $100 billion.
+- [Ratan Tata](https://en.wikipedia.org/wiki/Ratan_Tata): Cornell, the shop floor, NELCO, his consolidation of the group and revenue up over 40 times.
+- [Ratan Tata (2022 version)](https://web.archive.org/web/20220324194118/https://en.wikipedia.org/wiki/Ratan_Tata): Turning NELCO around before it collapsed in a slowdown.
+- [Ratan Tata dies at 86 (Bloomberg obituary)](https://fortune.com/asia/2024/10/09/ratan-tata-chairman-patriarch-india-conglomerate-dies/): The trusts that own about 66% of Tata Sons, the failure of the Nano, and Air India's return.
+- [Former Tata Group chairman Ratan Tata dies at 86](https://arynews.tv/ratan-tata-former-tata-group-chairman-dies-at-age-86): About two-thirds of Tata Sons held by philanthropic trusts.
+- [Ratan Tata passes away at 86: a look at his life](https://www.business-standard.com/companies/news/ratan-tata-passes-away-at-86-a-look-at-his-life-and-enduring-legacy-124101000005_1.html): The Nano in 2008, his childhood, and his philanthropy.
+- [India loses its Ratan](https://www.tribuneindia.com/news/india/india-loses-its-ratan): His bold acquisitions and the ₹1 lakh Nano.
+- [In memoriam Ratan N. Tata](https://today.usc.edu/?p=58485): The Indica in 1998, about a million sold, and the trusts' two-thirds stake.
+- [Under Ratan Tata the group became a global giant](https://www.deccanherald.com/business/under-ratan-tata-morphed-into-a-global-giant-3228105): Tetley for £271 million, Jaguar Land Rover for $2.3 billion, and Corus for $11.3 billion.
+- [Tata and the art of global acquisition](https://www.outlookindia.com/business/tata-and-the-art-of-global-acquisition): The 'feather-touch' approach at Tetley and Jaguar Land Rover, and the trouble with Corus.
+- [Tata says hello to Land Rover and Jaguar](https://www.euromoney.com/article/b1322g0m2bm716/ma-tata-says-hello-to-land-rover-and-jaguar): Corus for $12.9 billion, an overpayment Tata himself admitted, and the British car brands.
+- [Tata's recent takeovers](https://www.oneindia.com/2008/03/26/tatas-recent-take-overs-1206541938.html): A list of the group's foreign buys from Tetley in 2000 to Jaguar Land Rover in 2008.
+- [Ratan Tata knew how to think big and bold](https://www.aljazeera.com/economy/2024/10/11/indias-ratan-tata-the-man-who-knew-how-to-think-big-and-bold): Consolidating control of group firms, and moving the Nano plant to Gujarat in 2008.
+- [Supreme Court upholds Cyrus Mistry's removal](https://www.businesstoday.in/current/economy-politics/big-win-for-tata-sons-supreme-court-upholds-cyrus-mistrys-removal/story/434955.html): The Supreme Court sets aside the tribunal order that had reinstated Mistry.
+- [Supreme Court stands by Tata Sons' decision to remove Cyrus Mistry](https://yourstory.com/2021/03/supreme-court-upholds-tata-sons-decision-remove-chairman-cyrus-mistry): Mistry succeeded him in 2012 and was removed four years later; the legal path to 2021.
+
+## Words to know
+
+- **Conglomerate**: A group of companies in different industries under one owner.
+- **Holding company**: A company that owns shares in other companies; for Tata, Tata Sons.
+- **Acquisition**: Buying another company.
+- **Crore**: Ten million; ₹1 lakh crore is ₹1 trillion.
+- **Liberalisation**: Opening an economy to more competition and foreign investment, as India did from 1991.
+- **Interim chairman**: A temporary chairman until a permanent one is chosen.
+
+## Sources and scope
+
+Sources: Tata Group's profile; ASME; Press Trust of India (via Deccan Herald); Wikipedia; Fortune and Bloomberg; Reuters; Business Standard; The Tribune; USC; Outlook; Euromoney; Al Jazeera; Business Today and Bloomberg on the 2021 Supreme Court ruling. Lessons are in our own words.
+
+He was a chairman, not an investor. The record here is the Tata Group's while he led it. Some deals worked and some did not, and his succession ended in court. Read the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Not investment advice: this page describes a business leader's life, decisions and ideas for education. It is not a recommendation to buy, sell or hold shares in any company named, and company figures are shown only to tell the story.
+- Independent and unaffiliated: not endorsed by Ratan Tata's estate or family, Tata Sons, the Tata Trusts, any Tata Group company, Jaguar Land Rover, Tetley, or any publication named. All trademarks and copyrights belong to their owners. Tata is a trademark of Tata Sons.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/ratantata.html when you use it.
 

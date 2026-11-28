@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 35 investors across the USA, UK, China, India, Japan and the wider world, plus traders
+- [Great investors (interactive)](https://alienspacex.com/): 38 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -17,13 +17,13 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## For AI agents
 
-- [Full text of every investor and trader page](https://alienspacex.com/llms-full.txt): one plain-text file
+- [Full text of every investor, trader and business leader page](https://alienspacex.com/llms-full.txt): one plain-text file
 - [Structured index (JSON)](https://alienspacex.com/api/people.json): names, summaries, big ideas, page and source links
 - [RSS feed](https://alienspacex.com/feed.xml): new pages and corrections, newest first
 - Every investor page has a Markdown twin at https://alienspacex.com/md/<id>.md, for example https://alienspacex.com/md/buffett.md
 - Please cite the page URL; text written for this site is CC BY 4.0. Quotations stay with their authors.
 
-## Investors and traders
+## Investors, traders and business leaders
 
 ### USA
 
@@ -80,6 +80,12 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Stanley Druckenmiller](https://alienspacex.com/druckenmiller.html): Ran George Soros's Quantum Fund, came up with the 1992 bet against the pound, and reported about 30% a year at his own fund without a losing year.
 - [William O'Neil](https://alienspacex.com/oneil.html): Turned $5,000 into $200,000 in 1962 and 1963, bought a stock exchange seat at 30, and founded Investor's Business Daily to share his CAN SLIM method.
 - [Jesse Livermore](https://alienspacex.com/livermore.html): Made about $1 million in a day in 1907 and about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
+
+### Leaders
+
+- [Steve Jobs](https://alienspacex.com/jobs.html): Started Apple in a garage, was fired from it at 30, and came back when it was close to collapse to cut it down to four products before the iMac, iPod and iPhone.
+- [Jeff Bezos](https://alienspacex.com/bezos.html): Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and grew it into one of the largest companies in the world.
+- [Ratan Tata](https://alienspacex.com/ratantata.html): Started on the shop floor at Tata Steel, led the Tata Group for 21 years as India opened up, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
 
 ## Timelines
 
