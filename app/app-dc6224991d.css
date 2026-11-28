@@ -829,15 +829,15 @@ mark{background:rgba(255,213,79,.45);color:inherit;border-radius:2px}
 .pt span{display:block;font-size:.9rem;color:var(--muted);line-height:1.4}
 .pgo{font-size:1.6rem;color:var(--muted);line-height:1}
 .new{margin:22px 0 6px;font-size:.95rem}
-/*SECT*/.sect{--g:#2e6b4f;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:auto;max-width:none;margin:0 calc(50% - 50vw) 26px;padding:0;background:var(--card,#fff);border-bottom:1px solid var(--sect-edge,#e3e5e8);position:relative;z-index:2}
+/*SECT*/.sect{--g:#2e6b4f;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:auto;max-width:none;margin:0 calc(50% - 50vw) 26px;padding:0;background:var(--card,#fff);border-bottom:1px solid var(--sect-edge,#e3e5e8);position:relative;z-index:2}
 body{overflow-x:clip}
 .sect>*{position:relative;display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 2px;font:600 .9rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;color:var(--sect-ink,#6b6f76);background:none;border:0;white-space:nowrap}
 .sect a:hover{color:var(--g)}
 .sect .on{color:var(--g);box-shadow:inset 0 -3px 0 var(--g)}
 .sect .on::after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);border:7px solid transparent;border-top-color:var(--g);border-bottom:0}
 .sect a:active{opacity:.7}
-@media (max-width:440px){.sect>*{font-size:.82rem;min-height:44px}}
-@media (max-width:360px){.sect>*{font-size:.7rem}}
+@media (max-width:440px){.sect>*{font-size:.7rem;min-height:44px}}
+@media (max-width:360px){.sect>*{font-size:.64rem}}
 @media (prefers-color-scheme:dark){.sect{--g:#7fcfa6;--sect-ink:#a3a8b0;--sect-edge:#2a2e35}}
 /*/SECT*/
 .hlinks{font-size:.85rem;color:var(--muted);display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
@@ -1054,7 +1054,7 @@ table.qtab thead th{font-size:.78rem;color:var(--muted);font-weight:600}
 
 .qctool.snow .qcrow{grid-template-columns:1fr 124px}
 
-.explore{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:22px 0 6px;text-align:left}.explore .big{grid-column:span 3}.explore .sm{grid-column:span 2;flex-direction:column;align-items:flex-start;gap:6px;padding:10px;min-height:0}.explore .sm .ei{width:30px;height:30px;font-size:1rem;border-radius:9px}.explore .sm b{font-size:.88rem}.explore .sm small{font-size:.7rem}.explore .on{background:#2e6b4f;color:#fff}.explore .on small{color:#dcebe3}.explore .on .ei{background:rgba(255,255,255,.18)}
+.explore{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:22px 0 6px;text-align:left}.explore .big{grid-column:span 2;flex-direction:column;align-items:flex-start;gap:6px;padding:10px;min-height:0}.explore .big .ei{width:32px;height:32px;font-size:1.05rem;border-radius:9px}.explore .big b{font-size:.92rem}.explore .big small{font-size:.72rem}.explore .sm{grid-column:span 2;flex-direction:column;align-items:flex-start;gap:6px;padding:10px;min-height:0}.explore .sm .ei{width:30px;height:30px;font-size:1rem;border-radius:9px}.explore .sm b{font-size:.88rem}.explore .sm small{font-size:.7rem}.explore .on{background:#2e6b4f;color:#fff}.explore .on small{color:#dcebe3}.explore .on .ei{background:rgba(255,255,255,.18)}
 .explore a,.explore button{display:flex;gap:10px;align-items:center;padding:12px;border:1.5px solid #2e6b4f;border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;font:inherit;cursor:pointer;text-align:left;min-height:64px}
 .explore a:active,.explore button:active{transform:scale(.98)}
 .explore .ei{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:1.2rem;background:#eef5f1}
@@ -1113,6 +1113,17 @@ table.qtab thead th{font-size:.78rem;color:var(--muted);font-weight:600}
 /* home: the section bar stays on screen while scrolling the list */
 .home>.sect{position:sticky;top:0;z-index:30}
 .home h2.sech{scroll-margin-top:64px}
+/* leaders (28 Nov 2026) */
+.ldtangle{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border:1px dashed var(--rule);border-radius:14px;margin:6px 0 8px;background:var(--card)}
+.ldchip{display:inline-block;padding:6px 10px;border-radius:10px;background:var(--grey-2,#eee);color:var(--ink);font-size:.85rem;font-weight:600}
+table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--accent-soft)!important}table.ldgrid td b{color:var(--accent)}
+.ldsteps{display:flex;flex-wrap:wrap;overflow:visible;box-shadow:none;gap:6px}.ldsteps button{box-shadow:inset 0 0 0 1.5px #2e6b4f;border-radius:999px;padding:6px 12px}
+.ldcard{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:12px;padding:12px 14px;margin:6px 0 8px;background:var(--card)}
+.ldcard .ldy{display:block;font-size:.8rem;color:var(--muted);font-weight:700;letter-spacing:.04em}.ldcard .ldt{display:block;font-family:var(--display);font-size:1.15rem;margin:2px 0}
+.ldcard .ldv{display:inline-block;font-weight:700;color:var(--accent);margin-bottom:4px}.ldcard p{margin:4px 0 0}
+#ldFig rect[data-ldbar]{cursor:pointer}
+
+.ldban{text-align:left;font-size:.85rem;color:var(--muted);border-left:3px solid var(--accent);padding:6px 10px;margin:8px 0 12px;background:var(--card)}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
@@ -1241,3 +1252,6 @@ html:root[data-pack="timeline"] .aM .dot,html:root[data-pack="timeline"] .aB .do
 .ava.a-druckenmiller,.gl-ava.a-druckenmiller{background:#2b4c7e}
 .ava.a-oneil,.gl-ava.a-oneil{background:#8a5a00}
 .ava.a-livermore,.gl-ava.a-livermore{background:#5b3f8c}
+.ava.a-jobs,.gl-ava.a-jobs{background:#4a4a52}
+.ava.a-bezos,.gl-ava.a-bezos{background:#b4530f}
+.ava.a-ratantata,.gl-ava.a-ratantata{background:#1d4f91}
