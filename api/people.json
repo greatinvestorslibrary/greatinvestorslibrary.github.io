@@ -3892,6 +3892,138 @@
    ]
   },
   {
+   "id": "dennis",
+   "name": "Richard Dennis",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "Started trading with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners, the Turtles.",
+   "core_idea": "Follow the trend. Buy what breaks out above its range, sell what breaks below.",
+   "page": "https://alienspacex.com/dennis.html",
+   "markdown": "https://alienspacex.com/md/dennis.md",
+   "big_ideas": [
+    {
+     "title": "A runner at 17",
+     "idea": "He was born in Chicago in 1949 and at 17 went to work as a runner, carrying orders on the floor of the Chicago Mercantile Exchange. Traders later called him the Prince of the Pit.",
+     "page": "https://alienspacex.com/ideas/dennis-01-a-runner-at-17.html"
+    },
+    {
+     "title": "Starting with $400",
+     "idea": "He borrowed $1,600 from his family, spent $1,200 on a seat at a small Chicago exchange, and started trading with the $400 that was left.",
+     "page": "https://alienspacex.com/ideas/dennis-02-starting-with-400.html"
+    },
+    {
+     "title": "Riding the 1970s trends",
+     "idea": "The 1970s brought long, strong price moves in grain and other commodities. A trader who bought what was rising and sold what was falling, and held on, could make a fortune. He did.",
+     "page": "https://alienspacex.com/ideas/dennis-03-riding-the-1970s-trends.html"
+    },
+    {
+     "title": "Buy strength, sell weakness",
+     "idea": "He was a trend follower. He bought when a price broke above its recent range and sold when it broke below, added to winners, and accepted many small losses while waiting for the big moves.",
+     "page": "https://alienspacex.com/ideas/dennis-04-buy-strength-sell-weakness.html"
+    },
+    {
+     "title": "The bet: born or taught?",
+     "idea": "His partner William Eckhardt believed great traders are born. Dennis believed trading could be taught. Fresh from a turtle farm in Singapore, he said he would grow traders the same way, and they set out to test it.",
+     "page": "https://alienspacex.com/ideas/dennis-05-the-bet-born-or-taught.html"
+    },
+    {
+     "title": "Recruiting the Turtles",
+     "idea": "They put advertisements in the newspapers, tested and interviewed the applicants, and trained two classes of beginners, then gave them real money to trade.",
+     "page": "https://alienspacex.com/ideas/dennis-06-recruiting-the-turtles.html"
+    },
+    {
+     "title": "The rules, written down",
+     "idea": "The Turtles got a complete written system: when to buy and sell, how big a position to take, where to put the stop, when to add and when to get out. Nothing was left to taste.",
+     "page": "https://alienspacex.com/ideas/dennis-07-the-rules-written-down.html"
+    },
+    {
+     "title": "Rules are easy, discipline is hard",
+     "idea": "By 1983 he had concluded that what worked was rules, not judgment. He also knew that most people would not follow good rules even if they had them, and not every Turtle did.",
+     "page": "https://alienspacex.com/ideas/dennis-08-rules-are-easy-discipline-is-hard.html"
+    },
+    {
+     "title": "1987 to 1988: the fall",
+     "idea": "The crash of October 1987 and the grain markets of 1988 hit him hard. His public funds lost nearly half their value in a year, he stopped managing money for the public, and investors sued, saying he had strayed from his own rules.",
+     "page": "https://alienspacex.com/ideas/dennis-09-1987-to-1988-the-fall.html"
+    },
+    {
+     "title": "Comeback, and what the Turtles proved",
+     "idea": "He came back in the 1990s and closed those funds after losses in 2000. His lasting mark is the experiment: rules can be taught, and some of his Turtles traded successfully for decades.",
+     "page": "https://alienspacex.com/ideas/dennis-10-comeback-and-what-the-turtles-proved.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Richard Dennis",
+     "url": "https://en.wikipedia.org/wiki/Richard_Dennis"
+    },
+    {
+     "title": "Richard J. Dennis (Futures Hall of Fame)",
+     "url": "https://www.fia.org/hall-fame/articles/richard-j-dennis"
+    },
+    {
+     "title": "The bet that created the Turtle Traders",
+     "url": "https://www.turtletrader.com/thebet/"
+    },
+    {
+     "title": "Richard Dennis - a legend retires",
+     "url": "https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/richard-dennis-a-legend-retires"
+    },
+    {
+     "title": "Turtle traders and Richard Dennis",
+     "url": "https://tickertape.tdameritrade.com/amp/trading/turtle-traders-richard-dennis-15855"
+    },
+    {
+     "title": "Checking in with the Turtle Traders 30 years later",
+     "url": "https://www.wbez.org/shows/wbez-news/checking-in-with-turtle-traders-30-years-later/2c560383-f8cd-42f1-b195-b6e1d22d8071"
+    },
+    {
+     "title": "The Turtle Traders",
+     "url": "https://www.huffpost.com/entry/the-turtle-traders_b_1807500"
+    },
+    {
+     "title": "How a nature-versus-nurture experiment minted millionaire traders",
+     "url": "https://www.benzinga.com/z/35879183"
+    },
+    {
+     "title": "The Game of Investing (volume 25)",
+     "url": "https://www.realvision.com/blog/the-game-of-investing-volume-25"
+    },
+    {
+     "title": "The crash one year later",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,968706-1,00.html"
+    },
+    {
+     "title": "Game over (Turtle performance)",
+     "url": "https://www.ajjacobson.us/turtle-performance/game-over.html"
+    },
+    {
+     "title": "Turtle trading and its rules",
+     "url": "https://www.ig.com/uk/trading-strategies/turtle-trading--what-is-it-and-what-are-the-rules--180904"
+    },
+    {
+     "title": "The original Turtle Trading rules, implemented",
+     "url": "https://www.mql5.com/en/articles/23448"
+    },
+    {
+     "title": "The Turtle trading strategy",
+     "url": "https://www.litefinance.org/blog/for-beginners/trading-strategies/turtle-trading-strategy/"
+    },
+    {
+     "title": "Turtle rules (discipline and consistency in trading)",
+     "url": "https://ritholtz.com/2005/05/turtle-rules-discipline-and-consistency-in-trading"
+    },
+    {
+     "title": "Trend following and the rules",
+     "url": "https://www.trendfollowing.com/tag/rules/"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
    "id": "jobs",
    "name": "Steve Jobs",
    "section": "leaders",
