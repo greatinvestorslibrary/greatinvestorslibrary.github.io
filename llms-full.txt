@@ -6627,3 +6627,515 @@ He is a global macro trader: he made large, often borrowed bets on currencies, i
 
 Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/druckenmiller.html when you use it.
 
+
+---
+
+# William O'Neil
+
+> Turned $5,000 into $200,000 in 1962 and 1963, bought a stock exchange seat at 30, and founded Investor's Business Daily to share his CAN SLIM method.
+
+Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-11-28
+
+**For adults (18+). Trading is risky.** This page is about a man who bought fast-growing shares as they broke out to new highs, and sold quickly when they did not work. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Growth shares can fall very fast. A fund built on his newspaper's list lost 51% in 2022. Never trade with money you cannot afford to lose.
+
+## Core idea
+
+Study the winners. Find what the biggest winners had in common before they rose.
+
+## Summary
+
+William O'Neil grew up poor in the Depression, studied the biggest winning shares in history, and turned $5,000 into $200,000 in about a year. At 30 he bought a seat on the New York Stock Exchange, then founded a research firm and the newspaper Investor's Business Daily. His trademark: CAN SLIM, seven traits of great winners, plus one iron rule: cut every loss at 7 to 8%.
+
+## Record at a glance
+
+- **$5,000 → $200,000**: three trades in a row, 1962 to 1963, as told to Jack Schwager
+- **30**: his age when he bought a New York Stock Exchange seat, the youngest at the time
+- **7 to 8%**: the most he would let any share fall below what he paid
+- **1984**: the year he started Investor's Business Daily
+
+## Track record
+
+He never published an audited record of his own account. So we chart two things anyone can check: what his method did on paper in a long-running test, and what a real fund built on his newspaper's stock list has done with real money.
+
+- **$200,000** from $5,000: his own trades in 1962 and 1963, as he told Jack Schwager
+- **No. 1** his firm says the O'Neil Fund was the top US fund in 1967
+- **13.4% a year** AAII's paper CAN SLIM screen since 1998, against 7.3% for the S&P 500 (prices only)
+- **1.7% a year** the real IBD 50 ETF since April 2015, against 13.4% for an S&P 500 fund
+
+| Year | IBD 50 ETF | S&P 500 fund |
+|---|---|---|
+| 2015 | -11.36% | +1.23% |
+| 2016 | +8.93% | +12.00% |
+| 2017 | +37.62% | +21.71% |
+| 2018 | -16.76% | -4.57% |
+| 2019 | +25.74% | +31.22% |
+| 2020 | +18.20% | +18.33% |
+| 2021 | +11.92% | +28.73% |
+| 2022 | -51.08% | -18.18% |
+| 2023 | +12.40% | +26.18% |
+| 2024 | +18.36% | +24.89% |
+| 2025 | +23.38% | +17.72% |
+| 18 Nov 2026 | -17.70% | +7.92% |
+
+Our arithmetic from yearly total returns with dividends reinvested. 2015 starts on 9 April, when the fund listed; 2026 runs to 18 November. The fund charges 0.70% a year, which is included; the S&P 500 line is an index fund (SPY), not the index itself.
+
+Full calendar years only. The fund beat the S&P 500 fund in 2017 and 2025 and fell far behind in 2022, when it lost 51% while the market lost 18%. From its September 2021 high it fell almost 60% by October 2023.
+
+Why the paper test and the real fund differ so much: AAII's screen is a model portfolio that buys whatever passes its rules each month, ignores trading costs and taxes, and counts only price changes. The ETF holds about 50 stocks from IBD's list, pays real costs, and changed its rules in November 2017. Neither is O'Neil's own trading, and he did not run either.
+
+- IBD 50 ETF (ticker FFTY, now called CapForce IBD 50 ETF): yearly total returns from ETF Replay and Total Real Returns, which agree; listing date, fee and index change from the fund's page.
+- S&P 500 fund (SPY): yearly total returns from Total Real Returns.
+- Paper screen: AAII, 'CAN SLIM: Seven Attributes That Set Market Leaders Apart', figures to 27 February 2026, prices only.
+- His 1962 to 1963 trades: Jack Schwager's Market Wizards (1989), as reported by Bloomberg in May 2023. The 1967 ranking: William O'Neil + Co's own history page.
+- The growth lines are our own arithmetic.
+
+## Big ideas
+
+### 1. A Depression childhood, then a broker's desk
+
+He was born in Oklahoma in 1933, at the bottom of the Great Depression, and worked odd jobs from the age of six. After a business degree and the Air Force, he became a stockbroker in Los Angeles in 1958.
+
+- **Born 1933.** He was born on 25 March 1933 in Oklahoma City and moved to Dallas at 14. (Wikipedia)
+- **Odd jobs.** From the age of six he worked odd jobs to help his family, his firm said. (Business Wire, 2023)
+- **SMU and the Air Force.** He took a business degree at Southern Methodist University in 1955, then served in the US Air Force. (Bloomberg, 2023 · SMU)
+- **Hayden, Stone.** He started as a broker at Hayden, Stone in 1958, and joined Harvard's first management development programme in 1960. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/oneil-01-a-depression-childhood-then-a-brokers-desk.html
+
+### 2. Study the biggest winners first
+
+Instead of starting with an opinion, he studied the shares that had risen most in the past and listed what they had in common just before they took off. Early on he used computers to do it.
+
+- **Computer study.** He was an early user of computer data to study which shares had done best, and why. (Bloomberg, 2023)
+- **Seven traits.** He concluded that past winners shared seven traits, which became CAN SLIM. (Bloomberg, 2023)
+- **Fundamentals first.** He said about 80% of investing is fundamentals and 20% charts, or at other times 70 and 30. (Nasdaq / IBD, 2017)
+- **A rival to the Journal.** That database later fed his newspaper, set up to compete with The Wall Street Journal. (Wikipedia · Business Wire, 2023)
+  Web page: https://alienspacex.com/ideas/oneil-02-study-the-biggest-winners-first.html
+
+### 3. 1962: Korvette, Chrysler and Syntex
+
+In 1962 and 1963 he made three trades in a row: betting against the discount store Korvette, then buying Chrysler and the drug maker Syntex. Adding to each winner, he turned $5,000 into $200,000.
+
+- **Three trades.** Jack Schwager wrote that he grew $5,000 into $200,000 by betting on Korvette to fall and Chrysler and Syntex to rise. (Bloomberg, 2023)
+- **Chrysler.** He calls Chrysler his first big winner, a classic cup with handle. (IBD, his column)
+- **A lesson from a shakeout.** Shaken out of an earlier winner, he applied a new rule to hold Syntex, and had a profit cushion of about 40% after eight weeks. (IBD, his column)
+- **The money.** Investor's Business Daily put his profits above $200,000, more than $1.5 million in today's money. (IBD)
+  Web page: https://alienspacex.com/ideas/oneil-03-1962-korvette-chrysler-and-syntex.html
+
+### 4. A seat at 30, and his own firm
+
+With those profits he founded his own research firm in November 1963 and became the youngest person at the time to buy a seat on the New York Stock Exchange. His firm says its fund was the best in America in 1967.
+
+- **7 November 1963.** He founded William O'Neil + Co, funded by his trading profits. (IBD · O'Neil + Co)
+- **The youngest seat.** At 30 he became the youngest person at the time to buy a seat on the exchange; sources differ on whether it was 1963 or 1964. (IBD, 2023 · O'Neil + Co)
+- **The 1967 fund.** His firm says the O'Neil Fund became the top-performing fund in the country in 1967. (O'Neil + Co)
+- **Early clients.** One early client was the Vatican, and he made a point of meeting the investor Gerald Loeb. (IBD)
+  Web page: https://alienspacex.com/ideas/oneil-04-a-seat-at-30-and-his-own-firm.html
+
+### 5. CAN SLIM: seven letters
+
+CAN SLIM is his checklist. C: big profit growth in the latest quarter. A: strong yearly growth. N: something new. S: supply and demand for the shares. L: a leader, not a laggard. I: big funds buying. M: the market's direction.
+
+- **C.** Quarterly earnings per share up at least 25% on a year earlier, ideally speeding up. (CFI · Wikipedia)
+- **A.** Yearly earnings rising, by 25% or more over the past three years. (CFI)
+- **N, S, L, I.** Something new, more buyers than sellers, a leader in its group, and big funds buying. (CFI · Wikipedia)
+- **M.** Buy only when the market is rising: a share can pass the other six and still sink in a falling market. (CFI)
+  Web page: https://alienspacex.com/ideas/oneil-05-can-slim-seven-letters.html
+
+### 6. The cup with handle
+
+His best-known chart pattern. After a rise, the share dips and recovers in a rounded U, then dips a little again: the handle. The buy point is just above the handle's high, on heavy trading.
+
+- **The shape.** A rise of at least 30%, then a U-shaped fall of 12% to 33% from the peak; a V shape is a sign of weakness. (IBD)
+- **The handle.** Normally 8% to 12% deep and at least a week or two long, with trading volume drying up. (IBD)
+- **The buy point.** The handle's highest price plus 10 cents, with a buy range up to 5% above it. (IBD · IBD)
+- **Volume.** A true breakout comes on volume at least 40% above the 50-day average. (Nasdaq / IBD, 2017)
+  Web page: https://alienspacex.com/ideas/oneil-06-the-cup-with-handle.html
+
+### 7. Cut every loss at 7 to 8%
+
+His golden rule: if a share falls 7 to 8% below what you paid, sell it, no exceptions. Take many profits at 20% to 25%, but hold the fastest risers longer.
+
+- **The rule.** Always sell a share if it falls 7% to 8% below what you paid; IBD says the rule comes from a study of more than 130 years. (IBD)
+- **Take profits.** He suggested selling many shares when they are up 20% to 25%. (AAII Journal)
+- **The arithmetic.** Three 25% gains in a row will nearly double your money, he wrote. (AAII Journal)
+- **Eight weeks.** If a share gains 20% within three weeks of a breakout, hold it at least eight weeks. (IBD · AAII Journal)
+  Web page: https://alienspacex.com/ideas/oneil-07-cut-every-loss-at-7-to-8.html
+
+### 8. Buy high, sell higher
+
+He went against instinct: buy shares near new highs, not cheap ones that have fallen. Leaders tend to keep leading; laggards tend to lag.
+
+- **New highs.** N also stands for a new price high: he bought strength, not bargains. (Wikipedia)
+- **Leaders.** L means buy the leader in a strong industry group, not the cheap laggard. (CFI)
+- **Big funds.** I means institutions should be buying: their money is what moves prices. (CFI)
+- **Chrysler again.** In 1962 he saw big-volume buying in Chrysler; a top fund manager later told him he bought it too. (IBD, his column)
+  Web page: https://alienspacex.com/ideas/oneil-08-buy-high-sell-higher.html
+
+### 9. Follow the market, not your hopes
+
+M is the letter he stressed most for safety. Most shares move with the market, so he bought when it was rising and raised cash when it was falling.
+
+- **Market first.** Buying only in a rising market helps avoid swimming upstream, AAII says of his method. (AAII, 2026)
+- **Six of seven.** A share can pass the other six tests and still sink if the market turns down. (CFI)
+- **No arguing.** A line on his firm's history page: don't argue with the reality of the marketplace. (O'Neil + Co)
+- **An optimist.** He said he had never met a successful pessimist. (O'Neil + Co)
+  Web page: https://alienspacex.com/ideas/oneil-09-follow-the-market-not-your-hopes.html
+
+### 10. A newspaper, and a record to check
+
+In 1984 he launched Investor's Daily, renamed Investor's Business Daily, to give ordinary investors his data. It was sold for $275 million in 2021. He died in 2023, aged 90.
+
+- **1984.** He launched the paper to level the playing field between Wall Street and Main Street, SMU says. (SMU · Wikipedia)
+- **Sold.** News Corp agreed to buy Investor's Business Daily for $275 million in March 2021. (News Corp, 2021)
+- **The fund.** An ETF built on IBD's top 50 list, launched in 2015, made about 1.7% a year to November 2026, against 13.4% for an S&P 500 fund. (Total Real Returns · Fund page)
+- **Back-tests.** Before launch, IBD's list had beaten the market by almost 9% a year in back-tests, with small print on how it was worked out; the fund then lost 3.4% in its first 20 months while the S&P 500 gained 11.1%. (ETF Daily News, 2017)
+- **His death.** He died on 28 May 2023 in Los Angeles, aged 90; IBD published a tribute to his life. (IBD, 2023)
+  Web page: https://alienspacex.com/ideas/oneil-10-a-newspaper-and-a-record-to-check.html
+
+## Special section
+
+**Build a cup with handle** Shape a base with the sliders and see whether it passes his rules: depth of the cup, depth of the handle, where the handle sits, and the volume on the breakout. Then see where his buy point, his 7 to 8% sell line and his 20% to 25% profit zone would be.
+
+**CAN SLIM: tick what is true of one company**
+
+- C: quarterly earnings per share up at least 25% on a year ago
+- A: yearly earnings up 25% or more over the past three years
+- N: something new: a product, a leader, or a new price high
+- S: shares in demand, with heavy volume on up days
+- L: a leader in a leading industry group, not a laggard
+- I: more big funds buying it than selling it
+- M: the overall market is in an uptrend
+
+**Buy, wait or sell? Tap your answer**
+
+- A share you bought at ₹100 has fallen to ₹92. Answer: Sell. That is 8% below the buy price: his rule is to sell, no exceptions.
+- A share clears its handle's high on volume 60% above normal, in a rising market. Answer: Buy point. Heavy volume through the handle's high is his classic buy signal, if bought within 5% of the buy point.
+- A share is down 50% from its high and looks cheap. Answer: Laggard. He bought leaders near new highs, not shares that had fallen hard.
+- Your share rose 22% in two weeks after a breakout. Answer: Hold for eight weeks. His exception: a share that gains 20% within three weeks is held at least eight weeks.
+- Every share on your list looks great, but the market has started falling. Answer: Wait. M comes first: most shares follow the market down.
+
+**An honest note.** His own trading record was never published or audited. The $5,000-to-$200,000 run comes from his interview with Jack Schwager, and the 1967 ranking from his own firm. He spent most of his career selling research, newspapers and data about his method, so he had a business interest in its reputation. The two records anyone can check point in different directions: AAII's paper screen based on his rules has beaten the S&P 500 since 1998, while a real ETF built on his newspaper's list has badly trailed it since 2015, including a 51% loss in 2022. A paper test ignores costs and taxes; a fund is not the man. We found no regulatory action against him. We include this because the library puts integrity first.
+
+Nothing on this page is a recommendation to buy, sell or trade anything, and none of it is a trading system. Fund and screen figures are as published by their sources and are not audited by us. Past results do not predict future ones.
+
+## In their own words (short quotes)
+
+- “Chrysler was my first big winner back in 1962.” (His column in Investor's Business Daily)
+- “Three 25% gains in a row will nearly double your money.” (His article in AAII Journal)
+- “We don't believe in arguing with the reality of the marketplace.” (William O'Neil + Co's history page)
+- “I've never met a successful pessimist.” (William O'Neil + Co's legacy page)
+- “Managing a portfolio of stocks is like tending a garden.” (His firm's biography of him)
+
+## Read the originals
+
+Start with his own article for AAII, 'When to Sell and Nail Down Your Profits', then Investor's Business Daily's guide to the cup with handle. For his story, read IBD's obituary of May 2023.
+
+- [When to sell and nail down your profits, while you still have them](https://www.aaii.com/journal/article/when-to-sell-and-nail-down-your-profits-while-you-still-have-them): Selling many winners at 20% to 25%, cutting every loss at 7% or 8%, and the eight-week exception.
+- [Why Chrysler was a huge stock market winner](https://inkl.com/news/william-o-neil-on-growth-stocks-why-chrysler-was-a-huge-stock-market-winner): His first big winner in 1962, a classic cup with handle, and the fund manager who bought it too.
+- [Syntex: how to find and own America's greatest opportunities](https://www.inkl.com/news/syntex-how-to-find-own-america-s-greatest-opportunities): Being shaken out of an earlier winner, and the rule he then applied to Syntex.
+- [William J. O'Neil, Investor's Business Daily founder, dies at 90](https://www.wealthmanagement.com/people/william-j-o-neil-investor-s-business-daily-founder-dies-90): His early life, his computer-aided study of winners, and the $5,000-to-$200,000 run that Jack Schwager described.
+- [William O'Neil, legendary investor and founder of Investor's Business Daily, dies at 90](https://www.inkl.com/news/william-o-neil-legendary-investor-and-founder-of-investor-s-business-daily-dies-at-90): From Oklahoma to Dallas, the Air Force, the 1962 trades and the stock exchange seat at 30.
+- [William J. O'Neil: live with purpose, learn from the best](https://www.inkl.com/news/william-j-o-neil-live-with-purpose-learn-from-the-best): Profits of more than $200,000 in 1962, founding his firm on 7 November 1963, the Vatican as a client, and meeting Gerald Loeb.
+- [William O'Neil](https://en.wikipedia.org/wiki/William_O%27Neil): Dates of his life, Hayden, Stone in 1958, Harvard's management programme in 1960, and the 1991 renaming of his paper.
+- [William O'Neil + Company announces the passing of William J. O'Neil](https://www.businesswire.com/news/home/20230529005167/en/): Odd jobs from the age of six, the youngest exchange seat at 30, and a newspaper to rival The Wall Street Journal.
+- [SMU remembers William J. O'Neil '55](https://www.smu.edu/news/latest/smu-remembers-william-j-oneil): His marketing degree, and a paper meant to level the field between Wall Street and Main Street.
+- [Our heritage: the 1960s](https://www.williamoneil.com/about-us/heritage/1960): The firm's founding, the exchange seat, and the O'Neil Fund as the top performer.
+- [William J. O'Neil: his vision, his work and his legacy](https://wjolegacy.williamoneil.com/): His childhood in the Depression and Dust Bowl, and his optimism.
+- [CAN SLIM](https://corporatefinanceinstitute.com/resources/knowledge/trading-investing/can-slim): Each of the seven letters, with the 25% earnings guides and the market-direction warning.
+- [CAN SLIM](https://en.wikipedia.org/wiki/CAN_SLIM): The seven parts of the acronym and how strong companies tend to behave.
+- [Many stock market winners emerge from this chart pattern](https://inkl.com/news/many-stock-market-winners-emerge-from-this-chart-pattern): The cup with handle: a 30% rise first, a 12% to 33% U-shaped dip, a handle and the buy point.
+- [Why some cup base patterns don't form a handle](https://www.nasdaq.com/articles/how-find-great-stocks-why-some-cup-base-patterns-dont-form-handle-2017-10-16): Fundamentals about 80% and charts about 20%, the 10-cent buy point and breakout volume.
+- [Everything you need to know about handles in bases](https://www.inkl.com/news/how-to-buy-stocks-everything-you-need-to-know-about-handles-in-bases): The highest price in the handle plus 10 cents is the new buy point.
+- [When to sell stocks: stick to these time-tested rules](https://inkl.com/news/when-to-sell-stocks): Always sell a share 7% to 8% below what you paid, based on a study of more than 130 years.
+- [8-week hold rule helps latch on to big winners](https://inkl.com/news/how-to-invest-8-week-hold-rule-helps-latch-on-to-big-winners): Take profits at 20% to 25%, cut losses at 7% to 8%, and the exception for very fast risers.
+- [A tribute to William O'Neil: revisiting the CAN SLIM strategy](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy): Twenty years of AAII screens based on his method, and how they did in 2023.
+- [CAN SLIM: seven attributes that set market leaders apart](https://www.aaii.com/stockideas/article/454702-can-slim-seven-attributes-that-set-market-leaders-apart): The CAN SLIM No Float screen: 13.4% a year since 1998, against 7.3% for the S&P 500.
+- [IBD 50 ETF (FFTY)](https://innovatoretfs.com/fund/ffty): Listed 9 April 2015, a 0.70% fee, and tracking the IBD 50 Index since 20 November 2017.
+- [FFTY: quarterly and annual total returns](https://www.etfreplay.com/etf/ffty): The fund's total return in every quarter and year since 2016.
+- [FFTY against SPY since 9 April 2015](https://totalrealreturns.com/n/FFTY,SPY?start=2015-04-09): Year-by-year total returns for both, and the fund's worst fall from a high.
+- [Has the IBD 50 ETF rediscovered its magic touch?](https://m.investing.com/analysis/has-the-ibd-50-etf-rediscovered-its-magic-touch-200220312?ampMode=1): The index's back-tested lead, the small print behind it, and the fund's weak first 20 months.
+- [News Corp announces acquisition of Investor's Business Daily](https://www.sec.gov/Archives/edgar/data/1564708/000156470821000010/release-ibdacquisition.htm): The $275 million purchase from O'Neil Capital Management, and a business that is almost all digital.
+- [William J. O'Neil, founder](https://www.williamoneil.com/about-us/our-team/bios/founder): His awards, Market Wizards in 1988, and his foundation, set up in 2012.
+- [93% of individual traders lost money in equity F&O, FY22 to FY24](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html): India's regulator on how individual derivatives traders fared over three years.
+
+## Words to know
+
+- **Earnings per share (EPS)**: A company's profit divided by the number of its shares.
+- **Base**: A period when a share's price moves sideways or dips after a rise, before its next move.
+- **Cup with handle**: A base shaped like a rounded U followed by a small dip, popularised by O'Neil.
+- **Buy point**: The price at which a share breaks out of its base; in a cup with handle, just above the handle's high.
+- **Breakout**: When a price rises above its base, ideally on heavy trading.
+- **Volume**: How many shares change hands in a day.
+- **Relative strength**: How a share's price has done compared with all others.
+- **Institutional investor**: A large buyer such as a mutual fund, pension fund or insurer.
+- **ETF**: An exchange-traded fund: a basket of shares you can buy as one.
+
+## Sources and scope
+
+Sources: his articles in AAII Journal and Investor's Business Daily; Investor's Business Daily's lessons on his method; Bloomberg's obituary (May 2023) quoting Jack Schwager's Market Wizards; William O'Neil + Co's history pages; SMU; News Corp's SEC filings; AAII's stock-screen results; ETF Replay and Total Real Returns; SEBI (2024). Lessons are in our own words.
+
+He bought shares of fast-growing companies as they broke out of chart patterns to new highs, and cut losers quickly. He wrote and sold research about his method for decades. Read the risk note at the top of the page first.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Trading risk: short-term trading can lose money quickly, and futures, options and trading on margin can lose more than the money put in. Most individuals who trade lose money. This page describes one professional's career for education; it is intended for adults aged 18 and over.
+- Not registered: this site and its makers are not registered with SEBI, the SEC, the CFTC or any other regulator as an investment adviser, research analyst or commodity trading adviser. Nothing here is a trading signal, a course or a recommendation.
+- Independent and unaffiliated: not endorsed by William O'Neil's estate, William O'Neil + Co, Investor's Business Daily, MarketSmith, News Corp, Dow Jones, the IBD 50 ETF or its managers, AAII, Jack Schwager, SEBI, or any publication named. All trademarks and copyrights belong to their owners. CAN SLIM and IBD 50 are trademarks of their owners.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/oneil.html when you use it.
+
+
+---
+
+# Jesse Livermore
+
+> Made about $1 million in a day in 1907 and about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
+
+Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-11-28
+
+**For adults (18+). Trading is risky.** This page is about a speculator who made and lost several fortunes, much of it with borrowed money and bets against the market. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. He went broke four times. Big, borrowed bets can wipe you out even if you are often right. Never trade with money you cannot afford to lose.
+
+## Core idea
+
+Nothing new. Markets repeat because people repeat: hope, fear and greed.
+
+## Summary
+
+Jesse Livermore left a Massachusetts farm at 14, chalked prices on a broker's board in Boston, and became the most famous speculator of his age. He made about $1 million in a single day in 1907 and about $100 million in the 1929 crash, and went broke four times. His trademark: wait for the trend to show itself, test with a small position, and add only when you are right.
+
+## Record at a glance
+
+- **$1 million**: made in one day in the Panic of 1907, as reported
+- **About $100m**: reported gain from the 1929 crash
+- **4**: times broke, by TIME's count in 1934
+- **21**: rules in his 1940 book, How to Trade in Stocks
+
+## Track record
+
+No accounts of his survive. What we have are newspaper reports, his bankruptcy filings and later biographies. We chart his fortune at the turning points those sources describe, and say where they disagree.
+
+- **$1 million** made in a single day in the Panic of 1907, as reported
+- **About $100m** his reported gain from the 1929 crash, about $1.9 billion in 2025 dollars
+- **$2.26m** the debts he listed when he went bankrupt in March 1934
+- **4** times he went broke, by TIME's count in 1934
+
+| Year | Event | Reported |
+|---|---|---|
+| 1907 | Panic | Worth about $3 million after the panic |
+| 1915 | Bankrupt | Formal bankruptcy; debts of about $2 million |
+| 1917 | Paid back | Debts repaid, plus $1 million of war bonds |
+| 1925 | Wheat | About $10 million profit shorting wheat |
+| 1929 | The crash | About $100 million from the crash |
+| 1934 | Bankrupt | Debts of $2.26 million against assets of $0.18 million |
+
+Our chart of reported figures, not accounts. The 1917 and 1925 points show what he paid back or made, not his total wealth, which no one recorded. The scale squeezes big numbers so that a $3 million fortune and a $2 million debt are both visible next to $100 million.
+
+| Period | Dow peak | Dow low | Fall |
+|---|---|---|---|
+| 1906 to 1907 | 102.90 | 53.08 | -48% |
+| 1929 to 1932 | 381.17 | 41.22 | -89% |
+
+Dow Jones Industrial Average closing levels: 26 January 1906 to 22 November 1907, and 3 September 1929 to 8 July 1932. The Dow did not regain its 1929 high until 23 November 1954.
+
+- 1907, 1929 and the 100 brokers: Wikipedia and MoneyWeek; 1915 and 1917: TIME, 19 March 1934; 1925 wheat: TIME, 'Boy Plunger', 1940.
+- 1934 bankruptcy: TIME, 19 March 1934 (liabilities $2,259,212.48, assets $184,900, mostly life insurance). Wikipedia gives assets of $84,000 and debts of $2.5 million.
+- Dow levels: The Motley Fool (1906 to 1907) and the Federal Reserve's history of the 1929 crash.
+- Inflation: our arithmetic with the US consumer price index (1929 average 17.1, 2025 average 321.96, via MIT and FRED).
+- The chart is our own drawing of these reported figures.
+
+## Big ideas
+
+### 1. The quotation-board boy
+
+He left his family's farm at 14 and found work chalking share prices on the board of a Boston brokerage. Quick with figures, he began noticing that prices moved in patterns.
+
+- **Born 1877.** He was born on 26 July 1877 in Shrewsbury, Massachusetts, and grew up in Acton. (Wikipedia)
+- **Fourteen.** He started work at 14, posting quotes at the Boston brokerage Paine Webber. (Benzinga · Benzinga / Yahoo)
+- **Quick at figures.** In the book, the narrator gets a job as a quotation-board boy and starts keeping notes on how prices behave. (Reminiscences, 1923)
+- **Nothing new.** An early lesson, he says, is that there is nothing new in Wall Street. (Reminiscences, 1923)
+  Web page: https://alienspacex.com/ideas/livermore-01-the-quotation-board-boy.html
+
+### 2. Bucket shops and the Boy Plunger
+
+He first traded in bucket shops: betting parlours where customers bet on price moves without owning any shares. He won so often that, in the book, the shops stopped taking his business; later the papers called him the Boy Plunger.
+
+- **Bucket shops.** These were gambling places that took bets on share prices but did not buy or sell the shares. (Wikipedia)
+- **More than his wage.** He made much more in the bucket shops than his salary at Paine Webber. (Wikipedia)
+- **Constant action.** The book warns that the desire for constant action, whatever the conditions, causes many losses. (Reminiscences, 1923)
+- **The real market.** When he moved to real brokers, the tactics that beat the bucket shops did not work as well. (Reminiscences, 1923)
+  Web page: https://alienspacex.com/ideas/livermore-02-bucket-shops-and-the-boy-plunger.html
+
+### 3. 1907: a million dollars in a day
+
+In the Panic of 1907, banks failed and shares collapsed. Betting heavily on the fall, he reportedly made $1 million in a single day. When J.P. Morgan asked him to stop, he did, and bought on the rebound.
+
+- **The panic.** Runs on New York banks began on 21 October 1907. (PBS)
+- **One day.** His short positions are reported to have made him $1 million in a single day. (Wikipedia)
+- **Morgan's request.** J.P. Morgan asked him to stop selling short; he agreed and profited from the rebound, ending up worth about $3 million. (Wikipedia · MoneyWeek)
+- **The market.** From January 1906 to November 1907 the Dow fell 48%. (Motley Fool)
+  Web page: https://alienspacex.com/ideas/livermore-03-1907-a-million-dollars-in-a-day.html
+
+### 4. 1908: the cotton blunder
+
+Soon after, he lost most of his fortune in cotton, trusting a well-known cotton trader's view over his own reading of the market and adding to a losing position. By 1915 he was bankrupt.
+
+- **Listening to others.** He followed the advice of a famous cotton trader, who was secretly selling, and lost heavily. (Wikipedia)
+- **Bankrupt.** In 1915 he declared himself bankrupt for the first time. (TIME, 1940 · TIME, 1934)
+- **The comeback.** Out of war-boosted steel shares he paid off debts of $2 million in two years and bought $1 million of war bonds. (TIME, 1934)
+- **The lesson.** His later rules say to trust the market's action, not tips or anyone's opinion. (Advisor Perspectives, 2026)
+  Web page: https://alienspacex.com/ideas/livermore-04-1908-the-cotton-blunder.html
+
+### 5. It was always my sitting
+
+His most quoted lesson: the big money came not from clever thinking but from sitting tight through a big move. Most people are right sometimes; few can stay right long enough.
+
+- **Sitting.** In the book he says it never was his thinking that made the big money, but his sitting tight. (Reminiscences, online)
+- **Big moves.** Big movements take time to develop, one of his rules says. (Advisor Perspectives, 2026 · Ritholtz)
+- **Not every day.** Money cannot be made consistently by trading every day or every week, he wrote. (Trading Center)
+- **Few winners.** In his view the largest returns come from a few positions held through long moves. (Real Investment Advice)
+  Web page: https://alienspacex.com/ideas/livermore-05-it-was-always-my-sitting.html
+
+### 6. The line of least resistance
+
+He believed prices move along the line of least resistance: once a trend is set, it tends to continue. He waited for the price to break through a key level, which he called a pivotal point, before acting.
+
+- **Least resistance.** In the book, prices, like everything else, move along the line of least resistance. (Reminiscences, 1923)
+- **Pivotal points.** He bought when a price broke out above a pivotal point and sold when it broke below one. (Kitco, 2023)
+- **Three kinds.** He described breakout, reversal and continuation points. (Stockopedia)
+- **Confirmation.** A good trade should move his way soon after; if it needs patience to start working, it may be wrong. (Advisorpedia)
+  Web page: https://alienspacex.com/ideas/livermore-06-the-line-of-least-resistance.html
+
+### 7. Test, then add: never average losses
+
+He started with a small trial position. Only if the price moved his way did he add more. He never bought more of something that was losing: never average losses.
+
+- **Never average.** It is foolhardy to make a second trade if your first shows a loss, he wrote: never average losses. (Kitco, 2023)
+- **Rule 12.** Never average losses is rule 12 of the 21 in his 1940 book. (Ritholtz · Advisor Perspectives, 2026)
+- **A clear exit.** Before each trade, know where you will sell if the market moves against you. (Kitco, 2023)
+- **High and low.** Never buy a share because it has fallen a lot, and never sell one just because it seems high-priced. (Advisor Perspectives, 2026)
+  Web page: https://alienspacex.com/ideas/livermore-07-test-then-add-never-average-losses.html
+
+### 8. 1929: the Great Bear
+
+In 1929 he built huge bets against the market, hiding them across more than 100 brokers. He was losing millions on paper by spring. Then the crash came, and he reportedly made about $100 million.
+
+- **Hidden bets.** He used more than 100 stockbrokers to hide his short positions. (Wikipedia)
+- **The pain first.** By the spring of 1929 he was down more than $6 million on paper. (Wikipedia)
+- **The payoff.** He is reported to have made about $100 million from the crash, about $1.9 billion in 2025 dollars. (Wikipedia · Benzinga / Yahoo · FRED)
+- **The market.** The Dow peaked at 381.17 on 3 September 1929 and fell to 41.22 in July 1932. (Federal Reserve History)
+  Web page: https://alienspacex.com/ideas/livermore-08-1929-the-great-bear.html
+
+### 9. Broke again
+
+Within five years the fortune was gone. In March 1934 he filed for bankruptcy, listing debts of $2.26 million. No one knows exactly how he lost so much, though new market rules, borrowing and spending all played a part.
+
+- **The filing.** He listed liabilities of $2,259,212.48 and assets of $184,900, mostly life insurance; TIME called it his fourth failure. (TIME, 1934)
+- **Sources differ.** Wikipedia gives assets of $84,000 and debts of $2.5 million. (Wikipedia)
+- **New rules.** TIME wrote that by 1937 the market had become too strictly regulated for operators of his type. (TIME, 1940)
+- **Too big.** A critic argues he bet so much on each idea that ruin was only a matter of time. (ValueWalk)
+  Web page: https://alienspacex.com/ideas/livermore-09-broke-again.html
+
+### 10. His book, and his end
+
+In 1940 he set out his method in How to Trade in Stocks, with 21 rules. Later that year, on 28 November, he died in New York, aged 63. His life remains the most quoted warning in trading: great skill without control of risk. If money worries ever feel overwhelming, please talk to someone you trust or a local helpline.
+
+- **The book.** How to Trade in Stocks (1940) sets out 21 rules, from never average losses to trusting the market over opinion. (Advisor Perspectives, 2026 · Ritholtz)
+- **The human side.** The human side of every person, he wrote, is the greatest enemy of the average investor or speculator. (Advisor Perspectives, 2026)
+- **His death.** He died by suicide on 28 November 1940; at the time his liabilities were reported to be greater than his assets. (Wikipedia)
+- **The book about him.** Reminiscences of a Stock Operator, published in 1923, is still one of the most read books on trading, and is free online. (Reminiscences, 1923)
+- **Who wrote it.** Gerald Loeb, who often acted as his broker, said Livermore used the journalist Edwin Lefèvre as his scribe. (Commoncog)
+  Web page: https://alienspacex.com/ideas/livermore-10-his-book-and-his-end.html
+
+## Special section
+
+**Test and add, or average down?** Two traders start the same way, buying 20 shares at ₹100. The first follows his rule: add 20 more only when the price makes a new high, and sell everything if it falls 8% below the latest buy. The second buys 20 more every day, whatever happens. Pick a path and step through the days.
+
+**A selection of his 21 rules (1940)**
+
+- Nothing new ever happens in speculation. What happens today has happened before and will again.
+- Money cannot be made trading every day or week. Big chances are rare; wait for them.
+- Markets are never wrong; opinions often are. When the price goes against you, the price wins.
+- Never buy a share because it has fallen a lot. A big fall can be the start of a bigger one.
+- Never sell a share because it seems high-priced. Strong shares can keep rising.
+- Never average losses. Do not buy more of something that is going against you.
+- The human side is the greatest enemy. Hope, fear and greed cause most mistakes.
+- Wishful thinking must be banished. Trade what is, not what you want.
+- Big movements take time to develop. Once right, sit tight.
+
+**His rule or his mistake? Tap your answer**
+
+- A famous trader tells you to buy cotton, and you pile in against what the market is showing you. Answer: His mistake. That is how he lost his first fortune in 1908.
+- Your share is down 10% from your buy, so you buy more to lower your average cost. Answer: His mistake. Never average losses.
+- A price breaks through a level where it stalled three times before, on heavy trading. Answer: Pivotal point. That is the kind of break he waited for before acting.
+- You are right on a big trend and up 30%; you want to take the profit and look for something new. Answer: Sit tight. It was always his sitting, he said, that made the big money.
+- You borrow heavily to put almost everything on one idea you are sure about. Answer: What ruined him. He went broke four times; huge borrowed bets left no room to be wrong.
+
+**An honest note.** Much of his legend is hard to verify. Reminiscences of a Stock Operator is told through a fictional narrator, and the most famous numbers, $1 million in a day and $100 million in 1929, come from newspapers and later biographies, not from accounts. He traded with borrowed money, sold short heavily and was blamed by the public for the 1929 crash. Sources disagree on his 1934 assets ($184,900 or $84,000) and on what he left at his death. His life shows that being often right is not enough: he broke his own rules, bet too large and went broke four times. He died by suicide in 1940. If money losses ever feel overwhelming, please talk to someone you trust or a local helpline. We include this because the library puts integrity first.
+
+Nothing on this page is a recommendation to buy, sell or trade anything, and none of it is a trading system. Figures are as reported by the press and historians, and are not audited by us. Past results do not predict future ones.
+
+## In their own words (short quotes)
+
+- “there is nothing new in Wall Street.” (Reminiscences of a Stock Operator (1923), chapter 1)
+- “It never was my thinking that made the big money for me.” (Reminiscences of a Stock Operator (1923))
+- “Never average losses.” (How to Trade in Stocks (1940), as quoted by Kitco)
+
+## Read the originals
+
+Read Reminiscences of a Stock Operator first; it is free on Project Gutenberg. Then read a summary of the 21 rules in his 1940 book How to Trade in Stocks, and TIME's 1934 report on his last bankruptcy.
+
+- [Reminiscences of a Stock Operator](https://www.gutenberg.org/ebooks/60979): His life told by a narrator called Larry Livingston: bucket shops, big swings, ruin and comebacks.
+- [Reminiscences of a Stock Operator (web edition)](https://www.gutenberg.org/cache/epub/60979/pg60979-images.html): Read in your browser: the passages on sitting tight and the line of least resistance.
+- [Jesse Livermore's trading method](https://tradingcenter.org/index.php/learn/trading-tips/330-jesse-livermore): His key rules, including that money cannot be made consistently by trading every day or week.
+- [Jesse Livermore: old lessons for today's markets](https://realinvestmentadvice.com/resources/blog/jesse-livermore-old-lessons-for-todays-markets/): Why a few positions held through long moves make the largest returns.
+- [Jesse Livermore's 9 market rules that still beat most investors](https://www.advisorpedia.com/markets/jesse-livermores-9-market-rules-that-still-beat-most-investors-today): Leaving home at 14 in 1891, and why a trade at a pivotal point should soon prove itself.
+- [Jesse Livermore](https://en.wikipedia.org/wiki/Jesse_Livermore): His life, the 1907 and 1929 trades, his bankruptcies and his death.
+- [Jesse Livermore: one of the greatest traders of all time](https://moneyweek.com/30284/profile-of-jesse-livermore-worlds-greatest-trader-23100): How Reminiscences was written, J.P. Morgan's plea in 1907, and selling down to the sleeping point.
+- [Business: Fourth Down](https://time.com/archive/6894439/business-fourth-down/): His fourth failure: liabilities of $2,259,212.48 and assets of $184,900, and how he paid back $2 million after 1915.
+- [Business: Boy Plunger](https://time.com/archive/6764404/business-boy-plunger): The 1915 bankruptcy, the 1925 wheat trade, and how new rules changed his market.
+- [This day in market history: Jesse Livermore is born](https://finance.yahoo.com/news/day-market-history-american-market-111400372.html): Trading from 14, worth $3 million after 1907 and $100 million after 1929.
+- [Celebrating the life of Jesse Livermore](https://benzinga.com/general/11/07/1808727/celebrating-the-life-of-jesse-livermore): Posting quotes at Paine Webber at 14, and two fortunes made and lost.
+- [Old lessons from Jesse Livermore for today's market](https://www.advisorperspectives.com/articles/2026/06/29/old-lessons-jesse-livermore-todays-market): His 1940 book's 21 rules, including that markets are never wrong but opinions often are.
+- [Market wisdom from Jesse Livermore](https://www.advisorperspectives.com/articles/2026/07/06/market-wisdom-jesse-livermore): Rules 10 to 21: never sell because a price seems high, never average losses, big moves take time.
+- [Jesse Livermore's trading rules (1940)](https://ritholtz.com/?p=89661): A numbered list of the rules from How to Trade in Stocks.
+- [Jesse Livermore, world's greatest trader](https://www.kitco.com/news/article/2023-05-02/jesse-livermore-worlds-greatest-trader): Never average losses, pivotal points, and a clear exit before every trade.
+- [10 lessons from the greatest trader ever](https://www.stockopedia.com/content/10-lessons-from-the-greatest-trader-ever-470581): His pivotal points, the three kinds he described, and the human side as the trader's enemy.
+- [Stock Market Crash of 1929](https://www.federalreservehistory.org/essays/stock-market-crash-of-1929): The Dow's peak of 381.17 on 3 September 1929, its low of 41.22 in July 1932, and 1954.
+- [What is a bear market?](https://www.fool.com/investing/general/2013/02/25/what-is-a-bear-market.aspx): The 1906 to 1907 fall of 48%, from 102.9 to 53.08, ending in the Panic of 1907.
+- [The Crash: a selected Wall Street chronology](https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/): The bank runs of 21 October 1907, and the 1929 peak.
+- [Livermore, trapped by Williamson](https://commoncog.com/c/cases/livermore-trapped-williamson/): Reminiscences as a roman à clef, and Gerald Loeb's account that Livermore used Lefèvre as his scribe.
+- [The dark side of Jesse Livermore](https://www.valuewalk.com/dark-side-jesse-livermore/): His 1934 petition, and why betting too much of your money on each idea leads to ruin.
+- [Consumer price index, all urban consumers](https://fred.stlouisfed.org/graph?graph_id=1571396): Yearly average price levels used for our inflation arithmetic.
+- [93% of individual traders lost money in equity F&O, FY22 to FY24](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html): India's regulator on how individual derivatives traders fared over three years.
+
+## Words to know
+
+- **Speculator**: Someone who bets on price changes rather than buying to own a business for its earnings.
+- **Bucket shop**: A betting parlour of his era that took bets on share prices without buying any shares.
+- **Short selling**: Selling something you do not own, hoping to buy it back cheaper.
+- **Pivotal point**: His name for a key price level; a break through it signals the next move.
+- **Line of least resistance**: The direction in which a price moves most easily: the trend.
+- **Pyramiding**: Adding to a winning position as it moves your way.
+- **Averaging down**: Buying more of something as its price falls, to lower the average cost.
+- **Margin**: Borrowed money from a broker used to buy or sell more than your own cash allows.
+
+## Sources and scope
+
+Sources: Reminiscences of a Stock Operator by Edwin Lefèvre (1923, public domain); How to Trade in Stocks (1940) as summarised by Advisor Perspectives, Barry Ritholtz and Kitco; TIME (1934 and 1940); Wikipedia; MoneyWeek; Benzinga; the Federal Reserve's history of 1929; The Motley Fool; ValueWalk; SEBI (2024). Lessons are in our own words.
+
+He was a speculator: he bet on prices going up or down, often with borrowed money, and was famous for selling short in crashes. Reminiscences is told through a fictional narrator, and many famous figures about him are newspaper reports. Read the risk note at the top of the page first.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Trading risk: short-term trading can lose money quickly, and futures, options and trading on margin can lose more than the money put in. Most individuals who trade lose money. This page describes one professional's career for education; it is intended for adults aged 18 and over.
+- Not registered: this site and its makers are not registered with SEBI, the SEC, the CFTC or any other regulator as an investment adviser, research analyst or commodity trading adviser. Nothing here is a trading signal, a course or a recommendation.
+- Independent and unaffiliated: not endorsed by Jesse Livermore's heirs or estate, Project Gutenberg, the publishers of Reminiscences of a Stock Operator or How to Trade in Stocks, TIME, Advisor Perspectives, SEBI, or any publication named. All trademarks and copyrights belong to their owners.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/livermore.html when you use it.
+

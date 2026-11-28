@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 33 investors across the USA, UK, China, India, Japan and the wider world, plus traders
+- [Great investors (interactive)](https://alienspacex.com/): 35 investors across the USA, UK, China, India, Japan and the wider world, plus traders
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -78,6 +78,8 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Paul Tudor Jones](https://alienspacex.com/ptj.html): Lost most of his clients' money on one cotton trade in 1979, built his rules around defence, and made a reported 125.9% after fees in 1987, the year of the crash.
 - [Mark Minervini](https://alienspacex.com/minervini.html): Lost all his capital in the 1980s, then studied history's biggest winning stocks and won the U.S. Investing Championship twice, in 1997 and 2021.
 - [Stanley Druckenmiller](https://alienspacex.com/druckenmiller.html): Ran George Soros's Quantum Fund, came up with the 1992 bet against the pound, and reported about 30% a year at his own fund without a losing year.
+- [William O'Neil](https://alienspacex.com/oneil.html): Turned $5,000 into $200,000 in 1962 and 1963, bought a stock exchange seat at 30, and founded Investor's Business Daily to share his CAN SLIM method.
+- [Jesse Livermore](https://alienspacex.com/livermore.html): Made about $1 million in a day in 1907 and about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
 
 ## Timelines
 
