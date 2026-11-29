@@ -2433,7 +2433,7 @@ function journeyPage(){ const h=J.hero;
     sec("method","How these were worked out","",()=>`${bl(J.method.map(esc),"plain")}<h3>Please read</h3><div class="disc">${J.disclaimer.map(d=>`<p>${esc(d)}</p>`).join("")}</div>`),
   ];
   return topbar("About me")+`<div class="wrap"><div class="phero"><span class="ava big a-journey">✎</span><h1>${esc(h.title)}</h1><p class="hook">${esc(h.sub)}</p></div>
-    ${renderSecs(V4.secs)}<nav class="nextp"><a href="#buffett"><small>Next</small>Warren Buffett ›</a><a class="ghost" href="#">‹ Back to the library</a></nav>${footNote()}</div>`; }
+    ${renderSecs(V4.secs)}<p class="jx">If you'd like new pages as they come out, I post them on X: <a href="https://x.com/sunnylifer" target="_blank" rel="me noopener">@sunnylifer</a></p><nav class="nextp"><a href="#buffett"><small>Next</small>Warren Buffett ›</a><a class="ghost" href="#">‹ Back to the library</a></nav>${footNote()}</div>`; }
 
 /* ---------- about ---------- */
 function aboutPage(){
