@@ -1415,11 +1415,11 @@ Start with his 16 rules for investment success, free as a short brochure from Fr
 - [Legendary investor Templeton dead at 95](https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/): The fund's 14.5% average yearly return from 1954 to 1992, the sale of his firm, and his philanthropy.
 - [Investment guru once dubbed the greatest global stock-picker](https://www.irishtimes.com/news/investment-guru-once-dubbed-the-greatest-global-stock-picker-1.944579): Poker at Yale, a year travelling the world, the 1939 trade, and the man behind the fund.
 - [John Templeton: how to be a bargain hunter](https://www.morningstar.com.au/personal-finance/john-templeton-how-to-be-a-bargain-hunter): The 1939 trade, buying Ford near bankruptcy, his view of the 2000 bubble in his own words, and why buy-and-hold is not buy-and-forget.
-- [How to invest like the best: John Templeton](https://www-warranty.ii.co.uk/analysis-commentary/how-invest-best-buy-low-and-sell-high-john-templeton-ii538493): His Japan holdings bought after the war and sold in the 1980s boom, and the research behind his bargain hunting.
+- [How to invest like the best: John Templeton](https://www.ii.co.uk/analysis-commentary/how-invest-best-buy-low-and-sell-high-john-templeton-ii538493): His Japan holdings bought after the war and sold in the 1980s boom, and the research behind his bargain hunting.
 - [How John Templeton reconciled God and Mammon](https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902): His price discipline, using earnings five years ahead, how long he held shares, and his faith.
 - [The making of Templeton](https://www.fa-mag.com/news/making-templeton-1966.html?page=3): His approach to bubbles, and the size of his bets against technology shares in 2000, as told by his great-niece.
 - [John Templeton's 16 rules for investment success](https://awealthofcommonsense.com/john-templetons-16-rules-for-investment-success/): A walk through his rules, and how his results improved once he moved away from Wall Street.
-- [Investing the Templeton Way](https://moiglobal.com/lauren-templeton-investing-the-templeton-way/): His bargain-hunting method, with his most famous trades explained.
+- [Investing the Templeton Way](https://www.mheducation.com/highered/mhp/product/investing-templeton-way-market-beating-strategies-value-investing-s-legendary-bargain-hunter.html): His bargain-hunting method, with his most famous trades explained.
 
 ## Words to know
 
@@ -5953,7 +5953,7 @@ After university a relative in the cotton business sent him to the great cotton 
 
 - **Memphis.** He was born in Memphis, Tennessee, in 1954 and graduated from the University of Virginia in 1976. (Wikipedia)
 - **An introduction.** Billy Dunavant, a cotton merchant in his family (he calls him his uncle; Wikipedia says cousin), sent him to Eli Tullis in New Orleans. (Robbins, 2014 · Wikipedia)
-- **The floor.** Tullis offered him a job on the floor of the New York Cotton Exchange. (Market Wizards)
+- **The floor.** Tullis offered him a job on the floor of the New York Cotton Exchange. (Market Wizards · Book, 1989)
 - **Fired.** Tullis later fired him for falling asleep at his desk after a night out in New Orleans. (Wikipedia)
   Web page: https://alienspacex.com/ideas/ptj-01-from-memphis-to-the-cotton-pit.html
 
@@ -6084,6 +6084,7 @@ Start with his chapter in Jack Schwager's Market Wizards (1989), then his interv
 - [Tudor Fund For Employees L.P.: prospectus](https://www.sec.gov/Archives/edgar/data/0000861895/000119312504094225/dposam.htm): The fund he managed alone: monthly returns since July 1990, fees, his background, trading approach and litigation history.
 - [Tudor Fund For Employees L.P.: Form 8-K](https://www.sec.gov/Archives/edgar/data/0000861895/000095013096003576/0000950130-96-003576.txt): Tudor's settlement with the SEC over alleged breaches of the 'uptick rule' in March 1994.
 - [Market Wizards: interview with Paul Tudor Jones](https://www.turtletrader.com/?p=1933): How he started under Eli Tullis on the cotton floor, and what the master taught him.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His interview with Schwager: the cotton floor under Eli Tullis, defence first, and the 1987 crash.
 - [20 trading insights from Paul Tudor Jones](https://newtraderu.com/2013/09/25/20-trading-insights-from-paul-tudor-jones): The cotton trade that nearly ended his career, and the question he asked himself afterwards.
 - [Paul Tudor Jones: the art of aggressive trading](https://the7circles.uk/?p=8551): How he lost about 65% of his and his customers' money on one cotton trade in 1979, by trading too many contracts.
 - [From Jack Schwager's Market Wizards](https://www.gurufocus.com/news/467413): October 1987: the month his Tudor Futures Fund gained 62%.
@@ -6220,7 +6221,7 @@ In 1993 he founded Quantech Research Group, selling research based on his method
 
 - **The firm.** Quantech Research Group, founded in 1993, sold his research to professional investors. (TWST, 1998)
 - **The name.** He called the method Specific Entry Point Analysis: SEPA for short. (TWST, 1998)
-- **Both sides.** SEPA combines a stock's price trend with its earnings growth. (Stockopedia · Goodreads)
+- **Both sides.** SEPA combines a stock's price trend with its earnings growth. (Stockopedia · Book, 2013)
 - **A fund.** In 2000 he started a hedge fund, also called Quantech. (7 Circles)
   Web page: https://alienspacex.com/ideas/minervini-03-sepa-a-specific-entry-point.html
 
@@ -6228,7 +6229,7 @@ In 1993 he founded Quantech Research Group, selling research based on his method
 
 Borrowing Stan Weinstein's idea that stocks move through four stages, he buys only in Stage 2: when a stock is already in a strong, rising trend.
 
-- **Four stages.** Resting, rising, topping, falling: he wants only the rising stage. (Stockopedia · ChartMill)
+- **Four stages.** Resting, rising, topping, falling: he wants only the rising stage. (Book, 2013 · Stockopedia · ChartMill)
 - **No bottom-fishing.** He avoids shares that have fallen far from their highs, however cheap they look. (ChartMill)
 - **Strength first.** A stock must prove itself by rising before he will look at it. (ChartMill · MarketWatch)
   Web page: https://alienspacex.com/ideas/minervini-04-stage-2-only.html
@@ -6237,10 +6238,10 @@ Borrowing Stan Weinstein's idea that stocks move through four stages, he buys on
 
 His trademark filter: eight tests on price, moving averages and the yearly high and low. A stock that fails any of them is not a candidate.
 
-- **The averages.** Price above its 50-, 150- and 200-day averages, stacked in that order, with the 200-day rising. (ChartMill)
-- **Near the high.** Within 25% of its 52-week high, and well above its 52-week low. (ChartMill · MQL5)
+- **The averages.** Price above its 50-, 150- and 200-day averages, stacked in that order, with the 200-day rising. (Book, 2013 · ChartMill)
+- **Near the high.** Within 25% of its 52-week high, and well above its 52-week low. (Book, 2013 · ChartMill · MQL5)
 - **Two versions.** His first book asks for 30% above the low; his second says 25%. (MQL5)
-- **Relative strength.** It should be beating at least 70% of other stocks. (ChartMill)
+- **Relative strength.** It should be beating at least 70% of other stocks. (Book, 2013 · ChartMill)
   Web page: https://alienspacex.com/ideas/minervini-05-the-trend-template.html
 
 ### 6. The VCP
@@ -6269,7 +6270,7 @@ Jack Schwager reported that from mid-1994 to 1999 he averaged about 220% a year,
 - **The run.** About 220% a year compounded over five and a half years from mid-1994. (TradingMarkets)
 - **Worst year.** His worst year in that stretch was a gain of 128%. (7 Circles)
 - **One down quarter.** Only one quarter lost money, by less than 1%. (TradingMarkets)
-- **The total.** His books describe this as five years of triple-digit returns, about 33,500% in total. (Goodreads)
+- **The total.** His books describe this as five years of triple-digit returns, about 33,500% in total. (Book, 2013)
   Web page: https://alienspacex.com/ideas/minervini-08-220-a-year.html
 
 ### 9. Two championships
@@ -6286,7 +6287,7 @@ To prove his method with real money, he entered the U.S. Investing Championship 
 
 He now writes books and sells trading education. His record has fans and critics, and a 2021 TV interview showed the limits of trading charts without knowing the business.
 
-- **The books.** Trade Like a Stock Market Wizard (2013) and Think & Trade Like a Champion (2017) set out his method. (Goodreads · Stockopedia)
+- **The books.** Trade Like a Stock Market Wizard (2013) and Think & Trade Like a Champion (2017) set out his method. (Book, 2013 · Stockopedia)
 - **A business.** He runs Minervini Private Access, a paid platform where members follow his trades, and live workshops. (Author page)
 - **Upstart.** In October 2021 a CNBC interview about Upstart, a stock he held, went badly, and his angry replies online drew more criticism. (investingLive, 2021)
 - **Know the odds.** Most individuals who try trading lose money, as SEBI's 2024 study showed in India. (SEBI, 2024)
@@ -6340,7 +6341,7 @@ Start with Trade Like a Stock Market Wizard (2013), then Think & Trade Like a Ch
 - [Loren Fleckenstein chats with Jack Schwager](https://tradingmarkets.com/?p=665916): The 220% average yearly return over five and a half years from mid-1994, with one losing quarter.
 - [Mark Minervini: stocks around the clock](https://the7circles.uk/?p=21165): His performance to 1999, his worst year of +128%, and the hedge fund he started in 2000.
 - [Stock Market Wizards: Mark Minervini](https://elearnmarkets.com/school/units/stock-market-wizards/mark-minervini-stock-around-the-clock): The would-be musician who sold his studio to trade.
-- [Trade Like a Stock Market Wizard](https://goodreads.com/book/show/16189528): His SEPA method, and the 220% a year and 33,500% total he reports.
+- [Trade Like a Stock Market Wizard](https://www.mheducation.com/highered/mhp/product/trade-like-stock-market-wizard-how-achieve-super-performance-stocks-any-market.html): His SEPA method, and the 220% a year and 33,500% total he reports.
 - [Mark Minervini: author biography and quotes](https://www.abebooks.co.uk/author/b00bn1x6ry/mark-minervini): His education business, Minervini Private Access and the Master Trader Program, in his own publisher's words.
 - [Mark Minervini's Trend Template: a step-by-step guide](https://www.chartmill.com/documentation/stock-screener/technical-analysis-trading-strategies/496-Mark-Minervini-Trend-Template-A-Step-by-Step-Guide-for-Beginners): The Trend Template's tests on price, moving averages, the 52-week range and relative strength.
 - [Automating classic market methods: Minervini's Trend Template](https://www.mql5.com/en/articles/22790): The template's conditions, and the 30% (first book) versus 25% (second book) distance from the 52-week low.
@@ -6680,13 +6681,13 @@ He never published an audited record of his own account. So we chart two things 
 | 2025 | +23.38% | +17.72% |
 | 18 Nov 2026 | -17.70% | +7.92% |
 
-Our arithmetic from yearly total returns with dividends reinvested. 2015 starts on 9 April, when the fund listed; 2026 runs to 18 November. The fund charges 0.70% a year, which is included; the S&P 500 line is an index fund (SPY), not the index itself.
+Our arithmetic from yearly total returns with dividends reinvested. 2015 starts on 9 April, when the fund listed; 2026 runs to 18 November. The fund's fees (0.70% a year under Innovator, 0.80% since April 2026) are already in these returns; the S&P 500 line is an index fund (SPY), not the index itself.
 
 Full calendar years only. The fund beat the S&P 500 fund in 2017 and 2025 and fell far behind in 2022, when it lost 51% while the market lost 18%. From its September 2021 high it fell almost 60% by October 2023.
 
 Why the paper test and the real fund differ so much: AAII's screen is a model portfolio that buys whatever passes its rules each month, ignores trading costs and taxes, and counts only price changes. The ETF holds about 50 stocks from IBD's list, pays real costs, and changed its rules in November 2017. Neither is O'Neil's own trading, and he did not run either.
 
-- IBD 50 ETF (ticker FFTY, now called CapForce IBD 50 ETF): yearly total returns from ETF Replay and Total Real Returns, which agree; listing date, fee and index change from the fund's page.
+- IBD 50 ETF (ticker FFTY, now called CapForce IBD 50 ETF): yearly total returns from ETF Replay and Total Real Returns, which agree; start date, fees and index change from the fund's SEC prospectus.
 - S&P 500 fund (SPY): yearly total returns from Total Real Returns.
 - Paper screen: AAII, 'CAN SLIM: Seven Attributes That Set Market Leaders Apart', figures to 27 February 2026, prices only.
 - His 1962 to 1963 trades: Jack Schwager's Market Wizards (1989), as reported by Bloomberg in May 2023. The 1967 ranking: William O'Neil + Co's own history page.
@@ -6790,7 +6791,7 @@ In 1984 he launched Investor's Daily, renamed Investor's Business Daily, to give
 
 - **1984.** He launched the paper to level the playing field between Wall Street and Main Street, SMU says. (SMU · Wikipedia)
 - **Sold.** News Corp agreed to buy Investor's Business Daily for $275 million in March 2021. (News Corp, 2021)
-- **The fund.** An ETF built on IBD's top 50 list, launched in 2015, made about 1.7% a year to November 2026, against 13.4% for an S&P 500 fund. (Total Real Returns · Fund page)
+- **The fund.** An ETF built on IBD's top 50 list, launched in 2015, made about 1.7% a year to November 2026, against 13.4% for an S&P 500 fund. (Total Real Returns · SEC prospectus, 2026)
 - **Back-tests.** Before launch, IBD's list had beaten the market by almost 9% a year in back-tests, with small print on how it was worked out; the fund then lost 3.4% in its first 20 months while the S&P 500 gained 11.1%. (ETF Daily News, 2017)
 - **His death.** He died on 28 May 2023 in Los Angeles, aged 90; IBD published a tribute to his life. (IBD, 2023)
   Web page: https://alienspacex.com/ideas/oneil-10-a-newspaper-and-a-record-to-check.html
@@ -6853,7 +6854,7 @@ Start with his own article for AAII, 'When to Sell and Nail Down Your Profits', 
 - [8-week hold rule helps latch on to big winners](https://inkl.com/news/how-to-invest-8-week-hold-rule-helps-latch-on-to-big-winners): Take profits at 20% to 25%, cut losses at 7% to 8%, and the exception for very fast risers.
 - [A tribute to William O'Neil: revisiting the CAN SLIM strategy](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy): Twenty years of AAII screens based on his method, and how they did in 2023.
 - [CAN SLIM: seven attributes that set market leaders apart](https://www.aaii.com/stockideas/article/454702-can-slim-seven-attributes-that-set-market-leaders-apart): The CAN SLIM No Float screen: 13.4% a year since 1998, against 7.3% for the S&P 500.
-- [IBD 50 ETF (FFTY)](https://innovatoretfs.com/fund/ffty): Listed 9 April 2015, a 0.70% fee, and tracking the IBD 50 Index since 20 November 2017.
+- [CapForce IBD 50 ETF (FFTY): prospectus](https://www.sec.gov/Archives/edgar/data/0002104659/000121390026046996/ea0286847-03_497.htm): Started on 8 April 2015 as the Innovator IBD 50 ETF and has tracked the IBD 50 Index since 20 November 2017. Run by CapForce since April 2026, with a net fee of 0.80% a year (0.70% before).
 - [FFTY: quarterly and annual total returns](https://www.etfreplay.com/etf/ffty): The fund's total return in every quarter and year since 2016.
 - [FFTY against SPY since 9 April 2015](https://totalrealreturns.com/n/FFTY,SPY?start=2015-04-09): Year-by-year total returns for both, and the fund's worst fall from a high.
 - [Has the IBD 50 ETF rediscovered its magic touch?](https://m.investing.com/analysis/has-the-ibd-50-etf-rediscovered-its-magic-touch-200220312?ampMode=1): The index's back-tested lead, the small print behind it, and the fund's weak first 20 months.
@@ -7219,7 +7220,7 @@ The 1970s brought long, strong price moves in grain and other commodities. A tra
 - **Soviet grain.** In 1972 Soviet buyers quietly bought a large share of the US wheat crop, setting off big price moves. (Wikipedia)
 - **Long trends.** The years that followed brought sustained trends in both directions. (Wikipedia)
 - **A bigger floor.** In the late 1970s he bought a full membership of the Chicago Board of Trade to trade more markets. (Wikipedia · FIA, 2009)
-- **About $200 million.** Market Wizards later put his fortune at an estimated $200 million. (Market Wizards)
+- **About $200 million.** Market Wizards later put his fortune at an estimated $200 million. (Market Wizards · Book, 1989)
   Web page: https://alienspacex.com/ideas/dennis-03-riding-the-1970s-trends.html
 
 ### 4. Buy strength, sell weakness
@@ -7236,10 +7237,10 @@ He was a trend follower. He bought when a price broke above its recent range and
 
 His partner William Eckhardt believed great traders are born. Dennis believed trading could be taught. Fresh from a turtle farm in Singapore, he said he would grow traders the same way, and they set out to test it.
 
-- **The argument.** Eckhardt thought trading talent was innate; Dennis thought it could be taught. (TD Ameritrade · Market Wizards)
+- **The argument.** Eckhardt thought trading talent was innate; Dennis thought it could be taught. (TD Ameritrade · Market Wizards · Book, 1989)
 - **Singapore.** He had just visited a turtle farm in Singapore, which gave the Turtles their name. (TD Ameritrade)
 - **The test.** To settle it, they would recruit beginners and teach them. (Wikipedia)
-- **The story.** Market Wizards tells it as a classic nature-versus-nurture argument. (Market Wizards)
+- **The story.** Market Wizards tells it as a classic nature-versus-nurture argument. (Market Wizards · Book, 1989)
   Web page: https://alienspacex.com/ideas/dennis-05-the-bet-born-or-taught.html
 
 ### 6. Recruiting the Turtles
@@ -7278,7 +7279,7 @@ The crash of October 1987 and the grain markets of 1988 hit him hard. His public
 
 - **Black Monday.** He reportedly lost $10 million in the crash of October 1987. (Wikipedia)
 - **Half gone.** His two public commodity funds lost an estimated $50 million in a year, nearly half their value. (TIME, 1988)
-- **Stepping back.** In 1988 he stopped managing money for the public. (Elearnmarkets · Wikipedia)
+- **Stepping back.** In 1988 he stopped managing money for the public. (Elearnmarkets · Wikipedia · Book, 1989)
 - **The settlement.** Investors argued he had strayed from his rules; in 1990 nearly 6,000 of them shared a $2.5 million settlement. (Andrew Jacobson · Wikipedia)
   Web page: https://alienspacex.com/ideas/dennis-09-1987-to-1988-the-fall.html
 
@@ -7286,7 +7287,7 @@ The crash of October 1987 and the grain markets of 1988 hit him hard. His public
 
 He came back in the 1990s and closed those funds after losses in 2000. His lasting mark is the experiment: rules can be taught, and some of his Turtles traded successfully for decades.
 
-- **A comeback.** He returned to managing money in the 1990s, then closed those funds after losses in 2000. (Elearnmarkets · Wikipedia)
+- **A comeback.** He returned to managing money in the 1990s, then closed those funds after losses in 2000. (Elearnmarkets · Wikipedia · Book, 1989)
 - **Hall of Fame.** The Futures Industry Association named him to its Futures Hall of Fame in 2009. (FIA, 2009)
 - **The $175 million.** One former Turtle says the group made $175 million, a figure never confirmed. (Benzinga · RealVision)
 - **Turtles today.** Some Turtles, such as Jerry Parker of Chesapeake Capital, went on to run their own funds. (RealVision)
@@ -7333,6 +7334,7 @@ Start with an account of the Turtle experiment, such as WBEZ's 30-years-later re
 - [Richard Dennis](https://en.wikipedia.org/wiki/Richard_Dennis): Chicago, the $1,600 and the $400, the Turtles, the 1987 losses, the 1990 settlement and the 2000 closure.
 - [Richard J. Dennis (Futures Hall of Fame)](https://www.fia.org/hall-fame/articles/richard-j-dennis): The Prince of the Pit, from a runner at 17 to trading from the Chicago Board of Trade.
 - [The bet that created the Turtle Traders](https://www.turtletrader.com/thebet/): A fortune estimated at $200 million, and the argument with William Eckhardt.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His chapter, 'A legend retires', and the bet with Eckhardt that created the Turtles.
 - [Richard Dennis - a legend retires](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/richard-dennis-a-legend-retires): Quitting in 1988, coming back, and closing again after losses in 2000.
 - [Turtle traders and Richard Dennis](https://tickertape.tdameritrade.com/amp/trading/turtle-traders-richard-dennis-15855): The nature-versus-nurture debate and the Singapore turtle farm.
 - [Checking in with the Turtle Traders 30 years later](https://www.wbez.org/shows/wbez-news/checking-in-with-turtle-traders-30-years-later/2c560383-f8cd-42f1-b195-b6e1d22d8071): The newspaper ads, his first million by about 25, and Turtles who were dropped.
@@ -7459,7 +7461,7 @@ Market Wizards reported that one actual client account, started with $5,000 in 1
 
 His rules are short: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. Of these, cutting losses comes first.
 
-- **Five rules.** He lists his rules as: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. (NewTraderU · Elearnmarkets)
+- **Five rules.** He lists his rules as: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. (NewTraderU · Elearnmarkets · Book, 1989)
 - **Three times.** He said the elements of good trading are cutting losses, cutting losses, and cutting losses. (TrendFollowing.com)
 - **Small losses.** He warned that a trader who cannot take a small loss will eventually take a huge one. (TrendFollowing.com)
 - **Stops first.** He sets protective stops at the same time he enters a trade. (NewTraderU)
@@ -7482,7 +7484,7 @@ He argued that a good system does not need constant changing. The trick is to fi
 - **No tinkering.** Systems don't need to be changed, he told Market Wizards. (Wikipedia)
 - **Compatible.** The trick is for a trader to find a system he is compatible with. (Wikipedia)
 - **Three things.** In order: the long-term trend, the current chart pattern, then a good spot to buy or sell. (NewTraderU)
-- **Stick with it.** Following a compatible system consistently matters more than finding a perfect one. (Elearnmarkets)
+- **Stick with it.** Following a compatible system consistently matters more than finding a perfect one. (Elearnmarkets · Book, 1989)
   Web page: https://alienspacex.com/ideas/seykota-07-a-system-you-can-live-with.html
 
 ### 8. A teacher of traders
@@ -7499,7 +7501,7 @@ Several famous traders learned from him, including Michael Marcus, who multiplie
 
 He believes that traders' biggest problems are emotional. His Trading Tribe groups work on reactions to loss and risk rather than on markets.
 
-- **What they want.** His Market Wizards chapter is titled after his line that everybody gets what they want out of the market. (Elearnmarkets · Complete Trader's Edge)
+- **What they want.** His Market Wizards chapter is titled after his line that everybody gets what they want out of the market. (Elearnmarkets · Complete Trader's Edge · Book, 1989)
 - **The Tribe.** Trading Tribe meetings work on emotional reactions to volatility and loss, not on what markets are doing. (seykota.com)
 - **Not medicine.** He says the Tribe process should not be used for medical purposes. (seykota.com)
 - **A book.** He described the approach in The Trading Tribe (2005). (Wikipedia)
@@ -7550,6 +7552,7 @@ Start with his chapter in Jack Schwager's Market Wizards (1989), summarised by E
 - [Michael Marcus (a Seykota student)](https://www.turtletrader.com/trader-marcus): Commodities Corporation as a training ground, and Seykota as Marcus's mentor.
 - [Ed Seykota's students](https://www.turtletrader.com/?p=1633): Dave Druz, Jim Hamer and others he taught, and his influence on Bruce Kovner.
 - [Ed Seykota (everybody gets what they want)](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/ed-seykota-everybody-gets-what-they-want): His rules in short: cut losses, ride winners, keep bets small, follow and know when to break the rules.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His chapter, 'Everybody gets what they want': trend systems, small bets and rules.
 - [40 best things Ed Seykota ever said](https://www.newtraderu.com/2015/02/17/40-best-things-ed-seykota-every-said): The five rules, and his advice to keep bets small and cut risk during drawdowns.
 - [Market Wizard quotes](https://www.trendfollowing.com/tag/market-wizard/): Cutting losses, three times over, and losing your nerve.
 - [From Trend Following (his interview)](https://www.seykota.com/tt/2020/Jun/01-30/From_Trend_Following.html): Punched-card computers, and what the Trading Tribe does and does not do.
@@ -8007,6 +8010,7 @@ Start with a summary of her New Market Wizards chapter, The Music of the Markets
 
 - [Linda Bradford Raschke](https://en.wikipedia.org/wiki/Linda_Bradford_Raschke): Occidental College in 1980, the floor in 1981, CTA in 1992, the Watermark and Granat funds, retirement in 2015 and an award in 2024.
 - [Linda Bradford Raschke (biography)](https://lindaraschke.net/bio-linda/): Market making in options on two exchanges from 1981, and a CTA from 1992.
+- [The New Market Wizards (Jack D. Schwager)](https://wiley-vch.de/en/areas-interest/finance-economics-law/the-new-market-wizards-978-1-59280-337-8): The book whose interview made her known as the first woman Market Wizard.
 - [Linda Raschke (the music of the markets)](https://the7circles.uk/?p=25250): Her father's charts, the floor, the 1986 accident, piano, short-term swings and her rules on bad trades.
 - [Linda Raschke (Turtle Soup and the first woman Market Wizard)](https://completetradersedge.com/linda-raschke-turtle-soup-pattern-trader/): Pasadena, Occidental, the Philadelphia floor, the Granat Fund and Turtle Soup as an inversion of the Turtle rules.
 - [Lessons from Linda Bradford Raschke](https://wallstreettrader.substack.com/p/lessons-from-linda-bradford-raschke): Scanning her father's charts, the riding accident, and music as patterns with variations.
@@ -8342,7 +8346,7 @@ He joined Commodities Corporation as a trader under Michael Marcus, who had lear
 - **Under Marcus.** He worked as a trader under Michael Marcus at Commodities Corporation. (Wikipedia · The 7 Circles)
 - **A million.** Marcus taught him that a trader could make a million dollars. (TurtleTrader.com · The 7 Circles)
 - **Spreads.** He began with new interest-rate futures, where prices of different contract months were often out of line. (The 7 Circles)
-- **87% a year.** $2,000 invested with him in early 1978 would have become $1 million ten years later. (Elearnmarkets)
+- **87% a year.** $2,000 invested with him in early 1978 would have become $1 million ten years later. (Elearnmarkets · Book, 1989)
   Web page: https://alienspacex.com/ideas/kovner-03-marcus-and-commodities-corporation.html
 
 ### 4. Caxton Associates
@@ -8453,6 +8457,7 @@ Start with a summary of his Market Wizards chapter, The World Trader, then read 
 - [Caxton Associates](https://en.wikipedia.org/wiki/Caxton_Associates): Founded in 1983; 20% of capital returned in 2003 because of size; Andrew Law in charge from 2011.
 - [Bruce Kovner: world trader](https://the7circles.uk/?p=5361): Imagining other worlds, technical stops, 1% risk, correlation, and advice for beginners.
 - [Bruce Kovner: the world trader](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/bruce-kovner-the-world-trader): 87% a year for ten years: $2,000 in early 1978 became $1 million.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His chapter, 'The world trader': global macro, small risks per trade, and his record.
 - [Lessons from Market Wizard Bruce Kovner](https://newtraderu.com/2016/09/15/lessons-market-wizard-bruce-kovner): A predetermined stop, set on a technical basis, decides the size of every trade.
 - [A Market Wizard on risk management](https://www.newtraderu.com/2019/05/06/a-market-wizard-on-risk-managment/): Caxton at about 21% a year, one losing year reported, and close to 90% a year before that.
 - [Money management lessons from Bruce Kovner](https://e.topstep.com/4-smart-money-management-techniques-traders): He did not risk more than 1% of his portfolio on any single trade.
@@ -9045,9 +9050,9 @@ His first letter to shareholders, in 1997, said Amazon would judge itself by the
 
 Amazon lost money every year until 2003 while it spent to grow. In 2000, as the dot-com bubble burst, it lost $1.4 billion. Critics called it a bubble; he kept investing.
 
-- **Years of losses.** Amazon lost money every year from 1994 to 2002 while its sales grew fast. (Dazeinfo)
+- **Years of losses.** Amazon lost money every year from 1994 to 2002 while its sales grew fast. (SEC, 1998 · SEC, 2004 · Dazeinfo)
 - **2000.** Its loss in 2000 was $1.41 billion. (Dazeinfo)
-- **First profit.** In 2003 it made its first annual profit: $35 million. (Dazeinfo)
+- **First profit.** In 2003 it made its first annual profit: $35 million. (SEC, 2004 · Dazeinfo)
 - **2020.** In 2020 it made a record $21.3 billion. (Dazeinfo)
   Web page: https://alienspacex.com/ideas/bezos-05-losing-money-on-purpose.html
 
@@ -9157,6 +9162,8 @@ Start with his 1997 letter to shareholders, 'It's All About the Long Term', then
 - [What is Amazon without Jeff Bezos?](https://fortune.com/2021/07/06/amazon-andy-jassy-new-ceo-jeff-bezos/amp/): Handing the chief executive role to Andy Jassy, exactly 27 years after founding the company.
 - [Amazon revenue, 1995 to 2025](https://pro.macrotrends.net/stocks/charts/AMZN/amazon/revenue): Amazon's sales every year.
 - [Amazon revenue and net income by year](https://dazeinfo.com/2019/11/06/amazon-revenue-vs-net-income-by-year-graphfarm/?amp): Losses every year to 2002, the 2000 loss of $1.41 billion, and the first profit in 2003.
+- [Amazon.com Form 10-K for 1997](https://www.sec.gov/Archives/edgar/data/0001018724/000089102098000448/0000891020-98-000448.txt): Net losses in every year from its start in 1994: $52,000, $303,000, $5.8 million and $27.6 million in 1997.
+- [Amazon.com Form 10-K for 2003](https://www.sec.gov/Archives/edgar/data/0001018724/000119312504029488/d10k.htm): Net income of $35.3 million in 2003, after losses of $149.1 million in 2002 and $567.3 million in 2001.
 - [Amazon net income by year, 1996 to 2020](https://dazeinfo.com/2019/11/06/amazon-net-income-by-year-graphfarm/): A record profit of $21.3 billion in 2020.
 - [U.S. sues Amazon in a monopoly case](https://www.npr.org/2023/09/26/1191099421/amazon-ftc-lawsuit-antitrust-monopoly): The FTC and states accuse Amazon of suffocating competitors and raising costs.
 - [FTC and 17 states file antitrust lawsuit against Amazon](https://news.justia.com/ftc-and-17-states-file-antitrust-lawsuit-against-amazon): The lawsuit, and Amazon's reply that it would mean higher prices and slower deliveries.
@@ -9267,7 +9274,7 @@ He pulled the group together: a retirement age for chiefs, companies reporting t
 - **New rules.** He brought in a retirement age and had subsidiaries report directly to the group office. (Wikipedia)
 - **The brand.** Each company had to contribute some of its profit to building the Tata brand. (Wikipedia)
 - **Control.** He increased the group's hold on its companies without personally increasing his small shareholding. (Al Jazeera, 2024)
-- **Global.** By the end of his tenure much of the group's revenue came from abroad: $58 billion. (PTI, 2012)
+- **Global.** By the end of his tenure much of the group's revenue came from abroad: $58 billion. (PTI, 2012 · PTI / Business Standard, 2012)
   Web page: https://alienspacex.com/ideas/ratantata-04-one-group-one-brand.html
 
 ### 5. Made in India: the Indica
@@ -9324,7 +9331,7 @@ The Tata Group is unusual: about two-thirds of its holding company, Tata Sons, i
 
 He retired on his 75th birthday in 2012, handing over to Cyrus Mistry. Four years later the board removed Mistry and he returned briefly as interim chairman; India's Supreme Court upheld the removal in 2021. He died in 2024, mourned across India.
 
-- **2012.** He retired on 28 December 2012, with group revenue above $100 billion. (ASME, 2022 · PTI, 2012)
+- **2012.** He retired on 28 December 2012, with group revenue above $100 billion. (ASME, 2022 · PTI, 2012 · PTI / Business Standard, 2012)
 - **2016.** Cyrus Mistry was removed as chairman on 24 October 2016 and Tata became interim chairman. (Wikipedia · YourStory, 2021)
 - **2021.** The Supreme Court upheld Mistry's removal on 26 March 2021. (Business Today, 2021 · YourStory, 2021)
 - **2024.** He died on 9 October 2024 in Mumbai, aged 86. (Fortune / Bloomberg, 2024 · The Tribune, 2024)
@@ -9364,6 +9371,7 @@ Start with the Tata Group's profile of him, then read a report on his 2012 retir
 - [Ratan N. Tata and the Hoover Medal](https://www.asme.org/About-ASME/Honors-Awards/Joint-Awards/Hoover-Awards/2022): Chairman of Tata Sons from 1991 until 28 December 2012, and of the Tata Trusts.
 - [Ratan Tata ends 50-year career](https://www.deccanherald.com/business/ratan-tata-ends-50-year-2381305): Revenue from about ₹10,000 crore to ₹4,75,721 crore, market value from ₹7,943 crore, and $58 billion abroad.
 - [Ratan Tata retires: from ₹14,000 crore to a $100 billion empire](https://www.cardekho.com/india-car-news/ratan-tata-retires-a-journey-from-rs-14000-crore-to-100-billion-empire-9454.htm): A different 1991 figure, and AM Naik's 43 times sales and 50 times profit.
+- [Tata Group revenue tops $100 bn](https://www.business-standard.com/article/companies/tata-group-revenue-tops-100-bn-112102100070_1.html): Group revenue of $100.09 billion in 2011-12, up about 20%, with $58.5 billion from abroad.
 - [Tata Group's revenue journey from $4 billion to $100 billion](https://www.thestar.com.my/aseanplus/aseanplus-news/2024/10/11/tata-group039s-remarkable-revenue-journey-from-us4bil-to-us100bil-under-the-enigmatic-ratan-tata): The group as semi-autonomous divisions under J. R. D. Tata, and the climb to $100 billion.
 - [Ratan Tata](https://en.wikipedia.org/wiki/Ratan_Tata): Cornell, the shop floor, NELCO, his consolidation of the group and revenue up over 40 times.
 - [Ratan Tata (2022 version)](https://web.archive.org/web/20220324194118/https://en.wikipedia.org/wiki/Ratan_Tata): Turning NELCO around before it collapsed in a slowdown.

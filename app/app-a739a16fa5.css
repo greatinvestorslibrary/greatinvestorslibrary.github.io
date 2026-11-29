@@ -975,10 +975,10 @@ details.acc.opening[open]>.accb{animation:accin .28s ease both}
 .foot .flinks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px}
 /* country row */
 .ctry{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 7px;margin:28px 0 0}
-.ctry button{min-height:38px;padding:0 4px;display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;border-radius:18px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:.9rem;font-weight:600;cursor:pointer}
-.ctry button{position:relative;background:#fff!important;color:#2e6b4f!important;border:0!important;box-shadow:inset 0 0 0 1.5px #2e6b4f}
-.ctry button.on{background:#2e6b4f!important;color:#fff!important;box-shadow:0 2px 8px rgba(0,0,0,.14)}
-.ctry button.on::after{content:"";position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);border:7px solid transparent;border-top-color:#2e6b4f;border-bottom:0}
+.ctry .cb{min-height:38px;padding:0 4px;display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;border-radius:18px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:.9rem;font-weight:600;cursor:pointer}
+.ctry .cb{position:relative;background:#fff!important;color:#2e6b4f!important;border:0!important;box-shadow:inset 0 0 0 1.5px #2e6b4f}
+.ctry .cb.on{background:#2e6b4f!important;color:#fff!important;box-shadow:0 2px 8px rgba(0,0,0,.14)}
+.ctry .cb.on::after{content:"";position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);border:7px solid transparent;border-top-color:#2e6b4f;border-bottom:0}
 .ctry .soon{font-size:.82rem;color:var(--muted)}
 .ctry+.picks{margin-top:14px}
 
@@ -1063,7 +1063,7 @@ table.qtab thead th{font-size:.78rem;color:var(--muted);font-weight:600}
 .sech{font-size:1.05rem;text-align:left;margin:30px 0 -14px;letter-spacing:.01em}
 .pick .ava{background:#fff!important;color:#2e6b4f!important;box-shadow:inset 0 0 0 2px #2e6b4f}
 
-@media (max-width:360px){.ctry button{font-size:.8rem}}
+@media (max-width:360px){.ctry .cb{font-size:.8rem}}
 
 /* traders */
 .riskban{margin:12px 0 4px;padding:12px 14px;border-radius:14px;background:#fff4e5;border:1.5px solid #e0a43b;color:#5a3a00;font-size:.9rem;line-height:1.45}
@@ -1178,6 +1178,8 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 @media (max-width:640px){.starth .pathc b{min-height:2.5em}}
 
 .bkline{font-size:.92rem;line-height:1.7}.bkline a{white-space:nowrap}
+
+.ctry a.cb{text-decoration:none}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint

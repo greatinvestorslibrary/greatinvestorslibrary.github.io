@@ -172,6 +172,7 @@ Start with a summary of her New Market Wizards chapter, The Music of the Markets
 
 - [Linda Bradford Raschke](https://en.wikipedia.org/wiki/Linda_Bradford_Raschke): Occidental College in 1980, the floor in 1981, CTA in 1992, the Watermark and Granat funds, retirement in 2015 and an award in 2024.
 - [Linda Bradford Raschke (biography)](https://lindaraschke.net/bio-linda/): Market making in options on two exchanges from 1981, and a CTA from 1992.
+- [The New Market Wizards (Jack D. Schwager)](https://wiley-vch.de/en/areas-interest/finance-economics-law/the-new-market-wizards-978-1-59280-337-8): The book whose interview made her known as the first woman Market Wizard.
 - [Linda Raschke (the music of the markets)](https://the7circles.uk/?p=25250): Her father's charts, the floor, the 1986 accident, piano, short-term swings and her rules on bad trades.
 - [Linda Raschke (Turtle Soup and the first woman Market Wizard)](https://completetradersedge.com/linda-raschke-turtle-soup-pattern-trader/): Pasadena, Occidental, the Philadelphia floor, the Granat Fund and Turtle Soup as an inversion of the Turtle rules.
 - [Lessons from Linda Bradford Raschke](https://wallstreettrader.substack.com/p/lessons-from-linda-bradford-raschke): Scanning her father's charts, the riding accident, and music as patterns with variations.
