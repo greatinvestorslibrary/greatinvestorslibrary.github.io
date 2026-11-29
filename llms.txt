@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 41 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
+- [Great investors (interactive)](https://alienspacex.com/): 43 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -83,6 +83,8 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Richard Dennis](https://alienspacex.com/dennis.html): Started trading with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners, the Turtles.
 - [Ed Seykota](https://alienspacex.com/seykota.html): Tested trading ideas on punched-card computers in 1970, built one of the first computer trading systems for client money, and grew one reported account more than 250,000%.
 - [William Eckhardt](https://alienspacex.com/eckhardt.html): A mathematician who bet Richard Dennis that great traders are born, lost, then ran a fund with a public record since 1991 and gave $30 million to science.
+- [Linda Raschke](https://alienspacex.com/raschke.html): Scanned charts for her father as a girl, traded options on the floor from 1981, became the first woman Market Wizard, and published setups such as Turtle Soup.
+- [Ed Thorp](https://alienspacex.com/thorp.html): A mathematician who beat blackjack by counting cards, built the first wearable computer with Claude Shannon, and ran one of the first quantitative hedge funds.
 
 ### Leaders
 

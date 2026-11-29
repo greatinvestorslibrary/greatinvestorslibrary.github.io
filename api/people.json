@@ -4260,6 +4260,310 @@
    ]
   },
   {
+   "id": "raschke",
+   "name": "Linda Raschke",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "Scanned charts for her father as a girl, traded options on the floor from 1981, became the first woman Market Wizard, and published setups such as Turtle Soup.",
+   "core_idea": "Read the patterns. Markets repeat, like themes in music.",
+   "page": "https://alienspacex.com/raschke.html",
+   "markdown": "https://alienspacex.com/md/raschke.md",
+   "big_ideas": [
+    {
+     "title": "Charts at her father's table",
+     "idea": "As a girl she helped her father, a keen but unsuccessful trader, look through stock charts for patterns. She practised the piano for hours a day, and in 1980 graduated in economics and music composition.",
+     "page": "https://alienspacex.com/ideas/raschke-01-charts-at-her-fathers-table.html"
+    },
+    {
+     "title": "On the trading floor",
+     "idea": "She could not get a job as a stockbroker, so she learned options from traders on the Pacific Coast Stock Exchange and in 1981 began making markets there, later moving to Philadelphia. A riding accident in 1986 moved her off the floor.",
+     "page": "https://alienspacex.com/ideas/raschke-02-on-the-trading-floor.html"
+    },
+    {
+     "title": "The music of the markets",
+     "idea": "Jack Schwager titled her chapter in The New Market Wizards (1992) The Music of the Markets. She sees prices as patterns with variations, like music, and says her key skill is seeing those patterns.",
+     "page": "https://alienspacex.com/ideas/raschke-03-the-music-of-the-markets.html"
+    },
+    {
+     "title": "Running client money",
+     "idea": "She became a commodity trading advisor in 1992, later ran the Watermark and Granat funds, and in 2015 stopped managing client money. BarclayHedge ranked her Granat Fund 17th of about 4,500 hedge funds over five years.",
+     "page": "https://alienspacex.com/ideas/raschke-04-running-client-money.html"
+    },
+    {
+     "title": "Turtle Soup",
+     "idea": "Richard Dennis's Turtles bought new 20-day highs and sold new 20-day lows. Raschke and Laurence Connors noticed that many such breakouts fail, and built a setup that trades the other way. They called it Turtle Soup.",
+     "page": "https://alienspacex.com/ideas/raschke-05-turtle-soup.html"
+    },
+    {
+     "title": "The Holy Grail and the Anti",
+     "idea": "Her Holy Grail setup buys the first pullback in a strong trend: the ADX trend-strength gauge must be above 30, and the price must dip back to its 20-period average. The Anti and her 3/10 oscillator work on the same idea of buying dips in proven strength.",
+     "page": "https://alienspacex.com/ideas/raschke-06-the-holy-grail-and-the-anti.html"
+    },
+    {
+     "title": "Taylor's rhythm",
+     "idea": "She says her style is based on George Taylor's Taylor Trading Technique from the 1950s: markets tend to swing in two-to-three-day cycles of buying days and selling days, judged by odds rather than prediction.",
+     "page": "https://alienspacex.com/ideas/raschke-07-taylors-rhythm.html"
+    },
+    {
+     "title": "Never average a loss",
+     "idea": "Her first rule is not to try to make a profit on a bad trade but to find the best way out. Never average a loss, never carry a losing trade overnight, and scratching a trade is always fine.",
+     "page": "https://alienspacex.com/ideas/raschke-08-never-average-a-loss.html"
+    },
+    {
+     "title": "Short swings, no targets",
+     "idea": "She believes only short-term swings can be predicted with any precision. She sets no price targets, expects a trade to last two or three days, and lets a big winner run for ten days or more.",
+     "page": "https://alienspacex.com/ideas/raschke-09-short-swings-no-targets.html"
+    },
+    {
+     "title": "Trading Sardines",
+     "idea": "In 2018 she published a memoir, Trading Sardines, named after an old joke about sardines that are for trading, not eating. She advises writing down every trade, and in 2024 received a lifetime award from the International Federation of Technical Analysts.",
+     "page": "https://alienspacex.com/ideas/raschke-10-trading-sardines.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Linda Bradford Raschke",
+     "url": "https://en.wikipedia.org/wiki/Linda_Bradford_Raschke"
+    },
+    {
+     "title": "Linda Bradford Raschke (biography)",
+     "url": "https://lindaraschke.net/bio-linda/"
+    },
+    {
+     "title": "Linda Raschke (the music of the markets)",
+     "url": "https://the7circles.uk/?p=25250"
+    },
+    {
+     "title": "Linda Raschke (Turtle Soup and the first woman Market Wizard)",
+     "url": "https://completetradersedge.com/linda-raschke-turtle-soup-pattern-trader/"
+    },
+    {
+     "title": "Lessons from Linda Bradford Raschke",
+     "url": "https://wallstreettrader.substack.com/p/lessons-from-linda-bradford-raschke"
+    },
+    {
+     "title": "The aim of the game: trading like an athlete",
+     "url": "https://cmcmarkets.com/en-ca/podcasts/series-1/the-aim-of-the-game-trading-like-an-athlete"
+    },
+    {
+     "title": "Linda Raschke (speaker profile)",
+     "url": "https://www.moneyshow.com/expert/2030spk/lindaraschke/"
+    },
+    {
+     "title": "Swing trading: rules and philosophy",
+     "url": "https://www.traderslog.com/swing-trading-rules"
+    },
+    {
+     "title": "Linda Raschke trading quotes",
+     "url": "https://newtraderu.com/2020/09/13/linda-raschke-trading-quotes"
+    },
+    {
+     "title": "Turtle Soup",
+     "url": "https://www.luxalgo.com/library/concept/turtle-soup.md"
+    },
+    {
+     "title": "Turtle Soup trading strategy: rules and examples",
+     "url": "https://www.quantvps.com/blog/turtle-soup-trading-strategy"
+    },
+    {
+     "title": "The Holy Grail setup",
+     "url": "https://therighttrader.com/learn/trading-strategies/holy-grail-setup"
+    },
+    {
+     "title": "The 80-20 setup",
+     "url": "https://therighttrader.com/learn/trading-strategies/eighty-twenty-setup"
+    },
+    {
+     "title": "The 80-20 pattern",
+     "url": "https://technical.traders.com/tradersonline/display.asp?art=2527"
+    },
+    {
+     "title": "Raschke trade-sheet scanner (description)",
+     "url": "https://www.tradingview.com/script/8MVLfKu4-Raschke-Trade-Sheet-scanner/"
+    },
+    {
+     "title": "Trading Sardines (book review)",
+     "url": "https://completetradersedge.com/?p=235314"
+    },
+    {
+     "title": "Trading Sardines",
+     "url": "https://lindaraschke.net/trading-sardines/"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
+   "id": "thorp",
+   "name": "Ed Thorp",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "A mathematician who beat blackjack by counting cards, built the first wearable computer with Claude Shannon, and ran one of the first quantitative hedge funds.",
+   "core_idea": "Find a real edge. Only play when the odds are on your side.",
+   "page": "https://alienspacex.com/thorp.html",
+   "markdown": "https://alienspacex.com/md/thorp.md",
+   "big_ideas": [
+    {
+     "title": "A boy who tested everything",
+     "idea": "Born in Chicago in 1932, he did his own experiments as a boy and won a place in the national Science Talent Search in 1949. He earned a PhD in mathematics at UCLA in 1958 and taught at MIT from 1959 to 1961.",
+     "page": "https://alienspacex.com/ideas/thorp-01-a-boy-who-tested-everything.html"
+    },
+    {
+     "title": "Beating the dealer",
+     "idea": "Using an IBM computer, he showed that a player who tracks the cards already dealt can gain an edge at blackjack. He tested it in Nevada with $10,000 from a gambler, then explained it in Beat the Dealer (1962). Casinos changed their rules.",
+     "page": "https://alienspacex.com/ideas/thorp-02-beating-the-dealer.html"
+    },
+    {
+     "title": "How much to bet: the Kelly rule",
+     "idea": "Knowing you have an edge is half the problem; the other half is how much to bet. He used John Kelly's 1956 rule: bet a fraction of your money that grows with your edge, never all of it.",
+     "page": "https://alienspacex.com/ideas/thorp-03-how-much-to-bet-the-kelly-rule.html"
+    },
+    {
+     "title": "The first wearable computer",
+     "idea": "With Claude Shannon, the father of information theory, he built a cigarette-pack-sized computer to predict where a roulette ball would land. They tested it in Las Vegas in August 1961, then gave up, afraid of being caught.",
+     "page": "https://alienspacex.com/ideas/thorp-04-the-first-wearable-computer.html"
+    },
+    {
+     "title": "Beat the Market and hedging",
+     "idea": "With economist Sheen Kassouf he wrote Beat the Market (1967): warrants and convertible bonds were often mispriced, so you could buy the cheap one, sell the related shares short, and cancel out most of the market's swings.",
+     "page": "https://alienspacex.com/ideas/thorp-05-beat-the-market-and-hedging.html"
+    },
+    {
+     "title": "Princeton Newport Partners",
+     "idea": "In November 1969 he and stockbroker Jay Regan launched one of the first quantitative hedge funds, later called Princeton Newport Partners. By his published figures it returned 15.1% a year after fees to 1988, with only three losing months.",
+     "page": "https://alienspacex.com/ideas/thorp-06-princeton-newport-partners.html"
+    },
+    {
+     "title": "The raid",
+     "idea": "In December 1987 armed federal agents raided the fund's Princeton office, as prosecutors chased Drexel Burnham Lambert. In 1989 five Princeton executives were convicted; the racketeering convictions were overturned in 1991. Thorp, in California, was never charged, but the fund closed.",
+     "page": "https://alienspacex.com/ideas/thorp-07-the-raid.html"
+    },
+    {
+     "title": "Ridgeline and statistical arbitrage",
+     "idea": "From 1994 to 2002 he ran a second fund, Ridgeline Partners, using statistical arbitrage: buying and selling many shares whose prices had drifted apart. It closed when those returns shrank.",
+     "page": "https://alienspacex.com/ideas/thorp-08-ridgeline-and-statistical-arbitrage.html"
+    },
+    {
+     "title": "Spotting Madoff in 1991",
+     "idea": "In 1991 a client asked him to review its hedge funds. Bernie Madoff's returns were too smooth, so he checked the trades and found that many options trades had never happened. His client pulled out; the fraud was exposed 17 years later.",
+     "page": "https://alienspacex.com/ideas/thorp-09-spotting-madoff-in-1991.html"
+    },
+    {
+     "title": "Buffett, Berkshire and index funds",
+     "idea": "He played bridge with Warren Buffett in 1968 and later bought Berkshire Hathaway shares, which became his single stock-market investment. His advice for most people: if you cannot show an edge, buy index funds.",
+     "page": "https://alienspacex.com/ideas/thorp-10-buffett-berkshire-and-index-funds.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Edward O. Thorp",
+     "url": "https://en.wikipedia.org/wiki/Edward_O._Thorp"
+    },
+    {
+     "title": "Finding the Edge: the work and insights of Edward O. Thorp",
+     "url": "https://lib.uci.edu/online-exhibits/finding-edge-work-and-insights-edward-o-thorp/career-quantitative-finance"
+    },
+    {
+     "title": "A winning hand (blackjack)",
+     "url": "https://exhibits.lib.uci.edu/thorp/winning"
+    },
+    {
+     "title": "Thorp exhibition checklist",
+     "url": "https://www.lib.uci.edu/sites/default/files/2021-01/Thorp-checklist.pdf"
+    },
+    {
+     "title": "Wearable roulette computer",
+     "url": "https://mitmuseum.mit.edu/collections/object/2007.030.014"
+    },
+    {
+     "title": "The invention of the first wearable computer",
+     "url": "https://escholarship.org/uc/item/8342j4k0"
+    },
+    {
+     "title": "Gaming the system: Edward Thorp and the wearable computer",
+     "url": "https://www.engadget.com/2013-09-18-edward-thorp-father-of-wearable-computing.html"
+    },
+    {
+     "title": "Edward Thorp, the man who beat the odds",
+     "url": "https://quantumzeitgeist.com/edward-thorp/"
+    },
+    {
+     "title": "The riveting story of Edward Thorp",
+     "url": "https://www.fool.com/investing/2017/01/26/the-riveting-story-of-edward-thorp.aspx"
+    },
+    {
+     "title": "Financial weaponry (a book review)",
+     "url": "https://physicsworld.com/?p=53105"
+    },
+    {
+     "title": "Edward Thorp: the world's greatest investors",
+     "url": "https://moneyweek.com/461698/edward-thorp-the-worlds-greatest-investors"
+    },
+    {
+     "title": "Ed Thorp (the innovator)",
+     "url": "https://the7circles.uk/?p=12655"
+    },
+    {
+     "title": "Princeton Newport Partners",
+     "url": "https://en.wikipedia.org/wiki/Princeton_Newport_Partners"
+    },
+    {
+     "title": "Jury reaches guilty verdicts in Princeton/Newport case",
+     "url": "https://www.upi.com/Archives/1989/07/31/Jury-reaches-guilty-verdicts-in-PrincetonNewport-case/6732617860800/"
+    },
+    {
+     "title": "A crime buster, with his eye on the future",
+     "url": "https://www.nbcnews.com/news/amp/wbna22180314"
+    },
+    {
+     "title": "The party's over at Princeton/Newport Partners",
+     "url": "https://njbiz.com/the-partys-over-at-princetonnewport-partners/"
+    },
+    {
+     "title": "Ed Thorp (Ridgeline Partners)",
+     "url": "https://www.wikiwand.com/en/articles/Ed_Thorp"
+    },
+    {
+     "title": "Chance and choice in markets and life",
+     "url": "https://www.moneylife.in/article/chance-and-choice-in-markets-and-life/51088.html"
+    },
+    {
+     "title": "Ed Thorp on Madoff (excerpt)",
+     "url": "https://www.trendfollowing.com/tag/ed-thorp/"
+    },
+    {
+     "title": "Edward Thorp: my encounters with Madoff's scheme",
+     "url": "https://hedgefundalpha.com/news/edward-thorp-my-encounters-with-madoffs-scheme/"
+    },
+    {
+     "title": "Too good to be true",
+     "url": "https://novelinvestor.com/too-good-to-be-true/"
+    },
+    {
+     "title": "Wise words from Ed Thorp",
+     "url": "https://novelinvestor.com/wise-words-from-ed-thorp/"
+    },
+    {
+     "title": "A Man for All Markets (book review)",
+     "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2017/a-man-for-all-markets"
+    },
+    {
+     "title": "Ed Thorp interview (notes)",
+     "url": "https://peepalcapital.blogspot.com/2019/09/ed-thorp-interview-in-2018.html"
+    },
+    {
+     "title": "Ed Thorp (podcast notes)",
+     "url": "https://tim.blog/2022/05/24/ed-thorp/"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
    "id": "jobs",
    "name": "Steve Jobs",
    "section": "leaders",
