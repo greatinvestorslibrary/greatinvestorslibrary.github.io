@@ -7374,6 +7374,462 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/den
 
 ---
 
+# Ed Seykota
+
+> Tested trading ideas on punched-card computers in 1970, built one of the first computer trading systems for client money, and grew one reported account more than 250,000%.
+
+Source page: https://alienspacex.com/seykota.html · Section: the traders · Updated 2026-11-28
+
+**For adults (18+). Trading is risky.** This page is about a man who pioneered computer-tested trend-following systems in the futures markets. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His famous record is one reported account, not an audited track record.
+
+## Core idea
+
+Cut losses. Small losses keep you in the game.
+
+## Summary
+
+Ed Seykota studied electrical engineering at MIT, tested trading ideas on punched-card computers in 1970, and built one of the first computerised trading systems for client money. One account he managed reportedly grew more than 250,000% in about 16 years. His trademark: simple rules, small bets, and facing your feelings about the market.
+
+## Record at a glance
+
+- **1970**: the year he began testing trading ideas on punched-card computers
+- **$5,000**: his reported model account in 1972
+- **Over 250,000%**: its reported gain by mid-1988
+- **5**: rules he says he lives by
+
+## Track record
+
+He has never published a full audited record. What is known comes mainly from one client account he described to Jack Schwager for Market Wizards (1989). We chart what that claim implies, beside a steady 10% a year for scale.
+
+- **$5,000** his model account in 1972, an actual client account
+- **Over 250,000%** its gain by mid-1988, as reported in Market Wizards
+- **About 60%** a year: what that gain implies over about 16 years (our arithmetic)
+- **Not published** his full track record across all accounts
+
+The real path of the account was not published, so the line is smoothed: it only joins the start and the reported gain. Over 250,000% means at least $12.5 million; some retellings say $15 million, and some say 12 years rather than about 16. The 10% line is our own arithmetic for scale.
+
+Sources: Model account: Market Wizards (1989), as reported by Stocks & Commodities (1992), TrendFollowing.com, TurtleTrader.com and Quantified Strategies. The implied yearly rate and the 10% line are our own arithmetic.
+
+## Big ideas
+
+### 1. MIT and the punched cards
+
+He studied electrical engineering and management at MIT, graduating in 1969. In 1970 he began testing trading ideas on early punched-card computers, long before personal computers existed.
+
+- **Born 1946.** He was born on 7 August 1946. (Wikipedia)
+- **MIT.** He earned degrees in electrical engineering and management at MIT, both in 1969. (Wikipedia · TrendFollowing.com)
+- **Punched cards.** In 1970 he used early punched-card computers to test trading ideas. (Wikipedia · seykota.com)
+- **An engineer's eye.** He treated markets as a system to be measured and tested. (Complete Trader's Edge)
+  Web page: https://alienspacex.com/ideas/seykota-01-mit-and-the-punched-cards.html
+
+### 2. Donchian, Lefèvre and moving averages
+
+A letter by Richard Donchian on mechanical trend-following systems, and the book Reminiscences of a Stock Operator, set him on his path. His first system was built on exponential moving averages.
+
+- **Donchian.** He was inspired by Richard Donchian's letter on mechanical trend-following systems. (Wikipedia · TurtleTrader)
+- **Lefèvre.** Reminiscences of a Stock Operator, the story of Jesse Livermore, also inspired him. (Wikipedia)
+- **Moving averages.** He based his first trading system on exponential moving averages. (Wikipedia)
+- **Tested.** His computer tests confirmed that trend-following systems could make money. (TrendFollowing.com · Complete Trader's Edge)
+  Web page: https://alienspacex.com/ideas/seykota-02-donchian-lef-vre-and-moving-averages.html
+
+### 3. The first commercial computer system
+
+He developed what is described as the first commercial computerised trading system for client money in the futures markets. By 1972 he was trading for himself and a few clients.
+
+- **A first.** He conceived and developed the first commercial computerised trading system for client money in futures. (TrendFollowing.com)
+- **On his own.** By 1972 he had begun the trading career he pursues to this day, for himself and a few others. (TrendFollowing.com)
+- **Commodities Corporation.** He was one of a group of outstanding traders who passed through Commodities Corporation. (TurtleTrader · TurtleTrader)
+- **Quiet.** He has always traded for a few accounts, not a big public fund. (TrendFollowing.com)
+  Web page: https://alienspacex.com/ideas/seykota-03-the-first-commercial-computer-system.html
+
+### 4. The model account
+
+Market Wizards reported that one actual client account, started with $5,000 in 1972, had gained more than 250,000% by mid-1988. That implies about 60% a year. It is one account, not a full audited record.
+
+- **$5,000.** The model account was an actual customer account, started with $5,000 in 1972. (Quantified Strategies · TurtleTrader)
+- **Over 250,000%.** By mid-1988 it had gained more than 250,000%, Market Wizards reported. (Quantified Strategies)
+- **$15 million?** Some retellings put the final figure at $15 million. (TrendFollowing.com · TurtleTrader)
+- **One account.** He has not published a full track record across all accounts. (TrendFollowing.com)
+  Web page: https://alienspacex.com/ideas/seykota-04-the-model-account.html
+
+### 5. Cut losses, ride winners
+
+His rules are short: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. Of these, cutting losses comes first.
+
+- **Five rules.** He lists his rules as: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. (NewTraderU · Elearnmarkets)
+- **Three times.** He said the elements of good trading are cutting losses, cutting losses, and cutting losses. (TrendFollowing.com)
+- **Small losses.** He warned that a trader who cannot take a small loss will eventually take a huge one. (TrendFollowing.com)
+- **Stops first.** He sets protective stops at the same time he enters a trade. (NewTraderU)
+  Web page: https://alienspacex.com/ideas/seykota-05-cut-losses-ride-winners.html
+
+### 6. Keep bets small
+
+He keeps bets small relative to the account and cuts risk further during losing runs, so that no streak of losses can knock him out and his feelings stay calm.
+
+- **Small.** He keeps fluctuations in the trading account small compared with his total wealth. (NewTraderU)
+- **In drawdowns.** He suggests keeping bets small and reducing risk further during losing runs. (NewTraderU)
+- **On paper.** In 1993 he wrote on how much to risk, with Dave Druz, in Stocks & Commodities. (Wikipedia)
+- **Your nerve.** Losing a position is aggravating, he said, but losing your nerve is devastating. (TrendFollowing.com)
+  Web page: https://alienspacex.com/ideas/seykota-06-keep-bets-small.html
+
+### 7. A system you can live with
+
+He argued that a good system does not need constant changing. The trick is to find a system that suits you, then follow it.
+
+- **No tinkering.** Systems don't need to be changed, he told Market Wizards. (Wikipedia)
+- **Compatible.** The trick is for a trader to find a system he is compatible with. (Wikipedia)
+- **Three things.** In order: the long-term trend, the current chart pattern, then a good spot to buy or sell. (NewTraderU)
+- **Stick with it.** Following a compatible system consistently matters more than finding a perfect one. (Elearnmarkets)
+  Web page: https://alienspacex.com/ideas/seykota-07-a-system-you-can-live-with.html
+
+### 8. A teacher of traders
+
+Several famous traders learned from him, including Michael Marcus, who multiplied his account many times over. Others, such as Dave Druz, credit him with teaching risk control.
+
+- **Marcus.** Michael Marcus, profiled in Market Wizards, counted Seykota as his mentor. (TurtleTrader)
+- **Commodities Corporation.** The firm was a training ground for trend followers, including Seykota, Marcus and Bruce Kovner. (TurtleTrader)
+- **Students.** Traders such as Dave Druz and Jim Hamer credit him with teaching risk management. (TurtleTrader)
+- **Quietly.** Some argue he has taught as many traders as Richard Dennis did. (TurtleTrader)
+  Web page: https://alienspacex.com/ideas/seykota-08-a-teacher-of-traders.html
+
+### 9. Feelings and the Trading Tribe
+
+He believes that traders' biggest problems are emotional. His Trading Tribe groups work on reactions to loss and risk rather than on markets.
+
+- **What they want.** His Market Wizards chapter is titled after his line that everybody gets what they want out of the market. (Elearnmarkets · Complete Trader's Edge)
+- **The Tribe.** Trading Tribe meetings work on emotional reactions to volatility and loss, not on what markets are doing. (seykota.com)
+- **Not medicine.** He says the Tribe process should not be used for medical purposes. (seykota.com)
+- **A book.** He described the approach in The Trading Tribe (2005). (Wikipedia)
+  Web page: https://alienspacex.com/ideas/seykota-09-feelings-and-the-trading-tribe.html
+
+### 10. A private legend
+
+He has never sought publicity or published a full track record, yet Jack Schwager ranked him among the best traders of his time. His lessons on rules and risk are widely quoted.
+
+- **Schwager's view.** Schwager wrote that his achievements must rank him among the best traders of our time. (Wikipedia)
+- **Private.** He has traded for himself and a few accounts, not a large public fund. (TrendFollowing.com)
+- **Writing.** He also published Govopoly in the 39th Day (2013). (Wikipedia)
+- **Legacy.** His rules and his focus on feelings have influenced a generation of systematic traders. (TurtleTrader · TurtleTrader)
+  Web page: https://alienspacex.com/ideas/seykota-10-a-private-legend.html
+
+## Special section
+
+**Try a moving-average system** An invented price path, not a real market. Pick a fast and a slow moving average. The system buys when the fast one is above the slow one and sells short when it is below. See how many trades it makes, how many were whipsaws, and what it earned.
+
+**Keep bets small: the same trades, your bet size** Forty invented trades from a winning system: 4 in 10 win twice what they risk, 6 in 10 lose what they risk, with a losing run of seven near the start. Choose how much of the account to risk on each trade and watch what happens.
+
+**His five rules**
+
+- Cut losses. Take small losses quickly; set the stop when you enter.
+- Ride winners. Let profitable trends run instead of grabbing small profits.
+- Keep bets small. Size every trade so a losing run cannot knock you out.
+- Follow the rules without question. A system only works if you obey it.
+- Know when to break the rules. The hardest one: judgment still matters, rarely.
+
+**An honest note.** His record is known mainly through one client account described in Market Wizards in 1989: $5,000 in 1972, up more than 250,000% by mid-1988. He has not published a full audited record, and retellings disagree on the final figure ($12.5 million or $15 million) and on the number of years. One account, however remarkable, is not a whole track record. His Trading Tribe focuses on feelings and is unusual; he himself says it is not a medical treatment. In our searches we found no record of regulatory action against him. We include this because the library puts integrity first.
+
+Nothing on this page is a trading signal or a recommendation. The price path and trades in the tools are invented for teaching.
+
+## In their own words (short quotes)
+
+- “Systems don't need to be changed.” (Market Wizards (1989), as quoted by Wikipedia)
+- “Everybody gets what they want out of the market.” (As quoted by Complete Trader's Edge)
+- “Cut losses. Ride winners. Keep bets small.” (His first three rules, as quoted by NewTraderU)
+
+## Read the originals
+
+Start with his chapter in Jack Schwager's Market Wizards (1989), summarised by Elearnmarkets, then the interview transcript on his own site, From Trend Following.
+
+- [Ed Seykota](https://en.wikipedia.org/wiki/Ed_Seykota): Born 1946, MIT in 1969, punched cards in 1970, Donchian's letter, a first system on moving averages, and the Trading Tribe.
+- [Ed Seykota (profile)](https://trendfollowing.com/ed_seykota): MIT in 1969, trading from 1972, and the first commercial computer system for client money.
+- [How Ed Seykota turned $5,000 into $15 million](https://www.quantifiedstrategies.com/?p=1194858): The client account started in 1972 and up over 250,000% by mid-1988.
+- [Ed Seykota (top Market Wizard)](https://www.turtletrader.com/trader-seykota): The $5,000 model account, Donchian's influence and his years at Commodities Corporation.
+- [Michael Marcus (a Seykota student)](https://www.turtletrader.com/trader-marcus): Commodities Corporation as a training ground, and Seykota as Marcus's mentor.
+- [Ed Seykota's students](https://www.turtletrader.com/?p=1633): Dave Druz, Jim Hamer and others he taught, and his influence on Bruce Kovner.
+- [Ed Seykota (everybody gets what they want)](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/ed-seykota-everybody-gets-what-they-want): His rules in short: cut losses, ride winners, keep bets small, follow and know when to break the rules.
+- [40 best things Ed Seykota ever said](https://www.newtraderu.com/2015/02/17/40-best-things-ed-seykota-every-said): The five rules, and his advice to keep bets small and cut risk during drawdowns.
+- [Market Wizard quotes](https://www.trendfollowing.com/tag/market-wizard/): Cutting losses, three times over, and losing your nerve.
+- [From Trend Following (his interview)](https://www.seykota.com/tt/2020/Jun/01-30/From_Trend_Following.html): Punched-card computers, and what the Trading Tribe does and does not do.
+- [Ed Seykota (the original systematic trader)](https://completetradersedge.com/ed-seykota-systematic-trading/): MIT, the 1970s systems, and the line that everybody gets what they want out of the market.
+- [93% of individual traders lost money in equity F&O, FY22 to FY24](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html): India's regulator on how individual derivatives traders fared over three years.
+
+## Words to know
+
+- **Trend following**: Buying what is rising and selling what is falling, and holding while the trend lasts.
+- **Moving average**: The average price over a set number of days, updated each day.
+- **Exponential moving average**: A moving average that gives more weight to recent prices.
+- **Crossover**: When a fast moving average crosses a slow one, used as a buy or sell signal.
+- **Drawdown**: A fall from the account's last peak.
+- **Whipsaw**: A signal that reverses quickly, causing a small loss.
+
+## Sources and scope
+
+Sources: Wikipedia; TrendFollowing.com; TurtleTrader.com; Quantified Strategies; Elearnmarkets; NewTraderU; his own site, seykota.com; SEBI. Lessons are in our own words.
+
+He traded futures for himself and a few clients using trend-following systems, and runs the Trading Tribe, a group that works on traders' feelings. His best-known record is one reported account. Read the risk note at the top and the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Trading risk: short-term trading can lose money quickly, and futures, options and trading on margin can lose more than the money put in. Most individuals who trade lose money. This page describes one professional's career for education; it is intended for adults aged 18 and over.
+- Not registered: this site and its makers are not registered with SEBI, the SEC, the CFTC or any other regulator as an investment adviser, research analyst or commodity trading adviser. Nothing here is a trading signal, a course or a recommendation.
+- Independent and unaffiliated: not endorsed by Ed Seykota, the Trading Tribe, seykota.com, Commodities Corporation, Jack Schwager, Michael Covel, SEBI, or any publication named. All trademarks and copyrights belong to their owners.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/seykota.html when you use it.
+
+
+---
+
+# William Eckhardt
+
+> A mathematician who bet Richard Dennis that great traders are born, lost, then ran a fund with a public record since 1991 and gave $30 million to science.
+
+Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-11-28
+
+**For adults (18+). Trading is risky.** This page is about a mathematician who trades futures with systematic, computer-tested rules. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. Even his fund has had losing years and a fall of 27% from a peak.
+
+## Core idea
+
+Cut losses, not profits. Amateurs lose on big losses; professionals on small profits.
+
+## Summary
+
+William Eckhardt studied mathematics at the University of Chicago, left a doctorate in logic for the trading floor, and became Richard Dennis's partner. He bet Dennis that great traders are born, not made, and lost. Since 1991 his own firm has published a real, checkable record. His trademark: mathematics, risk control and a horror of over-fitting.
+
+## Record at a glance
+
+- **1974**: the year he began trading on the MidAmerica Commodity Exchange floor
+- **1991**: the year his firm's public record begins
+- **10.4% a year**: his fund's compounded return to November 2024, after fees
+- **$30m**: given to the University of Chicago, in two gifts
+
+## Track record
+
+Unlike most traders on these pages, he has a public record: his firm's Standard Program, reported monthly to industry databases since August 1991, after fees. Here is every year, and what $1,000 would have become.
+
+- **10.4% a year** compounded, August 1991 to November 2024, after fees
+- **−27.1%** its deepest fall from a peak, lasting 14 months
+- **+58%** its best year, 1993
+- **−15.6%** its worst full year, 2011
+
+| Year | Return (net) |
+|---|---|
+| 1991 (August to December) | +38.22% |
+| 1992 | -7.26% |
+| 1993 | +57.95% |
+| 1994 | -11.69% |
+| 1995 | +47.33% |
+| 1996 | +47.94% |
+| 1997 | +46.01% |
+| 1998 | +27.10% |
+| 1999 | -4.54% |
+| 2000 | +17.94% |
+| 2001 | +5.34% |
+| 2002 | +11.07% |
+| 2003 | +15.01% |
+| 2004 | +4.55% |
+| 2005 | +8.70% |
+| 2006 | +2.56% |
+| 2007 | +34.11% |
+| 2008 | +13.32% |
+| 2009 | -4.50% |
+| 2010 | +20.62% |
+| 2011 | -15.64% |
+| 2012 | +3.98% |
+| 2013 | +0.76% |
+| 2014 | +15.88% |
+| 2015 | +0.18% |
+| 2016 | +6.35% |
+| 2017 | +2.73% |
+| 2018 | +5.07% |
+| 2019 | -7.65% |
+| 2020 | +9.09% |
+| 2021 | -4.21% |
+| 2022 | +12.66% |
+| 2023 | -6.70% |
+| 2024 (January to November) | +0.06% |
+
+Standard Program (QEP class), net of fees, as listed by the Fundpeak CTA database; 1991 covers August to December and 2024 January to November. A sister record, the Evolution Strategy on AutumnGold, shows the same deepest fall (−27.1%) and nearly the same recent years (2022: +12.53%, 2023: −6.69%), and lost 14.00% in 2025. Our own arithmetic from the yearly figures matches the database's total of about 2,572% and 10.36% a year.
+
+Sources: Yearly returns, deepest fall and worst month: Fundpeak CTA database, Eckhardt Trading Company Standard Program QEP. Cross-check and 2025: AutumnGold, Eckhardt Trading Company Evolution Strategy. Growth of $1,000 and the averages for each period: our own arithmetic from the yearly returns.
+
+## Big ideas
+
+### 1. A mathematician on the trading floor
+
+He earned a master's degree in mathematics at the University of Chicago in 1970 and began a doctorate in mathematical logic, but left it for the trading pits. In 1974 he started trading on the floor of the MidAmerica Commodity Exchange.
+
+- **Chicago.** He earned a master's degree in mathematics at the University of Chicago in 1970. (Physics Today · UChicago, 2011)
+- **Logic.** He did doctoral research in mathematical logic but never finished the PhD. (Wikipedia · NewTraderU)
+- **The floor.** He began trading futures on the floor of the MidAmerica Commodity Exchange in 1974. (FIA)
+- **Twenty years.** He spent his first 20 years trading for himself in Chicago. (Hedge Fund Journal, 2018)
+  Web page: https://alienspacex.com/ideas/eckhardt-01-a-mathematician-on-the-trading-floor.html
+
+### 2. The bet with Richard Dennis
+
+His friend and partner Richard Dennis said trading could be taught. Eckhardt thought great traders had a special gift. Their argument became the Turtle experiment, and Eckhardt lost.
+
+- **The argument.** Dennis argued trading success could be taught; Eckhardt scoffed at the idea. (Market Wizards)
+- **The Turtles.** The two developed the Turtle trading programme together. (Hedge Fund Journal, 2018)
+- **He lost.** The Turtles' success settled the bet in Dennis's favour. (Market Wizards)
+- **An award.** In 2016 CME Group gave the two its Pinnacle Achievement Award. (Hedge Fund Journal, 2018)
+  Web page: https://alienspacex.com/ideas/eckhardt-02-the-bet-with-richard-dennis.html
+
+### 3. His own firm, and a public record
+
+In 1991 he founded Eckhardt Trading Company. Its returns are reported monthly to industry databases, so anyone can check them: about 10% a year after fees since 1991, with a superb 1990s and a much weaker run since 2009.
+
+- **1991.** Eckhardt Trading Company began managing accounts under its Standard Program in August 1991. (Fundpeak · AutumnGold)
+- **10.4% a year.** The Standard Program compounded at 10.36% a year to November 2024, after fees. (Fundpeak)
+- **Three periods.** About 22% a year in 1992 to 1999, 12% in 2000 to 2008 and 2% in 2009 to 2023, by our arithmetic. (Fundpeak)
+- **$1 billion.** The firm closed to new money at about $1 billion in 2006 and 2008. (Hedge Fund Journal, 2018)
+  Web page: https://alienspacex.com/ideas/eckhardt-03-his-own-firm-and-a-public-record.html
+
+### 4. Cut losses, not profits
+
+He turned a famous saying upside down. 'You can't go broke taking profits' is wrong, he said: that is exactly how many traders go broke. Amateurs lose on large losses; professionals on small profits.
+
+- **The saying.** He called the adage 'you can't go broke taking profits' completely wrongheaded. (New Market Wizards)
+- **Professionals.** Amateurs go broke by taking large losses, professionals by taking small profits, he said. (New Market Wizards)
+- **The jackrabbit.** Better, he said, to watch idly as profit opportunities arise, but run like a jackrabbit in adversity. (New Market Wizards)
+- **Human nature.** The problem is that human nature does not work to maximise gain. (New Market Wizards)
+  Web page: https://alienspacex.com/ideas/eckhardt-04-cut-losses-not-profits.html
+
+### 5. Losses make you strong
+
+He warned that big profits are dangerous. After a run of wins, traders feel they can afford careless decisions, and that is when trouble starts. Losses, by contrast, sharpen you.
+
+- **Strong and weak.** As a general rule, he said, losses make you strong and profits make you weak. (futures.io)
+- **Insidious.** Large profits can be even more destabilising than large losses. (futures.io)
+- **Not attached.** He thinks it important not to become emotionally attached to large profits. (futures.io)
+- **Shoddy decisions.** After big wins you start to think you can afford shoddy decisions. (futures.io)
+  Web page: https://alienspacex.com/ideas/eckhardt-05-losses-make-you-strong.html
+
+### 6. Plan what you will do
+
+Don't waste effort predicting the market, he advised; you cannot control it. Decide in advance what you will do if the price gets to a certain level.
+
+- **No control.** He said you have absolutely no control over what the market is going to do. (NewTraderU)
+- **Your move.** Think instead about what you will do if it gets there, he said. (NewTraderU)
+- **Intelligence.** He saw little link between intelligence and good trading; emotional makeup matters more. (NewTraderU)
+- **Systematic.** His firm's models are entirely technical and rules-based; in 2024 they were also offered in a mutual fund. (Hedge Fund Journal, 2018 · Alternatives Watch, 2024)
+  Web page: https://alienspacex.com/ideas/eckhardt-06-plan-what-you-will-do.html
+
+### 7. Over-fitting: the biggest pitfall
+
+A system can be tuned until it fits past prices perfectly and then fail on new data. He calls over-fitting the biggest pitfall of all, and his firm runs every model through a test built to catch it.
+
+- **The pitfall.** He called over-fitting the biggest pitfall of all. (Hedge Fund Journal, 2018)
+- **The Gauntlet.** His firm's models must pass an in-house over-fitting test called The Gauntlet. (Hedge Fund Journal, 2018)
+- **Long tests.** Models are tested over 20 years of history. (Hedge Fund Journal, 2018)
+- **Evolution.** The firm uses evolutionary computing to develop and improve its systems. (Hedge Fund Journal, 2018 · FIA)
+  Web page: https://alienspacex.com/ideas/eckhardt-07-over-fitting-the-biggest-pitfall.html
+
+### 8. Volatility and risk
+
+His firm sizes positions by volatility and keeps overall risk in a band. In moments of danger, such as around 9/11, it has cut risk sharply.
+
+- **Volatility first.** His firm's research starts with volatility. (Hedge Fund Journal, 2018)
+- **A band.** The fund's yearly volatility has mostly been 12% to 14%. (Hedge Fund Journal, 2018)
+- **Cutting risk.** Around 9/11 and the second Iraq war it cut risk by 70% to 80%. (Hedge Fund Journal, 2018)
+- **Trading too small.** He argued that a trader who never exceeds his risk limits is trading too small. (Hedge Fund Journal, 2018)
+  Web page: https://alienspacex.com/ideas/eckhardt-08-volatility-and-risk.html
+
+### 9. A real record, good years and bad
+
+His public record is real but uneven: a superb 1990s, strong years in 2007 and 2010, losses in 2011 and 2025, and a deepest fall of 27% from a peak.
+
+- **Best year.** The Standard Program gained 57.95% in 1993. (Fundpeak)
+- **Bad years.** It lost 15.64% in 2011, and the Evolution Strategy lost 14.00% in 2025. (Fundpeak · AutumnGold)
+- **Deepest fall.** Its deepest fall from a peak was 27.11%, lasting 14 months. (Fundpeak · AutumnGold)
+- **Worst month.** Its worst month was January 1994, down 18.30%. (Fundpeak)
+  Web page: https://alienspacex.com/ideas/eckhardt-09-a-real-record-good-years-and-bad.html
+
+### 10. Science and giving back
+
+Outside trading he writes on probability and philosophy, and he has given $30 million to the University of Chicago's physical sciences, which named a research centre after him.
+
+- **$20 million.** In 2008 he gave $20 million to Chicago's physical sciences division. (UChicago, 2008 · Physics Today)
+- **$10 million more.** In 2011 he gave a further $10 million. (UChicago, 2011)
+- **The centre.** The William Eckhardt Research Center opened in 2015, for molecular engineering and astrophysics. (FIA)
+- **Probability.** He published a paper on the Doomsday argument in Mind (1993) and the book Paradoxes in Probability Theory (2013). (Wikipedia)
+  Web page: https://alienspacex.com/ideas/eckhardt-10-science-and-giving-back.html
+
+## Special section
+
+**Grow $1,000 with his fund, year by year** Drag through the years to see what $1,000 put into his fund's Standard Program in August 1991 would have become, after fees, and how deep each fall was.
+
+**The over-fitting trap: tune a system yourself** Add rules to a trading system that are tuned to past prices. Watch how its results on the past keep improving, while its results on new, unseen prices improve at first and then fall away.
+
+**Eckhardt or the crowd? Tap your answer**
+
+- 'You can't go broke taking profits.' Answer: The crowd. He called it completely wrongheaded: professionals go broke taking small profits.
+- 'Losses make you strong; profits make you weak.' Answer: Eckhardt. His warning: big wins tempt you into careless decisions.
+- 'Work out where the market is going, then trade.' Answer: The crowd. He said to think about what you will do if the price gets there, not where it will go.
+- 'A system that fits the past perfectly is the safest.' Answer: The crowd. He calls over-fitting the biggest pitfall of all.
+- 'Great traders are born, not made.' Answer: Eckhardt. That was his side of the bet with Richard Dennis, and he lost it.
+
+**An honest note.** His record since 1991 is public and checkable, which is rare, but it is uneven. After a superb 1990s (about 22% a year, by our arithmetic from the database figures), returns faded to about 2% a year from 2009 to 2023, with losses of 15.6% in 2011 and 14.0% in 2025, and a deepest fall of 27.1%. The 62% a year often quoted for his personal trading before 1991 comes from interviews and is not independently audited. Different programmes and share classes of his firm report slightly different figures. He also lost the famous bet with Richard Dennis. In our searches we found no record of regulatory action against him. We include this because the library puts integrity first.
+
+Nothing on this page is a trading signal or a recommendation. Past returns do not predict future returns.
+
+## In their own words (short quotes)
+
+- “Professionals go broke by taking small profits.” (The New Market Wizards (1992), passage noted on Goodreads)
+- “Over-fitting is the biggest pitfall of all.” (The Hedge Fund Journal, 2018)
+- “Losses make you strong and profits make you weak.” (The New Market Wizards, as quoted on futures.io)
+
+## Read the originals
+
+Start with his chapter in Jack Schwager's The New Market Wizards (1992), then The Hedge Fund Journal's 2018 profile of his firm. For his record, look at his firm's monthly returns in a CTA database.
+
+- [William Eckhardt (trader)](https://en.wikipedia.org/wiki/William_Eckhardt_(trader)): An unfinished doctorate in mathematics, the Doomsday paper in Mind, and Paradoxes in Probability Theory.
+- [William R. Eckhardt (Futures Hall of Fame)](https://www.fia.org/fia-hall-fame/resources/william-r-eckhardt): More than 40 years of trading, from the MidAmerica floor in 1974, and his research interests.
+- [William R. Eckhardt (research and giving)](https://www.fia.org/resources/william-r-eckhardt): Research into time, causality and probability, and the University of Chicago centre opened in 2015.
+- [A $20 million gift for Chicago science](https://physicstoday.aip.org/news/chicago-science-donation): A futures trader with a 1970 master's degree in mathematics from Chicago gives to physical sciences.
+- [Ambitious scientific agenda triggers $20 million gift](https://news.uchicago.edu/story/ambitious-scientific-agenda-triggers-20-million-gift-university-chicago): A building renamed in his honour, as part of a new centre for physical and computational sciences.
+- [$10 million gift to enhance faculty support in physical sciences](https://news.uchicago.edu/story/10-million-gift-enhance-faculty-support-physical-sciences-division): A second gift, and the William Eckhardt Research Center named for him.
+- [Eckhardt Trading Company (fifty years of evolutionary trading)](https://thehedgefundjournal.com/eckhardt-trading-company/): 20 years of trading for himself, the Evolution programme, volatility, closing at about $1 billion, and testing against over-fitting.
+- [Eckhardt Trading Company Standard Program (CTA record)](https://ctadatabase.fundpeak.com/Program.aspx?id=43740): Monthly returns since August 1991, 10.36% a year compounded, and a deepest fall of 27.11%.
+- [Eckhardt Trading Company Evolution Strategy (CTA record)](https://www.autumngold.com/Advisor/cta_profile.php?id=397): Recent years, including 2025, and the same deepest fall of 27.11%.
+- [On taking profits (from The New Market Wizards)](https://www.goodreads.com/notes/18906206-the-new-market-wizards/91465184-frank-solli/7d72add9-23bd-4de6-ae5d-a7954ff223e1): Why 'you can't go broke taking profits' is wrong, and running like a jackrabbit in adversity.
+- [Quotes from Turtles co-founder Bill Eckhardt](https://futures.io/psychology-money-management/6152-quotes-turtles-co-founder-bill-eckhardt.html): Losses make you strong and profits make you weak, and why large profits destabilise.
+- [Market Wizard William Eckhardt](https://newtraderu.com/2022/05/17/market-wizard-william-eckhardt): Leaving a mathematical logic doctorate, and thinking about what you will do instead of what the market will do.
+- [The bet that created the Turtle Traders](https://www.turtletrader.com/thebet/): Dennis said trading could be taught; Eckhardt scoffed at the idea.
+- [Eckhardt Trading launches a managed futures mutual fund](https://www.alternativeswatch.com/2024/10/21/eckhardt-trading-managed-futures-mutual-fund-debut-launch-qetcx-rob-sorrentino-interview/): The Evolution strategies, many first developed by Eckhardt, offered in a mutual fund.
+- [93% of individual traders lost money in equity F&O, FY22 to FY24](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html): India's regulator on how individual derivatives traders fared over three years.
+
+## Words to know
+
+- **CTA**: Commodity trading advisor: a firm that manages money in futures markets for clients.
+- **Net of fees**: After the manager's fees have been taken out.
+- **Compounded return**: The steady yearly rate that would turn the start value into the end value.
+- **Over-fitting**: Tuning a system so closely to past data that it fails on new data.
+- **Volatility**: How much prices, or a fund's value, swing up and down.
+- **Drawdown**: A fall from a previous peak.
+
+## Sources and scope
+
+Sources: Wikipedia; the Futures Industry Association; the University of Chicago; Physics Today; The Hedge Fund Journal (2018); Fundpeak and AutumnGold CTA databases; Goodreads and futures.io for short quotes from The New Market Wizards; NewTraderU; Alternatives Watch; TurtleTrader.com; SEBI. Lessons are in our own words.
+
+He traded futures for himself from 1974 and has run Eckhardt Trading Company since 1991, using systematic rules. His fund's record is public; his personal record before 1991 is not audited. Read the risk note at the top and the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Trading risk: short-term trading can lose money quickly, and futures, options and trading on margin can lose more than the money put in. Most individuals who trade lose money. This page describes one professional's career for education; it is intended for adults aged 18 and over.
+- Not registered: this site and its makers are not registered with SEBI, the SEC, the CFTC or any other regulator as an investment adviser, research analyst or commodity trading adviser. Nothing here is a trading signal, a course or a recommendation.
+- Independent and unaffiliated: not endorsed by William Eckhardt, Eckhardt Trading Company, the University of Chicago, the Futures Industry Association, CME Group, Fundpeak, AutumnGold, Jack Schwager, SEBI, or any publication named. All trademarks and copyrights belong to their owners.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/eckhardt.html when you use it.
+
+
+---
+
 # Steve Jobs
 
 > Started Apple in a garage, was fired from it at 30, and came back when it was close to collapse to cut it down to four products before the iMac, iPod and iPhone.

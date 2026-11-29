@@ -4024,6 +4024,242 @@
    ]
   },
   {
+   "id": "seykota",
+   "name": "Ed Seykota",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "Tested trading ideas on punched-card computers in 1970, built one of the first computer trading systems for client money, and grew one reported account more than 250,000%.",
+   "core_idea": "Cut losses. Small losses keep you in the game.",
+   "page": "https://alienspacex.com/seykota.html",
+   "markdown": "https://alienspacex.com/md/seykota.md",
+   "big_ideas": [
+    {
+     "title": "MIT and the punched cards",
+     "idea": "He studied electrical engineering and management at MIT, graduating in 1969. In 1970 he began testing trading ideas on early punched-card computers, long before personal computers existed.",
+     "page": "https://alienspacex.com/ideas/seykota-01-mit-and-the-punched-cards.html"
+    },
+    {
+     "title": "Donchian, Lefèvre and moving averages",
+     "idea": "A letter by Richard Donchian on mechanical trend-following systems, and the book Reminiscences of a Stock Operator, set him on his path. His first system was built on exponential moving averages.",
+     "page": "https://alienspacex.com/ideas/seykota-02-donchian-lef-vre-and-moving-averages.html"
+    },
+    {
+     "title": "The first commercial computer system",
+     "idea": "He developed what is described as the first commercial computerised trading system for client money in the futures markets. By 1972 he was trading for himself and a few clients.",
+     "page": "https://alienspacex.com/ideas/seykota-03-the-first-commercial-computer-system.html"
+    },
+    {
+     "title": "The model account",
+     "idea": "Market Wizards reported that one actual client account, started with $5,000 in 1972, had gained more than 250,000% by mid-1988. That implies about 60% a year. It is one account, not a full audited record.",
+     "page": "https://alienspacex.com/ideas/seykota-04-the-model-account.html"
+    },
+    {
+     "title": "Cut losses, ride winners",
+     "idea": "His rules are short: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. Of these, cutting losses comes first.",
+     "page": "https://alienspacex.com/ideas/seykota-05-cut-losses-ride-winners.html"
+    },
+    {
+     "title": "Keep bets small",
+     "idea": "He keeps bets small relative to the account and cuts risk further during losing runs, so that no streak of losses can knock him out and his feelings stay calm.",
+     "page": "https://alienspacex.com/ideas/seykota-06-keep-bets-small.html"
+    },
+    {
+     "title": "A system you can live with",
+     "idea": "He argued that a good system does not need constant changing. The trick is to find a system that suits you, then follow it.",
+     "page": "https://alienspacex.com/ideas/seykota-07-a-system-you-can-live-with.html"
+    },
+    {
+     "title": "A teacher of traders",
+     "idea": "Several famous traders learned from him, including Michael Marcus, who multiplied his account many times over. Others, such as Dave Druz, credit him with teaching risk control.",
+     "page": "https://alienspacex.com/ideas/seykota-08-a-teacher-of-traders.html"
+    },
+    {
+     "title": "Feelings and the Trading Tribe",
+     "idea": "He believes that traders' biggest problems are emotional. His Trading Tribe groups work on reactions to loss and risk rather than on markets.",
+     "page": "https://alienspacex.com/ideas/seykota-09-feelings-and-the-trading-tribe.html"
+    },
+    {
+     "title": "A private legend",
+     "idea": "He has never sought publicity or published a full track record, yet Jack Schwager ranked him among the best traders of his time. His lessons on rules and risk are widely quoted.",
+     "page": "https://alienspacex.com/ideas/seykota-10-a-private-legend.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ed Seykota",
+     "url": "https://en.wikipedia.org/wiki/Ed_Seykota"
+    },
+    {
+     "title": "Ed Seykota (profile)",
+     "url": "https://trendfollowing.com/ed_seykota"
+    },
+    {
+     "title": "How Ed Seykota turned $5,000 into $15 million",
+     "url": "https://www.quantifiedstrategies.com/?p=1194858"
+    },
+    {
+     "title": "Ed Seykota (top Market Wizard)",
+     "url": "https://www.turtletrader.com/trader-seykota"
+    },
+    {
+     "title": "Michael Marcus (a Seykota student)",
+     "url": "https://www.turtletrader.com/trader-marcus"
+    },
+    {
+     "title": "Ed Seykota's students",
+     "url": "https://www.turtletrader.com/?p=1633"
+    },
+    {
+     "title": "Ed Seykota (everybody gets what they want)",
+     "url": "https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/ed-seykota-everybody-gets-what-they-want"
+    },
+    {
+     "title": "40 best things Ed Seykota ever said",
+     "url": "https://www.newtraderu.com/2015/02/17/40-best-things-ed-seykota-every-said"
+    },
+    {
+     "title": "Market Wizard quotes",
+     "url": "https://www.trendfollowing.com/tag/market-wizard/"
+    },
+    {
+     "title": "From Trend Following (his interview)",
+     "url": "https://www.seykota.com/tt/2020/Jun/01-30/From_Trend_Following.html"
+    },
+    {
+     "title": "Ed Seykota (the original systematic trader)",
+     "url": "https://completetradersedge.com/ed-seykota-systematic-trading/"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
+   "id": "eckhardt",
+   "name": "William Eckhardt",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "A mathematician who bet Richard Dennis that great traders are born, lost, then ran a fund with a public record since 1991 and gave $30 million to science.",
+   "core_idea": "Cut losses, not profits. Amateurs lose on big losses; professionals on small profits.",
+   "page": "https://alienspacex.com/eckhardt.html",
+   "markdown": "https://alienspacex.com/md/eckhardt.md",
+   "big_ideas": [
+    {
+     "title": "A mathematician on the trading floor",
+     "idea": "He earned a master's degree in mathematics at the University of Chicago in 1970 and began a doctorate in mathematical logic, but left it for the trading pits. In 1974 he started trading on the floor of the MidAmerica Commodity Exchange.",
+     "page": "https://alienspacex.com/ideas/eckhardt-01-a-mathematician-on-the-trading-floor.html"
+    },
+    {
+     "title": "The bet with Richard Dennis",
+     "idea": "His friend and partner Richard Dennis said trading could be taught. Eckhardt thought great traders had a special gift. Their argument became the Turtle experiment, and Eckhardt lost.",
+     "page": "https://alienspacex.com/ideas/eckhardt-02-the-bet-with-richard-dennis.html"
+    },
+    {
+     "title": "His own firm, and a public record",
+     "idea": "In 1991 he founded Eckhardt Trading Company. Its returns are reported monthly to industry databases, so anyone can check them: about 10% a year after fees since 1991, with a superb 1990s and a much weaker run since 2009.",
+     "page": "https://alienspacex.com/ideas/eckhardt-03-his-own-firm-and-a-public-record.html"
+    },
+    {
+     "title": "Cut losses, not profits",
+     "idea": "He turned a famous saying upside down. 'You can't go broke taking profits' is wrong, he said: that is exactly how many traders go broke. Amateurs lose on large losses; professionals on small profits.",
+     "page": "https://alienspacex.com/ideas/eckhardt-04-cut-losses-not-profits.html"
+    },
+    {
+     "title": "Losses make you strong",
+     "idea": "He warned that big profits are dangerous. After a run of wins, traders feel they can afford careless decisions, and that is when trouble starts. Losses, by contrast, sharpen you.",
+     "page": "https://alienspacex.com/ideas/eckhardt-05-losses-make-you-strong.html"
+    },
+    {
+     "title": "Plan what you will do",
+     "idea": "Don't waste effort predicting the market, he advised; you cannot control it. Decide in advance what you will do if the price gets to a certain level.",
+     "page": "https://alienspacex.com/ideas/eckhardt-06-plan-what-you-will-do.html"
+    },
+    {
+     "title": "Over-fitting: the biggest pitfall",
+     "idea": "A system can be tuned until it fits past prices perfectly and then fail on new data. He calls over-fitting the biggest pitfall of all, and his firm runs every model through a test built to catch it.",
+     "page": "https://alienspacex.com/ideas/eckhardt-07-over-fitting-the-biggest-pitfall.html"
+    },
+    {
+     "title": "Volatility and risk",
+     "idea": "His firm sizes positions by volatility and keeps overall risk in a band. In moments of danger, such as around 9/11, it has cut risk sharply.",
+     "page": "https://alienspacex.com/ideas/eckhardt-08-volatility-and-risk.html"
+    },
+    {
+     "title": "A real record, good years and bad",
+     "idea": "His public record is real but uneven: a superb 1990s, strong years in 2007 and 2010, losses in 2011 and 2025, and a deepest fall of 27% from a peak.",
+     "page": "https://alienspacex.com/ideas/eckhardt-09-a-real-record-good-years-and-bad.html"
+    },
+    {
+     "title": "Science and giving back",
+     "idea": "Outside trading he writes on probability and philosophy, and he has given $30 million to the University of Chicago's physical sciences, which named a research centre after him.",
+     "page": "https://alienspacex.com/ideas/eckhardt-10-science-and-giving-back.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "William Eckhardt (trader)",
+     "url": "https://en.wikipedia.org/wiki/William_Eckhardt_(trader)"
+    },
+    {
+     "title": "William R. Eckhardt (Futures Hall of Fame)",
+     "url": "https://www.fia.org/fia-hall-fame/resources/william-r-eckhardt"
+    },
+    {
+     "title": "William R. Eckhardt (research and giving)",
+     "url": "https://www.fia.org/resources/william-r-eckhardt"
+    },
+    {
+     "title": "A $20 million gift for Chicago science",
+     "url": "https://physicstoday.aip.org/news/chicago-science-donation"
+    },
+    {
+     "title": "Ambitious scientific agenda triggers $20 million gift",
+     "url": "https://news.uchicago.edu/story/ambitious-scientific-agenda-triggers-20-million-gift-university-chicago"
+    },
+    {
+     "title": "$10 million gift to enhance faculty support in physical sciences",
+     "url": "https://news.uchicago.edu/story/10-million-gift-enhance-faculty-support-physical-sciences-division"
+    },
+    {
+     "title": "Eckhardt Trading Company (fifty years of evolutionary trading)",
+     "url": "https://thehedgefundjournal.com/eckhardt-trading-company/"
+    },
+    {
+     "title": "Eckhardt Trading Company Standard Program (CTA record)",
+     "url": "https://ctadatabase.fundpeak.com/Program.aspx?id=43740"
+    },
+    {
+     "title": "Eckhardt Trading Company Evolution Strategy (CTA record)",
+     "url": "https://www.autumngold.com/Advisor/cta_profile.php?id=397"
+    },
+    {
+     "title": "On taking profits (from The New Market Wizards)",
+     "url": "https://www.goodreads.com/notes/18906206-the-new-market-wizards/91465184-frank-solli/7d72add9-23bd-4de6-ae5d-a7954ff223e1"
+    },
+    {
+     "title": "Quotes from Turtles co-founder Bill Eckhardt",
+     "url": "https://futures.io/psychology-money-management/6152-quotes-turtles-co-founder-bill-eckhardt.html"
+    },
+    {
+     "title": "Market Wizard William Eckhardt",
+     "url": "https://newtraderu.com/2022/05/17/market-wizard-william-eckhardt"
+    },
+    {
+     "title": "The bet that created the Turtle Traders",
+     "url": "https://www.turtletrader.com/thebet/"
+    },
+    {
+     "title": "Eckhardt Trading launches a managed futures mutual fund",
+     "url": "https://www.alternativeswatch.com/2024/10/21/eckhardt-trading-managed-futures-mutual-fund-debut-launch-qetcx-rob-sorrentino-interview/"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
    "id": "jobs",
    "name": "Steve Jobs",
    "section": "leaders",
