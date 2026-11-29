@@ -10965,6 +10965,506 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kur
 
 ---
 
+# Kazuo Inamori
+
+> Founded Kyocera at 27 with 28 colleagues, split it into small teams that each know their own profit, took on Japan's phone monopoly, and at 78 rescued Japan Airlines without pay.
+
+Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-11-29
+
+## Core idea
+
+People first. A company exists for its employees' happiness.
+
+## Summary
+
+Kazuo Inamori was a ceramics engineer who founded Kyocera at 27 with 28 colleagues. When young workers threatened to quit, he decided a company exists for the happiness of all its employees. He split his firms into small teams that each tracked their own profit, took on Japan's telephone monopoly, and at 78 rescued Japan Airlines without pay. His trademark: ask whether your motive is pure.
+
+## Record at a glance
+
+- **1959**: founded Kyocera with 28 colleagues
+- **1984**: founded DDI, now KDDI, against the NTT monopoly
+- **53 years**: of Kyocera profits in a row by fiscal 2012
+- **2010**: took over bankrupt Japan Airlines, unpaid, at 78
+
+## Track record
+
+He did not publish a personal record, so we chart the company he founded: Kyocera's sales at points from fiscal 1970 to fiscal 2026. The points are at uneven intervals, and the scale multiplies by ten at each line, so steady growth looks like a straight line.
+
+- **¥3 million** the capital Kyocera started with in 1959, with 28 staff
+- **53** years of profit in a row by fiscal 2012
+- **¥2.3 trillion** the debts of Japan Airlines when it went bankrupt in 2010
+- **¥204.9bn** JAL's operating profit in fiscal 2011, two years after bankruptcy
+
+| Year | Kyocera's sales at points in time (¥ billion, scale ×10 per line) |
+|---|---|
+| 1970 | 4.4 |
+| 1983 | 133.2 |
+| 1996 | 647.2 |
+| 2008 | 1,290.4 |
+| 2019 | 1,623.7 |
+| 2026 | 2,070.2 |
+
+Kyocera's fiscal year ends in March, so 1970 means the year to March 1970. The early figures come from a company-history site that draws on Kyocera's securities reports; the method of counting changed over the years, so treat the early points as approximate. Sales grew about 470 times from fiscal 1970 to fiscal 2026.
+
+Sources: 1970 to 2019: the-shashi.com, from Kyocera's securities reports. 2026: Kyocera's own figure (¥2,070 billion for the year to March 2026). Capital and staff in 1959: Kyocera's company history. 53 years of profit: MIT Sloan Management Review. JAL's debts and profit: Kyocera's Inamori site and Nippon.com. Growth multiple: our arithmetic.
+
+## Big ideas
+
+### 1. A boy who kept failing
+
+Inamori was born in Kagoshima, in southern Japan, in 1932. As a boy he failed a school entrance exam and caught tuberculosis, which had already killed relatives. He studied applied chemistry at the local university and in 1955 joined Shofu Industries, a Kyoto insulator maker, where he developed new ceramics.
+
+- **Born.** He was born in Kagoshima City in January 1932. (Kyocera · Kyocera)
+- **Setbacks.** He failed a school entrance exam and caught tuberculosis as a child. (Kyocera · Asia Times)
+- **Chemistry.** He graduated from Kagoshima University in 1955. (Kyocera · Wikipedia)
+- **Shofu.** He joined Shofu Industries in Kyoto and worked on fine ceramics. (Kyocera · Kyocera)
+  Web page: https://alienspacex.com/ideas/inamori-01-a-boy-who-kept-failing.html
+
+### 2. Twenty-eight colleagues
+
+In April 1959, aged 27, he founded Kyoto Ceramic with capital of ¥3 million put up by acquaintances and 28 staff. It made ceramic parts for televisions in a small Kyoto workshop. It was profitable from its early years and, Kyocera says, has never had an annual loss.
+
+- **1959.** Kyoto Ceramic was founded in April 1959 with ¥3 million and 28 staff. (Kyocera · Kyocera)
+- **Borrowed faith.** The ¥3 million came from acquaintances who believed in him. (Inamori Foundation)
+- **Aged 27.** He founded the company at 27. (The Japan Times)
+- **Never a loss.** Kyocera says it has never had an annual loss. (Kyocera · Kyocera)
+  Web page: https://alienspacex.com/ideas/inamori-02-twenty-eight-colleagues.html
+
+### 3. The day eleven workers rebelled
+
+On 29 April 1961, eleven young employees handed him a written demand: guarantee our raises and bonuses, or we all resign. He talked with them for three days and nights until they stayed. He concluded that a company exists to protect its employees and their families, and in 1967 Kyocera adopted the aim of the material and intellectual well-being of all employees.
+
+- **The demand.** Eleven young employees demanded guaranteed raises and bonuses, or they would all resign. (Kyocera)
+- **Three days.** He talked with them for three days and nights until they withdrew their demands. (Kyocera)
+- **The lesson.** He decided management must protect the livelihoods of employees and their families. (Kyocera · Kyocera)
+- **The rationale.** Kyocera's aim became the material and intellectual growth of all employees, then contributing to society. (Kyocera · Kyocera)
+  Web page: https://alienspacex.com/ideas/inamori-03-the-day-eleven-workers-rebelled.html
+
+### 4. Respect the Divine and Love People
+
+Kyocera's motto, 'Respect the Divine and Love People', comes from Takamori Saigo, a samurai leader from Inamori's home town. Inamori boiled his philosophy down to one question: what is the right thing to do as a human being? He wrote it into a booklet of sayings, the Kyocera Philosophy, that staff still study.
+
+- **The motto.** 'Respect the Divine and Love People' means working fairly and honourably. (Kyocera)
+- **Saigo.** The words are Takamori Saigo's, familiar to Inamori from childhood in Kagoshima. (Kyocera)
+- **One question.** The philosophy rests on asking what is right as a human being. (Kyocera · Kyocera)
+- **A booklet.** At JAL he gave every employee a small book of his philosophy. (Financial Advisor)
+  Web page: https://alienspacex.com/ideas/inamori-04-respect-the-divine-and-love-people.html
+
+### 5. Attitude × effort × ability
+
+Inamori said the result of life or work equals attitude multiplied by effort and ability. Ability and effort each score from 0 to 100, but attitude runs from minus 100 to plus 100. A gifted, hard-working person with a bad attitude gets a negative result; an ordinary person with a good attitude and great effort can beat a genius.
+
+- **The formula.** Result = attitude × effort × ability, he wrote. (Kyocera)
+- **Ability.** Ability is largely inborn and scores from 0 to 100. (The Japan Times · Kyocera)
+- **Effort.** Effort is up to you and also scores from 0 to 100. (The Japan Times · Kyocera)
+- **Attitude.** Attitude matters most, because it can turn the whole result negative. (The Japan Times · Kyocera)
+  Web page: https://alienspacex.com/ideas/inamori-05-attitude-effort-ability.html
+
+### 6. Amoebas
+
+As Kyocera grew, he split it into small teams he called amoebas, each a profit centre that buys from and sells to other teams. Each fills in a monthly hourly efficiency report, as simple as a household budget: sales minus costs, divided by hours worked. He introduced the system in 1965. Kyocera had about 3,000 amoebas in 2012.
+
+- **Small teams.** The whole company is divided into small units that each manage their own profit. (Kyocera)
+- **Hourly efficiency.** Each team reports monthly on sales minus costs per hour worked. (Kyocera · MIT Sloan · Wikipedia)
+- **1965.** Kyocera introduced the hourly efficiency system in 1965. (Kyocera)
+- **3,000.** Kyocera had about 3,000 amoebas, splitting and merging as markets changed. (MIT Sloan)
+  Web page: https://alienspacex.com/ideas/inamori-06-amoebas.html
+
+### 7. No lay-offs in the oil shock
+
+When the oil shock of the 1970s hit, many Japanese companies laid off staff. Inamori kept everyone, and instead asked the union to give up the next year's pay rise so the burden was shared. Kyocera says it recovered ahead of other companies. MIT Sloan counted 53 profitable years in a row by fiscal 2012.
+
+- **Jobs kept.** Kyocera protected jobs in the oil shock, in line with its aim of employee well-being. (Kyocera)
+- **Shared pain.** The union was asked to forgo a pay rise rather than see anyone laid off. (Kyocera)
+- **Recovery.** Kyocera says it recovered ahead of other companies. (Kyocera)
+- **53 years.** Fiscal 2012 was Kyocera's 53rd profitable year in a row. (MIT Sloan)
+  Web page: https://alienspacex.com/ideas/inamori-07-no-lay-offs-in-the-oil-shock.html
+
+### 8. Is my motive pure?
+
+When Japan opened telephones to competition in 1984, NTT's monopoly kept long-distance calls expensive. Before challenging it, Inamori asked himself every night whether his motive was virtuous or selfish. He founded DDI in June 1984. In 2000 it merged with KDD and IDO to form KDDI, now one of Japan's biggest telephone companies.
+
+- **The monopoly.** NTT had a high-priced monopoly on long-distance calls. (Encyclopedia.com)
+- **The question.** Every night he asked himself: is my motive virtuous or selfish? (Kyocera)
+- **DDI.** He founded DDI in June 1984; its credo still asks whether motives are righteous or selfish. (KDDI · Kyocera)
+- **KDDI.** DDI merged with KDD and IDO in 2000 to form KDDI. (Kyocera · Wikipedia)
+  Web page: https://alienspacex.com/ideas/inamori-08-is-my-motive-pure.html
+
+### 9. Teacher and priest
+
+From 1983 he taught young business owners, as a volunteer, in a school that became Seiwajyuku; when it closed in 2019 it had 14,938 members in 104 branches. In 1984 he used his own money to found the Inamori Foundation, which gives the Kyoto Prize. In 1997, after surgery for stomach cancer, he stepped down and was ordained a Zen Buddhist priest.
+
+- **Seiwajyuku.** His school for business owners grew to 104 branches and 14,938 members by 2019. (Kyocera · Asia Times)
+- **The foundation.** He endowed the Inamori Foundation with his own money in 1984. (Inamori Foundation · Kyocera)
+- **1997.** He was ordained at Enpuku-ji temple in Kyoto in September 1997. (Kyocera · Wikipedia)
+- **Cancer first.** The day set for his ordination became the day of his stomach-cancer surgery. (Kyocera)
+  Web page: https://alienspacex.com/ideas/inamori-09-teacher-and-priest.html
+
+### 10. Saving Japan Airlines
+
+Japan Airlines went bankrupt in January 2010 with ¥2.3 trillion of debts. At the government's urging, Inamori, then 78 and with no airline experience, became chairman without pay. He brought in his philosophy and amoebas. JAL went from an operating loss of ¥133.7 billion in fiscal 2009 to a profit of ¥204.9 billion in fiscal 2011, and relisted in September 2012.
+
+- **¥2.3 trillion.** JAL went bankrupt in January 2010 with ¥2.3 trillion of debts. (Kyocera)
+- **Unpaid.** He took the chairmanship at the government's request and without pay. (Kyocera · Financial Advisor)
+- **Amoebas at JAL.** He changed JAL's mindset by bringing in amoeba management and cost awareness. (Arab News Japan)
+- **The turnaround.** A ¥133.7 billion operating loss became a ¥204.9 billion profit; JAL relisted in 2012. (Nippon.com · Kyocera)
+  Web page: https://alienspacex.com/ideas/inamori-10-saving-japan-airlines.html
+
+## Special section
+
+**Try his equation: attitude × effort × ability** Move the three sliders. Effort and ability run from 0 to 100; attitude runs from minus 100 to plus 100. The result is the three multiplied together, shown as a share of the best possible result.
+
+**From a Kyoto workshop to rescuing an airline** Step through the choices that shaped his companies.
+
+- 1959: Kyocera (¥3 million, 28 staff). He founds Kyoto Ceramic at 27.
+- 1961: The rebellion (11 workers). Young staff demand guarantees; he decides the company exists for its people.
+- 1965: Amoebas. The hourly efficiency system lets every small team see its profit.
+- 1984: DDI. After asking himself every night whether his motive is pure, he takes on NTT.
+- 1997: The priest. He steps down and is ordained after cancer surgery.
+- 2010: JAL (¥2.3 trillion of debts). At 78 he takes over the bankrupt airline, unpaid.
+- 2012: Relisted (¥204.9bn profit). JAL returns to the stock market, two years and eight months after bankruptcy.
+
+**Five ideas from the Kyocera Philosophy**
+
+- A company is for its people. Pursue the material and intellectual well-being of all employees.
+- Do what is right as a human being. Not just what is profitable or allowed.
+- Check your motive. Is it virtuous or selfish?
+- Let everyone see the numbers. Small teams that know their own profit act like owners.
+- Attitude first. A good attitude multiplies effort and ability; a bad one destroys them.
+
+**Would Inamori do it? Tap your answer**
+
+- Young workers threaten to quit unless you guarantee their pay. Answer: Talk until you understand them. Three days and nights of talks in 1961.
+- A recession hits and sales fall. Answer: Share the pain and keep everyone. Kyocera in the oil shock.
+- Only head office knows whether each product line makes money. Answer: Let every small team see its own profit. Amoeba management.
+- A huge opportunity could make you even richer. Answer: First ask whether your motive is selfish. His nightly question before founding DDI.
+- The government asks you, at 78, to rescue a bankrupt airline. Answer: Accept, unpaid. JAL, 2010.
+
+**An honest note.** The rescue of Japan Airlines was not his work alone. It was a court-supervised rehabilitation backed by ¥350 billion of public money, and banks wrote off ¥521.5 billion of debt; rival ANA said the recovery was unfair. JAL cut about a third of its workforce, and on New Year's Eve 2010 it dismissed 165 pilots and cabin attendants. He apologised but called it necessary; in February 2011 he said keeping them had 'not been impossible'. The courts ruled the dismissals were necessary for JAL's survival. Kyocera's growth was built by tens of thousands of staff, and some management researchers note that amoebas can chase their own profit at the company's expense. The company figures on this page are not his personal record. We include this because the library puts integrity first.
+
+Nothing on this page is a recommendation to buy, sell or hold any share. Company figures are as published and are not audited by us.
+
+## In their own words (short quotes)
+
+- “Is my motive virtuous or selfish?” (The question he asked himself before founding DDI, 1984)
+- “The result of our life or work = attitude × effort × ability.” (Kyocera Philosophy)
+- “Company leaders should seek to make all their employees happy, both materially and intellectually.” (As quoted by Financial Advisor (Bloomberg))
+
+## Read the originals
+
+Start with the Kyocera page on the young employees' demand in 1961, then the one on founding DDI in 1984. For his management system, read MIT Sloan Management Review's article on amoeba management.
+
+- [About Kazuo Inamori (profile)](https://global.kyocera.com/inamori/profile/): Born in Kagoshima in 1932; founded Kyocera in April 1959 with capital of ¥3 million; DDI in 1984.
+- [Chronology of Kazuo Inamori](https://global.kyocera.com/inamori/about/history/): Born in Kagoshima; failed the entrance exam for his first-choice junior high school; Kyocera's founding.
+- [Amoeba Management](https://en.wikipedia.org/wiki/Amoeba_Management): Profit per hour = (sales − cost) ÷ hours; a drawback is that amoebas may put their own profit first.
+- [Kazuo Inamori](https://en.wikipedia.org/wiki/Kazuo_Inamori): Applied chemistry at Kagoshima University, Shofu Industries, Kyocera, DDI, KDDI and JAL.
+- [About the passing of Kazuo Inamori](https://global.kyocera.com/newsroom/news/2022/000620.html): Died at home in Kyoto on 24 August 2022, aged 90; president and chairman until 1997.
+- [Kyocera founder Kazuo Inamori dies at 90](https://japantimes.co.jp/news/2022/08/30/business/corporate-business/inamori-death): He founded Kyocera at 27 with 28 staff; it grew to more than 80,000 employees.
+- [Kyocera founder Kazuo Inamori dead at 90](https://asiatimes.com/2022/09/kyocera-founder-kazuo-inamori-dead-at-90/): A sickly childhood with tuberculosis; 38 years at the helm; about 15,000 students at Seiwajyuku.
+- [Company history until 1979](https://global.kyocera.com/company/summary/history/until1979.html): Founded in April 1959 in Kyoto with ¥3 million and 28 staff, making fine ceramics.
+- [About us (fine ceramics)](https://global.kyocera.com/prdct/fc/about-us/index.html): Sales of ¥2,070 billion and 73,856 employees as of March 2026; profitable since its founding.
+- [The management philosophy is established after young employees' demands (1961)](https://global.kyocera.com/inamori/archive/episode/episode-09.html): On 29 April 1961, 11 young employees demanded guaranteed raises and bonuses or they would all resign.
+- [Inamori Library: technology and management](https://global.kyocera.com/inamori/library/floor/second/detail02.html): Three days and nights of talks; Kyocera has never had an annual loss.
+- [Corporate motto](https://global.kyocera.com/company/philosophy/): 'Respect the Divine and Love People': work fairly and honourably.
+- [About 'Respect the Divine and Love People'](https://global.kyocera.com/inamori/guide/inamori-library/1f-details.html): The words of Takamori Saigo, also from Kagoshima, which became his personal motto.
+- [The result of our life or work = attitude × effort × ability](https://global.kyocera.com/inamori/philosophy/words43.html): Effort and ability run from 0 to 100 points; attitude can be negative.
+- [Embrace the spirit of altruism](https://japantimes.co.jp/opinion/2020/04/07/commentary/japan-commentary/embrace-spirit-altruism): Ability is largely inborn, effort is up to you, and attitude matters most.
+- [Amoeba Management: market-oriented divisional accounting](https://global.kyocera.com/inamori/management/amoeba/purpose.html): Small units that each buy, sell and track profit with a monthly hourly efficiency report.
+- [Amoeba management: lessons from Japan's Kyocera](https://sloanreview.mit.edu/article/amoeba-management-lessons-from-japans-kyocera): About 3,000 amoebas; fiscal 2012 was Kyocera's 53rd profitable year in a row.
+- [Case study: the oil shock](https://global.kyocera.com/philosophy/case/oil-shock.html): No lay-offs in the 1970s oil shock; the union agreed to forgo a pay rise instead.
+- [Daini Denden is established: is my motive virtuous or selfish?](https://global.kyocera.com/inamori/profile/episode/episode07.html): Before entering telecoms he asked himself this every night.
+- [Our values](https://www.kddi.com/english/corporate/sustainability/management/value): DDI's credo since 1984: ask whether our motives are righteous or selfish.
+- [DDI Corporation](https://encyclopedia.com/books/politics-and-business-magazines/ddi-corporation): Founded in June 1984 to challenge NTT's high-priced long-distance monopoly.
+- [Seiwajyuku](https://global.kyocera.com/inamori/contribution/seiwajyuku/): From 1983 to 2019; 104 branches and 14,938 members when it closed.
+- [Kazuo Inamori (1932–2022)](https://www.inamori-f.or.jp/en/about/kazuo_inamori/): Kyocera began with ¥3 million from acquaintances; he endowed the foundation in 1984.
+- [Entering the Buddhist priesthood](https://global.kyocera.com/inamori/archive/episode/post_6.html): Ordained at Enpuku-ji in September 1997 after surgery for stomach cancer.
+- [Reviving Japan Airlines (2010)](https://global.kyocera.com/inamori/profile/episode/episode10.html): JAL went bankrupt with ¥2.3 trillion of debt; it relisted in September 2012.
+- [JAL's bumpy ride: from bankruptcy to relisting](https://nippon.com/en/currents/d00051): An operating loss of ¥133.7 billion in fiscal 2009 became a profit of ¥204.9 billion in fiscal 2011.
+- [JAL completes its court-supervised reorganization](https://www.businesstravelnews.com/Business-Travel/Japan-Airlines-announced-the-completion-of-its-court-supervised-corporate-reorganization): About a third of the workforce cut, more than 100 aircraft retired, dozens of routes dropped.
+- [Japan Airlines makes a swift recovery ten years after bankruptcy](https://www.arabnews.jp/en/japan/article_9067): ¥350 billion of public funds, ¥521.5 billion of debt written off, and amoebas at JAL.
+- [Now-healthy JAL marks first anniversary of relisting](https://www.japantimes.co.jp/news/2013/09/20/business/corporate-business/now-healthy-jal-marks-first-anniversary-of-relisting/): Rival ANA called the publicly funded recovery unfair.
+- [Ex-Japan Airlines pilots, cabin crew file lawsuit](https://www.sunstar.com.ph/bacolod/ex-japan-airlines-pilots-cabin-crew-file-lawsuit-): 165 staff dismissed; he apologised but called it a necessary step.
+- [Inamori: avoiding the dismissals was not impossible](https://www.japan-press.co.jp/s/news/?id=2249): He repeated in court a remark from February that keeping the 165 was not impossible.
+- [Ex-JAL cabin attendants lose court ruling on dismissal](https://japantimes.co.jp/news/2014/06/03/national/crime-legal/ex-jal-cabin-attendants-lose-court-ruling-dismissal): The Tokyo High Court ruled the cuts were necessary for the company's survival.
+- [The Buddhist priest who became a billionaire by snubbing investors](https://www.fa-mag.com/news/the-buddhist-priest-who-became-a-billionaire-by-snubbing-investors-23761.html): Unpaid at JAL; a booklet of his philosophy for every employee.
+- [Kyocera: company history and long-term performance](https://the-shashi.com/en/tse/6971/): Kyocera's sales at points from fiscal 1970 to fiscal 2026.
+
+## Words to know
+
+- **Fine ceramics**: Hard, precisely made ceramic parts used in electronics and machines.
+- **Amoeba management**: His system of splitting a company into small teams that each track their own profit.
+- **Hourly efficiency**: A team's sales minus costs, divided by the hours its members worked.
+- **Monopoly**: When one company controls a market and can set prices.
+- **Corporate rehabilitation**: Japan's court-supervised process for rescuing a bankrupt company.
+- **Relisting**: When a company's shares return to the stock exchange after being removed.
+- **Operating profit**: Profit from a company's main business, before interest and tax.
+
+## Sources and scope
+
+Sources: Kyocera's official Inamori site, company history and philosophy pages; KDDI; the Inamori Foundation; Wikipedia; The Japan Times; Asia Times; MIT Sloan Management Review; Encyclopedia.com; Nippon.com; Business Travel News; Arab News Japan; Associated Press (via SunStar); Japan Press Weekly; Financial Advisor magazine; and the-shashi.com. Lessons are in our own words.
+
+He was an engineer and company founder, not an investor. The record here is Kyocera's business record, built by tens of thousands of staff. The rescue of Japan Airlines also used ¥350 billion of public money and cut about a third of its jobs, including 165 dismissals that went to court. Read the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Not investment advice: this page describes a business leader's life, decisions and ideas for education. It is not a recommendation to buy, sell or hold shares in any company named, and company figures are shown only to tell the story.
+- Independent and unaffiliated: not endorsed by Kazuo Inamori's estate or family, Kyocera, KDDI, Japan Airlines, the Inamori Foundation, MIT Sloan Management Review, or any publication named. All trademarks and copyrights belong to their owners. Kyocera is a trademark of Kyocera Corporation.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/inamori.html when you use it.
+
+
+---
+
+# Konosuke Matsushita
+
+> Left school at nine, started making sockets at 23, refused to sack anyone in the Depression, and set a 250-year mission for the company now called Panasonic.
+
+Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-11-29
+
+## Core idea
+
+A mission. Goods as plentiful as tap water.
+
+## Summary
+
+Konosuke Matsushita left school at nine to work in a charcoal-brazier shop and then a bicycle shop in Osaka. At 23 he started making electric sockets with his wife and brother-in-law. He refused to sack anyone in the Depression, announced a 250-year mission to make goods as cheap and plentiful as tap water, and built the company now called Panasonic. Japan calls him the god of management. His trademark: a company is entrusted to us by society.
+
+## Record at a glance
+
+- **1918**: founded his company at 23
+- **0**: workers dismissed in the 1929 slump
+- **1932**: announced a 250-year mission
+- **¥22bn → ¥105.4bn**: sales, five-year plan, 1955 to 1960
+
+## Track record
+
+He did not publish a personal record, so we chart the company he founded: Matsushita Electric's sales at points from 1955 to 1973, the year he retired, with the latest year for scale. The scale multiplies by ten at each line.
+
+- **¥80bn** the five-year sales target he set in 1956
+- **¥105.4bn** the sales actually reached in the plan's final year
+- **0** employees dismissed in the 1929 slump
+- **250** years in the plan he announced in 1932
+
+| Year | Matsushita Electric's sales at points in time (¥ billion, scale ×10 per line) |
+|---|---|
+| 1955 | 22 |
+| 1960 | 105.4 |
+| 1966 | 296.3 |
+| 1970 | 738.8 |
+| 1973 | 1,040.8 |
+| 2026 | 8,048.7 |
+
+1955 is the yearly sales he cited when he set his five-year plan in January 1956; a company-history site lists ¥18.9 billion for fiscal 1955. 1960 is the plan's final year. 1966 to 1973 are fiscal years to March. 2026 is Panasonic Holdings in the year to March 2026, decades after he retired, shown only for scale. Sales grew about 47 times from 1955 to 1973.
+
+Sources: 1955 and 1960: Panasonic's own history pages. 1966, 1970 and 1973: the-shashi.com, from the company's reports. 2026: Panasonic's fiscal 2026 results. No dismissals in 1929: Panasonic's history. The 250-year plan: Panasonic's Basic Business Philosophy. Growth multiple: our arithmetic.
+
+## Big ideas
+
+### 1. Apprentice at nine
+
+Matsushita was born in 1894 near Wakayama, the youngest of eight children. His father lost the family's land speculating on rice, and at nine Konosuke left school to work in Osaka, first at a charcoal-brazier shop, then at a bicycle shop. At 15, watching Osaka's new electric streetcars, he joined the electric light company.
+
+- **Born.** He was born on 27 November 1894 in Wasamura, now part of Wakayama City. (Panasonic · Wikipedia)
+- **Ruin.** His father lost the family home and land in rice speculation. (Konosuke Matsushita site)
+- **Nine.** He left school at nine to be an apprentice in Osaka. (Panasonic · Konosuke Matsushita site)
+- **Electricity.** At 15 he left the bicycle shop for the Osaka Electric Light Company. (Panasonic · Panasonic)
+  Web page: https://alienspacex.com/ideas/matsushita-01-apprentice-at-nine.html
+
+### 2. Sockets from a tenement
+
+At 22 he was the company's youngest-ever inspector, but he left to make an improved electric socket, with savings of under ¥100. He worked from a two-room tenement with his wife Mumeno and her brother Toshio Iue, who later founded Sanyo. On 7 March 1918 he founded his own company. When wholesalers ignored his bicycle lamp, he sent samples straight to bicycle shops.
+
+- **Inspector.** He was promoted to the youngest-ever wiring inspector in 1917. (Panasonic)
+- **Under ¥100.** His savings came to less than ¥100, barely enough for tools. (Panasonic)
+- **Family firm.** He set up shop with his wife and brother-in-law, who later founded Sanyo. (Panasonic)
+- **Bicycle lamps.** He bypassed wholesalers and sent his lamp directly to bicycle shops to test. (Panasonic)
+  Web page: https://alienspacex.com/ideas/matsushita-02-sockets-from-a-tenement.html
+
+### 3. Halve production, keep everyone
+
+When the Depression hit Japan in 1929, Matsushita's warehouses filled with unsold goods and his executives wanted to cut the staff in half. He told them to cut production in half but dismiss no one. Workers did half days on full pay and spent the rest of the time selling. Within two months the stock was gone and full production resumed.
+
+- **The advice.** His executives saw no solution but staff cuts. (Panasonic)
+- **His answer.** 'Cut production by half starting now, but do not dismiss even a single employee.' (Panasonic)
+- **Half days.** Factory hours were halved on full pay, with no one dismissed. (Konosuke Matsushita site · Panasonic)
+- **Two months.** Within two months the stock was sold and full production resumed. (Panasonic)
+  Web page: https://alienspacex.com/ideas/matsushita-03-halve-production-keep-everyone.html
+
+### 4. Goods like tap water
+
+On 5 May 1932 he gathered 168 employees and told them a manufacturer's mission was to end poverty by making goods as plentiful and cheap as tap water, which no one minds a passer-by drinking. He made 5 May the company's Foundation Day. Later, in 1965, he added 'dam management': keep reserves of capital, equipment and more, as a dam holds water for dry years.
+
+- **Tap water.** A manufacturer should make goods as plentiful and inexpensive as tap water. (Panasonic)
+- **168.** He announced the mission to 168 employees, and 5 May became Foundation Day. (Panasonic)
+- **Dams.** In 1965 he urged firms to build reserves, like dams, in every part of the business. (Panasonic)
+- **A follower.** Kazuo Inamori said he was deeply inspired by the dam idea. (Kyocera)
+  Web page: https://alienspacex.com/ideas/matsushita-04-goods-like-tap-water.html
+
+### 5. A 250-year plan
+
+He set a 250-year plan to fulfil the mission: ten periods of 25 years, each divided into ten years of building, ten of activity and five of contribution to society. Each generation would hand on to the next. The plan, he said, should continue beyond the first 250 years.
+
+- **Ten periods.** The plan has ten successive phases of 25 years. (Panasonic · Panasonic)
+- **Ten, ten, five.** Each phase has ten years of building, ten of activity and five of contribution. (Panasonic museum)
+- **The goal.** The aim was a land of peace and prosperity, with material and spiritual affluence. (Panasonic)
+- **Beyond.** He said the plan should carry on after the first 250 years. (Panasonic)
+  Web page: https://alienspacex.com/ideas/matsushita-05-a-250-year-plan.html
+
+### 6. Divisions, like small companies
+
+In May 1933 he split the company into three autonomous divisions, for radios, lamps and batteries, and wiring and heaters, each responsible for its own products and results. It was the first divisional system in Japan. He delegated everything to the division heads, and told staff that every job is a form of management.
+
+- **1933.** He set up three autonomous divisions grouped by product. (Panasonic)
+- **First in Japan.** Historians call it the earliest divisional reform in Japan. (Japan Business History Review)
+- **Delegation.** He gave each division head ultimate responsibility for the business. (Panasonic · Panasonic)
+- **Every job.** Every job is management, he said; treat your work as your own business. (Panasonic)
+  Web page: https://alienspacex.com/ideas/matsushita-06-divisions-like-small-companies.html
+
+### 7. Purged, and saved by his workers
+
+During the war the company was ordered to build wooden ships and aircraft. Afterwards the occupation authorities named it a family conglomerate and ordered him out for its wartime role. In an unprecedented move, the union, shops and affiliates petitioned to keep him. The restrictions were lifted in 1950, after the company filed more than 50 objections.
+
+- **War work.** The company built 56 wooden ships and three wooden aircraft before the war ended. (Panasonic)
+- **Purged.** He was ordered to resign for his role in the company's wartime activities. (Panasonic)
+- **The petition.** The union, shops and affiliates petitioned to cancel the order. (Panasonic)
+- **1950.** After more than 50 objections, the restrictions were lifted by 1950. (Panasonic · Konosuke Matsushita site)
+  Web page: https://alienspacex.com/ideas/matsushita-07-purged-and-saved-by-his-workers.html
+
+### 8. Beat the plan
+
+In January 1956 he announced a five-year plan to raise sales from ¥22 billion to ¥80 billion. The audience was astonished. In the final year, sales reached ¥105.4 billion. He took it as proof that the best management draws on collective wisdom, and in 1961 he stepped down as president, becoming chairman.
+
+- **The target.** Sales of ¥22 billion were to rise to ¥80 billion, and staff from 11,000 to 18,000. (Panasonic)
+- **Astonished.** The audience was astonished by the goal. (Panasonic)
+- **¥105.4 billion.** In the plan's final year, sales reached ¥105.4 billion. (Panasonic)
+- **Stepping aside.** In January 1961 he stepped down as president and became chairman. (Panasonic · Panasonic)
+  Web page: https://alienspacex.com/ideas/matsushita-08-beat-the-plan.html
+
+### 9. Atami: 'we were at fault'
+
+In 1964 profits fell for the first time since 1950, and many sales companies were losing money. He called all their presidents to a three-day meeting at Atami. They blamed the company; his executives blamed them. In the end he admitted that Matsushita was at fault, came back from retirement to run sales himself, and rebuilt the system. In 1965 he also brought in a five-day week.
+
+- **The crisis.** Profits fell for the first time since 1950, and sales companies were in the red. (Panasonic)
+- **Three days.** The sales companies blamed the company, and its executives blamed them. (Panasonic)
+- **Fault.** He admitted that Matsushita was at fault, in front of about 170 company heads. (the-shashi.com)
+- **Back to work.** He took over sales himself and rebuilt the network; a five-day week followed in 1965. (Panasonic · Panasonic)
+  Web page: https://alienspacex.com/ideas/matsushita-09-atami-we-were-at-fault.html
+
+### 10. People before products
+
+He liked to say that Matsushita made people before it made products, because a company whose people do not grow cannot succeed. He founded the PHP Institute in 1946 and, in 1979, spent ¥7 billion of his own money on an institute to train future leaders. He retired in 1973 and died in 1989, aged 94.
+
+- **People first.** An enterprise whose employees do not grow as people will not succeed, he said. (Panasonic museum)
+- **PHP.** He founded the PHP Institute, for peace and happiness through prosperity, in 1946. (Panasonic)
+- **His institute.** He spent ¥7 billion of his own money on the Matsushita Institute of Government and Management. (China Daily · Panasonic)
+- **94.** He retired in July 1973 and died on 27 April 1989, aged 94. (Panasonic · Wikipedia)
+  Web page: https://alienspacex.com/ideas/matsushita-10-people-before-products.html
+
+## Special section
+
+**Where are we in his 250-year plan?** Slide through the years from 1932, when he announced the plan. See which of the ten 25-year periods you are in, and whether it is a time for building, activity or contribution.
+
+**The 1929 slump: the usual answer, or his?** On the left, what his executives proposed when the Depression filled the warehouses. Tap to see what he did instead.
+
+**From a socket to Panasonic, step by step** Step through the choices that built his company.
+
+- 1918: Founded (under ¥100 saved). He starts making sockets with his wife and brother-in-law.
+- 1929: No lay-offs (0 dismissed). He halves production, not the workforce.
+- 1932: The mission (250-year plan). Goods as plentiful and cheap as tap water.
+- 1933: Divisions (3 divisions). Each product line runs like its own company.
+- 1946: Purge. Ordered out for wartime work; his union petitions to keep him.
+- 1956: Five-year plan (¥22bn → ¥80bn). Sales reach ¥105.4 billion in the final year.
+- 1964: Atami. He admits the company was at fault and rebuilds sales.
+
+**Would Matsushita do it? Tap your answer**
+
+- A slump fills your warehouses. Your managers want to sack half the staff. Answer: Halve production, keep everyone. 1929.
+- Wholesalers will not stock your new lamp. Answer: Send it straight to the shops. His bicycle lamp.
+- Your company is growing too big for you to run every product. Answer: Give each division its own head and results. The division system, 1933.
+- Times are good. Do you use every machine and every yen? Answer: Keep reserves for bad years. Dam management.
+- Your sales partners are losing money and blaming you. Answer: Admit your fault and fix the system. Atami, 1964.
+
+**An honest note.** During the war his company built wooden ships and aircraft for the military, which is why the occupation authorities purged him. Critics nicknamed the company 'Maneshita', from the Japanese for 'copy', saying it let rivals invent products and then outsold them with small changes and a huge sales network. In 1970 consumer groups boycotted its products over the gap between list prices and real selling prices, and the industry faced complaints in the United States about low export prices for colour televisions. He handed the presidency to his son-in-law in 1961. Panasonic's own history pages are the main source for many stories here, and they are written by the company. The figures on this page are the company's, not his personal record. We include this because the library puts integrity first.
+
+Nothing on this page is a recommendation to buy, sell or hold any share. Company figures are as published and are not audited by us.
+
+## In their own words (short quotes)
+
+- “Cut production by half starting now, but do not dismiss even a single employee.” (To his executives in the Depression, 1929)
+- “Our business is something entrusted to us by society.” (On the Basic Management Objective, 1929, as quoted by Panasonic)
+- “Goods as plentiful and inexpensive as tap water.” (From his announcement of the company's mission, 5 May 1932 (shortened))
+
+## Read the originals
+
+Start with Panasonic's history page for 1932, when he announced the company's mission, then the page for 1931 on the Depression. For his later thinking, read the page on dam management (1965).
+
+- [Konosuke Matsushita](https://en.wikipedia.org/wiki/K%C5%8Dnosuke_Matsushita): Born in Wasamura in 1894, called the god of management in Japan; died in 1989.
+- [Matsushita Konosuke](https://www.britannica.com/biography/Matsushita-Konosuke): Founder of the largest maker of consumer electric appliances in the world.
+- [The 94-year path of Konosuke Matsushita](https://holdings.panasonic/global/corporate/about/history/panasonic-museum/konosuke.html): Year by year: the brazier shop, the bicycle shop, the founding, Time's cover in 1962.
+- [Biography 1894–1918](https://konosuke-matsushita.com/en/biography/from1894to1918.php): His father lost the family land in rice speculation; school left at nine.
+- [Biography 1920–1973](https://konosuke-matsushita.com/en/biography/from1920to1973.php): Full pay with no dismissals in 1929; 'King of Tax Arrears' after the war.
+- [Panasonic Group history: the founder](https://holdings.panasonic/global/corporate/about/history.html): Apprentice at nine, founder at 23, the PHP Institute in 1946 and his institute in 1979.
+- [1894: the founder is born](https://holdings.panasonic/global/corporate/about/history/chronicle/1894.html): The youngest of eight children; set up shop with his wife and brother-in-law in 1917.
+- [Konosuke Matsushita](https://lsin.panasonic.com/konosukematsushita): Savings of under ¥100; bicycle lamps sent straight to shops; 'entrusted to us by society'.
+- [Fighting the Depression with a positive approach](https://holdings.panasonic/global/corporate/about/history/chronicle/1931.html): 'Cut production by half … but do not dismiss even a single employee'; stock cleared in two months.
+- [Matsushita announces the true mission of the company](https://holdings.panasonic/global/corporate/about/history/chronicle/1932.html): Goods as plentiful and inexpensive as tap water, and a 250-year plan.
+- [The Basic Business Philosophy: our mission](https://holdings.panasonic/global/corporate/about/philosophy/2.html): Ten phases of 25 years; material and spiritual affluence.
+- [Matsushita Konosuke's aspiration (in Japanese)](https://holdings.panasonic/jp/corporate/about/history/panasonic-museum/pdf/2014/PART1j-1.pdf): Each 25-year phase split into 10 years of building, 10 of activity and 5 of contribution.
+- ['With a true mission, we can sustain our journey'](https://news.panasonic.com/global/stories/18597): He gathered 168 employees on 5 May 1932; that day became Foundation Day.
+- [Konosuke Matsushita institutes the divisional system](https://holdings.panasonic/global/corporate/about/history/chronicle/1933.html): Three autonomous divisions from May 1933: radios, lamps and batteries, wiring and heaters.
+- [Radio manufacturing and the multidivisional structure at Matsushita](https://www.jstage.jst.go.jp/article/bhsj1966/35/2/35_2_22/_article/-char/en): The 1933 divisional reform was the earliest in Japan.
+- ['Take ownership of every job'](https://news.panasonic.com/global/stories/18773): He delegated everything to division heads and told staff that every job is management.
+- [Making people before products](https://holdings.panasonic/global/corporate/about/history/panasonic-museum/konosuke/words/word_08.html): An enterprise whose people do not grow will not succeed, he said.
+- [1941: the war years](https://holdings.panasonic/global/corporate/about/history/chronicle/1941.html): The company built 56 wooden ships and three wooden aircraft before the war ended.
+- [Postwar period of hardship](https://holdings.panasonic/global/corporate/about/history/chronicle/1946.html): Designated a zaibatsu and purged for wartime activities; over 50 objections filed with SCAP.
+- [Establishing the labour union](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita/story3-01.html): The union, shops and affiliates petitioned to cancel his purge.
+- [1956: the five-year plan](https://holdings.panasonic/global/corporate/about/history/chronicle/1956.html): Sales of ¥22 billion to rise to ¥80 billion; staff from 11,000 to 18,000.
+- ['Make collective wisdom the power to grow'](https://news.panasonic.com/global/stories/19027): Sales reached ¥105.4 billion in the plan's final year; he stepped down as president in 1961.
+- [The Atami conference](https://holdings.panasonic/global/corporate/about/history/chronicle/1964.html): Profits fell for the first time since 1950; sales companies were in the red.
+- [A three-day conference with every sales company](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita/story4-04.html): After Atami he came back to run sales himself and rebuilt the system.
+- [The Atami conference: 'Matsushita was at fault'](https://the-shashi.com/en/tse/6752/decisions/atami-conference-1964/): He apologised in front of about 170 company heads, then reformed sales.
+- [Announcing 'dam management'](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita/story4-05.html): Reserves of equipment, capital and more, like dams, to ride out bad times.
+- [Inamori's chronology: the thinker](https://global.kyocera.com/inamori/about/history/thinker.html): Kazuo Inamori was deeply inspired by Matsushita's dam approach to management.
+- [1965: new sales network and the five-day week](https://holdings.panasonic/global/corporate/about/history/chronicle/1965.html): Japan's first major maker to adopt a five-day week, announced five years ahead.
+- [1970: Expo '70 and a consumer boycott](https://holdings.panasonic/global/corporate/about/history/chronicle/1970.html): Consumer groups boycotted the company's products over the gap between list and selling prices.
+- [Konosuke Matsushita retires](https://holdings.panasonic/global/corporate/about/history/chronicle/1973.html): He retired in July 1973; ¥5 billion was donated to social welfare across Japan.
+- [The Matsushita Group](https://sjsu.edu/faculty/watkins/matsushita.htm): Accused of copying rivals' products with small changes: 'Maneshita'.
+- [Konosuke Matsushita](https://www.chinadaily.com.cn/a/201808/09/WS5b6b7a9ea310add14f384b66_2.html): He spent ¥7 billion of his own money on an institute to train future leaders.
+- [Fiscal 2026 results: key points](https://news.panasonic.com/global/stories/18722): Sales of ¥8.0487 trillion in the year to March 2026.
+- [Panasonic Holdings timeline (in Japanese)](https://the-shashi.com/tse/6752/timeline/): Sales for each fiscal year, including 1970 and 1973.
+
+## Words to know
+
+- **Tap water philosophy**: His idea that goods should become as plentiful and cheap as tap water, to end poverty.
+- **Division system**: Splitting a company into product divisions, each run like its own business.
+- **Dam management**: Keeping reserves of money, capacity, stock and people for bad times.
+- **Zaibatsu**: A family-controlled business group in pre-war Japan.
+- **Purge**: The post-war removal of people from posts because of their wartime roles.
+- **Five-year plan**: A company target for sales and growth over five years.
+- **Dual pricing**: A gap between a product's list price and the price it actually sells for.
+
+## Sources and scope
+
+Sources: Panasonic's history pages, founder's chronology, museum and Basic Business Philosophy; Panasonic news stories; the Konosuke Matsushita site; Kyocera's Inamori site; Wikipedia; Britannica; the Japan Business History Review; China Daily; Thayer Watkins (San José State University); and the-shashi.com. Lessons are in our own words.
+
+He was a factory founder and manager, not an investor. The record here is Matsushita Electric's business record, built by tens of thousands of staff; the latest figure is Panasonic's, long after his time. His company also made wooden ships and aircraft for Japan's war effort and was criticised as a copier of rivals' products. Read the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Not investment advice: this page describes a business leader's life, decisions and ideas for education. It is not a recommendation to buy, sell or hold shares in any company named, and company figures are shown only to tell the story.
+- Independent and unaffiliated: not endorsed by Konosuke Matsushita's estate or family, Panasonic, the PHP Institute, the Matsushita Institute of Government and Management, or any publication named. All trademarks and copyrights belong to their owners. Panasonic and National are trademarks of Panasonic Holdings Corporation.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/matsushita.html when you use it.
+
+
+---
+
 ## From the Big Bang to You
 
 Web page: https://alienspacex.com/space/
