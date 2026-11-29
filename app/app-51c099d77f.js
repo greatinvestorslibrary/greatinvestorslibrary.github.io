@@ -2573,7 +2573,7 @@ function mapInv(r,v){
   else if(["five","words","test","glossary","record"].includes(v)) r.sec=v;
 }
 function route(hash){ const h=decodeURIComponent((hash===undefined?location.hash:hash).replace(/^#/,"")); const r={page:"home", pack:null, sec:null, focus:null};
-  if(!h||h==="library") return r;
+  if(!h||h==="library"||h==="search") return r;
   if(h==="about"){ r.page="about"; return r; }
   if(h==="privacy"||h==="terms"){ r.page=h; return r; }
   if(h==="uk"||h==="usa"||h==="china"||h==="india"||h==="japan"||h==="world"||h==="traders"||h==="leaders"){ r.country=h; return r; }
@@ -2762,6 +2762,7 @@ if(topBtn) topBtn.addEventListener("click", ()=>window.scrollTo({top:0, behavior
 })();
 navigate(route());
 if(location.hash==="#traders"||location.hash==="#leaders") setTimeout(()=>{ if(window.scrollY<10) toList(); },80);
+if(location.hash==="#search") setTimeout(()=>{ const q=document.getElementById("q"); if(q){ try{ q.focus({preventScroll:true}); }catch(_){ q.focus(); } q.scrollIntoView({block:"center"}); } },150);
 
 /*SECTJS*/(function(){try{if(location.hostname!=="alienspacex.com")return;var c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||"")))return;}catch(e){return}
 var B="https://alienspacex.com",P=location.pathname,U=["/","/economics/","/space/","/evolution/"].filter(function(p){return p!==P}).map(function(p){return B+p});
