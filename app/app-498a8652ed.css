@@ -1125,6 +1125,8 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 
 .ldban{text-align:left;font-size:.85rem;color:var(--muted);border-left:3px solid var(--accent);padding:6px 10px;margin:8px 0 12px;background:var(--card)}
 
+.cfmlist{display:grid;gap:8px;margin:10px 0 12px}.cfm{display:block;padding:10px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--card);cursor:pointer;line-height:1.4}.cfm input{width:18px;height:18px;vertical-align:-3px;margin-right:4px;accent-color:var(--acc,#2e6b4f)}
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */
@@ -1257,6 +1259,8 @@ html:root[data-pack="timeline"] .aM .dot,html:root[data-pack="timeline"] .aB .do
 .ava.a-eckhardt,.gl-ava.a-eckhardt{background:#55692c}
 .ava.a-raschke,.gl-ava.a-raschke{background:#8a3b6e}
 .ava.a-thorp,.gl-ava.a-thorp{background:#2f5d8a}
+.ava.a-kovner,.gl-ava.a-kovner{background:#3d6b8a}
+.ava.a-marcus,.gl-ava.a-marcus{background:#7a5a2e}
 .ava.a-jobs,.gl-ava.a-jobs{background:#4a4a52}
 .ava.a-bezos,.gl-ava.a-bezos{background:#b4530f}
 .ava.a-ratantata,.gl-ava.a-ratantata{background:#1d4f91}

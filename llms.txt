@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 43 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
+- [Great investors (interactive)](https://alienspacex.com/): 45 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -85,6 +85,8 @@ Every summary is written in the site's own words; exact quotations are short and
 - [William Eckhardt](https://alienspacex.com/eckhardt.html): A mathematician who bet Richard Dennis that great traders are born, lost, then ran a fund with a public record since 1991 and gave $30 million to science.
 - [Linda Raschke](https://alienspacex.com/raschke.html): Scanned charts for her father as a girl, traded options on the floor from 1981, became the first woman Market Wizard, and published setups such as Turtle Soup.
 - [Ed Thorp](https://alienspacex.com/thorp.html): A mathematician who beat blackjack by counting cards, built the first wearable computer with Claude Shannon, and ran one of the first quantitative hedge funds.
+- [Bruce Kovner](https://alienspacex.com/kovner.html): A Harvard-trained former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
+- [Michael Marcus](https://alienspacex.com/marcus.html): Lost everything several times, then learned from Ed Seykota, reputedly turned $30,000 into $80 million, and trained Bruce Kovner.
 
 ### Leaders
 
