@@ -2,7 +2,7 @@
 
 > Reached Canada from Hyderabad with almost nothing, turned a failing insurer into Fairfax, and grew its book value 18.7% a year for forty years.
 
-Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-11-28
+Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-11-29
 
 ## Core idea
 

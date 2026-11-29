@@ -2,7 +2,7 @@
 
 > Founded Japan's first independent fund company in 1999 and preached long-term investing for decades, when few in Japan would listen.
 
-Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-11-28
+Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-11-29
 
 ## Core idea
 

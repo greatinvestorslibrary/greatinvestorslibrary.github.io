@@ -2,7 +2,7 @@
 
 > Ran the Magellan Fund from 1977 to 1990, beat the market by a mile, and showed ordinary people how to find good stocks.
 
-Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-11-28
+Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-11-29
 
 ## Core idea
 

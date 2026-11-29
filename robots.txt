@@ -27,9 +27,17 @@ Allow: /
 
 User-agent: Googlebot
 Allow: /
+Disallow: /md/
+Disallow: /api/
+Disallow: /data/
+Disallow: /llms-full.txt
 
 User-agent: Bingbot
 Allow: /
+Disallow: /md/
+Disallow: /api/
+Disallow: /data/
+Disallow: /llms-full.txt
 
 User-agent: PerplexityBot
 Allow: /

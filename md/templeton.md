@@ -2,7 +2,7 @@
 
 > Bought 104 cheap shares as war broke out in 1939, then searched the whole world for bargains at the point of maximum pessimism.
 
-Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-11-28
+Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-11-29
 
 ## Core idea
 

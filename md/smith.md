@@ -2,7 +2,7 @@
 
 > Exposed creative accounting and lost his job for it, then built Fundsmith on three rules: buy good companies, don't overpay, do nothing.
 
-Source page: https://alienspacex.com/smith.html · Section: the United Kingdom · Updated 2026-11-28
+Source page: https://alienspacex.com/smith.html · Section: the United Kingdom · Updated 2026-11-29
 
 ## Core idea
 
