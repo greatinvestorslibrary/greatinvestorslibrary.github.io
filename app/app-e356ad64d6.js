@@ -2361,9 +2361,12 @@ function tlPage(){
 function jLessons(){ const ks=[["all","All"],["kept","✓ Kept"],["broke","✗ Broke"],["risk","! Risks now"]], list=J.lessons.filter(L=>JF.kind==="all"||L.kind===JF.kind);
   return `<div class="chips">${ks.map(([k,l])=>`<button data-jk="${k}" class="${JF.kind===k?"on":""}">${l}</button>`).join("")}</div>
   <div class="accs">${list.map(L=>{ const [ic,lab]=KIND[L.kind]; return acc("jl-"+L.id, `<span class="no jk ${L.kind}">${ic}</span><span class="st"><b>${esc(L.title)}</b><span>${esc(lab)} · ${L.y[0]===L.y[1]?L.y[0]:L.y[0]+" to "+L.y[1]}</span></span>`, lessonCard(L,false).replace(/<h3>.*?<\/h3>/,"")); }).join("")}</div>`; }
+const jmd=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>");
 function journeyPage(){ const h=J.hero;
   V4.secs=[
-    sec("story","The short version","",()=>`${bl(J.story.map(esc),"plain")}<h3>Why this is here</h3>${bl(["Saying “I learned from Buffett and Munger” means little without the receipts.","These are the receipts: what their rules did when I kept them, and what it cost when I didn't.","I am not a legend. If my mistakes save you one of yours, this page has done its job."],"plain")}`),
+    sec("why","How this library began","",()=>`<div class="jint">${(J.intro||[]).map(t=>`<p>${jmd(t)}</p>`).join("")}</div><h3>How we choose who goes in</h3>${bl((J.criteria||[]).map(jmd),"plain")}`),
+    sec("me","Why my own record is here","",()=>`<div class="jint">${(J.bridge||[]).map(t=>`<p>${jmd(t)}</p>`).join("")}</div>`),
+    sec("story","My record, the short version","",()=>`<div class="rec">${J.hero.stats.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div><p class="small muted">As of ${esc(J.asOf)}. Percentages only.</p>${bl(J.story.map(esc),"plain")}`),
     sec("falls","Even the legends fell this far","The deepest falls, theirs and mine.",fallsChart),
     sec("score","The scoreboard","My record next to theirs, and next to the plain fund I measure myself against.",()=>`${tbl(["Record","Period","A year"], J.score.map(([a,b,c,who])=>({cls:"sc-"+who, cells:[`<b>${esc(a)}</b>`,esc(b),`<b>${esc(c)}</b>`]})), {stack:false, cls:"score"})}<h3>Read this before comparing</h3>${bl(J.caveats.map(esc),"plain")}<h3>Career facts</h3>${kv(J.facts.map(([a,b])=>[esc(a),esc(b)]))}`),
     sec("years","Year by year","Me against my yardstick fund.",()=>`${yearBars()}<h3>Growth of 1</h3>${growthChart()}${startTool()}<h3>My rule 12, window by window</h3><p class="note">My three-year return against the fund's. Seven windows in a row behind: by my own rule, I should have handed over.</p>${tbl(["3 years to","Me","Fund",""], J.rule12.map(([w,m,f,s])=>({cls:"r12-"+s, cells:[`<b>${w}</b>`,mns(m)+"%",mns(f)+"%",s==="ahead"?"✓ ahead":s==="level"?"≈ level":"✗ behind"]})), {stack:false, cls:"r12"})}`, true),
@@ -2371,8 +2374,7 @@ function journeyPage(){ const h=J.hero;
     sec("rules","My rules today","Every rule here was paid for by a lesson above.",()=>`<ol class="test">${J.rulesNow.map(r=>`<li>${esc(r)}</li>`).join("")}</ol><p class="note">${esc(J.rulesNote)}</p>`),
     sec("method","How these were worked out","",()=>`${bl(J.method.map(esc),"plain")}<h3>Please read</h3><div class="disc">${J.disclaimer.map(d=>`<p>${esc(d)}</p>`).join("")}</div>`),
   ];
-  return topbar("About me")+`<div class="wrap"><div class="phero"><span class="ava big a-journey">✎</span><h1>${esc(h.title)}</h1><p class="hook">${esc(h.sub)}</p>
-    <div class="rec">${h.stats.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div><p class="small muted">As of ${esc(J.asOf)}. Percentages only.</p></div>
+  return topbar("About me")+`<div class="wrap"><div class="phero"><span class="ava big a-journey">✎</span><h1>${esc(h.title)}</h1><p class="hook">${esc(h.sub)}</p></div>
     ${renderSecs(V4.secs)}<nav class="nextp"><a href="#buffett"><small>Next</small>Warren Buffett ›</a><a class="ghost" href="#">‹ Back to the library</a></nav>${footNote()}</div>`; }
 
 /* ---------- about ---------- */
