@@ -63,7 +63,7 @@ After university a relative in the cotton business sent him to the great cotton 
 
 - **Memphis.** He was born in Memphis, Tennessee, in 1954 and graduated from the University of Virginia in 1976. (Wikipedia)
 - **An introduction.** Billy Dunavant, a cotton merchant in his family (he calls him his uncle; Wikipedia says cousin), sent him to Eli Tullis in New Orleans. (Robbins, 2014 · Wikipedia)
-- **The floor.** Tullis offered him a job on the floor of the New York Cotton Exchange. (Market Wizards)
+- **The floor.** Tullis offered him a job on the floor of the New York Cotton Exchange. (Market Wizards · Book, 1989)
 - **Fired.** Tullis later fired him for falling asleep at his desk after a night out in New Orleans. (Wikipedia)
   Web page: https://alienspacex.com/ideas/ptj-01-from-memphis-to-the-cotton-pit.html
 
@@ -194,6 +194,7 @@ Start with his chapter in Jack Schwager's Market Wizards (1989), then his interv
 - [Tudor Fund For Employees L.P.: prospectus](https://www.sec.gov/Archives/edgar/data/0000861895/000119312504094225/dposam.htm): The fund he managed alone: monthly returns since July 1990, fees, his background, trading approach and litigation history.
 - [Tudor Fund For Employees L.P.: Form 8-K](https://www.sec.gov/Archives/edgar/data/0000861895/000095013096003576/0000950130-96-003576.txt): Tudor's settlement with the SEC over alleged breaches of the 'uptick rule' in March 1994.
 - [Market Wizards: interview with Paul Tudor Jones](https://www.turtletrader.com/?p=1933): How he started under Eli Tullis on the cotton floor, and what the master taught him.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His interview with Schwager: the cotton floor under Eli Tullis, defence first, and the 1987 crash.
 - [20 trading insights from Paul Tudor Jones](https://newtraderu.com/2013/09/25/20-trading-insights-from-paul-tudor-jones): The cotton trade that nearly ended his career, and the question he asked himself afterwards.
 - [Paul Tudor Jones: the art of aggressive trading](https://the7circles.uk/?p=8551): How he lost about 65% of his and his customers' money on one cotton trade in 1979, by trading too many contracts.
 - [From Jack Schwager's Market Wizards](https://www.gurufocus.com/news/467413): October 1987: the month his Tudor Futures Fund gained 62%.

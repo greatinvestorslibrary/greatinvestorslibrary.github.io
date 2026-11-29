@@ -63,7 +63,7 @@ He joined Commodities Corporation as a trader under Michael Marcus, who had lear
 - **Under Marcus.** He worked as a trader under Michael Marcus at Commodities Corporation. (Wikipedia · The 7 Circles)
 - **A million.** Marcus taught him that a trader could make a million dollars. (TurtleTrader.com · The 7 Circles)
 - **Spreads.** He began with new interest-rate futures, where prices of different contract months were often out of line. (The 7 Circles)
-- **87% a year.** $2,000 invested with him in early 1978 would have become $1 million ten years later. (Elearnmarkets)
+- **87% a year.** $2,000 invested with him in early 1978 would have become $1 million ten years later. (Elearnmarkets · Book, 1989)
   Web page: https://alienspacex.com/ideas/kovner-03-marcus-and-commodities-corporation.html
 
 ### 4. Caxton Associates
@@ -174,6 +174,7 @@ Start with a summary of his Market Wizards chapter, The World Trader, then read 
 - [Caxton Associates](https://en.wikipedia.org/wiki/Caxton_Associates): Founded in 1983; 20% of capital returned in 2003 because of size; Andrew Law in charge from 2011.
 - [Bruce Kovner: world trader](https://the7circles.uk/?p=5361): Imagining other worlds, technical stops, 1% risk, correlation, and advice for beginners.
 - [Bruce Kovner: the world trader](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/bruce-kovner-the-world-trader): 87% a year for ten years: $2,000 in early 1978 became $1 million.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His chapter, 'The world trader': global macro, small risks per trade, and his record.
 - [Lessons from Market Wizard Bruce Kovner](https://newtraderu.com/2016/09/15/lessons-market-wizard-bruce-kovner): A predetermined stop, set on a technical basis, decides the size of every trade.
 - [A Market Wizard on risk management](https://www.newtraderu.com/2019/05/06/a-market-wizard-on-risk-managment/): Caxton at about 21% a year, one losing year reported, and close to 90% a year before that.
 - [Money management lessons from Bruce Kovner](https://e.topstep.com/4-smart-money-management-techniques-traders): He did not risk more than 1% of his portfolio on any single trade.

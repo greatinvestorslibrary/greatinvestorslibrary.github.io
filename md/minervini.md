@@ -83,7 +83,7 @@ In 1993 he founded Quantech Research Group, selling research based on his method
 
 - **The firm.** Quantech Research Group, founded in 1993, sold his research to professional investors. (TWST, 1998)
 - **The name.** He called the method Specific Entry Point Analysis: SEPA for short. (TWST, 1998)
-- **Both sides.** SEPA combines a stock's price trend with its earnings growth. (Stockopedia · Goodreads)
+- **Both sides.** SEPA combines a stock's price trend with its earnings growth. (Stockopedia · Book, 2013)
 - **A fund.** In 2000 he started a hedge fund, also called Quantech. (7 Circles)
   Web page: https://alienspacex.com/ideas/minervini-03-sepa-a-specific-entry-point.html
 
@@ -91,7 +91,7 @@ In 1993 he founded Quantech Research Group, selling research based on his method
 
 Borrowing Stan Weinstein's idea that stocks move through four stages, he buys only in Stage 2: when a stock is already in a strong, rising trend.
 
-- **Four stages.** Resting, rising, topping, falling: he wants only the rising stage. (Stockopedia · ChartMill)
+- **Four stages.** Resting, rising, topping, falling: he wants only the rising stage. (Book, 2013 · Stockopedia · ChartMill)
 - **No bottom-fishing.** He avoids shares that have fallen far from their highs, however cheap they look. (ChartMill)
 - **Strength first.** A stock must prove itself by rising before he will look at it. (ChartMill · MarketWatch)
   Web page: https://alienspacex.com/ideas/minervini-04-stage-2-only.html
@@ -100,10 +100,10 @@ Borrowing Stan Weinstein's idea that stocks move through four stages, he buys on
 
 His trademark filter: eight tests on price, moving averages and the yearly high and low. A stock that fails any of them is not a candidate.
 
-- **The averages.** Price above its 50-, 150- and 200-day averages, stacked in that order, with the 200-day rising. (ChartMill)
-- **Near the high.** Within 25% of its 52-week high, and well above its 52-week low. (ChartMill · MQL5)
+- **The averages.** Price above its 50-, 150- and 200-day averages, stacked in that order, with the 200-day rising. (Book, 2013 · ChartMill)
+- **Near the high.** Within 25% of its 52-week high, and well above its 52-week low. (Book, 2013 · ChartMill · MQL5)
 - **Two versions.** His first book asks for 30% above the low; his second says 25%. (MQL5)
-- **Relative strength.** It should be beating at least 70% of other stocks. (ChartMill)
+- **Relative strength.** It should be beating at least 70% of other stocks. (Book, 2013 · ChartMill)
   Web page: https://alienspacex.com/ideas/minervini-05-the-trend-template.html
 
 ### 6. The VCP
@@ -132,7 +132,7 @@ Jack Schwager reported that from mid-1994 to 1999 he averaged about 220% a year,
 - **The run.** About 220% a year compounded over five and a half years from mid-1994. (TradingMarkets)
 - **Worst year.** His worst year in that stretch was a gain of 128%. (7 Circles)
 - **One down quarter.** Only one quarter lost money, by less than 1%. (TradingMarkets)
-- **The total.** His books describe this as five years of triple-digit returns, about 33,500% in total. (Goodreads)
+- **The total.** His books describe this as five years of triple-digit returns, about 33,500% in total. (Book, 2013)
   Web page: https://alienspacex.com/ideas/minervini-08-220-a-year.html
 
 ### 9. Two championships
@@ -149,7 +149,7 @@ To prove his method with real money, he entered the U.S. Investing Championship 
 
 He now writes books and sells trading education. His record has fans and critics, and a 2021 TV interview showed the limits of trading charts without knowing the business.
 
-- **The books.** Trade Like a Stock Market Wizard (2013) and Think & Trade Like a Champion (2017) set out his method. (Goodreads · Stockopedia)
+- **The books.** Trade Like a Stock Market Wizard (2013) and Think & Trade Like a Champion (2017) set out his method. (Book, 2013 · Stockopedia)
 - **A business.** He runs Minervini Private Access, a paid platform where members follow his trades, and live workshops. (Author page)
 - **Upstart.** In October 2021 a CNBC interview about Upstart, a stock he held, went badly, and his angry replies online drew more criticism. (investingLive, 2021)
 - **Know the odds.** Most individuals who try trading lose money, as SEBI's 2024 study showed in India. (SEBI, 2024)
@@ -203,7 +203,7 @@ Start with Trade Like a Stock Market Wizard (2013), then Think & Trade Like a Ch
 - [Loren Fleckenstein chats with Jack Schwager](https://tradingmarkets.com/?p=665916): The 220% average yearly return over five and a half years from mid-1994, with one losing quarter.
 - [Mark Minervini: stocks around the clock](https://the7circles.uk/?p=21165): His performance to 1999, his worst year of +128%, and the hedge fund he started in 2000.
 - [Stock Market Wizards: Mark Minervini](https://elearnmarkets.com/school/units/stock-market-wizards/mark-minervini-stock-around-the-clock): The would-be musician who sold his studio to trade.
-- [Trade Like a Stock Market Wizard](https://goodreads.com/book/show/16189528): His SEPA method, and the 220% a year and 33,500% total he reports.
+- [Trade Like a Stock Market Wizard](https://www.mheducation.com/highered/mhp/product/trade-like-stock-market-wizard-how-achieve-super-performance-stocks-any-market.html): His SEPA method, and the 220% a year and 33,500% total he reports.
 - [Mark Minervini: author biography and quotes](https://www.abebooks.co.uk/author/b00bn1x6ry/mark-minervini): His education business, Minervini Private Access and the Master Trader Program, in his own publisher's words.
 - [Mark Minervini's Trend Template: a step-by-step guide](https://www.chartmill.com/documentation/stock-screener/technical-analysis-trading-strategies/496-Mark-Minervini-Trend-Template-A-Step-by-Step-Guide-for-Beginners): The Trend Template's tests on price, moving averages, the 52-week range and relative strength.
 - [Automating classic market methods: Minervini's Trend Template](https://www.mql5.com/en/articles/22790): The template's conditions, and the 30% (first book) versus 25% (second book) distance from the 52-week low.

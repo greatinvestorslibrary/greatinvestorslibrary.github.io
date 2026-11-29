@@ -105,9 +105,9 @@ His first letter to shareholders, in 1997, said Amazon would judge itself by the
 
 Amazon lost money every year until 2003 while it spent to grow. In 2000, as the dot-com bubble burst, it lost $1.4 billion. Critics called it a bubble; he kept investing.
 
-- **Years of losses.** Amazon lost money every year from 1994 to 2002 while its sales grew fast. (Dazeinfo)
+- **Years of losses.** Amazon lost money every year from 1994 to 2002 while its sales grew fast. (SEC, 1998 · SEC, 2004 · Dazeinfo)
 - **2000.** Its loss in 2000 was $1.41 billion. (Dazeinfo)
-- **First profit.** In 2003 it made its first annual profit: $35 million. (Dazeinfo)
+- **First profit.** In 2003 it made its first annual profit: $35 million. (SEC, 2004 · Dazeinfo)
 - **2020.** In 2020 it made a record $21.3 billion. (Dazeinfo)
   Web page: https://alienspacex.com/ideas/bezos-05-losing-money-on-purpose.html
 
@@ -217,6 +217,8 @@ Start with his 1997 letter to shareholders, 'It's All About the Long Term', then
 - [What is Amazon without Jeff Bezos?](https://fortune.com/2021/07/06/amazon-andy-jassy-new-ceo-jeff-bezos/amp/): Handing the chief executive role to Andy Jassy, exactly 27 years after founding the company.
 - [Amazon revenue, 1995 to 2025](https://pro.macrotrends.net/stocks/charts/AMZN/amazon/revenue): Amazon's sales every year.
 - [Amazon revenue and net income by year](https://dazeinfo.com/2019/11/06/amazon-revenue-vs-net-income-by-year-graphfarm/?amp): Losses every year to 2002, the 2000 loss of $1.41 billion, and the first profit in 2003.
+- [Amazon.com Form 10-K for 1997](https://www.sec.gov/Archives/edgar/data/0001018724/000089102098000448/0000891020-98-000448.txt): Net losses in every year from its start in 1994: $52,000, $303,000, $5.8 million and $27.6 million in 1997.
+- [Amazon.com Form 10-K for 2003](https://www.sec.gov/Archives/edgar/data/0001018724/000119312504029488/d10k.htm): Net income of $35.3 million in 2003, after losses of $149.1 million in 2002 and $567.3 million in 2001.
 - [Amazon net income by year, 1996 to 2020](https://dazeinfo.com/2019/11/06/amazon-net-income-by-year-graphfarm/): A record profit of $21.3 billion in 2020.
 - [U.S. sues Amazon in a monopoly case](https://www.npr.org/2023/09/26/1191099421/amazon-ftc-lawsuit-antitrust-monopoly): The FTC and states accuse Amazon of suffocating competitors and raising costs.
 - [FTC and 17 states file antitrust lawsuit against Amazon](https://news.justia.com/ftc-and-17-states-file-antitrust-lawsuit-against-amazon): The lawsuit, and Amazon's reply that it would mean higher prices and slower deliveries.

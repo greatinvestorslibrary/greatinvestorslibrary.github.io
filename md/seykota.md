@@ -80,7 +80,7 @@ Market Wizards reported that one actual client account, started with $5,000 in 1
 
 His rules are short: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. Of these, cutting losses comes first.
 
-- **Five rules.** He lists his rules as: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. (NewTraderU · Elearnmarkets)
+- **Five rules.** He lists his rules as: cut losses, ride winners, keep bets small, follow the rules without question, and know when to break them. (NewTraderU · Elearnmarkets · Book, 1989)
 - **Three times.** He said the elements of good trading are cutting losses, cutting losses, and cutting losses. (TrendFollowing.com)
 - **Small losses.** He warned that a trader who cannot take a small loss will eventually take a huge one. (TrendFollowing.com)
 - **Stops first.** He sets protective stops at the same time he enters a trade. (NewTraderU)
@@ -103,7 +103,7 @@ He argued that a good system does not need constant changing. The trick is to fi
 - **No tinkering.** Systems don't need to be changed, he told Market Wizards. (Wikipedia)
 - **Compatible.** The trick is for a trader to find a system he is compatible with. (Wikipedia)
 - **Three things.** In order: the long-term trend, the current chart pattern, then a good spot to buy or sell. (NewTraderU)
-- **Stick with it.** Following a compatible system consistently matters more than finding a perfect one. (Elearnmarkets)
+- **Stick with it.** Following a compatible system consistently matters more than finding a perfect one. (Elearnmarkets · Book, 1989)
   Web page: https://alienspacex.com/ideas/seykota-07-a-system-you-can-live-with.html
 
 ### 8. A teacher of traders
@@ -120,7 +120,7 @@ Several famous traders learned from him, including Michael Marcus, who multiplie
 
 He believes that traders' biggest problems are emotional. His Trading Tribe groups work on reactions to loss and risk rather than on markets.
 
-- **What they want.** His Market Wizards chapter is titled after his line that everybody gets what they want out of the market. (Elearnmarkets · Complete Trader's Edge)
+- **What they want.** His Market Wizards chapter is titled after his line that everybody gets what they want out of the market. (Elearnmarkets · Complete Trader's Edge · Book, 1989)
 - **The Tribe.** Trading Tribe meetings work on emotional reactions to volatility and loss, not on what markets are doing. (seykota.com)
 - **Not medicine.** He says the Tribe process should not be used for medical purposes. (seykota.com)
 - **A book.** He described the approach in The Trading Tribe (2005). (Wikipedia)
@@ -171,6 +171,7 @@ Start with his chapter in Jack Schwager's Market Wizards (1989), summarised by E
 - [Michael Marcus (a Seykota student)](https://www.turtletrader.com/trader-marcus): Commodities Corporation as a training ground, and Seykota as Marcus's mentor.
 - [Ed Seykota's students](https://www.turtletrader.com/?p=1633): Dave Druz, Jim Hamer and others he taught, and his influence on Bruce Kovner.
 - [Ed Seykota (everybody gets what they want)](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/ed-seykota-everybody-gets-what-they-want): His rules in short: cut losses, ride winners, keep bets small, follow and know when to break the rules.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His chapter, 'Everybody gets what they want': trend systems, small bets and rules.
 - [40 best things Ed Seykota ever said](https://www.newtraderu.com/2015/02/17/40-best-things-ed-seykota-every-said): The five rules, and his advice to keep bets small and cut risk during drawdowns.
 - [Market Wizard quotes](https://www.trendfollowing.com/tag/market-wizard/): Cutting losses, three times over, and losing your nerve.
 - [From Trend Following (his interview)](https://www.seykota.com/tt/2020/Jun/01-30/From_Trend_Following.html): Punched-card computers, and what the Trading Tribe does and does not do.

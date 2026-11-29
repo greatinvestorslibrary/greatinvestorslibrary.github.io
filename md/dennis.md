@@ -72,7 +72,7 @@ The 1970s brought long, strong price moves in grain and other commodities. A tra
 - **Soviet grain.** In 1972 Soviet buyers quietly bought a large share of the US wheat crop, setting off big price moves. (Wikipedia)
 - **Long trends.** The years that followed brought sustained trends in both directions. (Wikipedia)
 - **A bigger floor.** In the late 1970s he bought a full membership of the Chicago Board of Trade to trade more markets. (Wikipedia · FIA, 2009)
-- **About $200 million.** Market Wizards later put his fortune at an estimated $200 million. (Market Wizards)
+- **About $200 million.** Market Wizards later put his fortune at an estimated $200 million. (Market Wizards · Book, 1989)
   Web page: https://alienspacex.com/ideas/dennis-03-riding-the-1970s-trends.html
 
 ### 4. Buy strength, sell weakness
@@ -89,10 +89,10 @@ He was a trend follower. He bought when a price broke above its recent range and
 
 His partner William Eckhardt believed great traders are born. Dennis believed trading could be taught. Fresh from a turtle farm in Singapore, he said he would grow traders the same way, and they set out to test it.
 
-- **The argument.** Eckhardt thought trading talent was innate; Dennis thought it could be taught. (TD Ameritrade · Market Wizards)
+- **The argument.** Eckhardt thought trading talent was innate; Dennis thought it could be taught. (TD Ameritrade · Market Wizards · Book, 1989)
 - **Singapore.** He had just visited a turtle farm in Singapore, which gave the Turtles their name. (TD Ameritrade)
 - **The test.** To settle it, they would recruit beginners and teach them. (Wikipedia)
-- **The story.** Market Wizards tells it as a classic nature-versus-nurture argument. (Market Wizards)
+- **The story.** Market Wizards tells it as a classic nature-versus-nurture argument. (Market Wizards · Book, 1989)
   Web page: https://alienspacex.com/ideas/dennis-05-the-bet-born-or-taught.html
 
 ### 6. Recruiting the Turtles
@@ -131,7 +131,7 @@ The crash of October 1987 and the grain markets of 1988 hit him hard. His public
 
 - **Black Monday.** He reportedly lost $10 million in the crash of October 1987. (Wikipedia)
 - **Half gone.** His two public commodity funds lost an estimated $50 million in a year, nearly half their value. (TIME, 1988)
-- **Stepping back.** In 1988 he stopped managing money for the public. (Elearnmarkets · Wikipedia)
+- **Stepping back.** In 1988 he stopped managing money for the public. (Elearnmarkets · Wikipedia · Book, 1989)
 - **The settlement.** Investors argued he had strayed from his rules; in 1990 nearly 6,000 of them shared a $2.5 million settlement. (Andrew Jacobson · Wikipedia)
   Web page: https://alienspacex.com/ideas/dennis-09-1987-to-1988-the-fall.html
 
@@ -139,7 +139,7 @@ The crash of October 1987 and the grain markets of 1988 hit him hard. His public
 
 He came back in the 1990s and closed those funds after losses in 2000. His lasting mark is the experiment: rules can be taught, and some of his Turtles traded successfully for decades.
 
-- **A comeback.** He returned to managing money in the 1990s, then closed those funds after losses in 2000. (Elearnmarkets · Wikipedia)
+- **A comeback.** He returned to managing money in the 1990s, then closed those funds after losses in 2000. (Elearnmarkets · Wikipedia · Book, 1989)
 - **Hall of Fame.** The Futures Industry Association named him to its Futures Hall of Fame in 2009. (FIA, 2009)
 - **The $175 million.** One former Turtle says the group made $175 million, a figure never confirmed. (Benzinga · RealVision)
 - **Turtles today.** Some Turtles, such as Jerry Parker of Chesapeake Capital, went on to run their own funds. (RealVision)
@@ -186,6 +186,7 @@ Start with an account of the Turtle experiment, such as WBEZ's 30-years-later re
 - [Richard Dennis](https://en.wikipedia.org/wiki/Richard_Dennis): Chicago, the $1,600 and the $400, the Turtles, the 1987 losses, the 1990 settlement and the 2000 closure.
 - [Richard J. Dennis (Futures Hall of Fame)](https://www.fia.org/hall-fame/articles/richard-j-dennis): The Prince of the Pit, from a runner at 17 to trading from the Chicago Board of Trade.
 - [The bet that created the Turtle Traders](https://www.turtletrader.com/thebet/): A fortune estimated at $200 million, and the argument with William Eckhardt.
+- [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His chapter, 'A legend retires', and the bet with Eckhardt that created the Turtles.
 - [Richard Dennis - a legend retires](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/richard-dennis-a-legend-retires): Quitting in 1988, coming back, and closing again after losses in 2000.
 - [Turtle traders and Richard Dennis](https://tickertape.tdameritrade.com/amp/trading/turtle-traders-richard-dennis-15855): The nature-versus-nurture debate and the Singapore turtle farm.
 - [Checking in with the Turtle Traders 30 years later](https://www.wbez.org/shows/wbez-news/checking-in-with-turtle-traders-30-years-later/2c560383-f8cd-42f1-b195-b6e1d22d8071): The newspaper ads, his first million by about 25, and Turtles who were dropped.

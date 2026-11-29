@@ -76,7 +76,7 @@ He pulled the group together: a retirement age for chiefs, companies reporting t
 - **New rules.** He brought in a retirement age and had subsidiaries report directly to the group office. (Wikipedia)
 - **The brand.** Each company had to contribute some of its profit to building the Tata brand. (Wikipedia)
 - **Control.** He increased the group's hold on its companies without personally increasing his small shareholding. (Al Jazeera, 2024)
-- **Global.** By the end of his tenure much of the group's revenue came from abroad: $58 billion. (PTI, 2012)
+- **Global.** By the end of his tenure much of the group's revenue came from abroad: $58 billion. (PTI, 2012 · PTI / Business Standard, 2012)
   Web page: https://alienspacex.com/ideas/ratantata-04-one-group-one-brand.html
 
 ### 5. Made in India: the Indica
@@ -133,7 +133,7 @@ The Tata Group is unusual: about two-thirds of its holding company, Tata Sons, i
 
 He retired on his 75th birthday in 2012, handing over to Cyrus Mistry. Four years later the board removed Mistry and he returned briefly as interim chairman; India's Supreme Court upheld the removal in 2021. He died in 2024, mourned across India.
 
-- **2012.** He retired on 28 December 2012, with group revenue above $100 billion. (ASME, 2022 · PTI, 2012)
+- **2012.** He retired on 28 December 2012, with group revenue above $100 billion. (ASME, 2022 · PTI, 2012 · PTI / Business Standard, 2012)
 - **2016.** Cyrus Mistry was removed as chairman on 24 October 2016 and Tata became interim chairman. (Wikipedia · YourStory, 2021)
 - **2021.** The Supreme Court upheld Mistry's removal on 26 March 2021. (Business Today, 2021 · YourStory, 2021)
 - **2024.** He died on 9 October 2024 in Mumbai, aged 86. (Fortune / Bloomberg, 2024 · The Tribune, 2024)
@@ -173,6 +173,7 @@ Start with the Tata Group's profile of him, then read a report on his 2012 retir
 - [Ratan N. Tata and the Hoover Medal](https://www.asme.org/About-ASME/Honors-Awards/Joint-Awards/Hoover-Awards/2022): Chairman of Tata Sons from 1991 until 28 December 2012, and of the Tata Trusts.
 - [Ratan Tata ends 50-year career](https://www.deccanherald.com/business/ratan-tata-ends-50-year-2381305): Revenue from about ₹10,000 crore to ₹4,75,721 crore, market value from ₹7,943 crore, and $58 billion abroad.
 - [Ratan Tata retires: from ₹14,000 crore to a $100 billion empire](https://www.cardekho.com/india-car-news/ratan-tata-retires-a-journey-from-rs-14000-crore-to-100-billion-empire-9454.htm): A different 1991 figure, and AM Naik's 43 times sales and 50 times profit.
+- [Tata Group revenue tops $100 bn](https://www.business-standard.com/article/companies/tata-group-revenue-tops-100-bn-112102100070_1.html): Group revenue of $100.09 billion in 2011-12, up about 20%, with $58.5 billion from abroad.
 - [Tata Group's revenue journey from $4 billion to $100 billion](https://www.thestar.com.my/aseanplus/aseanplus-news/2024/10/11/tata-group039s-remarkable-revenue-journey-from-us4bil-to-us100bil-under-the-enigmatic-ratan-tata): The group as semi-autonomous divisions under J. R. D. Tata, and the climb to $100 billion.
 - [Ratan Tata](https://en.wikipedia.org/wiki/Ratan_Tata): Cornell, the shop floor, NELCO, his consolidation of the group and revenue up over 40 times.
 - [Ratan Tata (2022 version)](https://web.archive.org/web/20220324194118/https://en.wikipedia.org/wiki/Ratan_Tata): Turning NELCO around before it collapsed in a slowdown.

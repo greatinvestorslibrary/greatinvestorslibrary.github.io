@@ -45,13 +45,13 @@ He never published an audited record of his own account. So we chart two things 
 | 2025 | +23.38% | +17.72% |
 | 18 Nov 2026 | -17.70% | +7.92% |
 
-Our arithmetic from yearly total returns with dividends reinvested. 2015 starts on 9 April, when the fund listed; 2026 runs to 18 November. The fund charges 0.70% a year, which is included; the S&P 500 line is an index fund (SPY), not the index itself.
+Our arithmetic from yearly total returns with dividends reinvested. 2015 starts on 9 April, when the fund listed; 2026 runs to 18 November. The fund's fees (0.70% a year under Innovator, 0.80% since April 2026) are already in these returns; the S&P 500 line is an index fund (SPY), not the index itself.
 
 Full calendar years only. The fund beat the S&P 500 fund in 2017 and 2025 and fell far behind in 2022, when it lost 51% while the market lost 18%. From its September 2021 high it fell almost 60% by October 2023.
 
 Why the paper test and the real fund differ so much: AAII's screen is a model portfolio that buys whatever passes its rules each month, ignores trading costs and taxes, and counts only price changes. The ETF holds about 50 stocks from IBD's list, pays real costs, and changed its rules in November 2017. Neither is O'Neil's own trading, and he did not run either.
 
-- IBD 50 ETF (ticker FFTY, now called CapForce IBD 50 ETF): yearly total returns from ETF Replay and Total Real Returns, which agree; listing date, fee and index change from the fund's page.
+- IBD 50 ETF (ticker FFTY, now called CapForce IBD 50 ETF): yearly total returns from ETF Replay and Total Real Returns, which agree; start date, fees and index change from the fund's SEC prospectus.
 - S&P 500 fund (SPY): yearly total returns from Total Real Returns.
 - Paper screen: AAII, 'CAN SLIM: Seven Attributes That Set Market Leaders Apart', figures to 27 February 2026, prices only.
 - His 1962 to 1963 trades: Jack Schwager's Market Wizards (1989), as reported by Bloomberg in May 2023. The 1967 ranking: William O'Neil + Co's own history page.
@@ -155,7 +155,7 @@ In 1984 he launched Investor's Daily, renamed Investor's Business Daily, to give
 
 - **1984.** He launched the paper to level the playing field between Wall Street and Main Street, SMU says. (SMU · Wikipedia)
 - **Sold.** News Corp agreed to buy Investor's Business Daily for $275 million in March 2021. (News Corp, 2021)
-- **The fund.** An ETF built on IBD's top 50 list, launched in 2015, made about 1.7% a year to November 2026, against 13.4% for an S&P 500 fund. (Total Real Returns · Fund page)
+- **The fund.** An ETF built on IBD's top 50 list, launched in 2015, made about 1.7% a year to November 2026, against 13.4% for an S&P 500 fund. (Total Real Returns · SEC prospectus, 2026)
 - **Back-tests.** Before launch, IBD's list had beaten the market by almost 9% a year in back-tests, with small print on how it was worked out; the fund then lost 3.4% in its first 20 months while the S&P 500 gained 11.1%. (ETF Daily News, 2017)
 - **His death.** He died on 28 May 2023 in Los Angeles, aged 90; IBD published a tribute to his life. (IBD, 2023)
   Web page: https://alienspacex.com/ideas/oneil-10-a-newspaper-and-a-record-to-check.html
@@ -218,7 +218,7 @@ Start with his own article for AAII, 'When to Sell and Nail Down Your Profits', 
 - [8-week hold rule helps latch on to big winners](https://inkl.com/news/how-to-invest-8-week-hold-rule-helps-latch-on-to-big-winners): Take profits at 20% to 25%, cut losses at 7% to 8%, and the exception for very fast risers.
 - [A tribute to William O'Neil: revisiting the CAN SLIM strategy](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy): Twenty years of AAII screens based on his method, and how they did in 2023.
 - [CAN SLIM: seven attributes that set market leaders apart](https://www.aaii.com/stockideas/article/454702-can-slim-seven-attributes-that-set-market-leaders-apart): The CAN SLIM No Float screen: 13.4% a year since 1998, against 7.3% for the S&P 500.
-- [IBD 50 ETF (FFTY)](https://innovatoretfs.com/fund/ffty): Listed 9 April 2015, a 0.70% fee, and tracking the IBD 50 Index since 20 November 2017.
+- [CapForce IBD 50 ETF (FFTY): prospectus](https://www.sec.gov/Archives/edgar/data/0002104659/000121390026046996/ea0286847-03_497.htm): Started on 8 April 2015 as the Innovator IBD 50 ETF and has tracked the IBD 50 Index since 20 November 2017. Run by CapForce since April 2026, with a net fee of 0.80% a year (0.70% before).
 - [FFTY: quarterly and annual total returns](https://www.etfreplay.com/etf/ffty): The fund's total return in every quarter and year since 2016.
 - [FFTY against SPY since 9 April 2015](https://totalrealreturns.com/n/FFTY,SPY?start=2015-04-09): Year-by-year total returns for both, and the fund's worst fall from a high.
 - [Has the IBD 50 ETF rediscovered its magic touch?](https://m.investing.com/analysis/has-the-ibd-50-etf-rediscovered-its-magic-touch-200220312?ampMode=1): The index's back-tested lead, the small print behind it, and the fund's weak first 20 months.

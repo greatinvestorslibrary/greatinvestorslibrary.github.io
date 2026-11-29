@@ -156,11 +156,11 @@ Start with his 16 rules for investment success, free as a short brochure from Fr
 - [Legendary investor Templeton dead at 95](https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/): The fund's 14.5% average yearly return from 1954 to 1992, the sale of his firm, and his philanthropy.
 - [Investment guru once dubbed the greatest global stock-picker](https://www.irishtimes.com/news/investment-guru-once-dubbed-the-greatest-global-stock-picker-1.944579): Poker at Yale, a year travelling the world, the 1939 trade, and the man behind the fund.
 - [John Templeton: how to be a bargain hunter](https://www.morningstar.com.au/personal-finance/john-templeton-how-to-be-a-bargain-hunter): The 1939 trade, buying Ford near bankruptcy, his view of the 2000 bubble in his own words, and why buy-and-hold is not buy-and-forget.
-- [How to invest like the best: John Templeton](https://www-warranty.ii.co.uk/analysis-commentary/how-invest-best-buy-low-and-sell-high-john-templeton-ii538493): His Japan holdings bought after the war and sold in the 1980s boom, and the research behind his bargain hunting.
+- [How to invest like the best: John Templeton](https://www.ii.co.uk/analysis-commentary/how-invest-best-buy-low-and-sell-high-john-templeton-ii538493): His Japan holdings bought after the war and sold in the 1980s boom, and the research behind his bargain hunting.
 - [How John Templeton reconciled God and Mammon](https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902): His price discipline, using earnings five years ahead, how long he held shares, and his faith.
 - [The making of Templeton](https://www.fa-mag.com/news/making-templeton-1966.html?page=3): His approach to bubbles, and the size of his bets against technology shares in 2000, as told by his great-niece.
 - [John Templeton's 16 rules for investment success](https://awealthofcommonsense.com/john-templetons-16-rules-for-investment-success/): A walk through his rules, and how his results improved once he moved away from Wall Street.
-- [Investing the Templeton Way](https://moiglobal.com/lauren-templeton-investing-the-templeton-way/): His bargain-hunting method, with his most famous trades explained.
+- [Investing the Templeton Way](https://www.mheducation.com/highered/mhp/product/investing-templeton-way-market-beating-strategies-value-investing-s-legendary-bargain-hunter.html): His bargain-hunting method, with his most famous trades explained.
 
 ## Words to know
 
