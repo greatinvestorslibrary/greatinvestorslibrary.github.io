@@ -15,7 +15,7 @@ Cheah Cheng Hye grew up poor in Penang, sold pineapples by the road after his fa
 ## Record at a glance
 
 - **< US$5m**: Value Partners' money under management when it opened in 1993
-- **+3,588%**: Classic Fund, April 1993 to January 2025, against +722% for the Hang Seng Index
+- **+3,588%**: Classic Fund, April 1993 to December 2024, against +722% for the Hang Seng Index
 - **2,500**: company visits a year by his firm's analysts
 - **7 of 25**: years in which the Classic Fund lost money, to 2018
 
@@ -56,7 +56,7 @@ In 1993 he and a partner started Value Partners with under US$5 million. In 2007
 
 - **1993.** He co-founded Value Partners with V-Nee Yeh, with less than US$5 million. (The Star, 2019 · MoneyWeek)
 - **A listing.** Its 2007 share offer drew demand for more than 300 times the shares available. (SCMP, 2007)
-- **The record.** The Classic Fund rose about 3,588% from April 1993 to January 2025, against 722% for the Hang Seng. (Wikipedia)
+- **The record.** The Classic Fund rose about 3,588% from April 1993 to December 2024, against 722% for the Hang Seng. (Wikipedia)
   Web page: https://alienspacex.com/ideas/cheah-04-a-hobby-fund-becomes-a-giant.html
 
 ### 5. Graham, adapted for Asia

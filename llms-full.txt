@@ -5721,7 +5721,7 @@ Cheah Cheng Hye grew up poor in Penang, sold pineapples by the road after his fa
 ## Record at a glance
 
 - **< US$5m**: Value Partners' money under management when it opened in 1993
-- **+3,588%**: Classic Fund, April 1993 to January 2025, against +722% for the Hang Seng Index
+- **+3,588%**: Classic Fund, April 1993 to December 2024, against +722% for the Hang Seng Index
 - **2,500**: company visits a year by his firm's analysts
 - **7 of 25**: years in which the Classic Fund lost money, to 2018
 
@@ -5762,7 +5762,7 @@ In 1993 he and a partner started Value Partners with under US$5 million. In 2007
 
 - **1993.** He co-founded Value Partners with V-Nee Yeh, with less than US$5 million. (The Star, 2019 · MoneyWeek)
 - **A listing.** Its 2007 share offer drew demand for more than 300 times the shares available. (SCMP, 2007)
-- **The record.** The Classic Fund rose about 3,588% from April 1993 to January 2025, against 722% for the Hang Seng. (Wikipedia)
+- **The record.** The Classic Fund rose about 3,588% from April 1993 to December 2024, against 722% for the Hang Seng. (Wikipedia)
   Web page: https://alienspacex.com/ideas/cheah-04-a-hobby-fund-becomes-a-giant.html
 
 ### 5. Graham, adapted for Asia
@@ -8953,7 +8953,7 @@ Jeff Bezos left a well-paid Wall Street job at 30 to sell books online from a re
 
 - **24**: yearly shareholder letters, 1997 to 2020
 - **$148m → $386bn**: Amazon's sales from 1997 to 2020
-- **6**: years of losses before its first profitable year, 2003
+- **9**: years of losses, 1994 to 2002, before its first profitable year, 2003
 - **Day 1**: the idea he repeated every year: stay like a start-up
 
 ## Track record
@@ -9423,7 +9423,7 @@ Andy Grove survived the Nazi and Soviet occupations of Hungary as a child, fled 
 
 - **1956**: the year he fled Hungary
 - **1968**: joined Intel on the day it was founded
-- **$1.9bn → $26.3bn**: Intel's sales from his first to his last year as CEO
+- **$1.9bn → $26.3bn**: Intel's sales, 1987 to 1998, the year he handed over as CEO
 - **44%**: a year to shareholders while he was CEO, as Fortune reported
 
 ## Track record

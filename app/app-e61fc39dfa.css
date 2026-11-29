@@ -907,7 +907,7 @@ details.acc.yr>summary{padding:10px 2px;min-height:44px}
 ul.plain,ul.plainl{padding-left:1.15em;margin:.5em 0}ul.plain li,ul.plainl li{margin:.35em 0}
 ul.pairs,ul.lessons,ol.path,ol.mist,ol.tend,ol.test,ol.plan{padding-left:1.25em;margin:.6em 0}
 ul.pairs li,ul.lessons li,ol.path li,ol.tend li,ol.test li{margin:.55em 0}
-.src{font-size:.78rem;color:var(--muted);white-space:nowrap}
+.src{font-size:.78rem;color:var(--muted);white-space:normal;overflow-wrap:anywhere}
 ol.mist{list-style:none;padding:0}
 ol.mist li{display:grid;grid-template-columns:74px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule)}
 ol.mist .yr{font-size:.8rem;color:var(--muted);padding-top:3px}
@@ -1075,8 +1075,8 @@ table.qtab thead th{font-size:.78rem;color:var(--muted);font-weight:600}
 .trfig svg{width:100%;height:auto}.trread{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.88rem;margin:6px 0}
 .trread .neg{color:#b23a2e}.trread .pos{color:#2e6b4f}
 .trtiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-.hm{border-collapse:separate;border-spacing:1px;font-size:.6rem;width:100%;table-layout:fixed}.hm th:first-child{width:2.4em}.hm td.hmy,.hm thead th:last-child{width:2.6em}.tw.hmw{overflow-x:auto;padding:4px}.hm th{font-weight:600;color:var(--muted);padding:2px}
-.hm td{text-align:center;padding:4px 0;letter-spacing:-.02em;border-radius:3px;font-variant-numeric:tabular-nums}.hm td.hm0{background:transparent}.hm td.hmy{font-weight:700}
+.hm{border-collapse:separate;border-spacing:1px;font-size:.64rem;width:100%;table-layout:fixed}.hm th:first-child{width:2.1em}.hm td.hmy,.hm thead th:last-child{width:2.5em}.tw.hmw{overflow-x:auto;padding:4px}.hm th{font-weight:600;color:var(--muted);padding:2px}
+.hm td{text-align:center;padding:4px 0;letter-spacing:-.05em;white-space:nowrap;overflow:hidden;border-radius:3px;font-variant-numeric:tabular-nums}.hm td.hm0{background:transparent}.hm td.hmy{font-weight:700}
 .lg{display:inline-flex;align-items:center;gap:5px;margin-right:10px;font-size:.8rem}.lg i{display:inline-block;width:12px;height:12px;border-radius:3px}
 .lg i.acc{background:var(--accent)}.lg i.ink{background:var(--ink)}
 .srcbox{margin:14px 0 4px;padding:10px 14px;border-radius:12px;background:var(--grey);font-size:.85rem}.srcbox ul{margin:6px 0 0;padding-left:1.1em}
@@ -1127,7 +1127,7 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 
 .cfmlist{display:grid;gap:8px;margin:10px 0 12px}.cfm{display:block;padding:10px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--card);cursor:pointer;line-height:1.4}.cfm input{width:18px;height:18px;vertical-align:-3px;margin-right:4px;accent-color:var(--acc,#2e6b4f)}
 
-.doorwrap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.doorside{padding:12px;border:1px solid var(--rule);border-radius:14px;background:var(--card);transition:opacity .4s}.doorside.dim{opacity:.45}.doorside b{display:block;margin-bottom:6px}.doorside ul{margin:0;padding-left:18px;font-size:.92rem;line-height:1.4}.doorside li{margin:4px 0}@media (max-width:420px){.doorwrap{grid-template-columns:1fr}}
+.doorwrap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.doorside{padding:12px;border:1px solid var(--rule);border-radius:14px;background:var(--card);transition:opacity .4s}.doorside.dim{opacity:.62}.doorside b{display:block;margin-bottom:6px}.doorside ul{margin:0;padding-left:18px;font-size:.92rem;line-height:1.4}.doorside li{margin:4px 0}@media (max-width:420px){.doorwrap{grid-template-columns:1fr}}
 
 .jint p{margin:0 0 1.1em;font-size:1.05rem;line-height:1.6}.jint p:last-child{margin-bottom:.4em}.jint b{color:var(--ink)}
 /* grok review, 29 Nov 2026 */
@@ -1176,6 +1176,8 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 .starth .pathc li:last-child{margin-bottom:0}
 @media (max-width:640px){.starth .paths{grid-template-columns:repeat(3,minmax(0,1fr))}.starth .pathc{padding:2px 7px}.starth .pathc b{font-size:.8rem}.starth .pathc ol{padding-left:14px;font-size:.78rem}}
 @media (max-width:640px){.starth .pathc b{min-height:2.5em}}
+
+.bkline{font-size:.92rem;line-height:1.7}.bkline a{white-space:nowrap}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
@@ -1269,52 +1271,52 @@ html:root[data-pack="timeline"] .tilg i.ly{border-top-color:#22253a} html:root[d
 html:root[data-pack="timeline"] .aM .dot,html:root[data-pack="timeline"] .aB .dot,html:root[data-pack="timeline"] .aL .dot,html:root[data-pack="timeline"] .aW .dot,html:root[data-pack="timeline"] .lM .dot,html:root[data-pack="timeline"] .lB .dot,html:root[data-pack="timeline"] .lL .dot,html:root[data-pack="timeline"] .lW .dot{box-shadow:none}
 }
 
-.ava.a-buffett,.gl-ava.a-buffett{background:#2f6f4f}
-.ava.a-munger,.gl-ava.a-munger{background:#aab4ff}
-.ava.a-lynch,.gl-ava.a-lynch{background:#4fd1e0}
-.ava.a-graham,.gl-ava.a-graham{background:#aebfd6}
-.ava.a-fisher,.gl-ava.a-fisher{background:#c9b1f2}
-.ava.a-templeton,.gl-ava.a-templeton{background:#f4a875}
-.ava.a-bogle,.gl-ava.a-bogle{background:#f2a1b6}
-.ava.a-marks,.gl-ava.a-marks{background:#8fd6cb}
-.ava.a-klarman,.gl-ava.a-klarman{background:#a7c0cf}
-.ava.a-schloss,.gl-ava.a-schloss{background:#d8c3aa}
-.ava.a-bolton,.gl-ava.a-bolton{background:#f2a184}
-.ava.a-smith,.gl-ava.a-smith{background:#8cc2f2}
-.ava.a-keynes,.gl-ava.a-keynes{background:#f0a3cf}
-.ava.a-lilu,.gl-ava.a-lilu{background:#f5a197}
-.ava.a-duan,.gl-ava.a-duan{background:#8fc7e6}
-.ava.a-qiu,.gl-ava.a-qiu{background:#e3cf7a}
-.ava.a-zhanglei,.gl-ava.a-zhanglei{background:#a9d98f}
-.ava.a-sampat,.gl-ava.a-sampat{background:#f4b073}
-.ava.a-parikh,.gl-ava.a-parikh{background:#8fd6a0}
-.ava.a-damani,.gl-ava.a-damani{background:#a9b6f2}
-.ava.a-honda,.gl-ava.a-honda{background:#b6d48f}
-.ava.a-takeda,.gl-ava.a-takeda{background:#e0a9c8}
-.ava.a-sawakami,.gl-ava.a-sawakami{background:#ff8a9c}
-.ava.a-watsa,.gl-ava.a-watsa{background:#8cc2f2}
-.ava.a-parames,.gl-ava.a-parames{background:#f2a184}
-.ava.a-kostolany,.gl-ava.a-kostolany{background:#c9b1f2}
-.ava.a-cundill,.gl-ava.a-cundill{background:#7cc39c}
-.ava.a-barsi,.gl-ava.a-barsi{background:#1e7a4f}
-.ava.a-gray,.gl-ava.a-gray{background:#5a5f6b}
-.ava.a-cheah,.gl-ava.a-cheah{background:#b5541c}
-.ava.a-ptj,.gl-ava.a-ptj{background:#7a2e3b}
-.ava.a-minervini,.gl-ava.a-minervini{background:#1f5f8b}
-.ava.a-druckenmiller,.gl-ava.a-druckenmiller{background:#2b4c7e}
-.ava.a-oneil,.gl-ava.a-oneil{background:#8a5a00}
-.ava.a-livermore,.gl-ava.a-livermore{background:#5b3f8c}
-.ava.a-dennis,.gl-ava.a-dennis{background:#1f6f78}
-.ava.a-seykota,.gl-ava.a-seykota{background:#a8432f}
-.ava.a-eckhardt,.gl-ava.a-eckhardt{background:#55692c}
-.ava.a-raschke,.gl-ava.a-raschke{background:#8a3b6e}
-.ava.a-thorp,.gl-ava.a-thorp{background:#2f5d8a}
-.ava.a-kovner,.gl-ava.a-kovner{background:#3d6b8a}
-.ava.a-marcus,.gl-ava.a-marcus{background:#7a5a2e}
-.ava.a-jobs,.gl-ava.a-jobs{background:#4a4a52}
-.ava.a-bezos,.gl-ava.a-bezos{background:#b4530f}
-.ava.a-ratantata,.gl-ava.a-ratantata{background:#1d4f91}
-.ava.a-grove,.gl-ava.a-grove{background:#2a5c8f}
-.ava.a-walton,.gl-ava.a-walton{background:#1f6fb2}
-.ava.a-nadella,.gl-ava.a-nadella{background:#0f6cbd}
-.ava.a-chouinard,.gl-ava.a-chouinard{background:#2f6f5e}
+.ava.a-buffett,.gl-ava.a-buffett{background:#2f6f4f;color:#ffffff}
+.ava.a-munger,.gl-ava.a-munger{background:#aab4ff;color:#1b1d22}
+.ava.a-lynch,.gl-ava.a-lynch{background:#4fd1e0;color:#1b1d22}
+.ava.a-graham,.gl-ava.a-graham{background:#aebfd6;color:#1b1d22}
+.ava.a-fisher,.gl-ava.a-fisher{background:#c9b1f2;color:#1b1d22}
+.ava.a-templeton,.gl-ava.a-templeton{background:#f4a875;color:#1b1d22}
+.ava.a-bogle,.gl-ava.a-bogle{background:#f2a1b6;color:#1b1d22}
+.ava.a-marks,.gl-ava.a-marks{background:#8fd6cb;color:#1b1d22}
+.ava.a-klarman,.gl-ava.a-klarman{background:#a7c0cf;color:#1b1d22}
+.ava.a-schloss,.gl-ava.a-schloss{background:#d8c3aa;color:#1b1d22}
+.ava.a-bolton,.gl-ava.a-bolton{background:#f2a184;color:#1b1d22}
+.ava.a-smith,.gl-ava.a-smith{background:#8cc2f2;color:#1b1d22}
+.ava.a-keynes,.gl-ava.a-keynes{background:#f0a3cf;color:#1b1d22}
+.ava.a-lilu,.gl-ava.a-lilu{background:#f5a197;color:#1b1d22}
+.ava.a-duan,.gl-ava.a-duan{background:#8fc7e6;color:#1b1d22}
+.ava.a-qiu,.gl-ava.a-qiu{background:#e3cf7a;color:#1b1d22}
+.ava.a-zhanglei,.gl-ava.a-zhanglei{background:#a9d98f;color:#1b1d22}
+.ava.a-sampat,.gl-ava.a-sampat{background:#f4b073;color:#1b1d22}
+.ava.a-parikh,.gl-ava.a-parikh{background:#8fd6a0;color:#1b1d22}
+.ava.a-damani,.gl-ava.a-damani{background:#a9b6f2;color:#1b1d22}
+.ava.a-honda,.gl-ava.a-honda{background:#b6d48f;color:#1b1d22}
+.ava.a-takeda,.gl-ava.a-takeda{background:#e0a9c8;color:#1b1d22}
+.ava.a-sawakami,.gl-ava.a-sawakami{background:#ff8a9c;color:#1b1d22}
+.ava.a-watsa,.gl-ava.a-watsa{background:#8cc2f2;color:#1b1d22}
+.ava.a-parames,.gl-ava.a-parames{background:#f2a184;color:#1b1d22}
+.ava.a-kostolany,.gl-ava.a-kostolany{background:#c9b1f2;color:#1b1d22}
+.ava.a-cundill,.gl-ava.a-cundill{background:#7cc39c;color:#1b1d22}
+.ava.a-barsi,.gl-ava.a-barsi{background:#1e7a4f;color:#ffffff}
+.ava.a-gray,.gl-ava.a-gray{background:#5a5f6b;color:#ffffff}
+.ava.a-cheah,.gl-ava.a-cheah{background:#b5541c;color:#ffffff}
+.ava.a-ptj,.gl-ava.a-ptj{background:#7a2e3b;color:#ffffff}
+.ava.a-minervini,.gl-ava.a-minervini{background:#1f5f8b;color:#ffffff}
+.ava.a-druckenmiller,.gl-ava.a-druckenmiller{background:#2b4c7e;color:#ffffff}
+.ava.a-oneil,.gl-ava.a-oneil{background:#8a5a00;color:#ffffff}
+.ava.a-livermore,.gl-ava.a-livermore{background:#5b3f8c;color:#ffffff}
+.ava.a-dennis,.gl-ava.a-dennis{background:#1f6f78;color:#ffffff}
+.ava.a-seykota,.gl-ava.a-seykota{background:#a8432f;color:#ffffff}
+.ava.a-eckhardt,.gl-ava.a-eckhardt{background:#55692c;color:#ffffff}
+.ava.a-raschke,.gl-ava.a-raschke{background:#8a3b6e;color:#ffffff}
+.ava.a-thorp,.gl-ava.a-thorp{background:#2f5d8a;color:#ffffff}
+.ava.a-kovner,.gl-ava.a-kovner{background:#3d6b8a;color:#ffffff}
+.ava.a-marcus,.gl-ava.a-marcus{background:#7a5a2e;color:#ffffff}
+.ava.a-jobs,.gl-ava.a-jobs{background:#4a4a52;color:#ffffff}
+.ava.a-bezos,.gl-ava.a-bezos{background:#b4530f;color:#ffffff}
+.ava.a-ratantata,.gl-ava.a-ratantata{background:#1d4f91;color:#ffffff}
+.ava.a-grove,.gl-ava.a-grove{background:#2a5c8f;color:#ffffff}
+.ava.a-walton,.gl-ava.a-walton{background:#1f6fb2;color:#ffffff}
+.ava.a-nadella,.gl-ava.a-nadella{background:#0f6cbd;color:#ffffff}
+.ava.a-chouinard,.gl-ava.a-chouinard{background:#2f6f5e;color:#ffffff}
