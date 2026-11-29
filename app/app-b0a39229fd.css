@@ -1165,6 +1165,7 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 .sect2 .brand{display:inline-block!important;gap:0!important;margin-right:auto;text-align:left}
 .home>.sect.sect2{margin-top:-18px}
 .sect2 .brand{margin-left:0!important}
+.jx{margin:28px 0 8px;font-size:.92rem;color:var(--muted);text-align:center}.jx a{color:var(--accent)}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
