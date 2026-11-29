@@ -5518,6 +5518,382 @@
      "url": "https://washingtonmonthly.com/2006/04/01/everyday-low-vices-2/"
     }
    ]
+  },
+  {
+   "id": "nadella",
+   "name": "Satya Nadella",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Joined Microsoft in 1992, became its chief executive in 2014 when it looked like a fading giant, made peace with old rivals, wrote off a failed phone business and bet on the cloud and AI.",
+   "core_idea": "Hit refresh. Keep what matters; change the rest.",
+   "page": "https://alienspacex.com/nadella.html",
+   "markdown": "https://alienspacex.com/md/nadella.md",
+   "big_ideas": [
+    {
+     "title": "From India to Wisconsin",
+     "idea": "Nadella was born in Hyderabad in 1967. His father was a senior civil servant and his mother taught Sanskrit. He wanted to play cricket for India, but studied electrical engineering, then computer science in Wisconsin and business in Chicago.",
+     "page": "https://alienspacex.com/ideas/nadella-01-from-india-to-wisconsin.html"
+    },
+    {
+     "title": "Twenty-two years inside",
+     "idea": "He worked at Sun Microsystems, then joined Microsoft in 1992. Over two decades he ran research for online services and then the server and cloud business, moving Microsoft's back-office software into the cloud that became Azure.",
+     "page": "https://alienspacex.com/ideas/nadella-02-twenty-two-years-inside.html"
+    },
+    {
+     "title": "Learning empathy",
+     "idea": "When he was 29, his son Zain was born with cerebral palsy. He has written that his first reaction was to ask how this could happen to them, and that over time he learned to see the world through his son's eyes. He says that empathy is where innovation starts. Zain died in 2022, aged 26.",
+     "page": "https://alienspacex.com/ideas/nadella-03-learning-empathy.html"
+    },
+    {
+     "title": "The third chief executive",
+     "idea": "On 4 February 2014 he became Microsoft's third chief executive, after Bill Gates and Steve Ballmer. The company was worth just over $300 billion and, as CNBC later put it, stuck in mediocrity. His first email warned that the industry respects only innovation, and called for a mobile-first and cloud-first Microsoft.",
+     "page": "https://alienspacex.com/ideas/nadella-04-the-third-chief-executive.html"
+    },
+    {
+     "title": "From know-it-all to learn-it-all",
+     "idea": "He said Microsoft was known as a know-it-all company and had to become a learn-it-all one, drawing on Stanford psychologist Carol Dweck's work on the growth mindset. He asked his top team to read a book on non-violent communication, and pushed divisions to work as one company.",
+     "page": "https://alienspacex.com/ideas/nadella-05-from-know-it-all-to-learn-it-all.html"
+    },
+    {
+     "title": "Making peace with rivals",
+     "idea": "Fifty-two days into the job he launched Office for Apple's iPad, a product his predecessor had promised. In October 2014 he stood in front of a slide reading 'Microsoft loves Linux', the free software that Ballmer had once called a cancer. About a fifth of the work on Azure already ran on Linux.",
+     "page": "https://alienspacex.com/ideas/nadella-06-making-peace-with-rivals.html"
+    },
+    {
+     "title": "Cutting the losses",
+     "idea": "Ballmer had agreed to buy Nokia's phone business for $7.2 billion; the deal closed just after Nadella took over. Windows phones did not sell. In 2014 Microsoft announced 18,000 job cuts, many of them from Nokia, and in July 2015 it wrote off $7.6 billion and cut 7,800 more jobs.",
+     "page": "https://alienspacex.com/ideas/nadella-07-cutting-the-losses.html"
+    },
+    {
+     "title": "Buying the future",
+     "idea": "He bought companies that brought Microsoft closer to people it had lost: Minecraft's maker for $2.5 billion in 2014, LinkedIn for $26.2 billion in 2016, the code site GitHub for $7.5 billion in 2018, and the games maker Activision Blizzard for $68.7 billion, completed in 2023 after a long regulatory review.",
+     "page": "https://alienspacex.com/ideas/nadella-08-buying-the-future.html"
+    },
+    {
+     "title": "The bet on AI",
+     "idea": "From 2019 Microsoft backed OpenAI, the maker of ChatGPT, and built AI into its products as Copilot. It put in more than $13 billion. When OpenAI restructured in October 2025, Microsoft took a 27% stake, valued at about $135 billion, and kept access to its technology through 2032.",
+     "page": "https://alienspacex.com/ideas/nadella-09-the-bet-on-ai.html"
+    },
+    {
+     "title": "Hit refresh",
+     "idea": "He became chairman as well as chief executive in 2021. Microsoft passed $1 trillion in value in 2019, $3 trillion in 2024 and $4 trillion in July 2025. In fiscal 2026 its revenue was $331.8 billion, against $86.8 billion in fiscal 2014, and its Azure cloud passed $100 billion. He says a refresh keeps what matters and changes the rest.",
+     "page": "https://alienspacex.com/ideas/nadella-10-hit-refresh.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Satya Nadella",
+     "url": "https://www.britannica.com/money/Satya-Nadella"
+    },
+    {
+     "title": "Satya Nadella",
+     "url": "https://en.wikipedia.org/wiki/Satya_Nadella"
+    },
+    {
+     "title": "Satya Nadella (member profile)",
+     "url": "https://www.amacad.org/person/satya-nadella"
+    },
+    {
+     "title": "Satya Nadella to succeed Ballmer as Microsoft CEO",
+     "url": "https://www.networkworld.com/article/686508/satya-nadella-to-succeed-ballmer-as-microsoft-ceo.html"
+    },
+    {
+     "title": "Satya Nadella email to employees on first day as CEO",
+     "url": "https://news.microsoft.com/source/2014/02/04/satya-nadella-email-to-employees-on-first-day-as-ceo"
+    },
+    {
+     "title": "Nadella tells Wharton how hubris brings down empires",
+     "url": "https://www.inquirer.com/philly/business/satya-nadella-microsoft-wharton-adam-grant-india-bill-gates-ballmer-silicon-valley-20180207.html"
+    },
+    {
+     "title": "Microsoft's CEO on how empathy sparks innovation",
+     "url": "https://knowledge.wharton.upenn.edu/article/microsofts-ceo-on-how-empathy-sparks-innovation/"
+    },
+    {
+     "title": "Be bold and be right",
+     "url": "https://gsb.stanford.edu/insights/microsoft-ceo-satya-nadella-be-bold-be-right"
+    },
+    {
+     "title": "How do you turn around a tech giant? With empathy",
+     "url": "https://www.npr.org/sections/alltechconsidered/2017/09/25/553431516/how-do-you-turn-around-a-tech-giant-with-empathy-microsoft-ceo-says"
+    },
+    {
+     "title": "How Microsoft's CEO has hit refresh in business and in life",
+     "url": "https://www.pbs.org/newshour/show/how-microsofts-ceo-has-hit-refresh-in-business-and-in-life"
+    },
+    {
+     "title": "Microsoft's cultural transformation (book excerpt)",
+     "url": "https://fortune.com/2021/12/21/microsoft-cultural-transformation-book-excerpt-satya-nadella/"
+    },
+    {
+     "title": "Zain Nadella 1996–2022",
+     "url": "https://www.geekwire.com/2022/zain-nadella-1996-2022-microsoft-ceos-son-remembered-for-love-of-music-bright-smile-profound-impact-on-his-dad/"
+    },
+    {
+     "title": "Satya Nadella's first decade as Microsoft CEO",
+     "url": "https://www.cnbc.com/2024/02/04/microsoft-ceo-satya-nadella-hits-10-year-anniversary.html"
+    },
+    {
+     "title": "Nadella announces Office for iPad at public debut",
+     "url": "https://fortune.com/2014/03/27/microsoft-ceo-satya-nadella-announces-office-for-ipad-at-public-debut/"
+    },
+    {
+     "title": "Microsoft unveils Office for iPad",
+     "url": "https://rcpmag.com/articles/2014/03/27/microsoft-releases-office-for-ipad.aspx"
+    },
+    {
+     "title": "The craziest things Microsoft has done in two years",
+     "url": "https://www.businessinsider.in/tech/the-craziest-things-that-microsoft-has-done-in-the-last-two-years/slidelist/51928695.cms"
+    },
+    {
+     "title": "Microsoft loves Linux for Azure's sake",
+     "url": "https://www.pcworld.com/article/435928/microsoft-hearts-linux-for-azures-sake.html"
+    },
+    {
+     "title": "Ballmer: Linux is a cancer",
+     "url": "https://www.theregister.com/2001/06/02/ballmer_linux_is_a_cancer/"
+    },
+    {
+     "title": "Microsoft restructuring Windows Phone business",
+     "url": "https://www.pcworld.com/article/428456/microsoft-restructuring-windows-phone-business-slashes-7800-jobs.html"
+    },
+    {
+     "title": "Microsoft to slash 18,000 jobs over the next year",
+     "url": "https://fortune.com/2014/07/17/microsoft-job-cuts/"
+    },
+    {
+     "title": "Microsoft writes down $7.6B of its Nokia acquisition",
+     "url": "https://techcrunch.com/2015/07/08/microsoft-writes-down-7-6b-of-its-nokia-acquisition-announces-7800-layoffs"
+    },
+    {
+     "title": "List of mergers and acquisitions by Microsoft",
+     "url": "https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft"
+    },
+    {
+     "title": "OpenAI completes restructuring and grants Microsoft a 27% stake",
+     "url": "https://fortune.com/2025/10/28/openai-for-profit-restructuring-microsoft-stake/"
+    },
+    {
+     "title": "Microsoft CEO Satya Nadella to also be chairman",
+     "url": "https://fortune.com/2021/06/16/microsoft-ceo-satya-nadella-chairman/"
+    },
+    {
+     "title": "Microsoft becomes second company to surpass $4 trillion",
+     "url": "https://www.aljazeera.com/economy/2025/7/31/microsoft-becomes-second-company-to-surpass-4-trillion-in-market-value"
+    },
+    {
+     "title": "Annual report 2026 (shareholder letter)",
+     "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+     "title": "Microsoft revenue history",
+     "url": "https://www.macrotrends.net/stocks/charts/MSFT/microsoft/revenue"
+    },
+    {
+     "title": "Microsoft revenue (financial metrics)",
+     "url": "https://stockanalysis.com/stocks/msft/financials/metrics/"
+    },
+    {
+     "title": "Nadella apologizes after women's pay comment",
+     "url": "https://www.geekwire.com/2014/microsoft-ceo-satya-nadella-apologizes-women-pay-comment-backlash/"
+    },
+    {
+     "title": "Microsoft CEO apologises over 'karma' remark",
+     "url": "https://www.thedrum.com/news/2014/10/19/microsoft-ceo-apologises-suggesting-women-should-not-ask-raises-instead-wait-karma"
+    },
+    {
+     "title": "Microsoft is laying off around 10,000 workers",
+     "url": "https://fortune.com/2023/01/18/microsoft-layoffs-10000-jobs/"
+    },
+    {
+     "title": "Microsoft CEO addresses employees after layoffs",
+     "url": "https://americanbazaaronline.com/2025/07/31/microsoft-ceo-addresses-employees-following-layoffs-465704/"
+    },
+    {
+     "title": "Review of the Summer 2023 Microsoft Exchange Online Intrusion",
+     "url": "https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chouinard",
+   "name": "Yvon Chouinard",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "A self-taught blacksmith who told climbers to stop buying his best seller, built Patagonia almost by accident, nearly lost it by growing too fast, and in 2022 gave it away to fight climate change.",
+   "core_idea": "Climb clean. Stop selling what does harm, even if it sells best.",
+   "page": "https://alienspacex.com/chouinard.html",
+   "markdown": "https://alienspacex.com/md/chouinard.md",
+   "big_ideas": [
+    {
+     "title": "A French-Canadian boy",
+     "idea": "He was born in Lewiston, Maine, in 1938 to French-Canadian parents; his father was a handyman, mechanic and plumber. He went to a French-speaking school, and when the family moved to Southern California in 1947 he struggled at an English-speaking one and became, in his words, a loner.",
+     "page": "https://alienspacex.com/ideas/chouinard-01-a-french-canadian-boy.html"
+    },
+    {
+     "title": "A forge in the backyard",
+     "idea": "He started climbing at 14. In 1957 he bought a used coal-fired forge and a 138-pound anvil from a junkyard, taught himself blacksmithing, and made steel pitons, the spikes climbers hammer into cracks. He could make two an hour and sold them for $1.50 each, often from the back of his car.",
+     "page": "https://alienspacex.com/ideas/chouinard-02-a-forge-in-the-backyard.html"
+    },
+    {
+     "title": "Chouinard Equipment",
+     "idea": "In 1965 he went into partnership with climber Tom Frost to form Chouinard Equipment. Their hard steel pitons helped climbers open the great walls of Yosemite. By 1970 it was the largest supplier of climbing hardware in the United States, and pitons were the heart of the business.",
+     "page": "https://alienspacex.com/ideas/chouinard-03-chouinard-equipment.html"
+    },
+    {
+     "title": "Climb clean",
+     "idea": "Seeing the damage pitons did to the rock, he and Tom Frost opened their 1972 catalog by urging climbers to stop using pitons, their best-selling product, and to use removable aluminium chocks instead. A 14-page essay by Doug Robinson explained how. Fifty years later he called the clean-climbing movement a failure.",
+     "page": "https://alienspacex.com/ideas/chouinard-04-climb-clean.html"
+    },
+    {
+     "title": "Rugby shirts to Patagonia",
+     "idea": "On a climbing trip to Scotland he bought a rugby shirt to climb in, because its collar kept slings off his neck, and began selling clothes as well as gear. Clothing sold so well that in 1973 he founded a clothing company, Patagonia, in Ventura, California. In 1985 it switched its underwear line to a new fabric, even though the old lines made up 70% of sales.",
+     "page": "https://alienspacex.com/ideas/chouinard-05-rugby-shirts-to-patagonia.html"
+    },
+    {
+     "title": "Growing too fast",
+     "idea": "From the mid-1980s to 1990 Patagonia's sales jumped from $20 million to $100 million. Then a recession hit, the bank called in its loan, and in 1991 Patagonia laid off 20% of its staff, 120 people, many of them friends. The company had come to depend on growth it could not sustain, and he resolved to grow slowly.",
+     "page": "https://alienspacex.com/ideas/chouinard-06-growing-too-fast.html"
+    },
+    {
+     "title": "Let my people go surfing",
+     "idea": "His 2005 book Let My People Go Surfing was written as a manual for Patagonia's staff. Its title is a company rule: when the waves are good, go surfing, and do the work later. Patagonia opened an on-site childcare centre in 1984, then rare in America. He likes simplicity: the more you know, the less you need.",
+     "page": "https://alienspacex.com/ideas/chouinard-07-let-my-people-go-surfing.html"
+    },
+    {
+     "title": "Cause no unnecessary harm",
+     "idea": "Patagonia dates to 1985 its pledge to give at least 1% of sales to environmental groups, and in 2002 he co-founded 1% for the Planet to get other firms to do the same. In 1994 it decided to make all its cotton clothes organic, and by 1996 every one was. In 2018 its purpose became: 'We're in business to save our home planet.'",
+     "page": "https://alienspacex.com/ideas/chouinard-08-cause-no-unnecessary-harm.html"
+    },
+    {
+     "title": "Don't buy this jacket",
+     "idea": "On Black Friday 2011 Patagonia ran a full-page ad in The New York Times headed 'Don't Buy This Jacket'. It said one R2 jacket took 135 litres of water to make and nearly 20 pounds of carbon dioxide to reach its warehouse, and asked people to buy only what they need. In 2017 it sued over shrunken national monuments, and in 2018 it gave away a $10 million tax cut.",
+     "page": "https://alienspacex.com/ideas/chouinard-09-dont-buy-this-jacket.html"
+    },
+    {
+     "title": "Earth is our only shareholder",
+     "idea": "In September 2022 the family gave Patagonia away. All the voting stock, 2% of the shares, went to the Patagonia Purpose Trust, which guards its values; all the non-voting stock, 98%, went to the Holdfast Collective, a non-profit. Profits not reinvested are paid to the Collective to fight the climate crisis, about $100 million a year, Patagonia said.",
+     "page": "https://alienspacex.com/ideas/chouinard-10-earth-is-our-only-shareholder.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yvon Chouinard",
+     "url": "https://en.wikipedia.org/wiki/Yvon_Chouinard"
+    },
+    {
+     "title": "He's in his element in the elements",
+     "url": "https://vault.si.com/vault/1991/02/11/hes-in-his-element-in-the-elements-yvon-chouinard-the-man-behind-patagonia-outfitters-does-his-best-work-in-the-rugged-outdoors"
+    },
+    {
+     "title": "Our history",
+     "url": "https://www.patagonia.com.hk/pages/our-history"
+    },
+    {
+     "title": "Yvon Chouinard: some stories",
+     "url": "https://gearpatrol.com/2020/04/11/yvon-chouinard-some-stories/"
+    },
+    {
+     "title": "On writing: the 1972 Chouinard catalog",
+     "url": "https://signalvnoise.com/posts/2776-on-writing-the-1972-chouinard-catalog-that-changed-a-business-and-climbing-forever"
+    },
+    {
+     "title": "The 1972 Chouinard Equipment catalog",
+     "url": "https://eu.patagonia.com/pt/en/clean-climbing/"
+    },
+    {
+     "title": "A word (the 1972 catalog essay)",
+     "url": "https://www.patagonia.com/stories/a-word/story-116598.html"
+    },
+    {
+     "title": "Bring back clean climbing",
+     "url": "https://www.patagonia.com/stories/bring-back-clean-climbing/story-116308.html"
+    },
+    {
+     "title": "Chouinard Equipment (catalog review)",
+     "url": "https://publications.americanalpineclub.org/articles/12197352200/Chouinard-Equipment"
+    },
+    {
+     "title": "Patagonia Inc.",
+     "url": "https://en.wikipedia.org/wiki/Patagonia,_Inc."
+    },
+    {
+     "title": "Let My People Go Surfing (excerpt)",
+     "url": "https://www.outsideonline.com/outdoor-gear/clothing-apparel/let-my-people-go-surfing/"
+    },
+    {
+     "title": "How Patagonia learned to act on its values",
+     "url": "https://insights.som.yale.edu/insights/how-patagonia-learned-to-act-on-its-values"
+    },
+    {
+     "title": "Outdoor business pioneer Yvon Chouinard",
+     "url": "https://www.npr.org/transcripts/4967134"
+    },
+    {
+     "title": "Five things we learnt from Patagonia's founder",
+     "url": "https://huckmag.com/article/let-my-people-go-surfing"
+    },
+    {
+     "title": "1% for the Planet",
+     "url": "https://www.patagonia.com/one-percent-for-the-planet.html"
+    },
+    {
+     "title": "Lost Arrow Inc.",
+     "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/lost-arrow-inc"
+    },
+    {
+     "title": "Yvon Chouinard (fellow)",
+     "url": "https://anbhf.org/fellows/yvon-chouinard/"
+    },
+    {
+     "title": "Patagonia's sales have doubled since 2008",
+     "url": "https://www.sgieurope.com/patagonias-sales-have-doubled-since-2008-to-reach-540-million-/36734.article"
+    },
+    {
+     "title": "Don't Buy This Jacket",
+     "url": "https://www.patagonia.com/blog/wp-content/uploads/2016/07/nyt_11-25-11.pdf"
+    },
+    {
+     "title": "Patagonia's conscientious response to Black Friday",
+     "url": "https://trellis.net/article/patagonias-conscientious-response-black-friday-consumer-madness"
+    },
+    {
+     "title": "'The President Stole Your Land': Patagonia to sue",
+     "url": "https://fortune.com/2017/12/05/patagonia-lawsuit-utah-monuments-trump/"
+    },
+    {
+     "title": "Patagonia donates entire tax cut to environmental groups",
+     "url": "https://fortune.com/2018/11/29/patagonia-to-donate-entire-trump-administration-corporate-tax-cut-to-environmental-groups-ceo-calls-tax-cut-irresponsible"
+    },
+    {
+     "title": "Earth is now our only shareholder (press release)",
+     "url": "https://www.patagoniaworks.com/press/2022/9/14/patagonias-next-chapter-earth-is-now-our-only-shareholder"
+    },
+    {
+     "title": "Ownership",
+     "url": "https://eu.patagonia.com/gb/en/ownership"
+    },
+    {
+     "title": "What will happen to Patagonia now",
+     "url": "https://fortune.com/2022/09/15/patagonia-founder-yvon-chouinard-what-will-happen-to-his-company-now/"
+    },
+    {
+     "title": "Earth is now our only shareholder",
+     "url": "https://www.retailtouchpoints.com/?p=117373"
+    },
+    {
+     "title": "The Patagonia family keeps control",
+     "url": "https://fortune.com/2022/09/21/patagonia-family-control-shares-charity-climate-change/"
+    },
+    {
+     "title": "Patagonia billionaire who gave up company skirts $700M tax hit",
+     "url": "https://www.wealthmanagement.com/high-net-worth/patagonia-billionaire-who-gave-up-company-skirts-700m-tax-hit"
+    },
+    {
+     "title": "How Patagonia gave itself away",
+     "url": "https://thinkinsights.net/strategy/how-patagonia-gave-itself-away"
+    }
+   ]
   }
  ]
 }
