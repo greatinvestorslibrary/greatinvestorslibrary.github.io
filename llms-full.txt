@@ -8274,6 +8274,427 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/tho
 
 ---
 
+# Bruce Kovner
+
+> A Harvard-trained former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
+
+Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-11-29
+
+**For adults (18+). Trading is risky.** This page is about a global macro trader who traded currencies, interest rates and commodities with borrowed money. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures and currencies are traded with leverage and can lose more than you put in. His lessons are mostly about how not to lose too much.
+
+## Core idea
+
+Imagine other worlds. Picture how things could change, and believe it could happen.
+
+## Summary
+
+Bruce Kovner studied politics at Harvard, drove a cab, and in 1977 borrowed $3,000 on a credit card to trade soybeans. Trained by Michael Marcus at Commodities Corporation, he founded Caxton Associates in 1983 and ran it for 28 years. His trademark: imagine how the world could change, then risk very little on each idea.
+
+## Record at a glance
+
+- **$3,000**: borrowed on a credit card for his first trade
+- **87% a year**: for ten years at Commodities Corporation, as reported
+- **21% a year**: at Caxton over 28 years, as he reported
+- **1%**: the most he would risk on one trade
+
+## Track record
+
+His fund's figures are the ones he reported to investors and the press repeated; they are not an independent audit. Here is what those reported rates would have done to $1,000, and how his very first trade went.
+
+- **21%** average net return a year at Caxton, 1983 to 2011, as he reported
+- **87%** a year for ten years at Commodities Corporation, as told in Market Wizards
+- **1%** the most he said he would risk on any single trade
+- **$3,000** borrowed on a credit card to start trading
+
+Both rates are as reported, not independently audited. One blog says Caxton had only one losing year, 1994; we could not confirm that from a primary source.
+
+Sources: 21% a year and more than $12 billion returned to investors: his 2011 retirement letter, as reported by ai-CIO and Institutional Investor. 87% a year for ten years, $2,000 to more than $1 million: Jack Schwager's Market Wizards, as summarised by Elearnmarkets and The 7 Circles. $3,000 on a credit card: his own website. First trade, $40,000 and $23,000: Wikipedia. The bars are our own arithmetic and drawing of these figures.
+
+## Big ideas
+
+### 1. From politics to markets
+
+Born in Brooklyn in 1945 and raised near Los Angeles, he studied at Harvard and began a doctorate at the Kennedy School, then left. He worked on political campaigns, taught, and drove a cab, which is where he discovered commodities.
+
+- **Harvard.** He entered Harvard College in 1962 on a scholarship. (Wikipedia · brucekovner.com)
+- **No doctorate.** He studied for a PhD at the Kennedy School but left after his coursework and exams. (brucekovner.com · Wikipedia)
+- **Politics.** He worked on political campaigns and as a congressional aide, and taught. (brucekovner.com)
+- **A cab.** He drove a cab, and that is where he discovered commodities trading. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/kovner-01-from-politics-to-markets.html
+
+### 2. $3,000 on a credit card
+
+In 1976 he taught himself about markets, and borrowed $3,000 on his credit card to trade. His first big trade, in soybeans in 1977, grew to about $40,000, then fell to about $23,000 before he sold. He said it taught him to respect risk.
+
+- **Self-taught.** In 1976 he began studying financial markets on his own. (brucekovner.com)
+- **Borrowed.** He borrowed $3,000 on his Master Charge card to start trading futures. (brucekovner.com · Wikipedia)
+- **Up and down.** His soybean position grew to about $40,000, then fell to about $23,000 before he sold. (Wikipedia)
+- **The lesson.** He later said this trade taught him the importance of risk management. (Wikipedia · The 7 Circles)
+  Web page: https://alienspacex.com/ideas/kovner-02-3-000-on-a-credit-card.html
+
+### 3. Marcus and Commodities Corporation
+
+He joined Commodities Corporation as a trader under Michael Marcus, who had learned from Ed Seykota. Marcus showed him that big results were possible. Over the next ten years Kovner averaged about 87% a year, as told in Market Wizards.
+
+- **Under Marcus.** He worked as a trader under Michael Marcus at Commodities Corporation. (Wikipedia · The 7 Circles)
+- **A million.** Marcus taught him that a trader could make a million dollars. (TurtleTrader.com · The 7 Circles)
+- **Spreads.** He began with new interest-rate futures, where prices of different contract months were often out of line. (The 7 Circles)
+- **87% a year.** $2,000 invested with him in early 1978 would have become $1 million ten years later. (Elearnmarkets)
+  Web page: https://alienspacex.com/ideas/kovner-03-marcus-and-commodities-corporation.html
+
+### 4. Caxton Associates
+
+In 1983 he founded Caxton Associates, one of the first modern global macro hedge funds. It grew so large that it closed to new investors in 1992, and in 2003 handed back 20% of investors' money, worried that size would hurt returns.
+
+- **1983.** He founded Caxton Associates in 1983 and ran it for 28 years. (brucekovner.com · Wikipedia)
+- **Global macro.** Caxton bet on big economic moves in currencies, rates and commodities. (brucekovner.com · Wikipedia)
+- **Closed.** It has been closed to new investors since 1992. (Wikipedia)
+- **Handed back.** In 2003 it returned 20% of investors' capital, worried that size would lower returns. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/kovner-04-caxton-associates.html
+
+### 5. Imagine other worlds
+
+He said his success came from imagining how the world might be arranged differently, believing it could happen, and staying calm under pressure. He used both economic facts and price action, and trusted breakouts that had no obvious cause.
+
+- **Imagination.** He credited imagining different configurations of the world, and believing they could happen. (The 7 Circles)
+- **Discipline.** The second ingredient was staying rational and disciplined under pressure. (The 7 Circles)
+- **Both.** He used fundamentals and price action; when unsure how news would play out, he watched the price. (The 7 Circles)
+- **Quiet breakouts.** He trusted breakouts with no obvious news behind them more than those caused by a headline. (The 7 Circles)
+  Web page: https://alienspacex.com/ideas/kovner-05-imagine-other-worlds.html
+
+### 6. Know where you get out
+
+He set a stop before every trade, at a price that would show the idea was wrong, not at the most he could bear to lose. The distance to that stop then decided how big the trade could be.
+
+- **Before entry.** He knew where he was getting out before he got in. (NewTraderU)
+- **Technical stop.** The stop was set on a technical basis, at a level that would prove the trade wrong. (NewTraderU · The 7 Circles)
+- **Size from stop.** The position size on each trade was decided by the stop. (NewTraderU)
+- **Not too close.** He placed stops far enough away that they would not be hit by ordinary noise. (The 7 Circles)
+  Web page: https://alienspacex.com/ideas/kovner-06-know-where-you-get-out.html
+
+### 7. Undertrade, undertrade
+
+He thought poor position sizing, driven by greed, was the biggest mistake talented traders make. His advice to beginners: trade less than half the size you think is right, risk 1% to 2% at most, and cut size after losses.
+
+- **The big mistake.** He said the biggest mistake talented traders make is trading too big. (The 7 Circles)
+- **1%.** He did not risk more than 1% of his portfolio on any single trade. (Topstep · The 7 Circles)
+- **Beginners.** He advised novices to trade well below the size they think is right. (The 7 Circles)
+- **After losses.** He cut his position size after a series of losses. (The 7 Circles)
+  Web page: https://alienspacex.com/ideas/kovner-07-undertrade-undertrade.html
+
+### 8. When five trades are one bet
+
+After a losing year he concluded that correlation, trades that move together, causes many of the worst problems in trading. He began measuring his total risk every day, paired buys with sales, and in the 1987 crash closed all his positions.
+
+- **Correlation.** He called correlation the root of many serious trading problems. (The 7 Circles)
+- **Every day.** He measured his total risk in the market every day. (The 7 Circles)
+- **Longs and shorts.** He tried to stay close to market-neutral by pairing buys with short sales. (The 7 Circles)
+- **1987.** When something did not fit his view of the world, he closed related trades; in the 1987 crash he closed them all. (The 7 Circles)
+  Web page: https://alienspacex.com/ideas/kovner-08-when-five-trades-are-one-bet.html
+
+### 9. 21% a year for 28 years
+
+He stepped back from trading in 2008 and retired in 2011, handing Caxton to Andrew Law. He reported a compound return of more than 21% a year, and more than $12 billion returned to investors. In 2012 he set up CAM Capital for his own money.
+
+- **2008.** He stepped back from trading and appointed Andrew Law chief investment officer. (Wikipedia)
+- **2011.** He retired as chief executive in 2011, after 28 years. (Institutional Investor · Wikipedia)
+- **21%.** He reported a compound return of more than 21% and more than $12 billion returned to investors. (ai-CIO)
+- **CAM Capital.** In January 2012 he set up CAM Capital to manage his own investments. (Wikipedia · brucekovner.com)
+  Web page: https://alienspacex.com/ideas/kovner-09-21-a-year-for-28-years.html
+
+### 10. Hard to teach, and giving back
+
+He found trading hard to teach: of about thirty people he trained, only four or five became good traders. Away from markets he chairs the Juilliard School's board and has given large sums to music education.
+
+- **Thirty people.** Of about thirty traders he trained, only four or five did well. (The 7 Circles)
+- **What worked.** The ones who succeeded were independent, contrarian and disciplined. (The 7 Circles)
+- **Juilliard.** He has chaired the Juilliard School's board since 2001. (Wikipedia · brucekovner.com)
+- **Gifts.** He gave $20 million in 2012 and, with his wife, $60 million in 2013 to Juilliard. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/kovner-10-hard-to-teach-and-giving-back.html
+
+## Special section
+
+**Five trades or one bet? Try correlation** Each trade risks 1% of the account. Choose how many trades you hold and how closely they move together, and see what a bad day might cost.
+
+**His rule or not? Tap your answer**
+
+- You enter first and decide where to get out later, if it goes wrong. Answer: Breaks his rule. He knew where he was getting out before he got in.
+- You put the stop where the idea would be proved wrong, then size the trade to fit. Answer: His rule. The stop is technical, and the stop decides the size.
+- After three losses in a row, you double your size to win it back. Answer: Breaks his rule. He cut size after a run of losses.
+- You hold five trades that all win if the dollar falls, and call it diversified. Answer: One big bet. Correlated trades act like one bet; he measured total risk daily.
+- A beginner starts at less than half the size that feels right. Answer: His rule. His advice: undertrade, and risk 1% to 2% at most.
+
+**His five pieces of advice for beginners**
+
+- Undertrade. Trade well below the size you think is right.
+- Risk 1% to 2%. Never more on a single trade.
+- Stop first. Set the stop where the idea is wrong, then size the trade.
+- Don't take it personally. The market does not care whether you make money.
+- No impulse trades. Avoid trades made on a whim; cut size after losses.
+
+**An honest note.** His returns, 21% a year at Caxton and 87% a year for ten years before it, are as he reported them and as Market Wizards told them; we could not find an independent audit. One blog says Caxton had only one losing year, 1994; we could not confirm it from a primary source. Caxton Associates still operates under Andrew Law, and this library has no connection to it. Wikipedia reports no regulatory or legal issues, and our searches found none. His trading was done at a scale, with access to markets and leverage, that ordinary investors do not have. We include this because the library puts integrity first.
+
+Nothing on this page is a trading signal or a recommendation. The numbers in the tool are invented for teaching.
+
+## In their own words (short quotes)
+
+- “I know where I'm getting out before I get in.” (Market Wizards (1989), as quoted by NewTraderU)
+- “He taught me that you could make a million dollars.” (On Michael Marcus, Market Wizards (1989), as quoted by TurtleTrader.com)
+
+## Read the originals
+
+Start with a summary of his Market Wizards chapter, The World Trader, then read his own short biography on his website. For the fund, read Institutional Investor's report on his retirement.
+
+- [Bruce Kovner](https://en.wikipedia.org/wiki/Bruce_Kovner): Harvard, the Kennedy School, a cab, a first soybean trade in 1977, Caxton from 1983 to 2011, and the Juilliard School.
+- [Bruce Kovner (biography)](https://www.brucekovner.com/): Born in Brooklyn in 1945, $3,000 from a credit card, Commodities Corporation, and Caxton at over 21% a year.
+- [Caxton Associates](https://en.wikipedia.org/wiki/Caxton_Associates): Founded in 1983; 20% of capital returned in 2003 because of size; Andrew Law in charge from 2011.
+- [Bruce Kovner: world trader](https://the7circles.uk/?p=5361): Imagining other worlds, technical stops, 1% risk, correlation, and advice for beginners.
+- [Bruce Kovner: the world trader](https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/bruce-kovner-the-world-trader): 87% a year for ten years: $2,000 in early 1978 became $1 million.
+- [Lessons from Market Wizard Bruce Kovner](https://newtraderu.com/2016/09/15/lessons-market-wizard-bruce-kovner): A predetermined stop, set on a technical basis, decides the size of every trade.
+- [A Market Wizard on risk management](https://www.newtraderu.com/2019/05/06/a-market-wizard-on-risk-managment/): Caxton at about 21% a year, one losing year reported, and close to 90% a year before that.
+- [Money management lessons from Bruce Kovner](https://e.topstep.com/4-smart-money-management-techniques-traders): He did not risk more than 1% of his portfolio on any single trade.
+- [Bruce Kovner: from $3,000 on a credit card to Caxton](https://www.turtletrader.com/?p=1948): His line from Market Wizards on what Michael Marcus taught him.
+- [Caxton founders retire, tap CIO as successor](https://www.ai-cio.com/news/caxton-founders-retire-tap-cio-as-successor/): A compound return of more than 21%, and more than $12 billion returned to investors.
+- [Kovner retires as Caxton faces an uncertain future](https://www.institutionalinvestor.com/article/2bszvai0b3vnle9nc54w0/premium/kovner-retires-as-caxton-faces-an-uncertain-future): Kovner hands the firm, launched in 1983, to Andrew Law.
+- [93% of individual traders lost money in equity F&O, FY22 to FY24](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html): India's regulator on how individual derivatives traders fared over three years.
+
+## Words to know
+
+- **Global macro**: Trading on big economic changes: currencies, interest rates, commodities and stock markets.
+- **Spread**: The gap between two related prices, such as two months of the same contract.
+- **Stop**: An order to get out if the price reaches a set level.
+- **Position size**: How much you buy or sell in one trade.
+- **Correlation**: How much two prices tend to move together.
+- **Market-neutral**: Balanced between buying and selling so that a general rise or fall matters less.
+
+## Sources and scope
+
+Sources: Wikipedia (Bruce Kovner and Caxton Associates); his own website, brucekovner.com; The 7 Circles; Elearnmarkets; NewTraderU; Topstep; TurtleTrader.com; Hedge Fund Alpha; ai-CIO; Institutional Investor; Fortune; SEBI. Lessons are in our own words.
+
+He traded futures and currencies, first for his own account and Commodities Corporation, then through Caxton Associates until 2011. His returns are as he reported them. Read the risk note at the top and the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Trading risk: short-term trading can lose money quickly, and futures, options and trading on margin can lose more than the money put in. Most individuals who trade lose money. This page describes one professional's career for education; it is intended for adults aged 18 and over.
+- Not registered: this site and its makers are not registered with SEBI, the SEC, the CFTC or any other regulator as an investment adviser, research analyst or commodity trading adviser. Nothing here is a trading signal, a course or a recommendation.
+- Independent and unaffiliated: not endorsed by Bruce Kovner, Caxton Associates, CAM Capital, the Kovner Foundation, the Juilliard School, Goldman Sachs, Jack Schwager, SEBI, or any publication named. All trademarks and copyrights belong to their owners.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kovner.html when you use it.
+
+
+---
+
+# Michael Marcus
+
+> Lost everything several times, then learned from Ed Seykota, reputedly turned $30,000 into $80 million, and trained Bruce Kovner.
+
+Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-11-29
+
+**For adults (18+). Trading is risky.** This page is about a commodities and currency trader who lost everything several times before he succeeded. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. He borrowed to trade early on and lost it.
+
+## Core idea
+
+Survive the start. He lost it all, several times, before it worked.
+
+## Summary
+
+Michael Marcus lost his trading money again and again in his early twenties, until he met Ed Seykota. At Commodities Corporation he became one of the firm's star traders, reputedly turning $30,000 into $80 million, and trained Bruce Kovner. His trademark: wait for three confirmations, and get out when in doubt.
+
+## Record at a glance
+
+- **$30,000**: his reported stake at Commodities Corporation
+- **$80m**: what it reputedly became, in under 20 years
+- **$42,000**: lost on one early bet
+- **1**: Market Wizard he trained: Bruce Kovner
+
+## Track record
+
+His famous result, $30,000 turned into $80 million, is reputed: it comes from Market Wizards and Martin Schwartz's memoir, not an audit. His early numbers differ from one account to the next. Here are the reported steps, and the losses before them.
+
+- **$30,000** his reported starting stake at Commodities Corporation
+- **$80m** what it reportedly grew to, in under 20 years
+- **2,500** times: how much his company account grew over ten years, as told in Market Wizards
+- **$42,000** lost on one early bet on corn and wheat
+
+Before these gains he lost his whole stake more than once, including $42,000 on a bet that corn and wheat would rise. Some accounts start the plywood trade at $1,400 instead of $7,000; we follow Wikipedia where they disagree.
+
+Sources: $30,000 to $80 million: Wikipedia, citing Martin Schwartz's Pit Bull (1999); 2,500 times: Market Wizards, as quoted by TurtleTrader.com. $7,000, $12,000, $24,000 and $64,000: Wikipedia. $42,000 lost on corn and wheat: The Short Bear, from Market Wizards. The bars are our own drawing of these reported figures.
+
+## Big ideas
+
+### 1. A judge's son from Providence
+
+Born in 1947, he grew up in Providence, Rhode Island; his father was a judge and his mother a teacher. He graduated from Johns Hopkins in 1969 with honours and went on to study psychology at Clark University.
+
+- **1947.** He was born on 2 August 1947. (Wikipedia · The Short Bear)
+- **Providence.** He grew up in Providence; his father was a judge and his mother a teacher. (Wikipedia)
+- **Johns Hopkins.** He graduated in 1969, Phi Beta Kappa, from Johns Hopkins. (Wikipedia · The Short Bear)
+- **Psychology.** He then studied psychology at Clark University. (Wikipedia · The Short Bear)
+  Web page: https://alienspacex.com/ideas/marcus-01-a-judges-son-from-providence.html
+
+### 2. Doing everything wrong
+
+A fellow student promised to double his money every two weeks. The promise was false, but it got him interested. He made early gains, then borrowed $20,000 from his mother and bet heavily on corn and wheat. One newspaper story turned the market, and he lost $42,000.
+
+- **A false promise.** A classmate promised to double his money every two weeks; his research showed it was false. (The Short Bear)
+- **Borrowed.** He borrowed $20,000 from his mother to add to a heavy bet on corn and wheat. (The Short Bear)
+- **$42,000.** A Wall Street Journal story helped send corn down, and he lost $42,000. (The Short Bear)
+- **His verdict.** Looking back, he said he was doing everything wrong. (TurtleTrader.com)
+  Web page: https://alienspacex.com/ideas/marcus-02-doing-everything-wrong.html
+
+### 3. Wiped out, again
+
+He took a job as a commodity research analyst at a brokerage, where analysts were not supposed to trade. He traded anyway, borrowed, and lost again; one account counts four failed attempts before anything worked.
+
+- **Analyst.** He became a commodity research analyst at Reynolds Securities. (The Short Bear)
+- **Traded anyway.** Analysts there were restricted from trading, but he traded. (The Short Bear)
+- **Fourth try.** His fourth attempt failed too, in the same cycle of borrowing and losing. (The Short Bear)
+- **No principles.** He later said he had no real grasp of trading principles at that point. (TurtleTrader.com)
+  Web page: https://alienspacex.com/ideas/marcus-03-wiped-out-again.html
+
+### 4. Meeting Ed Seykota
+
+In October 1971, at his broker's office, he met Ed Seykota, then a young MIT graduate testing trading systems by computer. Marcus credits him most for his success: stay with a trend until it changes, be patient, and manage your money.
+
+- **October 1971.** He met Seykota at his broker's office in October 1971. (TurtleTrader.com)
+- **The most credit.** He credits Seykota most for his success. (TurtleTrader.com)
+- **Trend and patience.** Seykota taught him to stay with a trend until it changes, and to be patient. (The Short Bear)
+- **Money management.** He learned the rules of money management from Seykota. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/marcus-04-meeting-ed-seykota.html
+
+### 5. Plywood and the price freeze
+
+In 1972 he bought plywood futures with $7,000. When prices were frozen that summer, commodity futures rallied and his stake grew to $12,000. The next year he turned $24,000 into $64,000, after nearly being wiped out by a crackdown on lumber speculators.
+
+- **$7,000.** In 1972 he bought plywood futures with $7,000 of savings. (Wikipedia)
+- **The freeze.** After prices were frozen in summer 1972, commodity futures rallied and his stake reached $12,000. (Wikipedia)
+- **Nearly wiped out.** A government crackdown on lumber speculators nearly wiped out his account, but he held on. (The Short Bear)
+- **$64,000.** In 1973 he turned $24,000 into $64,000. (Wikipedia · The Short Bear)
+  Web page: https://alienspacex.com/ideas/marcus-05-plywood-and-the-price-freeze.html
+
+### 6. Commodities Corporation
+
+He joined Commodities Corporation, a firm that hired traders to trade its own money, and became a founding trader, its chief currency trader and an executive vice-president. Over ten years his company account reportedly grew about 2,500 times.
+
+- **Founding trader.** He became one of its traders and rose to executive vice-president. (Wikipedia)
+- **Signals.** He credits the firm with teaching him to see, trust and follow signals. (TurtleTrader.com)
+- **2,500 times.** Over ten years his company account reportedly grew about 2,500-fold. (TurtleTrader.com · The Short Bear)
+- **$80 million.** In under 20 years he reputedly turned $30,000 into $80 million. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/marcus-06-commodities-corporation.html
+
+### 7. Three confirmations
+
+His best trades had three things lined up: fundamentals showing a shortage or surplus, a chart moving the same way, and the market reacting to news in a way that fit. If good news could not push a price up, that told him something.
+
+- **One.** Fundamentals suggesting an imbalance between supply and demand. (TurtleTrader.com)
+- **Two.** A chart showing the price already moving in that direction. (TurtleTrader.com)
+- **Three.** The market's reaction to news reflecting the right tone. (TurtleTrader.com)
+- **Already known?** Ask how many people are left to act on an idea, and whether the market has priced it in. (TurtleTrader.com)
+  Web page: https://alienspacex.com/ideas/marcus-07-three-confirmations.html
+
+### 8. In doubt, get out
+
+He set his exit when he entered, because that is when he was most objective. If he lost confidence in a trade, he got out, knowing he could always get back in, and often did the next day with a clearer head.
+
+- **Stop at entry.** Set your exit when you enter, when you are most objective. (Topstep)
+- **Unsure? Out.** If you lose confidence after entering, get out. (Topstep)
+- **Back in.** You can always get back in; he often re-entered the next day. (Topstep)
+- **Objectivity.** He called objectivity the raw ingredient of a good trader. (Topstep)
+  Web page: https://alienspacex.com/ideas/marcus-08-in-doubt-get-out.html
+
+### 9. Your own style, and courage
+
+He believed each trader must find a style that fits their personality; he knew brilliant traders whose methods would have failed for him. And he said trading takes courage: to try, to fail, to hold a position and to keep going.
+
+- **Fit.** Your approach should fit your personality. (Topstep)
+- **Not theirs.** He knew talented traders but said he would fail using their methods. (Topstep)
+- **Trade-offs.** Some hold winners too long, others cut them short; stick to your style and accept its costs. (TurtleTrader.com)
+- **Courage.** He said you need the courage to hold the position and take the risk. (TurtleTrader.com · Topstep)
+  Web page: https://alienspacex.com/ideas/marcus-09-your-own-style-and-courage.html
+
+### 10. Passing it on
+
+At Commodities Corporation he hired and trained Bruce Kovner, who went on to found Caxton Associates. The chain runs from the firm's founder Amos Hostetter to Ed Seykota, to Marcus, to Kovner. Marcus died in Austin, Texas, in March 2023, aged 75.
+
+- **Kovner.** Bruce Kovner trained under him at Commodities Corporation before founding Caxton. (Wikipedia)
+- **The chain.** Amos Hostetter mentored Ed Seykota, who trained Marcus, who mentored Kovner. (Seeking Alpha)
+- **Talent.** He believed elite success needs talent, while competent trading can be learned. (TurtleTrader.com)
+- **2023.** He died in Austin, Texas, on 25 March 2023, aged 75. (Wikipedia)
+  Web page: https://alienspacex.com/ideas/marcus-10-passing-it-on.html
+
+## Special section
+
+**Three confirmations: would he take the trade?** An invented case: you think a drought will cut the corn harvest. Tick each confirmation that is in place and see how he might have treated the trade.
+
+**What is the market telling you? Tap your answer**
+
+- A report says wheat stocks are very low, yet the price falls that day. Answer: Warning sign. If good news for buyers cannot lift the price, the tone is weak.
+- Bad news for the price comes out, and it barely dips before rising again. Answer: Bullish sign. A market that shrugs off bad news has a strong tone.
+- You bought an hour ago and now feel unsure about the trade. Answer: Get out. In doubt, get out; you can always get back in.
+- A friend offers a 'sure thing' that doubles your money every two weeks. Answer: Walk away. His first brush with markets was exactly that promise, and it was false.
+- The fundamentals look great but the chart is still falling. Answer: Wait for the chart. He waited for the chart to confirm the fundamentals.
+
+**Lessons he took from Ed Seykota**
+
+- Stay with the trend. Hold a trend until it changes.
+- Be patient. Wait for clearly defined opportunities.
+- Stops at entry. Set a protective stop when you enter, and move it to lock in profits.
+- Re-enter. Getting back into a trend after a stop is part of the method.
+- No sure things. Ignore anyone who claims a sure thing.
+
+**An honest note.** The headline figure, $30,000 turned into $80 million in under 20 years, is described even by Wikipedia as reputed; it comes from Market Wizards and Martin Schwartz's memoir Pit Bull, not an audit. Accounts of his early years disagree: one says his plywood trade started with $1,400 and his first capital was $3,000, Wikipedia says $7,000. We follow Wikipedia where sources conflict. The report of his death in March 2023 comes from Wikipedia, which cites a video by his son. Our searches found no regulatory action against him. We include this because the library puts integrity first.
+
+Nothing on this page is a trading signal or a recommendation. The case in the tool is invented for teaching.
+
+## In their own words (short quotes)
+
+- “I was doing everything wrong.” (On his early trading, Market Wizards (1989), as quoted by TurtleTrader.com)
+- “You can always get back in.” (On getting out when unsure, as quoted by Topstep)
+
+## Read the originals
+
+Start with his chapter in Jack Schwager's Market Wizards, Blighting Never Strikes Twice. For a short version, read TurtleTrader.com's profile and Topstep's summary of his advice.
+
+- [Michael Marcus (trader)](https://en.wikipedia.org/wiki/Michael_Marcus_(trader)): Born 1947, Johns Hopkins, plywood in 1972, Seykota, Commodities Corporation, and $30,000 to a reputed $80 million.
+- [Michael Marcus](https://www.turtletrader.com/trader-marcus): Meeting Seykota in 1971, 2,500 times in ten years, and three confirmations.
+- [Michael Marcus](https://theshortbear.substack.com/p/michael-marcus): The corn blight bet, losing $42,000, trading as an analyst, the plywood and lumber trades.
+- [How Michael Marcus went from $30K to $80 million](https://www.topstep.com/blog/multiplying-a-50k-account): Stops at entry, getting out when unsure, objectivity, your own style, and courage.
+- [Trading lessons from the great Michael Marcus](https://seekingalpha.com/instablog/43414586-macro-ops/4926172-trading-lessons-from-great-michael-marcus): The teacher chain: Amos Hostetter to Ed Seykota to Michael Marcus to Bruce Kovner.
+- [Caxton Associates](https://en.wikipedia.org/wiki/Caxton_Associates): Kovner trained under Michael Marcus at Commodities Corporation before founding Caxton.
+- [93% of individual traders lost money in equity F&O, FY22 to FY24](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html): India's regulator on how individual derivatives traders fared over three years.
+
+## Words to know
+
+- **Futures**: Contracts to buy or sell something later at a price fixed today.
+- **Price freeze**: A government order stopping prices from rising.
+- **Fundamentals**: The real-world facts behind a price, such as harvests, shortages or interest rates.
+- **Market tone**: How a market reacts to news: strongly, weakly, or the 'wrong' way.
+- **Stop**: An order to get out if the price reaches a set level.
+- **Executive vice-president**: A senior manager just below the top of a company.
+
+## Sources and scope
+
+Sources: Wikipedia (Michael Marcus and Caxton Associates); TurtleTrader.com; The Short Bear; Topstep; Seeking Alpha (Macro Ops); SEBI. Lessons are in our own words.
+
+He traded commodities and currencies for himself and for Commodities Corporation from the early 1970s. His results are reputed, not audited, and accounts of his early years differ. Read the risk note at the top and the honest note in the special section.
+
+## Disclaimer
+
+- For education only. Nothing here is investment, financial, legal or tax advice, or a recommendation to buy, sell or hold any security.
+- Records and figures come from the published sources named on this page and may be revised; check the originals before relying on them.
+- Accuracy is not guaranteed and errors are possible; treat the original sources as correct. No liability is accepted for any loss arising from use of this material. Past results do not predict future ones.
+- Trading risk: short-term trading can lose money quickly, and futures, options and trading on margin can lose more than the money put in. Most individuals who trade lose money. This page describes one professional's career for education; it is intended for adults aged 18 and over.
+- Not registered: this site and its makers are not registered with SEBI, the SEC, the CFTC or any other regulator as an investment adviser, research analyst or commodity trading adviser. Nothing here is a trading signal, a course or a recommendation.
+- Independent and unaffiliated: not endorsed by Michael Marcus's family or estate, Commodities Corporation, Goldman Sachs, Caxton Associates, Jack Schwager, SEBI, or any publication named. All trademarks and copyrights belong to their owners.
+
+Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/marcus.html when you use it.
+
+
+---
+
 # Steve Jobs
 
 > Started Apple in a garage, was fired from it at 30, and came back when it was close to collapse to cut it down to four products before the iMac, iPod and iPhone.

@@ -4564,6 +4564,210 @@
    ]
   },
   {
+   "id": "kovner",
+   "name": "Bruce Kovner",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "A Harvard-trained former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.",
+   "core_idea": "Imagine other worlds. Picture how things could change, and believe it could happen.",
+   "page": "https://alienspacex.com/kovner.html",
+   "markdown": "https://alienspacex.com/md/kovner.md",
+   "big_ideas": [
+    {
+     "title": "From politics to markets",
+     "idea": "Born in Brooklyn in 1945 and raised near Los Angeles, he studied at Harvard and began a doctorate at the Kennedy School, then left. He worked on political campaigns, taught, and drove a cab, which is where he discovered commodities.",
+     "page": "https://alienspacex.com/ideas/kovner-01-from-politics-to-markets.html"
+    },
+    {
+     "title": "$3,000 on a credit card",
+     "idea": "In 1976 he taught himself about markets, and borrowed $3,000 on his credit card to trade. His first big trade, in soybeans in 1977, grew to about $40,000, then fell to about $23,000 before he sold. He said it taught him to respect risk.",
+     "page": "https://alienspacex.com/ideas/kovner-02-3-000-on-a-credit-card.html"
+    },
+    {
+     "title": "Marcus and Commodities Corporation",
+     "idea": "He joined Commodities Corporation as a trader under Michael Marcus, who had learned from Ed Seykota. Marcus showed him that big results were possible. Over the next ten years Kovner averaged about 87% a year, as told in Market Wizards.",
+     "page": "https://alienspacex.com/ideas/kovner-03-marcus-and-commodities-corporation.html"
+    },
+    {
+     "title": "Caxton Associates",
+     "idea": "In 1983 he founded Caxton Associates, one of the first modern global macro hedge funds. It grew so large that it closed to new investors in 1992, and in 2003 handed back 20% of investors' money, worried that size would hurt returns.",
+     "page": "https://alienspacex.com/ideas/kovner-04-caxton-associates.html"
+    },
+    {
+     "title": "Imagine other worlds",
+     "idea": "He said his success came from imagining how the world might be arranged differently, believing it could happen, and staying calm under pressure. He used both economic facts and price action, and trusted breakouts that had no obvious cause.",
+     "page": "https://alienspacex.com/ideas/kovner-05-imagine-other-worlds.html"
+    },
+    {
+     "title": "Know where you get out",
+     "idea": "He set a stop before every trade, at a price that would show the idea was wrong, not at the most he could bear to lose. The distance to that stop then decided how big the trade could be.",
+     "page": "https://alienspacex.com/ideas/kovner-06-know-where-you-get-out.html"
+    },
+    {
+     "title": "Undertrade, undertrade",
+     "idea": "He thought poor position sizing, driven by greed, was the biggest mistake talented traders make. His advice to beginners: trade less than half the size you think is right, risk 1% to 2% at most, and cut size after losses.",
+     "page": "https://alienspacex.com/ideas/kovner-07-undertrade-undertrade.html"
+    },
+    {
+     "title": "When five trades are one bet",
+     "idea": "After a losing year he concluded that correlation, trades that move together, causes many of the worst problems in trading. He began measuring his total risk every day, paired buys with sales, and in the 1987 crash closed all his positions.",
+     "page": "https://alienspacex.com/ideas/kovner-08-when-five-trades-are-one-bet.html"
+    },
+    {
+     "title": "21% a year for 28 years",
+     "idea": "He stepped back from trading in 2008 and retired in 2011, handing Caxton to Andrew Law. He reported a compound return of more than 21% a year, and more than $12 billion returned to investors. In 2012 he set up CAM Capital for his own money.",
+     "page": "https://alienspacex.com/ideas/kovner-09-21-a-year-for-28-years.html"
+    },
+    {
+     "title": "Hard to teach, and giving back",
+     "idea": "He found trading hard to teach: of about thirty people he trained, only four or five became good traders. Away from markets he chairs the Juilliard School's board and has given large sums to music education.",
+     "page": "https://alienspacex.com/ideas/kovner-10-hard-to-teach-and-giving-back.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bruce Kovner",
+     "url": "https://en.wikipedia.org/wiki/Bruce_Kovner"
+    },
+    {
+     "title": "Bruce Kovner (biography)",
+     "url": "https://www.brucekovner.com/"
+    },
+    {
+     "title": "Caxton Associates",
+     "url": "https://en.wikipedia.org/wiki/Caxton_Associates"
+    },
+    {
+     "title": "Bruce Kovner: world trader",
+     "url": "https://the7circles.uk/?p=5361"
+    },
+    {
+     "title": "Bruce Kovner: the world trader",
+     "url": "https://www.elearnmarkets.com/school/units/market-wizards-interviews-with-top-traders/bruce-kovner-the-world-trader"
+    },
+    {
+     "title": "Lessons from Market Wizard Bruce Kovner",
+     "url": "https://newtraderu.com/2016/09/15/lessons-market-wizard-bruce-kovner"
+    },
+    {
+     "title": "A Market Wizard on risk management",
+     "url": "https://www.newtraderu.com/2019/05/06/a-market-wizard-on-risk-managment/"
+    },
+    {
+     "title": "Money management lessons from Bruce Kovner",
+     "url": "https://e.topstep.com/4-smart-money-management-techniques-traders"
+    },
+    {
+     "title": "Bruce Kovner: from $3,000 on a credit card to Caxton",
+     "url": "https://www.turtletrader.com/?p=1948"
+    },
+    {
+     "title": "Caxton founders retire, tap CIO as successor",
+     "url": "https://www.ai-cio.com/news/caxton-founders-retire-tap-cio-as-successor/"
+    },
+    {
+     "title": "Kovner retires as Caxton faces an uncertain future",
+     "url": "https://www.institutionalinvestor.com/article/2bszvai0b3vnle9nc54w0/premium/kovner-retires-as-caxton-faces-an-uncertain-future"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
+   "id": "marcus",
+   "name": "Michael Marcus",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "Lost everything several times, then learned from Ed Seykota, reputedly turned $30,000 into $80 million, and trained Bruce Kovner.",
+   "core_idea": "Survive the start. He lost it all, several times, before it worked.",
+   "page": "https://alienspacex.com/marcus.html",
+   "markdown": "https://alienspacex.com/md/marcus.md",
+   "big_ideas": [
+    {
+     "title": "A judge's son from Providence",
+     "idea": "Born in 1947, he grew up in Providence, Rhode Island; his father was a judge and his mother a teacher. He graduated from Johns Hopkins in 1969 with honours and went on to study psychology at Clark University.",
+     "page": "https://alienspacex.com/ideas/marcus-01-a-judges-son-from-providence.html"
+    },
+    {
+     "title": "Doing everything wrong",
+     "idea": "A fellow student promised to double his money every two weeks. The promise was false, but it got him interested. He made early gains, then borrowed $20,000 from his mother and bet heavily on corn and wheat. One newspaper story turned the market, and he lost $42,000.",
+     "page": "https://alienspacex.com/ideas/marcus-02-doing-everything-wrong.html"
+    },
+    {
+     "title": "Wiped out, again",
+     "idea": "He took a job as a commodity research analyst at a brokerage, where analysts were not supposed to trade. He traded anyway, borrowed, and lost again; one account counts four failed attempts before anything worked.",
+     "page": "https://alienspacex.com/ideas/marcus-03-wiped-out-again.html"
+    },
+    {
+     "title": "Meeting Ed Seykota",
+     "idea": "In October 1971, at his broker's office, he met Ed Seykota, then a young MIT graduate testing trading systems by computer. Marcus credits him most for his success: stay with a trend until it changes, be patient, and manage your money.",
+     "page": "https://alienspacex.com/ideas/marcus-04-meeting-ed-seykota.html"
+    },
+    {
+     "title": "Plywood and the price freeze",
+     "idea": "In 1972 he bought plywood futures with $7,000. When prices were frozen that summer, commodity futures rallied and his stake grew to $12,000. The next year he turned $24,000 into $64,000, after nearly being wiped out by a crackdown on lumber speculators.",
+     "page": "https://alienspacex.com/ideas/marcus-05-plywood-and-the-price-freeze.html"
+    },
+    {
+     "title": "Commodities Corporation",
+     "idea": "He joined Commodities Corporation, a firm that hired traders to trade its own money, and became a founding trader, its chief currency trader and an executive vice-president. Over ten years his company account reportedly grew about 2,500 times.",
+     "page": "https://alienspacex.com/ideas/marcus-06-commodities-corporation.html"
+    },
+    {
+     "title": "Three confirmations",
+     "idea": "His best trades had three things lined up: fundamentals showing a shortage or surplus, a chart moving the same way, and the market reacting to news in a way that fit. If good news could not push a price up, that told him something.",
+     "page": "https://alienspacex.com/ideas/marcus-07-three-confirmations.html"
+    },
+    {
+     "title": "In doubt, get out",
+     "idea": "He set his exit when he entered, because that is when he was most objective. If he lost confidence in a trade, he got out, knowing he could always get back in, and often did the next day with a clearer head.",
+     "page": "https://alienspacex.com/ideas/marcus-08-in-doubt-get-out.html"
+    },
+    {
+     "title": "Your own style, and courage",
+     "idea": "He believed each trader must find a style that fits their personality; he knew brilliant traders whose methods would have failed for him. And he said trading takes courage: to try, to fail, to hold a position and to keep going.",
+     "page": "https://alienspacex.com/ideas/marcus-09-your-own-style-and-courage.html"
+    },
+    {
+     "title": "Passing it on",
+     "idea": "At Commodities Corporation he hired and trained Bruce Kovner, who went on to found Caxton Associates. The chain runs from the firm's founder Amos Hostetter to Ed Seykota, to Marcus, to Kovner. Marcus died in Austin, Texas, in March 2023, aged 75.",
+     "page": "https://alienspacex.com/ideas/marcus-10-passing-it-on.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Michael Marcus (trader)",
+     "url": "https://en.wikipedia.org/wiki/Michael_Marcus_(trader)"
+    },
+    {
+     "title": "Michael Marcus",
+     "url": "https://www.turtletrader.com/trader-marcus"
+    },
+    {
+     "title": "Michael Marcus",
+     "url": "https://theshortbear.substack.com/p/michael-marcus"
+    },
+    {
+     "title": "How Michael Marcus went from $30K to $80 million",
+     "url": "https://www.topstep.com/blog/multiplying-a-50k-account"
+    },
+    {
+     "title": "Trading lessons from the great Michael Marcus",
+     "url": "https://seekingalpha.com/instablog/43414586-macro-ops/4926172-trading-lessons-from-great-michael-marcus"
+    },
+    {
+     "title": "Caxton Associates",
+     "url": "https://en.wikipedia.org/wiki/Caxton_Associates"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
    "id": "jobs",
    "name": "Steve Jobs",
    "section": "leaders",
