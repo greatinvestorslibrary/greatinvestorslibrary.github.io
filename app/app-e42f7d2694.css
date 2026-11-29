@@ -1137,6 +1137,34 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .ava:not(.a-timeline){color:#111513} }
 @media print{.topbar,.sect,.nextp,.pathnext,#toTop,.toast,.search,#qres,figure.dg,figure.trfig,.trtiles,footer .disc,.tl-ctrl,.qcrow,.bwnav{display:none!important}details{display:block}details>*{display:block!important}body{background:#fff;color:#000;font-size:11pt}a{color:#000;text-decoration:none}.wrap{max-width:none;padding:0}}
 .iod-x:empty{min-height:2.9em}
+/* new header and warm paper background, 29 Nov 2026 */
+@media (prefers-color-scheme: light){ :root:not([data-pack="timeline"]){--paper:#f7f5ef} :root:not([data-pack="timeline"]) body{background-color:#f7f5ef} }
+:root[data-theme="light"]:not([data-pack="timeline"]){--paper:#f7f5ef}
+.sect.sect2{display:block;padding:0;border-bottom:0;background:var(--card,#fff);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.sect2 .sb{display:flex;align-items:center;justify-content:space-between;max-width:900px;margin:0 auto;padding:10px 16px 8px;min-height:0}
+.sect2 .brand{display:inline-flex;align-items:center;justify-content:flex-start;min-height:0;padding:0;font:700 1.08rem/1.2 Georgia,"Times New Roman",serif;color:var(--ink);white-space:nowrap;box-shadow:none}
+.sect2 .brand span{color:#2e6b4f;margin-left:.28em}
+.sect2 .sq{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;border-radius:50%;padding:0;background:none;border:0;cursor:pointer}
+.sect2 .sq svg{width:24px;height:24px;fill:none;stroke:#7a7f87;stroke-width:2.2;stroke-linecap:round}
+.sect2 .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#ede9df;border-top:1px solid rgba(0,0,0,.05)}
+.sect2 .st>*{position:relative;display:flex;align-items:center;justify-content:center;min-height:50px;padding:0 4px;font:600 1.02rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;color:#3d4148;text-decoration:none;white-space:nowrap;background:none;border:0}
+.sect2 .st .on{color:#1f5a3d;box-shadow:inset 0 -3px 0 #2e6b4f}
+.sect2 .st .on::after{display:none}
+.sect2 .more{display:block;padding:0}
+.sect2 .more>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:6px;min-height:50px;cursor:pointer;font:600 1.02rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;color:#3d4148}
+.sect2 .more>summary::-webkit-details-marker{display:none}
+.sect2 .more>summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px)}
+.sect2 .more[open]>summary::after{transform:rotate(-135deg) translateY(-1px)}
+.sect2 .mm{position:absolute;right:6px;top:100%;z-index:40;min-width:220px;background:var(--card,#fff);border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:6px 0;display:flex;flex-direction:column}
+.sect2 .mm a{display:block;padding:12px 16px;font:500 1rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap;text-align:left}
+.sect2 .mm a+a{border-top:1px solid var(--rule)}
+@media (max-width:360px){.sect2 .st>*,.sect2 .more>summary{font-size:.92rem}.sect2 .brand{font-size:1rem}}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .sect2{background:#161b18} :root:not([data-theme="light"]) .sect2 .st{background:#1e2421;border-top-color:rgba(255,255,255,.06)} :root:not([data-theme="light"]) .sect2 .st>*,:root:not([data-theme="light"]) .sect2 .more>summary{color:#c9ced3} :root:not([data-theme="light"]) .sect2 .st .on{color:#7fcfa6;box-shadow:inset 0 -3px 0 #7fcfa6} :root:not([data-theme="light"]) .sect2 .brand span{color:#7fcfa6} }
+.sect.sect2>.sb{display:flex;justify-content:space-between;align-items:center;min-height:0;padding:8px 12px 6px 16px}
+.sect2 .brand,.sect2 .brand:hover,.sect2 .brand span{text-decoration:none!important}
+.sect2 .brand{display:inline-block!important;gap:0!important;margin-right:auto;text-align:left}
+.home>.sect.sect2{margin-top:-18px}
+.sect2 .brand{margin-left:0!important}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
