@@ -3,7 +3,7 @@ const D = window.__D;if(window.__LITE_TAG){(function(){var U="data/full-"+window
 function full(){if(!LD){LD=fetch(U).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(F){for(var k in F.packs)D.packs[k]=F.packs[k];["timeline","timelineUK","journey","profiles","checklistSeed"].forEach(function(k){if(F[k])D[k]=F[k]});window.__LITE=false;SI.v=null;var q=document.getElementById("q");if(q&&q.value)q.dispatchEvent(new Event("input",{bubbles:true}));}).catch(function(){LD=null;});}return LD||Promise.reject();}
 window.__fullData=full;
 searchIndex=function(){if(window.__LITE){full();return[];}return SI();};
-var NV=navigate;navigate=function(r){if(window.__LITE&&r&&r.page!=="home"){var a=document.getElementById("app");if(a&&!a.firstChild)a.innerHTML='<p style="text-align:center;padding:30vh 0;color:#888">Loading…</p>';var p=full();if(p&&p.then)p.then(function(){NV(r)},function(){location.reload()});return;}NV(r);if(window.__LITE)setTimeout(function(){(window.requestIdleCallback||function(f){f()})(function(){full()})},1500);};
+var NV=navigate;navigate=function(r){if(window.__LITE&&r&&r.page!=="home"){var a=document.getElementById("app");if(a&&!a.firstChild)a.innerHTML='<p style="text-align:center;padding:30vh 0;color:#888">Loading…</p>';var p=full();if(p&&p.then)p.then(function(){NV(r)},function(){location.reload()});return;}NV(r);};
 document.addEventListener("focusin",function(e){if(e.target&&e.target.id==="q"&&window.__LITE)full();});})();}
 const PACKS = D.packs;
 const ORDER = ["buffett", "munger", "lynch"];
@@ -2159,7 +2159,7 @@ function searchHTML(q){ q=q.trim().toLowerCase(); if(q.length<2) return "";
 /* countries: add an entry here when the first investor from a new country joins; the row grows on its own */
 /* (COUNTRIES moved to people.py -> reg.js) */
 V4.country = V4.country || COUNTRIES[0].id;
-function homeHTML(){ const total=INV.reduce((s,pid)=>s+Object.keys(PACKS[pid].nuggets).length+PACKS[pid].themes.length,0);
+function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Object.keys(PACKS[pid].nuggets).length?PACKS[pid].nN:Object.keys(PACKS[pid].nuggets).length)+PACKS[pid].themes.length,0);
   const C=COUNTRIES.find(c=>c.id===V4.country)||COUNTRIES[0], TRD=C.id==="traders", LDR=C.id==="leaders", MODE=TRD?"trd":LDR?"ldr":"inv"; if(MODE==="inv") V4.lastInv=C.id;
   const tab=(k,t,c)=>k===MODE?`<span class="s-${k} on" aria-current="page">${t}</span>`:`<a class="s-${k}" href="#${k==="inv"?"":c}" data-country="${esc(c)}">${t}</a>`;
   const big=(k,c,ei,t,sub)=>`<button type="button" class="big${k===MODE?" on":""}" data-country="${esc(c)}" aria-pressed="${k===MODE}"><span class="ei">${ei}</span><span><b>${t}</b><small>${sub}</small></span></button>`;
@@ -2215,6 +2215,7 @@ function iodPick(MODE){ const sec=id=>new Set(((COUNTRIES.find(c=>c.id===id)||{}
 function iodFill(again){ const el=document.querySelector(".iod-x[data-iod]"); if(!el||el.textContent) return;
   const [pid,num]=el.dataset.iod.split("|"), t=((D.packs[pid]||{}).themes||[]).find(t=>String(t.num)===num);
   if(t&&t.idea){ el.textContent=iodShort(t.idea); return; }
+  if(!again && window.__IOD){ fetch(window.__IOD).then(r=>r.json()).then(M=>{ const x=(M[pid]||{})[num]; if(x){ el.textContent=x; } }).catch(()=>{}); return; }
   if(!again && window.__fullData){ try{ window.__fullData().then(()=>iodFill(true),()=>{}); }catch(e){} } }
 function iodHTML(MODE){ const k=iodPick(MODE); if(!k) return ""; const [pid,num,title]=k, p=D.packs[pid], t=(p.themes||[]).find(t=>t.num===num)||{};
   setTimeout(()=>iodFill(false),0);
