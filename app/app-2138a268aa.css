@@ -1130,6 +1130,12 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 .doorwrap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.doorside{padding:12px;border:1px solid var(--rule);border-radius:14px;background:var(--card);transition:opacity .4s}.doorside.dim{opacity:.45}.doorside b{display:block;margin-bottom:6px}.doorside ul{margin:0;padding-left:18px;font-size:.92rem;line-height:1.4}.doorside li{margin:4px 0}@media (max-width:420px){.doorwrap{grid-template-columns:1fr}}
 
 .jint p{margin:0 0 1.1em;font-size:1.05rem;line-height:1.6}.jint p:last-child{margin-bottom:.4em}.jint b{color:var(--ink)}
+/* grok review, 29 Nov 2026 */
+.riskban.rb-s{padding:10px 14px}.riskban.rb-s>b{display:inline}.riskban.rb-s>span{font-size:.92rem}.riskban.rb-s details{margin-top:4px}.riskban.rb-s summary{cursor:pointer;font-weight:600;font-size:.88rem}.riskban.rb-s details p{margin:.5em 0 0;font-size:.9rem}
+.starth{margin:22px 0 10px;text-align:left;clear:both;position:relative}.starth .sech{margin-bottom:10px}.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.pathc{border:1px solid var(--rule);border-radius:14px;padding:10px 12px;background:var(--card)}.pathc b{display:block;font-size:.95rem;margin-bottom:4px}.pathc ol{margin:0;padding-left:18px;font-size:.9rem;line-height:1.5}@media (max-width:640px){.paths{grid-template-columns:1fr}}
+.pathnext{margin:18px 0 8px;padding:12px 14px;border:1px solid var(--rule);border-radius:14px;background:var(--card);display:flex;flex-direction:column;gap:8px;align-items:flex-start}.pathnext small{color:var(--muted)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .ava:not(.a-timeline){color:#111513} }
+@media print{.topbar,.sect,.nextp,.pathnext,#toTop,.toast,.search,#qres,figure.dg,figure.trfig,.trtiles,footer .disc,.tl-ctrl,.qcrow,.bwnav{display:none!important}details{display:block}details>*{display:block!important}body{background:#fff;color:#000;font-size:11pt}a{color:#000;text-decoration:none}.wrap{max-width:none;padding:0}}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
