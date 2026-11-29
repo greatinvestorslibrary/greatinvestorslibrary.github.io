@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 47 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
+- [Great investors (interactive)](https://alienspacex.com/): 49 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -95,6 +95,8 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Ratan Tata](https://alienspacex.com/ratantata.html): Started on the shop floor at Tata Steel, led the Tata Group for 21 years as India opened up, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
 - [Andy Grove](https://alienspacex.com/grove.html): A refugee from Hungary who was at Intel from its first day, took it out of memory chips into microprocessors, and wrote Only the Paranoid Survive.
 - [Sam Walton](https://alienspacex.com/walton.html): Lost his first store when the landlord took it back, opened the first Walmart in 1962, and built America's biggest retailer on low prices and shared profits.
+- [Satya Nadella](https://alienspacex.com/nadella.html): Joined Microsoft in 1992, became its chief executive in 2014 when it looked like a fading giant, made peace with old rivals, wrote off a failed phone business and bet on the cloud and AI.
+- [Yvon Chouinard](https://alienspacex.com/chouinard.html): A self-taught blacksmith who told climbers to stop buying his best seller, built Patagonia almost by accident, nearly lost it by growing too fast, and in 2022 gave it away to fight climate change.
 
 ## Timelines
 
