@@ -1136,6 +1136,7 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 .pathnext{margin:18px 0 8px;padding:12px 14px;border:1px solid var(--rule);border-radius:14px;background:var(--card);display:flex;flex-direction:column;gap:8px;align-items:flex-start}.pathnext small{color:var(--muted)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .ava:not(.a-timeline){color:#111513} }
 @media print{.topbar,.sect,.nextp,.pathnext,#toTop,.toast,.search,#qres,figure.dg,figure.trfig,.trtiles,footer .disc,.tl-ctrl,.qcrow,.bwnav{display:none!important}details{display:block}details>*{display:block!important}body{background:#fff;color:#000;font-size:11pt}a{color:#000;text-decoration:none}.wrap{max-width:none;padding:0}}
+.iod-x:empty{min-height:2.9em}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
