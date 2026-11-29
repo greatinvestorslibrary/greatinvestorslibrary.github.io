@@ -16,7 +16,7 @@ Jeff Bezos left a well-paid Wall Street job at 30 to sell books online from a re
 
 - **24**: yearly shareholder letters, 1997 to 2020
 - **$148m → $386bn**: Amazon's sales from 1997 to 2020
-- **6**: years of losses before its first profitable year, 2003
+- **9**: years of losses, 1994 to 2002, before its first profitable year, 2003
 - **Day 1**: the idea he repeated every year: stay like a start-up
 
 ## Track record

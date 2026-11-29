@@ -16,7 +16,7 @@ Andy Grove survived the Nazi and Soviet occupations of Hungary as a child, fled 
 
 - **1956**: the year he fled Hungary
 - **1968**: joined Intel on the day it was founded
-- **$1.9bn → $26.3bn**: Intel's sales from his first to his last year as CEO
+- **$1.9bn → $26.3bn**: Intel's sales, 1987 to 1998, the year he handed over as CEO
 - **44%**: a year to shareholders while he was CEO, as Fortune reported
 
 ## Track record
