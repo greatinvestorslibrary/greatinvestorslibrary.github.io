@@ -2,7 +2,7 @@
 
 > Ran his own firm for 68 years, found great companies by talking to everyone around them, and held Motorola for nearly half a century.
 
-Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-11-28
+Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-11-29
 
 ## Core idea
 

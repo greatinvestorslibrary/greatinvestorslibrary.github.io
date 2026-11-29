@@ -2,7 +2,7 @@
 
 > Built the companies behind OPPO and vivo, then turned investor: buy businesses you understand, never borrow, and keep a list of things you won't do.
 
-Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-11-28
+Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-11-29
 
 ## Core idea
 

@@ -2,7 +2,7 @@
 
 > Buffett's partner for over forty years, and the clearest thinker on why smart people make bad decisions.
 
-Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-11-28
+Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-11-29
 
 ## Core idea
 
