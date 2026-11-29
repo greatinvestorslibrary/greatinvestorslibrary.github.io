@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 45 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
+- [Great investors (interactive)](https://alienspacex.com/): 47 investors across the USA, UK, China, India, Japan and the wider world, plus traders and business leaders
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -93,6 +93,8 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Steve Jobs](https://alienspacex.com/jobs.html): Started Apple in a garage, was fired from it at 30, and came back when it was close to collapse to cut it down to four products before the iMac, iPod and iPhone.
 - [Jeff Bezos](https://alienspacex.com/bezos.html): Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and grew it into one of the largest companies in the world.
 - [Ratan Tata](https://alienspacex.com/ratantata.html): Started on the shop floor at Tata Steel, led the Tata Group for 21 years as India opened up, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
+- [Andy Grove](https://alienspacex.com/grove.html): A refugee from Hungary who was at Intel from its first day, took it out of memory chips into microprocessors, and wrote Only the Paranoid Survive.
+- [Sam Walton](https://alienspacex.com/walton.html): Lost his first store when the landlord took it back, opened the first Walmart in 1962, and built America's biggest retailer on low prices and shared profits.
 
 ## Timelines
 

@@ -5174,6 +5174,350 @@
      "url": "https://yourstory.com/2021/03/supreme-court-upholds-tata-sons-decision-remove-chairman-cyrus-mistry"
     }
    ]
+  },
+  {
+   "id": "grove",
+   "name": "Andy Grove",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "A refugee from Hungary who was at Intel from its first day, took it out of memory chips into microprocessors, and wrote Only the Paranoid Survive.",
+   "core_idea": "Face reality. Ask what a new boss would do, then do it yourself.",
+   "page": "https://alienspacex.com/grove.html",
+   "markdown": "https://alienspacex.com/md/grove.md",
+   "big_ideas": [
+    {
+     "title": "A childhood in hiding",
+     "idea": "He was born András Gróf in Budapest in 1936 to a Jewish family. As a child he survived the German and then the Soviet occupations of Hungary, and he grew up with significant hearing loss.",
+     "page": "https://alienspacex.com/ideas/grove-01-a-childhood-in-hiding.html"
+    },
+    {
+     "title": "Swimming across",
+     "idea": "When the Soviets crushed the Hungarian Revolution in 1956, he fled to Austria with thousands of others and reached the United States in 1957, knowing little English and with only a few dollars. His memoir is called Swimming Across.",
+     "page": "https://alienspacex.com/ideas/grove-02-swimming-across.html"
+    },
+    {
+     "title": "From physics to Intel",
+     "idea": "He studied at City College of New York, earned a PhD at Berkeley in 1963, and wrote a textbook on semiconductors. In 1968 he joined Robert Noyce and Gordon Moore at Intel on the day it was founded.",
+     "page": "https://alienspacex.com/ideas/grove-03-from-physics-to-intel.html"
+    },
+    {
+     "title": "High output management",
+     "idea": "In his 1983 book High Output Management he argued that a manager's output is the output of the team, not the manager's own work. Spend time where it has the most leverage, hold regular one-to-ones, and set objectives and key results.",
+     "page": "https://alienspacex.com/ideas/grove-04-high-output-management.html"
+    },
+    {
+     "title": "The memory crisis",
+     "idea": "Intel had invented the memory chips the computer industry used, but by 1985 Japanese makers were selling them cheaper. Intel lost money for three quarters, laid people off, closed plants and cut pay. It earned one cent a share for the year.",
+     "page": "https://alienspacex.com/ideas/grove-05-the-memory-crisis.html"
+    },
+    {
+     "title": "Walk out the door",
+     "idea": "In mid-1985 he asked Gordon Moore what a new chief executive would do if the board threw them out. Moore said he would get Intel out of memories. Grove asked why they should not walk out the door, come back in, and do it themselves.",
+     "page": "https://alienspacex.com/ideas/grove-06-walk-out-the-door.html"
+    },
+    {
+     "title": "10× forces",
+     "idea": "He called a change that is ten times bigger than the usual competitive pressures a 10× force, and the moment a company must respond a strategic inflection point. He said it is not a point at all but a long, tortuous struggle.",
+     "page": "https://alienspacex.com/ideas/grove-07-10-forces.html"
+    },
+    {
+     "title": "Betting on microprocessors",
+     "idea": "Intel put its factories and future into microprocessors, the chips that run computers. The 386 arrived in 1985 and the Pentium in 1993. He persuaded IBM to use Intel chips, and Intel advertised straight to consumers.",
+     "page": "https://alienspacex.com/ideas/grove-08-betting-on-microprocessors.html"
+    },
+    {
+     "title": "The Pentium bug",
+     "idea": "In 1994 a professor found that the new Pentium chip sometimes divided numbers wrongly. Intel called it minor and offered replacements only to some users; IBM stopped selling Pentium computers. On 20 December Intel agreed to replace every chip, at a cost of $475 million.",
+     "page": "https://alienspacex.com/ideas/grove-09-the-pentium-bug.html"
+    },
+    {
+     "title": "Only the paranoid survive",
+     "idea": "He was Intel's chief executive from 1987 to 1998, as its sales grew from $1.9 billion to $26.3 billion, and TIME's Man of the Year in 1997. His 1996 book, Only the Paranoid Survive, warned companies to watch for the changes that can kill them. He died in 2016, aged 79.",
+     "page": "https://alienspacex.com/ideas/grove-10-only-the-paranoid-survive.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Andrew S. Grove",
+     "url": "https://www.britannica.com/biography/Andrew-S-Grove"
+    },
+    {
+     "title": "Remembering Andy S. Grove",
+     "url": "https://computerhistory.org/blog/remembering-andy-s-grove/"
+    },
+    {
+     "title": "Andrew S. Grove",
+     "url": "https://kids.britannica.com/students/article/Andrew-S-Grove/311533"
+    },
+    {
+     "title": "Grove, Andy 1936–",
+     "url": "https://www.encyclopedia.com/economics/news-wires-white-papers-and-books/grove-andy-1936"
+    },
+    {
+     "title": "Grove, Andrew Stephen",
+     "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/grove-andrew-stephen"
+    },
+    {
+     "title": "Grove, Andrew S.",
+     "url": "https://www.encyclopedia.com/education/economics-magazines/grove-andrew-s"
+    },
+    {
+     "title": "Andrew S. Grove (memoir)",
+     "url": "https://www.nap.edu/read/24773/chapter/23"
+    },
+    {
+     "title": "In memoriam: Andy Grove",
+     "url": "https://chemistry.berkeley.edu/node/1833"
+    },
+    {
+     "title": "Andy Grove: visionary CEO",
+     "url": "https://engineering.berkeley.edu/andy-grove-visionary-ceo/"
+    },
+    {
+     "title": "About Andy Grove",
+     "url": "https://www.ccny.cuny.edu/engineering/about-andy-grove"
+    },
+    {
+     "title": "Intel annual report 1985",
+     "url": "https://intel.com/content/www/us/en/history/history-1985-annual-report.html"
+    },
+    {
+     "title": "Intel annual report, financial summary",
+     "url": "https://capedge.com/filing/s3-content/0001047469-99-011450/4"
+    },
+    {
+     "title": "Intel revenue history",
+     "url": "https://tickerleague.com/companies/INTC/financials/revenue"
+    },
+    {
+     "title": "Book excerpt: Escape from Budapest",
+     "url": "https://fortune.com/article/book-excerpt-escape-from-budapest/"
+    },
+    {
+     "title": "A very important strategic question to ask yourself",
+     "url": "https://sunwords.com/2012/07/16/a-very-important-strategic-question-to-ask-yourself/"
+    },
+    {
+     "title": "Walk out the door and walk back in (column)",
+     "url": "https://www.inkl.com/news/chicago-tribune-phil-rosenthal-column-1cb638b2-be7d-4167-b653-d9257a7d6834"
+    },
+    {
+     "title": "Andy Grove on the value of facing reality",
+     "url": "https://fs.blog/andy-grove-value-facing-reality/"
+    },
+    {
+     "title": "Intel's three-year struggle",
+     "url": "https://risewithdrew.com/intels-three-year-struggle-how-andy-groves-hard-pivot-made-intel-a-giant/"
+    },
+    {
+     "title": "Andy Grove on the importance of an outsider's perspective",
+     "url": "https://awealthofcommonsense.com/2016/03/andy-grove-on-the-importance-of-an-outsiders-perspective/"
+    },
+    {
+     "title": "Only the Paranoid Survive (book notes)",
+     "url": "https://commoncog.com/only-the-paranoid-survive/"
+    },
+    {
+     "title": "Exploiting crisis points (talk)",
+     "url": "https://infinite.mit.edu/video/andrew-grove-%E2%80%9Cexploiting-crisis-points-challenging-every-company-and-career-mit-sloan-industry"
+    },
+    {
+     "title": "High Output Management",
+     "url": "https://en.wikipedia.org/wiki/High_Output_Management"
+    },
+    {
+     "title": "High Output Management: 8 key takeaways",
+     "url": "https://mooncamp.com/blog/high-output-management-book-summary"
+    },
+    {
+     "title": "High Output Management (book note)",
+     "url": "https://echai.ventures/startingup/r/high-output-management--t5-su-people-r026"
+    },
+    {
+     "title": "Pentium FDIV bug",
+     "url": "https://en.wikipedia.org/wiki/Pentium_FDIV_bug"
+    },
+    {
+     "title": "30 years since the Pentium FDIV bug",
+     "url": "https://tomshardware.com/pc-components/cpus/its-been-30-years-since-intels-infamous-pentium-fdiv-bug-reared-its-ugly-head-a-math-bug-caused-intels-first-cpu-recall"
+    },
+    {
+     "title": "Pentium division bug affair",
+     "url": "https://blogs.mathworks.com/cleve/?p=662"
+    },
+    {
+     "title": "'Minor' chip flaw: major cost for Intel",
+     "url": "https://www.themoscowtimes.com/archive/minor-chip-flaw-major-cost-for-intel"
+    }
+   ]
+  },
+  {
+   "id": "walton",
+   "name": "Sam Walton",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Lost his first store when the landlord took it back, opened the first Walmart in 1962, and built America's biggest retailer on low prices and shared profits.",
+   "core_idea": "Cut the price. Half the profit per item, three times the sales.",
+   "page": "https://alienspacex.com/walton.html",
+   "markdown": "https://alienspacex.com/md/walton.md",
+   "big_ideas": [
+    {
+     "title": "An Oklahoma farm boy",
+     "idea": "He was born in 1918 to a farming family near Kingfisher, Oklahoma. He served as an Army captain in an intelligence unit during the Second World War, and married Helen Robson in 1943.",
+     "page": "https://alienspacex.com/ideas/walton-01-an-oklahoma-farm-boy.html"
+    },
+    {
+     "title": "A store in Newport",
+     "idea": "In 1945 he bought a Ben Franklin variety store in Newport, Arkansas, with $5,000 of his own and $20,000 borrowed from his father-in-law. He ignored the franchise's rules, bought cheaper goods straight from makers, and in three years lifted sales from $80,000 to $225,000.",
+     "page": "https://alienspacex.com/ideas/walton-02-a-store-in-newport.html"
+    },
+    {
+     "title": "The lost lease",
+     "idea": "The Newport store did so well that the landlord refused to renew the lease and gave the shop to his own son. Walton sold up for $50,000, moved to Bentonville, and opened Walton's Five and Dime in 1950, this time with a 99-year lease.",
+     "page": "https://alienspacex.com/ideas/walton-03-the-lost-lease.html"
+    },
+    {
+     "title": "Cut the price, sell more",
+     "idea": "In Newport he learned that an item priced at $1.00 sold three times as many as at $1.20. He made only half the profit on each, but far more in total. Buying direct from makers, instead of through a middleman who added about 25%, let him go lower still.",
+     "page": "https://alienspacex.com/ideas/walton-04-cut-the-price-sell-more.html"
+    },
+    {
+     "title": "The first Walmart",
+     "idea": "By the early 1960s he and his brother Bud owned 16 variety stores. When the Ben Franklin chain turned down his idea for discount stores, he did it himself: the first Wal-Mart Discount City opened in Rogers, Arkansas, on 2 July 1962, the same year Kmart and Target began.",
+     "page": "https://alienspacex.com/ideas/walton-05-the-first-walmart.html"
+    },
+    {
+     "title": "Big stores in small towns",
+     "idea": "Other chains thought rural America too thinly populated for big stores. He opened large discount stores in small towns, near roads that people from neighbouring towns could drive along, and kept costs low with his own warehouses.",
+     "page": "https://alienspacex.com/ideas/walton-06-big-stores-in-small-towns.html"
+    },
+    {
+     "title": "Associates as partners",
+     "idea": "He called his staff associates and treated them as partners, sharing profits with them. Walmart went public in 1970 at $16.50 a share.",
+     "page": "https://alienspacex.com/ideas/walton-07-associates-as-partners.html"
+    },
+    {
+     "title": "The hula on Wall Street",
+     "idea": "He made work fun. He bet a colleague that Walmart's pre-tax profit would reach 8%; when it did, he danced the hula on Wall Street in a grass skirt. Celebrating success was one of his ten rules.",
+     "page": "https://alienspacex.com/ideas/walton-08-the-hula-on-wall-street.html"
+    },
+    {
+     "title": "Ten rules",
+     "idea": "In his autobiography he wrote ten rules that worked for him: commit, share, motivate, communicate, appreciate, celebrate, listen, exceed expectations, control expenses and swim upstream. He said they were not the Ten Commandments of business.",
+     "page": "https://alienspacex.com/ideas/walton-09-ten-rules.html"
+    },
+    {
+     "title": "America's biggest retailer",
+     "idea": "Walmart grew from 125 stores in 1975 to 882 in 1985. Forbes named him the richest man in America in 1985, and in 1990 Walmart became the country's largest retailer. He stepped down as chief executive in 1988, received the Presidential Medal of Freedom in 1992, and died that April.",
+     "page": "https://alienspacex.com/ideas/walton-10-americas-biggest-retailer.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sam Walton",
+     "url": "https://www.britannica.com/money/Sam-Walton"
+    },
+    {
+     "title": "Sam Walton",
+     "url": "https://kids.britannica.com/students/article/Sam-Walton/314068"
+    },
+    {
+     "title": "Sam Walton",
+     "url": "https://www.biography.com/business-leaders/sam-walton"
+    },
+    {
+     "title": "Sam Walton biography",
+     "url": "https://www.entrepreneur.com/growing-a-business/sam-walton-biography/197560"
+    },
+    {
+     "title": "Sam Walton (1918–1992)",
+     "url": "https://encyclopediaofarkansas.net/?p=3701"
+    },
+    {
+     "title": "Walton, Samuel Moore (1918–1992)",
+     "url": "https://www.okhistory.org/publications/enc/entry?entry=WA015"
+    },
+    {
+     "title": "The Walton brothers",
+     "url": "https://historicmissourians.shsmo.org/?p=4095"
+    },
+    {
+     "title": "Sam Walton (research starter)",
+     "url": "https://ebsco.com/research-starters/history/sam-walton"
+    },
+    {
+     "title": "Walton, Samuel Moore ('Sam')",
+     "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/walton-samuel-moore-sam"
+    },
+    {
+     "title": "Walton, Sam",
+     "url": "https://www.encyclopedia.com/people/social-sciences-and-law/business-leaders/sam-walton"
+    },
+    {
+     "title": "Sam Walton",
+     "url": "https://en.wikipedia.org/wiki/Sam_Walton"
+    },
+    {
+     "title": "History of Walmart",
+     "url": "https://en.wikipedia.org/wiki/History_of_Walmart"
+    },
+    {
+     "title": "Our history",
+     "url": "https://corporate.walmart.com/about/history"
+    },
+    {
+     "title": "10 rules for building a better business",
+     "url": "https://corporate.walmart.com/about/sam-walton/10-rules-for-building-a-better-business"
+    },
+    {
+     "title": "Sam Walton's ten rules",
+     "url": "https://ame.org/node/37198"
+    },
+    {
+     "title": "Sam Walton and the Wal-Mart timeline",
+     "url": "https://www.pbs.org/newshour/updates/business-july-dec04-timeline_08-20/"
+    },
+    {
+     "title": "Sam Walton",
+     "url": "https://www.pbs.org/newshour/economy/business-july-dec04-sam-walton_08-20"
+    },
+    {
+     "title": "History of Walmart: timeline and facts",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/history-walmart-company-timeline-facts-163700296.html"
+    },
+    {
+     "title": "Walmart's success story by the numbers",
+     "url": "https://www.aol.com/walmart-success-story-numbers-120016629.html"
+    },
+    {
+     "title": "Lessons from Made in America",
+     "url": "https://www.rightattitudes.com/2015/11/10/cost-price-competitive-advantage/"
+    },
+    {
+     "title": "Sam Walton's early years (magazine feature)",
+     "url": "https://issuu.com/ayisaboutyou/docs/amp_january_2023/s/17901357"
+    },
+    {
+     "title": "Operation Rollback: Wal-Mart's world of business",
+     "url": "https://www.thenation.com/?p=77330"
+    },
+    {
+     "title": "Discounting dynamo: Sam Walton",
+     "url": "https://time.com/archive/6734187/discounting-dynamo-sam-walton"
+    },
+    {
+     "title": "The two sides of the Sam Walton legacy",
+     "url": "https://time.com/archive/6720060/the-two-sides-of-the-sam-walton-legacy"
+    },
+    {
+     "title": "Wage and means (fact check)",
+     "url": "https://www.snopes.com/fact-check/wage-and-means/"
+    },
+    {
+     "title": "Everyday low vices",
+     "url": "https://washingtonmonthly.com/2006/04/01/everyday-low-vices-2/"
+    }
+   ]
   }
  ]
 }
