@@ -138,6 +138,7 @@ Over a decade, what management does with the profit it keeps counts for more tha
 - **The 1924 insight.** Edgar Lawrence Smith set out to show bonds beat shares and found the opposite, because companies keep part of their profit and compound it. Retained earnings are the engine. Everything else is commentary. (2019)
 - **Deferred tax is an interest-free loan.** Tax owed on unrealised gains stays invested and working until the day you sell. Each sale ends that loan. (2018)
 - **Options that reward hoarding.** A fixed-price option gains value when a manager simply retains earnings, with no skill involved. Watch how pay is set where profits pile up. (2005)
+- **The biggest tax bill in America.** Berkshire paid $26.8 billion of US income tax for 2024, about 5% of what all American companies paid, and more than $101 billion since 1965. In his first years in charge it paid nothing, which he called an embarrassment. (2024)
   Web page: https://alienspacex.com/ideas/buffett-08-capital-allocation-what-happens-to-retained-profit.html
 
 ### 9. Acquisitions: a test for any company that buys others
@@ -171,6 +172,7 @@ He looks for people who run a company as if it were their family's only asset, a
 - **The ratchet.** Pay committees compare with peers, nobody wants to be below average, and so the average climbs every year. (2005)
 - **Candour.** Spin travels inward: tell the public a flattering story for long enough and you start to believe it. He writes each letter as he would want to be written to if a relative ran the business and he were the absent owner. (1995 · 2023)
 - **No thumb-sucking.** Munger's term for putting off the correction of a mistake. He calls delay the cardinal sin, worse than the original error. He adds that he never looks at where a candidate went to school. (2024)
+- **Say the word.** In his letters from 2019 to 2023 he used the words “mistake” or “error” 16 times. Many other huge companies never used either. He has sat on boards where “mistake” or “wrong” were forbidden words. (2024)
   Web page: https://alienspacex.com/ideas/buffett-10-managers-pay-and-boards.html
 
 ### 11. Accounting: read like an owner
@@ -204,6 +206,7 @@ Every letter returns to insurance. The ideas carry over to any business that tak
 - **A weak reinsurer is no protection.** Cheap cover from a party that may not pay is expensive. The same holds for any guarantee. (2002)
 - **A revolving fund.** Accounts show float as a debt due. In practice it is replaced as it is paid out, so its economic burden is far lower than the stated figure, as long as underwriting holds. (2012 to 2016)
 - **The long tail.** The true cost of some policies is not known for decades. Optimism has no place in pricing them. (2024)
+- **Twenty years of float.** Over two decades the insurance business made $32 billion after tax from underwriting, about 3.3 cents per dollar of sales, while float grew from $46 billion to $171 billion. (2024)
   Web page: https://alienspacex.com/ideas/buffett-12-insurance-float-and-the-discipline-of-saying-no.html
 
 ### 13. Mistakes: his own list

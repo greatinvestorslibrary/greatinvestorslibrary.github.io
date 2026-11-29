@@ -1,4 +1,4 @@
-# The Alien's Guide to Earth: full text of every investor, trader and business leader page
+# The Alien's Guide to Earth: full text of every investor, trader and business leader page, plus Space, Evolution and Economics
 
 Site: https://alienspacex.com · Updated 2026-11-29 · Education only, not advice. Text is CC BY 4.0; please cite the page URL.
 
@@ -142,6 +142,7 @@ Over a decade, what management does with the profit it keeps counts for more tha
 - **The 1924 insight.** Edgar Lawrence Smith set out to show bonds beat shares and found the opposite, because companies keep part of their profit and compound it. Retained earnings are the engine. Everything else is commentary. (2019)
 - **Deferred tax is an interest-free loan.** Tax owed on unrealised gains stays invested and working until the day you sell. Each sale ends that loan. (2018)
 - **Options that reward hoarding.** A fixed-price option gains value when a manager simply retains earnings, with no skill involved. Watch how pay is set where profits pile up. (2005)
+- **The biggest tax bill in America.** Berkshire paid $26.8 billion of US income tax for 2024, about 5% of what all American companies paid, and more than $101 billion since 1965. In his first years in charge it paid nothing, which he called an embarrassment. (2024)
   Web page: https://alienspacex.com/ideas/buffett-08-capital-allocation-what-happens-to-retained-profit.html
 
 ### 9. Acquisitions: a test for any company that buys others
@@ -175,6 +176,7 @@ He looks for people who run a company as if it were their family's only asset, a
 - **The ratchet.** Pay committees compare with peers, nobody wants to be below average, and so the average climbs every year. (2005)
 - **Candour.** Spin travels inward: tell the public a flattering story for long enough and you start to believe it. He writes each letter as he would want to be written to if a relative ran the business and he were the absent owner. (1995 · 2023)
 - **No thumb-sucking.** Munger's term for putting off the correction of a mistake. He calls delay the cardinal sin, worse than the original error. He adds that he never looks at where a candidate went to school. (2024)
+- **Say the word.** In his letters from 2019 to 2023 he used the words “mistake” or “error” 16 times. Many other huge companies never used either. He has sat on boards where “mistake” or “wrong” were forbidden words. (2024)
   Web page: https://alienspacex.com/ideas/buffett-10-managers-pay-and-boards.html
 
 ### 11. Accounting: read like an owner
@@ -208,6 +210,7 @@ Every letter returns to insurance. The ideas carry over to any business that tak
 - **A weak reinsurer is no protection.** Cheap cover from a party that may not pay is expensive. The same holds for any guarantee. (2002)
 - **A revolving fund.** Accounts show float as a debt due. In practice it is replaced as it is paid out, so its economic burden is far lower than the stated figure, as long as underwriting holds. (2012 to 2016)
 - **The long tail.** The true cost of some policies is not known for decades. Optimism has no place in pricing them. (2024)
+- **Twenty years of float.** Over two decades the insurance business made $32 billion after tax from underwriting, about 3.3 cents per dollar of sales, while float grew from $46 billion to $171 billion. (2024)
   Web page: https://alienspacex.com/ideas/buffett-12-insurance-float-and-the-discipline-of-saying-no.html
 
 ### 13. Mistakes: his own list
@@ -10413,3 +10416,1278 @@ He is a climber, craftsman and company founder, not an investor. His record here
 
 Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/chouinard.html when you use it.
 
+
+---
+
+## From the Big Bang to You
+
+Web page: https://alienspacex.com/space/
+
+A free scrolling timeline of the universe for kids: the Big Bang, first stars, the Sun and Earth, dinosaurs, the first humans and the Moon landings.
+
+1. The universe begins
+The Big Bang (13.8 billion years ago)
+ Everything you can see, every star and every atom in your body, was packed into a space smaller than an atom and unimaginably hot. Then space itself began to stretch. It was not an explosion in space: it was space growing everywhere at once.
+A sudden growth spurt (A tiny fraction of a second)
+ In far less than a blink, the baby universe may have ballooned from smaller than a proton to something like the size of a grapefruit. This 'inflation' would have smoothed it out and planted the tiny ripples that later grew into galaxies.
+The first building blocks (After 1 second)
+ As it cooled, a boiling soup of particles called quarks clumped into protons and neutrons, the building blocks of every atom. By the time one second had passed, the ingredients of the universe were ready.
+A universe-sized furnace (After 3 minutes)
+ For about twenty minutes the whole universe was hot enough to fuse protons into helium, like the core of a star. Then it cooled too much. That is why the universe is still about three-quarters hydrogen and one-quarter helium.
+First light (380,000 years after)
+ For 380,000 years the universe was a glowing fog that light could not cross. When it cooled to about 2,700 °C, atoms formed and the fog cleared. That first light is still all around us, stretched into faint microwaves.
+The Dark Ages (The next 100 million years)
+ Then came darkness: no stars yet, only cooling gas. Gravity quietly pulled the slightly thicker patches together, guided by invisible 'dark matter' that we still cannot see or explain.
+The first stars switch on (About 100 to 200 million years after)
+ Giant stars, perhaps hundreds of times heavier than the Sun, lit up the dark. They burned fast, exploded, and scattered the first carbon, oxygen and iron into space. Without them there could be no planets, and no you.
+The first galaxies (280 million years after)
+ Stars gathered into galaxies. The farthest one confirmed so far, MoM-z14, is seen as it was just 280 million years after the Big Bang, and it is surprisingly bright.
+Our galaxy takes shape (About 13 billion years ago)
+ The Milky Way grew from smaller clumps that merged. Its oldest stars are over 13 billion years old. Today it holds a few hundred billion stars in a disc about 100,000 light-years across.
+The universe speeds up (About 5 billion years ago)
+ Something strange took over: the expansion of the universe began to speed up. Scientists call the cause 'dark energy'. Nobody yet knows what it is.
+2. Our Sun and planets
+Our Sun is born (4.57 billion years ago)
+ A cloud of gas and dust, enriched by earlier generations of stars, collapsed. Its heart became the Sun; the leftovers flattened into a spinning disc where planets would grow.
+Jupiter: the first planet (Within the first million years)
+ Jupiter grew first and fastest: its core weighed about 20 Earths within a million years. Its gravity opened a gap in the disc and may have decided where every other planet ended up, perhaps even leaving room for a small rocky Earth.
+Saturn and the giants (A few million years later)
+ Saturn formed a little later, then Uranus and Neptune farther out. The giants may have wandered before settling down; one idea says Jupiter drifted inward and then back out, like a sailing ship changing tack.
+Earth comes together (4.54 billion years ago)
+ Dust stuck to dust, pebbles to rocks, rocks to mountain-sized bodies. Over tens of millions of years they smashed together into a hot, glowing young Earth.
+A planet hits Earth (About 4.5 billion years ago)
+ A Mars-sized world, nicknamed Theia, slammed into the young Earth. Both melted. A ring of debris was flung into orbit, and it gathered into the Moon.
+Why Earth leans: 23.4° (Since then)
+ Giant collisions while Earth was forming, Theia probably the biggest, knocked its spin axis over. Today it leans 23.4°, which is why we have seasons. The Moon acts like a steadying hand: without it, the tilt could swing wildly.
+3. A young, wild Earth
+The Hadean: hell on Earth (4.5 to 4.0 billion years ago)
+ The young Earth was a world of magma oceans, choking air and constant meteor strikes. Geologists named this time after Hades, the Greek underworld.
+The first oceans (About 4.4 billion years ago)
+ Surprisingly soon, Earth cooled enough for rain to fall and stay. Tiny crystals from Western Australia, 4.4 billion years old, hint that liquid water already existed.
+The ancestor of all life (About 4.2 billion years ago?)
+ Every living thing, bacteria, oak trees, whales and you, shares one ancestor, nicknamed LUCA. A 2024 study of genes estimates it lived about 4.2 billion years ago.
+A storm of rocks? (4.1 to 3.8 billion years ago)
+ The Moon's scars suggest a shower of big impacts, called the Late Heavy Bombardment. Some scientists now think it was a slow tail-off rather than a storm.
+The oldest signs of life (3.5 billion years ago)
+ Microbes built layered mounds called stromatolites. The oldest widely accepted ones, in Western Australia, are about 3.48 billion years old. Claims of 3.7 billion years in Greenland are still debated.
+The Great Oxidation (2.4 billion years ago)
+ Tiny blue-green microbes learned to use sunlight and breathe out oxygen. About 2.4 billion years ago it began to build up in the air. It turned iron in the sea to rust, and it was poison to many older microbes.
+Complex cells (About 2 billion years ago)
+ A big cell swallowed a smaller one and, instead of digesting it, kept it as a power station: the ancestor of mitochondria. Every plant, animal and fungus comes from such complex cells.
+Snowball Earth (717 to 635 million years ago)
+ Earth froze over, with ice reaching all the way to the equator, twice. The first freeze lasted more than 50 million years. Life hung on near volcanoes and cracks in the ice.
+4. Life explodes
+The first big animals (About 575 million years ago)
+ After the thaw, the sea floor filled with strange soft creatures: fronds, discs and quilted ribbons. Some were among the first animals; many have no living relatives.
+The Cambrian explosion (539 million years ago)
+ In a few tens of millions of years nearly every major animal body plan appeared: shells, legs, jaws, and eyes. Trilobites crawled the sea floor while hunters like Anomalocaris swam above.
+Animals with backbones (About 520 million years ago)
+ Small fish-like creatures with a backbone appeared: the start of the line that leads to sharks, frogs, birds and us.
+Plants move onto land (About 470 million years ago)
+ Tiny moss-like plants crept onto bare rock and began to make the first soil. For four billion years the land had been lifeless.
+Fish with legs (375 million years ago)
+ Fish with sturdy, bony fins, like Tiktaalik, began heaving themselves through shallow water and onto mud. Their descendants became the first four-legged animals.
+Giant forests, giant insects (About 310 million years ago)
+ Swampy forests of tree-sized club mosses covered the land. Dragonfly-like insects grew wings about 70 cm across. Their buried trees became the coal we burn today.
+One giant continent (About 300 million years ago)
+ The continents crashed together into a single supercontinent, Pangaea, surrounded by one world ocean.
+The Great Dying (252 million years ago)
+ The worst disaster in Earth's history. Enormous volcanic eruptions in Siberia heated the planet and soured the oceans. More than 90% of sea species and most kinds of land animals vanished.
+5. The age of dinosaurs
+The first dinosaurs (About 233 million years ago)
+ From the survivors rose the dinosaurs: at first small, fast, two-legged runners. Within about 30 million years they ruled the land, and giant long-necked plant-eaters followed.
+The first mammals (Over 200 million years ago)
+ Small, furry, mostly night-time animals scurried around the dinosaurs' feet. Our ancestors stayed small for more than 100 million years.
+Pangaea breaks apart (From about 200 million years ago)
+ The supercontinent cracked open and the Atlantic Ocean was born. Later, India broke away as a giant island and began a long journey north.
+Dinosaurs take to the air (150 million years ago)
+ Archaeopteryx, part dinosaur and part bird, flew through the islands of what is now Germany. Birds are living dinosaurs.
+The first flowers (About 130 million years ago)
+ Flowering plants appeared and spread fast, teaming up with insects to carry their pollen. Today they make up most of the plants on land.
+Tyrannosaurus rex (68 to 66 million years ago)
+ One of the largest land hunters ever: about 12 metres long and around 8 tonnes, with a bite that could crush bone. It lived only in the last few million years of the dinosaurs' reign.
+The asteroid (66 million years ago)
+ A rock about 10 km wide struck what is now Mexico. Fires, darkness and cold followed. About three-quarters of all species died, including every dinosaur except the birds.
+6. The age of mammals
+Mammals take over (About 55 million years ago)
+ With the big dinosaurs gone, mammals grew and spread. Early primates climbed in warm forests, and the ancestors of whales walked back into the sea.
+India crashes into Asia (About 50 million years ago)
+ After a journey of thousands of kilometres, India rammed into Asia. The crash is still going on: it pushed up the Himalayas, which are still rising.
+Antarctica freezes (34 million years ago)
+ As carbon dioxide fell and ocean currents changed, a great ice sheet spread over Antarctica. It has been there ever since.
+Our family branches off (About 7 to 6 million years ago)
+ Our ancestors split from the line that led to chimpanzees. Some soon began to walk upright on two legs.
+Lucy (3.2 million years ago)
+ A small, upright-walking human relative, Australopithecus, lived in East Africa. The skeleton nicknamed Lucy, found in Ethiopia, is 3.2 million years old. Stone tools appear around 3.3 million years ago.
+The Ice Age begins (2.6 million years ago)
+ Earth entered a rhythm of ice ages: great ice sheets grew and melted dozens of times, paced by small wobbles in Earth's orbit and tilt. Strictly speaking, we still live in this Ice Age, in a warm break.
+7. Us
+Homo erectus, and fire (1.9 million years ago)
+ Tall, long-legged Homo erectus spread from Africa across Asia. Over time people learned to control fire for warmth, light, protection and cooking; regular use is clear by about 400,000 years ago.
+Homo sapiens: us (300,000 years ago)
+ Our own species appeared in Africa. The oldest known fossils, from Jebel Irhoud in Morocco, are about 300,000 years old.
+Out of Africa (About 70,000 to 50,000 years ago)
+ Small groups of modern humans left Africa and spread across Asia, Australia and Europe. Most people outside Africa still carry a little Neanderthal DNA from meetings along the way.
+The oldest art (67,800 years ago)
+ Someone pressed a hand to a cave wall on Muna island in Indonesia and sprayed red pigment around it, then narrowed the fingers to look like claws. At least 67,800 years old, it is the oldest known rock art, probably made by our own species.
+The coldest point (About 22,000 years ago)
+ At the peak of the last ice age, ice up to 3 km thick covered much of North America and northern Europe, and seas were about 120 metres lower. Woolly mammoths roamed cold grasslands.
+Farming begins (About 11,700 years ago)
+ The ice retreated and the climate settled. People began planting wheat, barley and rice and keeping animals. Villages grew into towns.
+Writing (3200 BCE)
+ In Mesopotamia people pressed marks into clay to keep accounts: the first writing. Egypt's hieroglyphs appeared around the same time. The great Indus Valley cities had a script too, still undeciphered.
+The Great Pyramid (2560 BCE)
+ Built around 2560 BCE in Egypt, it stayed the tallest human-made structure for nearly 4,000 years.
+8. Reaching for the sky
+Aryabhata: the Earth spins (499 CE)
+ In 499 CE the Indian astronomer Aryabhata wrote that the stars only seem to circle us because the Earth turns. He also explained eclipses as shadows, not demons.
+Galileo's telescope (1610 CE)
+ After Copernicus put the Sun at the centre in 1543, Galileo pointed a telescope at the sky and saw mountains on the Moon, countless stars, and four moons circling Jupiter.
+The universe is expanding (1929 CE)
+ Building on Georges Lemaître's idea, Edwin Hubble showed galaxies are rushing away from us: the farther, the faster. Run the film backwards and everything meets at the Big Bang.
+Into space (1957 to 1961)
+ Sputnik 1, a beeping metal ball, became the first artificial satellite in 1957. In 1961 Yuri Gagarin became the first human in space.
+Footprints on the Moon (20 July 1969)
+ Apollo 11 landed, and Neil Armstrong and Buzz Aldrin walked on the Moon. With no wind or rain there, their footprints are probably still there.
+Voyager and the pale blue dot (1977 to 1990)
+ Launched in 1977, Voyager 1 flew past Jupiter and Saturn and in 2012 became the first spacecraft to reach interstellar space. In 1990 it looked back and photographed Earth as a tiny dot in a sunbeam.
+Eyes on the universe (1990 and 2021)
+ The Hubble Space Telescope (1990) and the James Webb Space Telescope (launched 25 December 2021) let us look back almost to the first galaxies.
+India lands at the Moon's south pole (23 August 2023)
+ India's Mangalyaan reached Mars orbit on its first try in 2014. In 2023 Chandrayaan-3's Vikram lander touched down near the Moon's south pole, the first ever to land there.
+People return to the Moon (April 2026)
+ On 1 April 2026 Artemis II carried four astronauts around the Moon, the first crew to go there since 1972. They splashed down safely on 10 April.
+You are here (Today)
+ The iron in your blood and the calcium in your bones were made inside stars that died before the Sun was born. In a way, you are the universe looking back at itself.
+
+### Questions people ask
+
+**How old is the universe?** About 13.8 billion years. Scientists work this out from the faint heat left over from the Big Bang, measured by space telescopes, and from how fast the universe is expanding.
+
+**What was the Big Bang, in simple words?** It was not an explosion in space. Everything we can see was once packed into an incredibly hot, tiny space, and then space itself began to stretch, everywhere at once. It is still stretching today.
+
+**How old is the Earth?** About 4.5 billion years. We know this from dating the oldest rocks on Earth and meteorites, which formed at the same time as the planets.
+
+**What killed the dinosaurs?** An asteroid about 10 kilometres wide hit what is now Mexico about 66 million years ago. The dust and fires changed the climate and wiped out most dinosaurs. Huge volcanic eruptions in India at the same time may also have played a part, and scientists still debate how much.
+
+**When did humans first walk on the Moon?** On 20 July 1969, during the Apollo 11 mission.
+
+**If all of time were squeezed into one year, when would humans appear?** In the last few minutes of 31 December. All of written history would fit into the last few seconds before midnight.
+
+---
+
+## From the First Cell to You
+
+Web page: https://alienspacex.com/evolution/
+
+A free scrolling story of life and human evolution for kids: the first cell, mitochondria, fish to land, walking upright, bigger brains and Neanderthals.
+
+1. The spark of life
+The first ancestor (About 4.2 billion years ago?)
+ Every living thing, from bacteria to banyan trees to you, comes from one shared ancestor, nicknamed LUCA. It was a single cell, possibly living near hot vents on the sea floor. A 2024 gene study suggests it lived about 4.2 billion years ago.
+Microbe cities (3.5 billion years ago)
+ Mats of microbes built layered mounds called stromatolites in shallow seas. For billions of years, all life was tiny and single-celled.
+Oxygen fills the air (2.4 billion years ago)
+ Blue-green microbes learned to use sunlight and gave off oxygen as waste. It built up in the air and poisoned many older microbes. But it also became the most powerful fuel life has ever had.
+The great partnership: mitochondria (About 2 billion years ago)
+ A big cell swallowed a small oxygen-breathing bacterium but did not digest it. The two became partners. The host gave it food and shelter; the guest burned that food with oxygen and paid rent in energy. Its descendants, mitochondria, are the power stations in almost every cell of your body.
+Life invents sex (About 1 billion years ago)
+ Some cells began making special sex cells and fusing them, mixing genes from two parents. Every child became a new shuffle of its parents. That shuffling helps families stay one step ahead of germs.
+2. Bodies and chemicals
+The first feeling chemicals (More than 600 million years ago)
+ Simple animals began using chemical messengers to coordinate their bodies. The ancestor of oxytocin and vasopressin, chemicals that today help mothers bond with babies and partners bond with each other, already existed more than 600 million years ago.
+Estrogen's ancient lock (More than 600 million years ago)
+ Hormones work like keys, and cells have locks called receptors. Scientists rebuilt the ancestor of all steroid-hormone locks in the lab. It worked like an estrogen receptor. The locks for testosterone, progesterone and cortisol all evolved later from it.
+Nerves and the first brains (About 560 million years ago)
+ Worm-like animals with a front and a back evolved nerve cells bunched at the head end: the first brains. They used dopamine and serotonin, the same chemicals that shape your mood and motivation today.
+Eyes, shells and legs (539 million years ago)
+ In the Cambrian explosion, nearly every major animal body plan appeared. Animals got eyes, shells, legs and jaws, and the first hunters chased the first prey.
+A backbone (About 520 million years ago)
+ Small fish-like animals with a stiff rod down their backs appeared: the start of the line that leads to sharks, frogs, birds and us.
+The stress hormone, cortisol (About 450 to 420 million years ago)
+ Early jawed fish gained a system for handling danger: a burst of stress hormones that frees up energy to fight or flee. The receptor that responds to cortisol evolved its sharp focus on cortisol between about 450 and 420 million years ago. Testosterone's receptor also first appears in these jawed fish.
+3. From fins to fur
+Fins become legs (375 million years ago)
+ Fish with sturdy, bony fins, like Tiktaalik, began pushing themselves through shallow water and onto mud. Their descendants became the first four-legged animals.
+Our side of the family splits off (About 310 million years ago)
+ Animals evolved eggs with a waterproof shell and could finally leave the water for good. Soon the family split: one side led to reptiles and birds, the other, the synapsids, led to mammals and us.
+Our ancestors survive the Great Dying (252 million years ago)
+ Giant volcanic eruptions killed more than 90% of sea species and most land animals. Among the survivors were small, burrowing relatives of mammals. Without them, there would be no us.
+Fur, milk and warm blood (Over 200 million years ago)
+ The first mammals were small, furry and probably active at night, hiding from dinosaurs. They kept warm from the inside and fed their babies milk, made by glands that evolved from sweat-like skin glands.
+Babies grow inside (About 160 million years ago)
+ The ancestors of most mammals began growing babies inside the mother, fed by a placenta. Amazingly, a key placenta gene came from an ancient virus that got stuck in our ancestors' DNA.
+The asteroid gives mammals their chance (66 million years ago)
+ A rock about 10 km wide struck what is now Mexico. About three-quarters of all species died, including all dinosaurs except birds. Small mammals that could hide and eat almost anything came through, and soon took over.
+4. The primates
+The first primates (About 56 million years ago)
+ Small tree-climbing mammals evolved grasping hands and feet, flat nails instead of claws, and eyes facing forward to judge jumps between branches.
+Seeing in full colour (About 40 to 30 million years ago)
+ Some monkeys gained an extra colour sensor in their eyes. Now they could spot red fruit and young leaves among green ones. Apes, including us, inherited this colour vision. Most other mammals see fewer colours.
+Apes lose their tails (About 25 million years ago)
+ The first apes appeared and their tails disappeared. In 2024 scientists found a likely cause: a 'jumping gene' that landed inside a tail-building gene called TBXT. When they copied the change into mice, some mice were born without tails.
+We part ways with chimpanzees (More than 7 million years ago)
+ Our family split from the line that led to chimpanzees and bonobos. They are not our ancestors but our closest living cousins.
+5. Standing up
+Sahelanthropus: the first step? (About 7 million years ago)
+ In Chad, scientists found a 7-million-year-old skull with a chimp-sized brain. In January 2026, a new study of its thigh bone found a ligament mark seen only in upright walkers. It probably still climbed trees, but it could walk on two legs.
+Ardi: half in the trees (4.4 million years ago)
+ Ardipithecus, nicknamed Ardi, walked upright on the ground but still had a grasping big toe for climbing, like a thumb on the foot.
+Why stand up at all? (Between 7 and 4 million years ago)
+ Nobody knows for sure. Leading ideas: walking on two legs uses less energy than knuckle-walking; it frees the hands to carry food and babies; it lets you see over tall grass; and it keeps you cooler in the sun. Several of these may be true at once.
+Footprints in the ash (3.66 million years ago)
+ At Laetoli in Tanzania, two or three upright walkers left a trail of footprints in wet volcanic ash, which then hardened like cement. The prints look strikingly like ours.
+The first stone tools (3.3 million years ago)
+ Someone, probably an australopith, struck stones together to make sharp-edged flakes for cutting. This is older than any known member of our own genus, Homo.
+Lucy (3.2 million years ago)
+ Lucy, an Australopithecus afarensis, stood about 1.1 metres tall, with a brain little bigger than a chimp's. Her hips and knees show she walked upright, though her long arms were still good for climbing.
+6. The first humans
+The first of our genus, Homo (2.8 million years ago)
+ A jawbone from Ledi-Geraru in Ethiopia is the oldest known member of Homo. In 2025, teeth from the same area showed that early Homo lived at the same time and place as a new, unnamed kind of Australopithecus.
+The nutcracker cousins (2.7 to 1.2 million years ago)
+ Paranthropus had huge jaws and giant flat back teeth for grinding tough plants. They lived for over a million years beside early humans, then died out. Not every branch of our family survived.
+Homo habilis, the handy one (2.4 to 1.4 million years ago)
+ Homo habilis had a brain about 600 cubic centimetres, half as big again as Lucy's. Its group made simple stone tools to cut meat and smash bones for marrow. Richer food may have helped fuel bigger brains.
+Homo erectus: a body like ours (From about 1.9 million years ago)
+ Tall, long-legged and narrow-hipped, Homo erectus had a body built for walking and running long distances. It survived for well over a million years, longer than our species has existed so far.
+The first humans leave Africa (1.8 million years ago)
+ Early humans spread out of Africa. At Dmanisi in Georgia, five skulls about 1.8 million years old show they reached Asia long before our species existed.
+The hand axe (1.76 million years ago)
+ Homo erectus invented the hand axe: a teardrop-shaped stone, carefully shaped on both sides. It was the Swiss Army knife of the Stone Age and stayed in use for over a million years.
+Losing fur, gaining sweat and dark skin (Roughly 2 to 1.2 million years ago)
+ To stay cool while active in the hot sun, our ancestors lost most of their body fur and gained millions of sweat glands. Bare skin needed protection from strong sunlight, so dark skin evolved.
+How our brains grew (Over 3 million years)
+ Brain size roughly tripled, mostly gradually: about 400 cubic centimetres in early hominins, 600 in Homo habilis, about 900 in Homo erectus, around 1,400 in Neanderthals and about 1,350 in people today. The brain is 2% of your weight but uses about 20% of your energy.
+The family tree branches (About 1 million years ago)
+ In 2025, scientists rebuilt a crushed million-year-old skull from Yunxian, China. They argued it belongs to an Asian branch related to Denisovans, which would mean our lineage split from our cousins over a million years ago, earlier than thought.
+Neanderthals (About 430,000 to 40,000 years ago)
+ In Europe and western Asia lived the Neanderthals: strong, stocky people built for cold, with brains as big as ours or bigger. They made tools, hunted big animals, cared for the injured and buried some of their dead.
+Making fire (400,000 years ago)
+ People used wildfire much earlier, but the oldest proof of making fire comes from Barnham, England: burnt earth, cracked flint and lumps of pyrite that make sparks when struck. Cooking made food easier to chew and digest.
+Homo naledi, deep in a cave (335,000 to 236,000 years ago)
+ In a deep, dark cave system in South Africa, scientists found over 1,500 bones of Homo naledi: a small human with a brain only a third the size of ours, living at the same time as early Homo sapiens.
+7. Us
+Homo sapiens: us (300,000 years ago)
+ Our species appeared in Africa. The oldest known fossils, from Jebel Irhoud in Morocco, have faces like ours but longer brain cases. Our rounder skulls and our chins came later.
+Why men are taller, on average (Over hundreds of thousands of years)
+ Men are about 7% taller than women on average, roughly 12 to 13 cm, but the two height ranges overlap a lot. Part of the cause is chemical: estrogen closes the growth zones in bones earlier, and a height gene on the Y chromosome adds about 3 cm. Whether competition between males also drove it is debated.
+Curves and hips (Shaped over millions of years)
+ Women have wider hips on average because babies must pass through the pelvis. At puberty, estrogen also stores fat on hips and thighs. One idea is that this fat holds special fats, like DHA, that later help build a baby's brain through breast milk.
+The mystery of permanent breasts (Timing unknown)
+ Other mammals' breasts swell when feeding young and shrink afterwards. Human breasts grow at puberty and stay, because they are mostly fat, not milk glands. Ideas include: a side effect of our fatty bodies and estrogen; a sign of good health and fat reserves; and help in keeping babies warm. Nobody knows which is right.
+Beards and body hair (Timing unknown)
+ At puberty, testosterone and a stronger form of it, DHT, switch many hair roots on the face and chest from fine hairs to thick ones. Women's roots get far less of these hormones. Why men evolved beards is unclear; studies suggest beards make men look older and more dominant to other men more than they attract women.
+Love is chemistry too (Built over millions of years)
+ Falling in love lights up dopamine, the reward chemical. Oxytocin and vasopressin help build trust and long bonds between partners and between parents and babies. Humans raise children for an unusually long time, and strong bonds helped our ancestors share that work.
+'Mitochondrial Eve' (Roughly 200,000 to 150,000 years ago)
+ Mitochondria pass only from mother to child. Trace them back in every living person and they meet in one woman who lived in Africa roughly 150,000 to 200,000 years ago. She was not the only woman alive, just the only one whose unbroken line of daughters reaches everyone today.
+The Denisovans get a face (At least 146,000 years ago)
+ Denisovans were first found in 2010 from DNA in a finger bone. In 2025, proteins and DNA from dental plaque showed the nearly complete 'Dragon Man' skull from Harbin, China, was a Denisovan: a big-skulled, heavy-browed human.
+The island 'hobbits' (About 100,000 to 50,000 years ago)
+ On Flores in Indonesia lived Homo floresiensis, about 1.1 metres tall, alongside dwarf elephants and Komodo dragons. On Luzon in the Philippines lived another small human, Homo luzonensis. Both vanished around 50,000 years ago.
+The first symbols (About 100,000 to 75,000 years ago)
+ In Blombos Cave, South Africa, people engraved crisscross patterns on pieces of red ochre and made beads from shells. Symbols mean minds that think in ideas, and probably language.
+The oldest cave art (67,800 years ago)
+ On Muna island in Indonesia, someone pressed a hand to a cave wall and sprayed red pigment around it. At least 67,800 years old, it is the oldest known rock art, probably made by our own species.
+Out of Africa, for good (About 60,000 to 50,000 years ago)
+ Groups of modern humans spread from Africa across Asia, reaching Australia by boat at least 50,000 years ago, and later Europe and the Americas. Everyone outside Africa descends mostly from this movement.
+We met our cousins (About 50,500 to 43,500 years ago)
+ Modern humans and Neanderthals had children together, mainly in a period around 47,000 years ago. Most people outside Africa carry about 1 to 2% Neanderthal DNA. People in Asia and Oceania also carry some Denisovan DNA.
+The last of the others (About 40,000 years ago)
+ Neanderthals disappeared around 40,000 years ago, after the island humans and probably before the last Denisovans. Why is still debated: climate swings, small populations, competition, and mixing with us may all have played a part. Since then, we have been the only humans on Earth.
+Wolves become dogs (Roughly 30,000 to 15,000 years ago)
+ Some wolves began living near human camps. Over generations they became dogs, our first tamed animal and hunting partner.
+Farming changes our bodies (About 11,700 years ago)
+ As the Ice Age ended, people began farming. Food became more reliable, populations grew, and villages became cities. Our jaws got smaller with softer food, which is one reason wisdom teeth often do not fit.
+Grown-ups drinking milk (Mostly in the last 5,000 years)
+ Most mammals lose the ability to digest milk sugar after childhood. In some farming peoples in Europe, Africa, the Middle East and South Asia, gene changes spread that keep it working for life. Famine and disease may have made it vital.
+You are here (Today)
+ Over 8.2 billion people, all one species, sharing 99.9% of our DNA. We carry fish fins in our arms, a virus in our placenta, bacteria-turned-batteries in our cells, and a little Neanderthal in many of us. And we are still evolving.
+
+### Questions people ask
+
+**When did life on Earth begin?** At least 3.5 billion years ago, the age of the oldest widely accepted fossils of microbes. Some evidence hints at life even earlier, but that is still debated.
+
+**Did humans evolve from monkeys?** No. Humans and today's apes share common ancestors. Our family line split from the line leading to chimpanzees roughly 6 to 7 million years ago, so chimps are our cousins, not our ancestors.
+
+**When did humans start walking upright?** Signs of walking on two legs go back about 6 to 7 million years. By about 3.7 million years ago our relatives were clearly walking upright: their footprints are preserved in volcanic ash in Tanzania.
+
+**When did modern humans (Homo sapiens) appear?** About 300,000 years ago in Africa, based on the oldest fossils found so far, from Morocco.
+
+**Were Neanderthals our ancestors?** They were close relatives, a sister group rather than direct ancestors. Our species met them and had children together, so many people today whose ancestors came from outside Africa carry a small share of Neanderthal DNA, around 1 to 2 percent.
+
+**What are mitochondria?** Tiny power stations inside our cells. They are descended from bacteria that were swallowed by another cell over a billion years ago and, instead of being digested, stayed and worked together with it.
+
+---
+
+## Economics: The Lemonade Stand
+
+Web page: https://alienspacex.com/economics/
+
+Economics, made simple
+
+ The Lemonade Stand
+
+ How money works in a business, with one little stand and a lot of lemons. By the end you will read a company's three big reports like a grown-up.
+
+ Start the story ↓Jump to the games
+
+ Meet the stand
+
+ Sunny wants to earn some money this summer, so Sunny opens a lemonade stand. Keep an eye on the bar at the top of your screen: it shows Sunny's cash, the lemons waiting in the cooler and the profit so far, and it changes as the story goes on.
+
+ Opening morningGetting ready
+
+ Sunny puts $30 of savings into a jar. This is the owner's money: the business now has $30.
+
+ Sunny buys the stand (table, sign and jug) for $12. Cash goes down to $18.
+
+ Is the $12 stand a cost today? Not all of it. The stand will be used for 3 years, so it is something Sunny owns. Each year a little of it "wears out", and only that part counts as a cost. We'll come back to this.
+
+ Day 1 · Sunny weatherThe first sale!
+
+ Sunny buys lemons, sugar and cups for 15 glasses. Each glass costs $1 to make, so that's $15.
+
+ Sunny makes 12 glasses and keeps lemons for 3 more in the cooler.
+
+ Customers buy 10 glasses at $2 each.
+
+ By evening, 2 glasses in the jug are warm. Nobody wants warm lemonade, so they're poured away.
+
+ Today's result
+
+ Sales+$20
+
+ Cost of 10 sold−$10
+
+ Poured away−$2
+
+ Profit$8
+
+ Cash jar
+
+ Start$18
+
+ Paid the shop−$15
+
+ Customers paid+$20
+
+ End$23
+
+ Wait, profit is $8 but the jar only grew by $5? The missing $3 is sitting in the cooler as lemons. It isn't lost, just not used yet. Lemons waiting to be used are called inventory.
+
+ Day 2 · Very hotEveryone is thirsty
+
+ Sunny uses the 3 glasses' worth of lemons from the cooler and buys lemons for 10 more ($10).
+
+ All 13 glasses sell at $2. Nothing is poured away.
+
+ Milo the cat forgot his money. "Can I pay next week?" Sunny says yes. Milo owes $2: that's an IOU ("I owe you").
+
+ Today's result
+
+ Sales+$26
+
+ Cost of 13 sold−$13
+
+ Poured away$0
+
+ Profit$13
+
+ Cash jar
+
+ Start$23
+
+ Paid the shop−$10
+
+ Customers paid+$24
+
+ End$37
+
+ A sale counts on the day the lemonade is sold, even if the money comes later. Milo's $2 is part of today's sales, but it's not in the jar yet. Money that others owe you is called receivables.
+
+ Day 3 · RainyA bad day
+
+ Sunny buys lemons for 8 glasses ($8) and makes all 8.
+
+ It rains. Only 3 glasses sell ($6).
+
+ Milo comes back and pays his $2 IOU. Good cat.
+
+ 5 glasses are left at closing time and get poured away.
+
+ Today's result
+
+ Sales+$6
+
+ Cost of 3 sold−$3
+
+ Poured away−$5
+
+ Loss−$2
+
+ Cash jar
+
+ Start$37
+
+ Paid the shop−$8
+
+ Customers paid+$6
+
+ Milo's IOU+$2
+
+ End$37
+
+ A loss, but the jar didn't shrink! Milo's $2 is cash coming in, but it is not a new sale. That sale was already counted on day 2.
+
+ The big lesson: profit is not cash
+
+ DayProfitChange in the jar
+ 1 · sunny$8+$5
+ 2 · hot$13+$14
+ 3 · rainy−$2$0
+
+ They never match, because of three things:
+
+ 🍋Lemons waitingCash paid now, cost counted when used
+
+ ✍️IOUsSale counted now, cash comes later
+
+ 🛠️Things that lastCash paid once, cost spread over years
+
+ Remember: profit tells you whether the stand is a good business. Cash tells you whether it can open again tomorrow. Plenty of real businesses with profits have closed because they ran out of cash.
+
+ Fast forward: one whole year
+
+ Sunny opened on weekends all year. Here is everything that happened, including the first three days.
+
+ 🥤 Sold 900 glasses at $2$1,800
+ 🍋 Lemons, sugar and cups for those glasses ($1 each)−$900
+ 🚰 Lemonade poured away over the year−$60
+ 🐰 Paid Bea the bunny for helping−$300
+ 🦉 Borrowed from Mr Owl, the banker, to buy a cooler$40
+ 🧊 Bought the cooler (lasts 4 years)$40
+ 🦉 Paid back part of the loan$10
+ 🦉 Paid Mr Owl interest (his fee for lending)−$2
+ 🏠 Sunny took some money home$200
+ ✍️ Friends still owe Sunny (IOUs) on 31 Dec$8
+ 🧾 Sunny still owes the shop for sugar on 31 Dec$12
+ 🍋 Lemons left in the cooler on 31 Dec$6
+
+ Messy, right? That's why every business sorts its year into three reports. Each one answers a different question.
+
+ 🎬Profit & lossThe movie: did we make money this year?
+
+ 📸Balance sheetThe photo: what do we own and owe today?
+
+ 📔Cash flowThe jar's diary: where did every coin go?
+
+ 🎬 Report 1: Profit & loss
+
+ The movie of the year, from 1 January to 31 December. Grown-ups also call it the income statement.
+
+ SalesRevenue$1,800
+ Cost of the lemonade soldCost of goods sold−$900
+ Money left after making itGross profit$900
+ Poured awayWrite-off−$60
+ Bea's payWages−$300
+ Stand and cooler wearing outDepreciation: $12 stand ÷ 3 years = $4, $40 cooler ÷ 4 years = $10−$14
+ Mr Owl's feeInterest−$2
+ Profit for the yearNet profit (net income)$524
+
+ Real companies also pay tax on profit. We left it out to keep things simple.
+
+ 📸 Report 2: Balance sheet
+
+ A photo taken on one day, 31 December. It always balances: everything Sunny owns was paid for either by others (what Sunny owes) or by Sunny (Sunny's share).
+
+ What Sunny owns (assets)
+ Stand and coolerEquipment: $52 cost, minus $14 worn out$38
+ Lemons in the coolerInventory$6
+ Friends' IOUsReceivables$8
+ Cash in the jarCash$344
+ Total owned$396
+ What Sunny owes (liabilities)
+ Loan from Mr OwlBorrowings: $40 − $10 paid back$30
+ Bill for sugarPayables$12
+ Sunny's share (equity)
+ Money Sunny put inOwner's capital$30
+ Profit kept in the businessRetained earnings: $524 profit − $200 taken home$324
+ Total owed + Sunny's share$396
+
+ 📔 Report 3: Cash flow
+
+ The jar's diary: every coin that came in or went out, sorted into three piles.
+
+ 1 · Running the stand (operating)
+ Profit for the year$524
+ Add back wearing outIt was a cost, but no coins left the jar for it+$14
+ IOUs went upSold, but the cash isn't in yet−$8
+ More lemons in the coolerPaid for, not used yet−$6
+ Sugar bill not paid yetCost counted, cash still in the jar+$12
+ Cash from running the stand$536
+ 2 · Buying things that last (investing)
+ Stand−$12
+ Cooler−$40
+ Cash used for things that last−$52
+ 3 · Owners and lenders (financing)
+ Sunny put in savings+$30
+ Borrowed from Mr Owl+$40
+ Paid back Mr Owl−$10
+ Sunny took money homeLike a dividend−$200
+ Cash from owners and lenders−$140
+ Change in the jar ($536 − $52 − $140)+$344
+ Jar on 1 January$0
+ Jar on 31 December$344
+
+ How the three reports connect
+
+ The same year, seen three ways. Follow the coloured arrows.
+
+ 1Profit is where the cash diary starts.
+
+ 2Profit Sunny keeps ($524 − $200 taken home) grows Sunny's share.
+
+ 3Cash at the end of the diary is the cash in the photo.
+
+ 🎮 Run the stand yourself
+
+ Pick the weather, a price and how many glasses to make. Each glass costs $1 to make. Unsold glasses are poured away.
+
+ Weather
+ 🔥 Hot☀️ Warm🌧️ Rainy
+
+ Price per glass
+ $1$2$3$4
+
+ Glasses to make: 15
+
+ Customers wanting16
+Sold15
+Poured away0
+
+ Sales$30
+Cost to make$15
+Cash after$30
+
+ Profit $15
+
+ Challenge: on a 🔥 hot day, can you make more than $30 profit? Hint: higher prices mean fewer customers, but each glass earns more.
+
+ 🧩 Puzzles
+
+ Type your answer and press Check. Stuck? Tap "Show a hint".
+
+ 📖 Grown-up words
+
+ Same ideas, the names you'll see in real company reports.
+
+ In the storyGrown-up word
+ SalesRevenue
+ Cost of the lemonade soldCost of goods sold
+ Poured awayWrite-off
+ Lemons in the coolerInventory
+ IOUs friends owe youReceivables
+ Bills you still have to payPayables
+ Stand wearing outDepreciation
+ Things you ownAssets
+ Things you oweLiabilities
+ Sunny's shareEquity
+ Profit kept in the businessRetained earnings
+ Money taken home by ownersDividends
+ A minus numberWritten in brackets: (2)
+
+ Did you know? The idea that every amount is written in two places, so the books always balance, is called double-entry bookkeeping. An Italian monk and teacher, Luca Pacioli, explained it in a famous maths book printed in Venice in 1494. Businesses still use it today.
+
+ Great investors read these same three reports for every company they think about buying. See how they do it in the Investors section, starting with Warren Buffett's letters.
+
+ You can now read a business 🍋
+
+ Sales, profit, cash, and the three reports every company uses. Big companies use exactly the same ideas, just with bigger numbers.
+
+ Next: Part 2, The World Economy →
+ ↑ Start againShareInvestors libraryNext: From the Big Bang to You
+
+ Questions people ask
+What is the difference between profit and cash?
+Profit tells you whether the business made money over a period. Cash is the actual money in the bank or jar today. They differ because of things like unpaid bills, money customers still owe you, stock waiting to be used, and equipment that is paid for once but counted as a cost over several years.
+What are the three financial statements?
+The profit and loss statement (did we make money this year?), the balance sheet (what do we own and owe on one day?) and the cash flow statement (where did the cash come from and go?).
+What is a balance sheet, in simple words?
+A snapshot on one day of everything a business owns (assets), everything it owes (liabilities) and the owner's share (equity). What it owns always equals what it owes plus the owner's share, which is why it is called a balance sheet.
+What is depreciation, simply?
+Spreading the cost of something that lasts several years over those years. A 30-dollar stand that lasts 3 years counts as a 10-dollar cost each year, even though all the cash was paid at the start.
+What is inventory?
+Goods a business has bought but not yet sold or used, like lemons waiting in the cooler. It is counted as something the business owns until it is used.
+Can a profitable business run out of cash?
+Yes. If customers pay late, if too much stock is bought, or if big equipment is paid for at once, the cash can run out even while the business is making a profit.
+Sources and further reading
+
+ IFRS Foundation, IAS 1 Presentation of Financial Statements and IAS 7 Statement of Cash Flows: the international rules for these reports.
+
+ Luca Pacioli, Summa de arithmetica, geometria, proportioni et proportionalita (Venice, 1494), the first printed explanation of double-entry bookkeeping.
+
+ The lemonade stand, its characters and all numbers are made up for teaching.
+
+ Disclaimer
+
+ For education and general information only. This page uses a made-up, simplified example to explain basic ideas. Real accounting has more rules (for example tax, accruals, and different ways to present cash flows) and differs between countries.
+
+ It is not investment, financial, accounting, tax or legal advice and not a recommendation to buy, sell or hold anything. It may contain errors and is provided as is, with no warranty of accuracy or completeness. No liability is accepted for any loss arising from its use.
+
+ The characters and pictures are original drawings made with code. All names and trademarks mentioned belong to their owners.
+
+ An independent, non-commercial educational project. Not affiliated with, sponsored by or endorsed by any company or organisation.
+
+Part of a free learning library. No ads, no sign-up, no cookies.
+
+---
+
+## Economics: The World Economy
+
+Web page: https://alienspacex.com/economics/world/
+
+Economics · Part 2
+
+ The World Economy
+
+ One lemonade stand is a business. A whole town of them is an economy. Here is how we measure a country's economy, who has the biggest ones today, and how India and China raced each other for 50 years.
+
+ Start ↓Jump to India vs China
+
+ Chapter 1
+ What is GDP? 🍋
+
+ GDP (gross domestic product) is the value of everything a country makes and sells to final buyers in one year.
+
+ Picture a tiny town. A farmer grows lemons and sells them to Sunny's stand for $20. A mill sells Sunny sugar for $10. Sunny turns them into lemonade and sells it to thirsty customers for $60.
+
+ Count the town's economy
+
+ Tap the two ways of counting. Which one is right?
+
+ Add up every saleCount only final sales
+
+ Each business adds something: the farmer adds $20, the mill $10, and Sunny's squeezing, mixing and selling adds $30. Add those up and you get $60, the same as the final price. Economists call each step value added.
+
+ 🛒SpendingWhat people, companies and the government spend on final goods, plus exports minus imports
+💵IncomeWages, profits and rents everyone earns from making those goods
+🏭ProductionThe value added at every step, from farm to shop
+
+ Three ways, one answer. Every rupee spent on lemonade is a rupee earned by someone who helped make it, so all three ways should give the same GDP. In real life the numbers differ a little, and statisticians reconcile them.
+
+ To compare how well off people are, we divide GDP by the number of people. That is GDP per person (or per capita). A town that makes $60 with 3 people makes $20 per person.
+
+ ⚡ Pop quiz
+
+ Chapter 2
+ The world's 15 biggest economies
+
+ Estimates for 2026 from the IMF's October 2026 World Economic Outlook. Tap to change the ranking.
+
+ Total sizePer personPer person (PPP)
+
+ Source: IMF, World Economic Outlook, October 2026 (estimates for 2026). "At local prices" means purchasing power parity (PPP), explained below.
+
+ Big is not the same as rich
+
+ India's economy (about $4.06 trillion) is almost as big as the UK's ($4.27 trillion). But India has about 1.48 billion people and the UK about 70 million, so the UK makes about 22 times more per person.
+
+ 🇬🇧 United Kingdom
+GDP$4.27tn
+People70 million
+Per person$61,108
+
+🇮🇳 India
+GDP$4.06tn
+People1.48 billion
+Per person$2,750
+
+ Why "at local prices"?
+
+ A glass of lemonade, a haircut or a bus ride costs far less in India than in America. Converting rupees to dollars at the market rate makes Indian incomes look smaller than what they actually buy at home. Purchasing power parity (PPP) adjusts for this, so India's GDP per person rises from $2,750 to about $13,000 in "international dollars".
+
+ Who makes the world's output?
+
+ Share of the world's $128 trillion GDP in 2026, at market exchange rates.
+
+ Our calculation from IMF October 2026 estimates.
+
+ ⚡ Pop quiz
+
+ Chapter 3
+ The great race: India vs China
+
+ Fifty years ago the two giants were about the same size. Press play and watch what happened.
+
+ Total GDPPer personWorld share
+
+ 1975
+🇨🇳 China –🇮🇳 India –
+
+ ▶ Play Ratio scale
+
+ GDP in current US dollars: World Bank (1975 to 2023); per person and share of world are our calculations from World Bank data. The dashed end is the IMF's estimate for 2026. "Ratio scale" makes equal growth rates look like equal slopes.
+
+ What the race shows
+
+ 🤝A close startIn 1978 China's economy was $150 billion and India's $137 billion. In 1987 India was even slightly ahead in dollars.
+
+ 🔁A surpriseFrom 1977 to 1990, the average Indian had a higher income in dollars than the average Chinese.
+
+ 🚀The great divergenceBy 2023 China's economy was about 5 times India's. In dollars it grew about 11% a year from 1978, India about 7.5%.
+
+ ⏱️MilestonesIndia passed $1 trillion in 2007, $2 trillion in 2014 and $3 trillion in 2021. China passed $1 trillion in 1998.
+
+ Why did China pull ahead? Economists still argue. Common explanations include very high saving and investment, a huge push into factories making goods for export, and an earlier start on reforms (1978, against India's 1991). India's growth has been faster than China's in recent years, which is why the race is not over.
+
+ ⚡ Pop quiz
+
+ Chapter 4
+ The magic of growth 📈
+
+ Small differences in growth, repeated every year, become huge differences. This is compounding, the same force that grows savings.
+
+ How long to double? The rule of 70
+
+ Divide 70 by the growth rate to get the years it takes to double.
+
+ 🇮🇳 India 7%🇨🇳 China 4.5%🇺🇸 US 2.3%🇯🇵 Japan 0.7%
+
+ Growth a year
+Years to double
+Size after 30 years
+
+ IMF real growth estimates for 2026: India 7.0%, China 4.5%, US 2.3%, Japan 0.7%.
+
+ Two lemonade towns
+
+ Both start the same size. Town A grows 6% a year, Town B 9%. Slide the years and watch A fall behind.
+
+ Town A, 6%
+Town B, 9%
+
+ When could India's economy match America's?
+
+ Pure arithmetic from the 2026 sizes ($4.06 trillion against $32.6 trillion). Change the growth rates in dollars and see the year.
+
+ India's yearly growth in dollars (%)
+
+ America's yearly growth in dollars (%)
+
+ Growth "in dollars" includes real growth, inflation and currency moves. This is not a forecast: real growth rates change over time.
+
+ ⚡ Pop quiz
+
+ Chapter 5
+ What GDP misses
+
+ GDP is the best single measure of an economy's size, but it is not a measure of happiness.
+
+ 🍳Unpaid workCooking for your family counts as zero. Hire a cook to make the same meal and GDP goes up.
+
+ ⚖️Who gets whatAn average hides inequality. A few very rich people can lift GDP per person while most incomes stay flat.
+
+ 🌳NatureCutting down a forest to sell the wood adds to GDP. The lost forest is not subtracted.
+
+ 🧾Hidden tradeCash work that is never recorded is only partly estimated, and in some countries it is large.
+
+ 🧩 Puzzles
+
+ Type a number and press Check. A hint is there if you need it.
+
+ 📝 Take-home assignment
+
+ Do these over a week. Tick them off as you go (your ticks stay on this phone).
+
+ 🏁 Final test
+
+ Ten questions on the whole page. Aim for 8 or more.
+
+ Test yourself
+
+ 📖 Grown-up words
+
+ GDP (gross domestic product)The value of all final goods and services a country makes in a year
+ Value addedWhat each business adds: its sales minus what it bought from others
+ GDP per person (per capita)GDP divided by the number of people
+ NominalMeasured in today's money and at today's exchange rates
+ Real growthGrowth after removing price rises (inflation)
+ Purchasing power parity (PPP)A way of comparing countries using what money actually buys at local prices
+ CompoundingGrowth on top of growth, year after year
+ Exchange rateHow many rupees (or yuan, or euros) one dollar buys
+
+Questions people ask
+What is GDP, in simple words?
+GDP is the value of all the final goods and services a country makes in a year. Only final sales count: the lemons inside a glass of lemonade are not counted again on their own.
+Which is the biggest economy in the world in 2026?
+The United States, at about $32.6 trillion, followed by China at about $21.5 trillion, according to the IMF's October 2026 estimates at market exchange rates. Measured at local prices (PPP), China is the largest.
+What is GDP per capita?
+GDP divided by the number of people. It is an average of output per person, not what a typical person earns.
+What is PPP?
+Purchasing power parity adjusts for the fact that the same things cost different amounts in different countries, so it compares what money actually buys at local prices.
+When did China's economy overtake India's?
+In US dollars the two were close until the late 1980s; India was even slightly ahead in 1987 by World Bank figures. China pulled away from the 1990s and was about five times India's size by 2023.
+What is the rule of 70?
+Divide 70 by a growth rate to estimate how many years it takes to double. At 7% a year, an economy doubles in about 10 years.
+
+Sources and further reading
+
+ IMF, World Economic Outlook, October 2026: GDP, GDP per person (current prices and PPP) and real growth for 2026, via the IMF DataMapper; the same figures appear in Worldometers, CEOWorld (5 November 2026) and Wikipedia's IMF column.
+
+ World Bank, World Development Indicators: GDP in current US dollars and population, 1975 to 2023 (via the open "datasets" collection on GitHub; figures match Macrotrends and Statistics Times).
+
+ Xinhua (via China Services Info, October 2024): China's GDP of $149.5 billion in 1978 and the start of reform and opening up.
+
+ Business Standard (July 2021) and Wikipedia: India's 1991 balance-of-payments crisis, the two-step rupee devaluation on 1 and 3 July 1991, and the reforms that followed.
+
+ Wikipedia (Historical GDP of China): China passed Japan in 2010 to become the second-largest economy.
+
+ Per person, share of world, growth rates, the donut and the calculators are our own arithmetic from these figures.
+
+ For education only. Not investment, financial, legal or tax advice, and not a recommendation. Figures are estimates that are revised over time; they may contain errors and come with no warranty. No liability is accepted for any loss from using this page.
+
+ An independent, non-commercial project. Not affiliated with or endorsed by the IMF, the World Bank or any organisation named. All trademarks belong to their owners.
+
+← Part 1: The StandPart 3: Money & Prices →
+
+alienspacex.com · The Alien's Guide to Earth
+
+---
+
+## Economics: Money and Prices
+
+Web page: https://alienspacex.com/economics/money/
+
+Economics · Part 3
+
+ Money & Prices
+
+ Why a glass of lemonade costs more every year, why banks pay you to save, why the rupee buys fewer dollars than it used to, and why the same thing costs less in India.
+
+ Start ↓Jump to the rupee
+
+ Chapter 1
+ Inflation: why prices creep up 🍋
+
+ Inflation is the rise in the general level of prices. When it is 5%, the same basket of things costs 5% more than a year ago.
+
+ Sunny's lemonade cost 10 rupees last summer. This summer lemons, sugar and cups all cost a bit more, so Sunny charges 10.50. That is 5% inflation, for one glass.
+
+ Governments measure inflation with a consumer price index (CPI): a big imaginary shopping basket of food, rent, fuel, clothes, school fees and more, priced every month.
+
+ Inflation every year: India and America, 1975 to 2024
+
+ Yearly inflationPrice level
+
+ 2024🇮🇳 India –🇺🇸 US –
+
+ Source: World Bank consumer-price inflation, via FRED; the price level (1975 = 100) is our calculation from those yearly rates. Touch and drag across the chart to read any year.
+
+ 📉When prices fellIn 1976 Indian prices fell by 7.6% after a record 28.6% jump in 1974.
+
+ 🎯A targetSince August 2016 the Reserve Bank of India must aim for 4% inflation, within a band of 2% to 6%. The target was renewed in 2026.
+
+ 📊Did it work?The RBI says average inflation fell from 7.4% (April 2012 to August 2016) to 4.7% (September 2016 to December 2025).
+
+ 🇺🇸America tooUS inflation hit 13.5% in 1980 and 8% in 2022, then fell back to about 3% in 2024.
+
+ The price machine
+
+ What money from an earlier year is worth in 2024 prices.
+
+ Country🇮🇳 India (₹)🇺🇸 America ($)
+
+ Amount
+
+ From the year 1991
+
+ Did your raise beat inflation?
+
+ Your pay rise this year (%)
+
+ Inflation this year (%)
+
+ ⚡ Pop quiz
+
+ Chapter 2
+ Interest rates: the price of money
+
+ Interest is rent for money. Borrowers pay it; savers earn it.
+
+ Sunny wants a bigger stand that costs 10,000 rupees. A bank lends the money, and Sunny pays it back with interest. Meanwhile Sunny's friend Pip puts savings in the same bank and earns interest. The bank sits in the middle, charging borrowers more than it pays savers.
+
+ The central bank's lever
+
+ The Reserve Bank of India sets a key rate (the repo rate) at which banks borrow from it. Raise it, and loans across the country slowly get dearer:
+
+ 🏦Repo rate upRBI raises its rate
+💳Loans cost moreHome and business loans
+🛍️Less spendingPeople and firms borrow less
+🌡️Prices coolInflation eases
+
+ Cut the rate and the chain runs the other way: cheaper loans, more spending, a faster economy, and a risk of higher prices. Remember Stanley Druckenmiller's lesson in the investors library: for the whole stock market, central banks and money flows often matter more than company profits.
+
+ 🎮 You are the central bank
+
+ Pick a move for each situation.
+
+ Loan calculator (EMI)
+
+ The fixed monthly payment on a loan, and how much of it is interest.
+
+ Loan (₹)
+
+ Interest rate a year (%)
+
+ Years
+
+ Monthly payment
+Total paid
+Of which interest
+
+ Is your savings account really growing?
+
+ Interest your bank pays (%)
+
+ Inflation (%)
+
+ Before tax. Tax on interest lowers the real return further.
+
+ ⚡ Pop quiz
+
+ Chapter 3
+ The rupee and the dollar 💱
+
+ An exchange rate is the price of one currency in another. "₹95 to the dollar" means one US dollar costs 95 rupees.
+
+ When Sunny imports fancy lemons from abroad, Sunny needs dollars. If the rupee weakens, those lemons get dearer in rupees even if their dollar price stays the same.
+
+ How many rupees for one dollar, 1975 to 2026
+
+ 2025Actual –Inflation gap only –
+
+ India's prices rose about 28 times from 1975 to 2024, America's about 6 times. That inflation gap alone would have taken the dollar from ₹8.4 to about ₹41 by 2024. It actually reached about ₹84: the rupee also fell for other reasons, including the end in 1991 of a fixed rate that had kept it overvalued, and money flowing in and out of India.
+
+ Yearly averages: US Federal Reserve (H.10), via FRED; September 2026 is a monthly average. The dashed "inflation gap only" line is our calculation from World Bank inflation figures.
+
+ What a $1,000 trip cost in rupees
+
+ ⚡ Pop quiz
+
+ Chapter 4
+ The lemonade price index
+
+ Why your rupees go further in India than they would in America.
+
+ Suppose a glass of lemonade costs ₹30 in India and $3 in America. For the glass, ₹30 buys what $3 buys, so the "lemonade exchange rate" is ₹10 per dollar. The market rate is about ₹95. At market rates, Indian lemonade looks very cheap.
+
+ This is the idea behind purchasing power parity (PPP). The Economist magazine runs the same test with burgers, its Big Mac index. Things made and sold locally, like haircuts, rent and street food, are usually much cheaper in poorer countries, because local wages are lower.
+
+ Make your own price index
+
+ Pick anything sold in both countries. Type its price in each.
+
+ Price in India (₹)
+
+ Price in America ($)
+
+ Your rate
+Market rate₹95.5
+India's price
+
+ Market rate: September 2026 average (US Federal Reserve).
+
+ The IMF's version. In 2026 the IMF puts India's GDP per person at $2,750 at market rates but about $13,000 at PPP. That ratio (about 4.7 times) means that, across everything people buy, prices in India are on average roughly a fifth of American prices.
+
+ ⚡ Pop quiz
+
+ 🧩 Puzzles
+
+ Type a number and press Check.
+
+ 📝 Take-home assignment
+
+ Tick them off as you go (your ticks stay on this phone).
+
+ 🏁 Final test
+
+ Ten questions on the whole page. Aim for 8 or more.
+
+ Test yourself
+
+ 📖 Grown-up words
+
+ InflationThe rise in the general level of prices, usually per year
+ Consumer price index (CPI)The price of a typical basket of things households buy
+ DeflationFalling prices
+ Real (return, pay rise)After taking inflation away
+ Interest rateThe yearly price of borrowing money, as a percentage
+ Repo rateThe rate at which banks borrow from the central bank
+ EMIEquated monthly instalment: a fixed monthly loan payment
+ Exchange rateThe price of one currency in another
+ DepreciationA currency losing value against another
+ Purchasing power parity (PPP)Comparing money by what it buys at local prices
+
+Questions people ask
+What is inflation, in simple words?
+The rise in the general level of prices. If inflation is 5%, the same basket of everyday things costs 5% more than a year earlier.
+What is India's inflation target?
+4% consumer-price inflation, with a band of 2% to 6%, first notified on 5 August 2016 and renewed in 2026. The Reserve Bank of India sets interest rates to meet it.
+How much is 100 rupees from 1991 worth today?
+About 871 rupees in 2024 prices, based on World Bank consumer-price inflation for India.
+Why do central banks raise interest rates?
+To cool inflation. Higher rates make loans dearer, so people and companies borrow and spend less, which eases pressure on prices.
+Why has the rupee fallen against the dollar?
+Mainly because prices have risen faster in India than in America for decades, and because before 1991 a fixed exchange rate kept the rupee overvalued. A dollar cost about 8.4 rupees in 1975 and about 87 in 2025.
+What is purchasing power parity?
+A way of comparing currencies by what they actually buy. If lemonade costs 30 rupees in India and 3 dollars in America, the lemonade exchange rate is 10 rupees per dollar.
+
+Sources and further reading
+
+ World Bank consumer-price inflation for India and the United States, 1975 to 2024, via FRED (series FPCPITOTLZGIND and FPCPITOTLZGUSA); checked against Macrotrends, YCharts and IndexMundi.
+
+ US Federal Reserve H.10 exchange rates, rupees per dollar, yearly averages (FRED series AEXINUS) and the September 2026 monthly average (EXINUS).
+
+ Reserve Bank of India and Business Standard (August 2016): the 4% inflation target with a 2% to 6% band, notified on 5 August 2016; RBI speech via the Bank for International Settlements (2026): the target renewed in 2026, and average inflation of 7.4% before and 4.7% after.
+
+ Douglas Irwin, NBER working paper 33420: the chronic overvaluation of the rupee before 1991.
+
+ IMF World Economic Outlook, October 2026: India's GDP per person at market rates and at PPP.
+
+ The price level, "inflation gap only" line, calculators and examples are our own arithmetic; the lemonade prices are made up for teaching.
+
+ For education only. Not investment, financial, legal or tax advice, and not a recommendation. The calculators are simple arithmetic for learning; real loans, deposits and taxes have more rules. Figures may be revised and may contain errors; no warranty is given and no liability is accepted for any loss from using this page.
+
+ An independent, non-commercial project. Not affiliated with or endorsed by the Reserve Bank of India, the US Federal Reserve, the World Bank, the IMF, The Economist or any organisation named. All trademarks belong to their owners.
+
+← Part 2: The World EconomyPart 4: How Markets Work →
+
+alienspacex.com · The Alien's Guide to Earth
+
+---
+
+## Economics: How Markets Work
+
+Web page: https://alienspacex.com/economics/markets/
+
+Economics · Part 4
+
+ How Markets Work
+
+ Why lemonade costs more on a hot day, why two friends both win by trading, why a rival stand cuts your profit, why whole economies boom and bust, and why the stock market sometimes acts like a moody neighbour.
+
+ Start ↓Jump to Mr. Market
+
+ Chapter 1
+ Supply and demand 🍋
+
+ A market price is where the number of glasses people want to buy meets the number sellers want to sell.
+
+ Demand: the cheaper the lemonade, the more glasses people want. Supply: the higher the price, the more glasses Sunny is willing to squeeze, because each extra glass is worth the effort. Drag the price and watch what happens.
+
+ Set the price of a glass
+
+ ☀️ Heatwave🥀 Lemon crop fails
+
+ Price of a glass
+
+ Snap to the market price
+
+ Made-up numbers for teaching. Blue line: how many glasses people want at each price. Gold line: how many Sunny will make.
+
+ ⬆️Price too highGlasses are left over. To sell them, Sunny cuts the price.
+
+ ⬇️Price too lowA queue forms and Sunny runs out. Sunny can raise the price and still sell out.
+
+ ☀️Demand shiftsA heatwave means more people want lemonade at every price. The price and the number sold both rise.
+
+ 🥀Supply shiftsA bad lemon crop makes each glass dearer to make. The price rises but fewer glasses are sold.
+
+ Real life: tomatoes in 2023. NABARD, India's farm-development bank, reported that retail tomato prices roughly tripled in July 2023, from about ₹30 a kilo in June to ₹109 by the end of July. July and August are always a lean season for tomatoes, and that year heat and heavy rain also damaged crops. On 2 August the government's own price tracker showed ₹203 a kilo in Delhi. That is a supply shift: same appetite for tomatoes, far fewer tomatoes.
+
+ ⚡ Pop quiz
+
+ Chapter 2
+ Opportunity cost and why trade helps
+
+ The real cost of anything is the best thing you gave up to get it.
+
+ If Sunny spends Saturday at the cinema, the cost is not just the ticket. It is also the lemonade profit Sunny would have made that afternoon. Economists call that the opportunity cost.
+
+ Opportunity cost explains one of the most surprising ideas in economics. In one hour, Sunny can make 20 glasses or 10 cookies. Pip can make 6 glasses or 6 cookies. Sunny is better at both. Should Sunny do everything?
+
+ For Sunny, 1 cookie costs2 glasses(the 2 glasses Sunny could have made instead)
+For Pip, 1 cookie costs1 glassSo Pip is the cheaper cookie maker
+
+ Plan the day: 8 hours each
+
+ Without a plan, each spends 4 hours on lemonade and 4 on cookies: 104 glasses and 64 cookies in all. Can you beat that on both?
+
+ Sunny's hours on lemonade: 6
+
+ Pip's hours on lemonade: 0
+
+ Glasses
+Cookies
+Against no plan
+
+ This is comparative advantage. Each person should do the job where their opportunity cost is lowest, then trade. The economist David Ricardo explained it in 1817 with England, Portugal, cloth and wine: even if one country is better at making everything, both can end up with more by specialising and trading. It is why India sells software services and buys oil, and why most of us buy our bread instead of baking it.
+
+ ⚡ Pop quiz
+
+ Chapter 3
+ Competition and moats 🏰
+
+ Rivals push prices down towards cost. A "moat" is whatever stops them.
+
+ Each glass costs Sunny ₹5 in lemons, sugar and cups, plus ₹100 a day for the stall. Charge too little and there is no margin; charge too much and customers walk away. Find the most profitable price, then see what a rival does to it.
+
+ 🎮 Pick your price
+
+ Only standRival at ₹8Rival + your secret recipe
+
+ ₹10Glasses –Profit a day –
+
+ Show me the best price
+
+ A made-up model for teaching: people buy 200 − 10 × price glasses a day; with a rival, your share depends on how your price compares with theirs.
+
+ Warren Buffett calls a lasting advantage a moat, like the water around a castle: a brand people trust, a secret recipe, the best spot on the street, or customers who find it a pain to switch. In the game, the secret recipe lets Sunny charge more than the rival and still keep customers. Investors look for moats because without one, competition slowly eats the profit away. See Buffett's page in the investors library.
+
+ ⚡ Pop quiz
+
+ Chapter 4
+ Booms and busts
+
+ Economies do not grow in a straight line. They speed up, slow down and sometimes shrink.
+
+ The business cycle
+
+ In a boom, shops are busy, firms hire and borrow, and prices tend to rise. At the peak things overheat. In a recession, the economy produces less than the year before: sales fall, firms cut jobs and people spend less. Then comes the trough, and the recovery. A common rule of thumb calls two quarters in a row of shrinking output a recession. In America, a committee of economists makes the official call.
+
+ Real growth every year: India and America, 1975 to 2025
+
+ 2025🇮🇳 India –🇺🇸 US –
+
+ Below the zero line, the economy shrank. India shrank in only two of these 51 years; America in six. Over the whole period India's economy grew about 17 times in real terms (about 5.8% a year), America's about 4 times (about 2.7% a year).
+
+ Real GDP growth, after inflation. India: World Bank, calendar years (our calculation from World Bank GDP per person in constant dollars and population, which matches the World Bank's published growth rates). United States: Bureau of Economic Analysis. Both via FRED. Touch and drag to read any year.
+
+ 🌾India 1979: −5.2%A severe drought hit farming, at the same time as a second world oil-price shock.
+
+ 💸India 1991: +1.1%India nearly ran out of foreign currency to pay for imports. The crisis led to the 1991 reforms and faster growth afterwards.
+
+ 🏚️America 2009: −2.6%A housing bubble burst and big banks failed: the global financial crisis.
+
+ 😷2020: CovidLockdowns shrank India's economy by 5.8% and America's by 2.1%. Both bounced back in 2021.
+
+ Remember the lever from Part 3: in a bust, central banks usually cut interest rates to make borrowing cheaper and get spending going again. In a boom they raise rates to cool things down.
+
+ ⚡ Pop quiz
+
+ Chapter 5
+ The stock market and Mr. Market 📈
+
+ A share is a small slice of a business. Its price is set, second by second, by supply and demand.
+
+ Suppose Sunny's stand makes about ₹1,000 profit a year, and a sensible price for the whole stand is about ₹10,000. If Sunny sold it on a stock market, the price would move every day with the mood of buyers and sellers, even when nothing about the stand had changed.
+
+ Benjamin Graham, Buffett's teacher, described the market as a business partner called Mr. Market. Every day he offers to buy your share or sell you his. Some days he is gloomy and offers a silly low price; some days he is excited and offers a silly high one. You do not have to trade with him. You can wait for a good offer. See Graham's page.
+
+ 🎮 Deal with Mr. Market
+
+ The stand is worth about ₹10,000. Buy when he is cheap, sell when he is dear, otherwise wait.
+
+ 🙂
+
+ BuyWaitSell
+
+ When the mood goes too far: bubbles
+
+ A bubble is when prices rise far above what the businesses are worth, because people buy simply because prices are rising. When the mood turns, prices can fall a long way.
+
+ 🇺🇸 Nasdaq
+2000–2002−78%
+
+ 🇮🇳 Sensex
+2008–2009−61%
+
+ 💻The dot-com bubbleAmerica's tech-heavy Nasdaq index closed at 5,048.62 on 10 March 2000 and fell to 1,114.11 by October 2002. It took until April 2015 to close at a new high.
+
+ 🏦The 2008 crashIndia's Sensex closed at 20,873 on 8 January 2008 and fell to about 8,160 in March 2009. It closed above 21,000 for the first time in November 2010.
+
+ Graham's lesson: over short periods the market behaves like a vote on what is popular; over long periods it works more like a scale that weighs what businesses actually earn. The great investors in the library mostly got rich by keeping calm when Mr. Market did not.
+
+ ⚡ Pop quiz
+
+ 🧩 Puzzles
+
+ Type a number and press Check.
+
+ 📝 Take-home assignment
+
+ Tick them off as you go (your ticks stay on this phone).
+
+ 🏁 Final test
+
+ Ten questions on the whole page. Aim for 8 or more.
+
+ Test yourself
+
+ 📖 Grown-up words
+
+ DemandHow much people want to buy at each price
+ SupplyHow much sellers want to sell at each price
+ Equilibrium (market) priceThe price where the amount wanted equals the amount offered
+ Shortage / surplusToo little or too much on offer at the current price
+ Opportunity costThe best thing you give up when you choose something
+ Comparative advantageBeing able to do something at a lower opportunity cost than others
+ MarginWhat is left from each sale after paying for what went into it
+ MoatA lasting advantage that keeps rivals from taking a business's profits
+ RecessionA period when the economy produces less than before
+ BubblePrices rising far above value because people expect them to keep rising
+
+ 🎓 You finished the Economics course
+
+ Four parts, from one lemonade stand to the whole world: the three money reports, the world economy, money and prices, and now how markets work. Next, see how the great investors used these ideas.
+
+ Part 1: The StandPart 2: The WorldPart 3: MoneyThe investors library →
+
+Questions people ask
+What is supply and demand, in simple words?
+Demand is how much people want to buy at each price; supply is how much sellers want to sell. The market price settles where the two are equal. If the price is too high, goods are left over; too low, and there is a queue.
+What is opportunity cost?
+The best thing you give up when you choose something. An hour spent baking cookies costs you whatever else you could have made or done in that hour.
+What is comparative advantage?
+Being able to do something at a lower opportunity cost than someone else. David Ricardo showed in 1817 that two countries can both gain by specialising and trading, even if one is better at making everything.
+What is a moat in investing?
+A lasting advantage, such as a trusted brand or a cost edge, that stops rivals from competing away a company's profits. Warren Buffett made the term popular.
+What is a recession?
+A period when an economy produces less than before. India's economy shrank in 1979 and 2020; America's in six years between 1975 and 2025, including 2009 and 2020.
+Who is Mr. Market?
+A character invented by the investor Benjamin Graham. He stands for the stock market's mood swings: some days he offers silly low prices, some days silly high ones, and you are free to ignore him.
+
+Sources and further reading
+
+ NABARD, "Spiralling Tomato Prices: Issues and Concerns" (August 2023): retail prices from about ₹30 a kilo in June to ₹109 by end-July 2023. Press Trust of India via Deccan Herald (2 August 2023): Department of Consumer Affairs retail price of ₹203 a kilo in Delhi.
+
+ David Ricardo, On the Principles of Political Economy and Taxation (1817): comparative advantage, with England, Portugal, cloth and wine.
+
+ World Bank GDP per person in constant US dollars for India (FRED series NYGDPPCAPKDIND) and World Bank population (via the open "datasets/population" collection); growth is our calculation and matches the World Bank's published growth figures. US Bureau of Economic Analysis real GDP growth (FRED series A191RL1A225NBEA).
+
+ Reuters, Fortune and NPR (23 April 2015): the Nasdaq's 10 March 2000 record close of 5,048.62, the October 2002 low of 1,114.11 and the new record close in April 2015.
+
+ BSE Sensex history (Wikipedia, Business Standard, March 2009): the 8 January 2008 close of 20,873, the March 2009 low near 8,160, and the first close above 21,000 in November 2010.
+
+ Benjamin Graham, The Intelligent Investor (1949): the Mr. Market parable. Warren Buffett's shareholder letters: the idea of an economic moat.
+
+ The supply-and-demand lines, the cookie example, the pricing game and the Mr. Market game are made-up teaching models.
+
+ For education only. Not investment, financial, legal or tax advice, and not a recommendation to buy, sell or hold any security. The games are simplified teaching models, not forecasts. Past market falls and recoveries do not predict future ones. Figures may be revised and may contain errors; no warranty is given and no liability is accepted for any loss from using this page.
+
+ An independent, non-commercial project. Not affiliated with or endorsed by NABARD, the World Bank, the US Bureau of Economic Analysis, Nasdaq, BSE, or any person or organisation named. All trademarks belong to their owners.
+
+← Part 3: Money & Prices
+
+alienspacex.com · The Alien's Guide to Earth
