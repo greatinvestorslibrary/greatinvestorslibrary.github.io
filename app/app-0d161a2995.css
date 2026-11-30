@@ -1254,6 +1254,37 @@ button.gterm{font:inherit;color:inherit;background:none;border:0;padding:0;margi
 @keyframes gpin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#gpop{animation:none}}
 
+/* home hero v2: short tagline, search up top, three facts, folded idea of the day */
+.home .tagline{font-size:1.04rem;line-height:1.5;margin:.2em auto 0;max-width:24em}
+.hsearch{margin-top:20px}
+.hsearch .qic{position:absolute;left:17px;top:26px;width:20px;height:20px;margin-top:-10px;fill:none;stroke:var(--muted);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+.hsearch input{padding-left:48px;border-radius:16px;min-height:54px}
+.hstats{display:grid;grid-template-columns:1fr 1fr 1fr;margin:18px 0 4px;padding:14px 0 16px;border-bottom:1px solid var(--rule);text-align:center}
+.hstats>div{display:flex;flex-direction:column;align-items:center;gap:3px;padding:0 4px}
+.hstats>div+div{border-left:1px solid var(--rule)}
+.hstats b{font:700 1.7rem/1.1 Georgia,"Times New Roman",serif;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.hstats span{font-size:.8rem;color:var(--muted);line-height:1.3}
+.hstats .hfree b{font-style:italic;color:#2e6b4f;position:relative;padding:0 2px}
+.hstats .hfree b::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;border-radius:3px;background:linear-gradient(90deg,#e8c25a,#f3dd8f);transform:scaleX(0);transform-origin:left;animation:freeLine .9s .5s ease-out forwards}
+@keyframes freeLine{to{transform:scaleX(1)}}
+.home .explore{margin-top:20px}
+.iod2{margin:16px 0 22px;border:1px solid var(--rule);border-radius:14px;background:var(--card);overflow:hidden;text-align:left}
+.iodh{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:10px 14px;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.iodtag{flex:none;font:700 .66rem/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#2e6b4f;padding:6px 8px 5px;border-radius:4px}
+.iodwho{flex:1;min-width:0;font:600 .95rem/1.25 Georgia,"Times New Roman",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iodchev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px);transition:transform .3s ease}
+.iod2.open .iodchev{transform:rotate(225deg) translate(-2px,-2px)}
+.iodb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.2,.7,.2,1)}
+.iod2.open .iodb{grid-template-rows:1fr}
+.iodb>div{overflow:hidden;min-height:0}
+.iodin{display:flex;flex-direction:column;gap:6px;padding:2px 16px 16px;border-top:1px solid var(--rule);margin:0 14px;padding-left:2px;padding-right:2px;padding-top:12px;opacity:0;transform:translateY(-6px);transition:opacity .3s ease .05s,transform .35s ease}
+.iod2.open .iodin{opacity:1;transform:none}
+.iodt{font:700 1.18rem/1.3 Georgia,"Times New Roman",serif}
+.iodin .iod-x{color:var(--muted);font-size:.95rem;line-height:1.5}
+.iodin .iod-go{font-weight:600;color:#2e6b4f;text-decoration:none;margin-top:2px}
+@media (prefers-color-scheme:dark){.iodtag{background:#7fcfa6;color:#0f1512}.hstats .hfree b,.iodin .iod-go{color:#7fcfa6}}
+@media (prefers-reduced-motion:reduce){.iodb,.iodin,.iodchev{transition:none}.hstats .hfree b::after{animation:none;transform:none}}
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */
