@@ -1202,6 +1202,32 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 
 .vsline{max-width:680px;margin:18px auto 6px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;font-size:.92rem;line-height:1.6;color:var(--ink)}.vsline a{color:var(--accent,#2e6b4f);font-weight:600;white-space:nowrap}
 
+/* ---- batch 1 (30 Nov 2026) ---- */
+.t30{margin:14px 0 6px;padding:14px 16px 12px;border:1px solid var(--rule);border-left:4px solid var(--accent,#2e6b4f);border-radius:14px;background:var(--card)}
+.t30h{font:700 .74rem/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent,#2e6b4f);margin-bottom:8px}
+.t30 ul{margin:0;padding-left:18px;font-size:1.02rem;line-height:1.5}.t30 li{margin:4px 0}
+.t30r{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px}.t30r div{display:flex;flex-direction:column;gap:2px}.t30r b{font:700 1.35rem/1.15 Georgia,serif;color:var(--accent,#2e6b4f)}.t30r span{font-size:.82rem;line-height:1.35;color:var(--muted,#6b6f76)}
+.t30a{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.t30a .golink{margin:0}.t30a .golink.btn,.t30a .golink.ghostbtn{text-decoration:none;font-size:.9rem;line-height:1.2;min-height:40px;width:auto;white-space:nowrap}
+.t30a .btn{background:var(--accent,#2e6b4f);color:#fff;border:0;border-radius:999px;padding:10px 16px;font:600 .92rem system-ui,sans-serif;cursor:pointer}
+.t30a .ghostbtn{background:none;color:var(--accent,#2e6b4f);border:1px solid var(--accent,#2e6b4f);border-radius:999px;padding:9px 15px;font:600 .92rem system-ui,sans-serif;cursor:pointer}
+.phero .trust{font-size:.84rem;line-height:1.7;color:var(--muted,#6b6f76);margin:8px 0 4px}.phero .trust b{color:var(--ink)}.phero .trust a{color:inherit}
+.sharebtn,.qshare{background:none;border:0;padding:4px 0;font:600 .84rem system-ui,sans-serif;color:var(--accent,#2e6b4f);cursor:pointer}
+blockquote.qq{position:relative}.qshare{display:block;margin-top:4px;font-size:.8rem}
+.glwrap{margin:6px 0 8px;border:1px solid var(--rule);border-radius:12px;background:var(--card)}.glwrap>summary{list-style:none;cursor:pointer;padding:11px 14px;font:600 .9rem system-ui,sans-serif;color:var(--ink)}.glwrap>summary::-webkit-details-marker{display:none}.glwrap>summary::after{content:" ⌄";color:var(--muted,#6b6f76)}.glwrap[open]>summary::after{content:" ⌃"}.glwrap .glance{margin:0;border:0;box-shadow:none}
+.riskban.rb-xs{padding:8px 12px}.riskban.rb-xs details>summary{list-style:none;cursor:pointer;font-size:.9rem;line-height:1.45}.riskban.rb-xs details>summary::-webkit-details-marker{display:none}.riskban.rb-xs .rbmore{font-weight:700;white-space:nowrap}.riskban.rb-xs details p{margin:.5em 0 0;font-size:.88rem}
+.topbar,.home>nav.sect2{transition:transform .25s ease}.topbar.hid,.home>nav.sect2.hid{transform:translateY(-115%)}
+@media (prefers-reduced-motion:reduce){.topbar,.home>nav.sect2{transition:none}}
+.topbar-in{grid-template-columns:auto minmax(0,1fr) auto auto;gap:4px}.tsq{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none}.tsq svg{width:21px;height:21px;fill:none;stroke:var(--muted,#7a7f87);stroke-width:2.2;stroke-linecap:round}
+.topbar .bt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmenu .cmh{font:700 .72rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted,#6b6f76);padding:10px 16px 4px}
+.cmenu .cmx{display:grid;grid-template-columns:1fr 1fr;gap:2px 8px;padding:2px 12px 10px}.cmenu .cmx a{padding:9px 6px;font:500 .92rem system-ui,sans-serif;color:var(--ink);text-decoration:none;border-radius:8px}.cmenu .cmx a:active{background:var(--rule)}
+/* charts start moving only when you reach them */
+figure.dg:not(.inview) .pp,figure.trfig:not(.inview) .pp{animation-play-state:paused}
+@media (min-width:760px){ .home{padding-top:0} .home>.sect.sect2{margin-top:0} .home>nav.sect2+*{margin-top:9vh} }
+.home>nav.sect2 .st{padding:0 max(0px,calc(50% - 450px))}
+/* start-here paths: swipeable cards on phones */
+@media (max-width:640px){ .starth .paths{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:10px;margin:0 -20px;padding:0 20px 6px;border:0;background:none;border-radius:0;-webkit-overflow-scrolling:touch;scrollbar-width:none}.starth .paths::-webkit-scrollbar{display:none}.starth .pathc:last-child{margin-right:20px} .starth .pathc+.pathc{border-left:1px solid var(--rule)} .starth .pathc{flex:0 0 72%;scroll-snap-align:start;border:1px solid var(--rule);border-radius:14px;padding:12px 14px;background:var(--card);text-align:left} .starth .pathc ol{padding-left:20px} }
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */

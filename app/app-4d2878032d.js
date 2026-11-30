@@ -2208,8 +2208,8 @@ const pathName=s=>s[1]||(PACKS[s[0]]?PACKS[s[0]].name:s[0]), pathHref=s=>/[:#\/]
 function startHereHTML(){ return `<section class="starth" id="start" aria-label="Start here"><h2 class="sech">Start here</h2><div class="paths">${PATHS.map(([k,t,st])=>`<div class="pathc"><b>${t}</b><ol>${st.map(x=>`<li><a href="${pathHref(x)}"${/^https/.test(x[0])?' target="_top"':""}>${esc(pathName(x))}</a></li>`).join("")}</ol></div>`).join("")}</div></section>`; }
 function pathNextHTML(pid){ for(const [k,t,st] of PATHS){ const i=st.findIndex(x=>x[0]===pid); if(i<0) continue; const nx=st[i+1];
     return `<aside class="pathnext"><small>Start-here path: ${t} · step ${i+1} of ${st.length}</small>${nx?`<a class="btn" href="${pathHref(nx)}">Next in this path: ${esc(pathName(nx))} ›</a>`:`<a class="btn" href="#start">You finished this path. Try another ›</a>`}</aside>`; } return ""; }
-function riskBanner(p){ if(!p.warn) return ""; const L=p.warn.lines, sebi=L.find(l=>/SEBI/.test(l))||L[0], rest=L.filter(l=>l!==sebi);
-  return `<aside class="riskban rb-s" role="note"><b>${esc(p.warn.title)}</b> <span>${esc(sebi.replace(/^Most individuals who trade lose money\. /,""))}</span>${rest.length?`<details><summary>Read the full note</summary>${rest.map(l=>`<p>${esc(l)}</p>`).join("")}</details>`:""}</aside>`; }
+function riskBanner(p){ if(!p.warn) return ""; const L=p.warn.lines;
+  return `<aside class="riskban rb-s rb-xs" role="note"><details><summary><b>${esc(p.warn.title)}</b> Most individual traders lose money. <span class="rbmore">Why ›</span></summary>${L.map(l=>`<p>${esc(l)}</p>`).join("")}</details></aside>`; }
 function rrOut(){ const R=V4.tr.rr, w=gtNum(R.w), r=gtNum(R.r), k=gtNum(R.k);
   if([w,r,k].some(v=>v===null)||w<0||w>100||r<=0||r>50||k<=0||k>10) return `<p class="small muted">Fill in a win rate (0 to 100), a reward-to-risk ratio and the risk per trade.</p>`;
   const ev=(w/100)*r-(1-w/100), be=100/(1+r), per=ev*k;
@@ -2232,13 +2232,13 @@ const isOpen = id => V4.open.has(id);
 function acc(id, sum, body, cls){ return `<details class="acc${cls?" "+cls:""}" id="${id}"${isOpen(id)?" open":""}><summary>${sum}<span class="chev" aria-hidden="true"></span></summary><div class="accb">${body}</div></details>`; }
 function sumRow(no, title, sub){ return `${no!=null?`<span class="no">${no}</span>`:""}<span class="st"><b>${title}</b>${sub?`<span>${sub}</span>`:""}</span>`; }
 function sec(id, title, sub, html, live){ return {id, title, sub, html, live:!!live}; }
-function qq(text, cite){ return `<blockquote class="qq"><p>“${esc(text)}”</p><cite>${esc(cite)}</cite></blockquote>`; }
+function qq(text, cite){ return `<blockquote class="qq"><p>“${esc(text)}”</p><cite>${esc(cite)}</cite><button class="qshare" data-share="quote" aria-label="Share this quote">Share ↗</button></blockquote>`; }
 function goBtn(sec, open, label, cls){ return `<button class="golink${cls?" "+cls:""}" data-go="${sec}"${open?` data-open="${open}"`:""}>${label}</button>`; }
 const stripHead = h => h.replace(/^\s*<span class="eyebrow">[^<]*<\/span><h2>[^<]*<\/h2>/, "");
 
 function renderSecs(secs){ return secs.map((s,i)=>`<section class="psec" id="s-${s.id}"><header class="psh"><span class="psn">${i+1}</span><div><h2>${esc(s.title)}</h2>${s.sub?`<p class="ssub">${esc(s.sub)}</p>`:""}</div></header><div class="sb" id="sb-${s.id}">${s.html()}</div></section>`).join(""); }
-function topbar(title){ return `<div class="topbar"><div class="topbar-in"><a class="tback" href="${V4.country==="traders"||V4.country==="leaders"?"#"+V4.country:"#"}" aria-label="Back to the library">‹ Library</a><span class="bt">${esc(title)}</span><button class="cbtn" id="cBtn" aria-expanded="false" aria-controls="cMenu">Contents</button></div>
-  <nav class="cmenu" id="cMenu" hidden><ol>${V4.secs.map(s=>`<li><button data-go="${s.id}">${esc(s.title)}</button></li>`).join("")}</ol></nav></div>`; }
+function topbar(title){ return `<div class="topbar"><div class="topbar-in"><a class="tback" href="${V4.country==="traders"||V4.country==="leaders"?"#"+V4.country:"#"}" aria-label="Back to the library">‹ Library</a><span class="bt">${esc(title)}</span><a class="tsq" href="#search" aria-label="Search the library"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a><button class="cbtn" id="cBtn" aria-expanded="false" aria-controls="cMenu">Contents</button></div>
+  <nav class="cmenu" id="cMenu" hidden><div class="cmh">On this page</div><ol>${V4.secs.map(s=>`<li><button data-go="${s.id}">${esc(s.title)}</button></li>`).join("")}</ol><div class="cmh">Elsewhere</div><div class="cmx"><a href="#">🏠 Library home</a><a href="#traders">📊 Traders</a><a href="#leaders">🏛️ Leaders</a><a href="https://alienspacex.com/economics/" target="_top">🍋 Economics</a><a href="https://alienspacex.com/space/" target="_top">🪐 Space</a><a href="https://alienspacex.com/evolution/" target="_top">🧬 Evolution</a><a href="https://alienspacex.com/compare.html" target="_top">⚖️ Compare</a><a href="#search">🔍 Search</a></div></nav></div>`; }
 function footNote(){ return `<footer class="foot"><p>The Alien's Guide to Earth is a free, independent study guide, for education only. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator. No warranty of accuracy, and no liability for any loss from its use. Not affiliated with or endorsed by any person or company named; trademarks belong to their owners.</p><p class="flinks"><a href="#about">About and disclaimer</a><a href="corrections.html">Corrections</a><a href="glossary.html">Glossary</a><a href="#privacy">Privacy</a><a href="#terms">Terms of use</a></p></footer>`; }
 
 /* ---------- home ---------- */
@@ -2339,18 +2339,25 @@ function glance(p){ const G=(D.profiles||{})[p.id]; if(!G) return "";
   const rows=[G.rows[0], ...(ageRow?[ageRow]:[]), ...G.rows.slice(1)];
   return `<div class="glance"><div class="gl-ava a-${p.id}" aria-hidden="true">${esc(p.mono)}</div><div class="gl-body"><div class="gl-h">At a glance</div>
     <dl>${rows.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}${G.site?`<dt>Website</dt><dd><a href="${esc(G.site[1])}" target="_blank" rel="noopener">${esc(G.site[0])} ↗</a></dd>`:""}</dl></div></div>`; }
+function t30Lines(p){ const b=p.big||{};
+  if(b.map&&b.map.length) return b.map.slice(0,3).map(([a,c])=>`<b>${esc(a)}.</b> ${esc(c)}`);
+  if(b.constant&&b.constant.length) return b.constant.slice(0,3).map(x=>esc(x));
+  return p.themes.slice(0,3).map(t=>`<b>${esc(t.title)}.</b>`); }
+function fmtDate(d){ if(!d) return ""; const [y,m,dd]=d.split("-").map(Number); return `${dd} ${MON[m-1]} ${y}`; }
 function invHero(p){ const n=Object.keys(p.nuggets).length;
-  const st=(typeof STOOD!=="undefined"&&STOOD[p.id])||null;
-  return `<div class="phero"><h1>${esc(p.name)}</h1>${st?`<p class="stood" aria-label="What he stood for">${st.map(t=>`<b>• ${esc(t)}</b>`).join(" ")}</p>`:""}<p class="hook">${esc(HOOK[p.id])}</p>${glance(p)}
-  <ul class="facts"><li><b>${p.units.length}</b> ${UNITS_WORD[p.id]}</li><li><b>${p.themes.length}</b> big ideas</li><li><b>${n}</b> lessons</li></ul>
-  <div class="how"><b>How to use this page</b><ol><li>Read the five-minute summary just below.</li><li>Open any idea that catches your eye. Each takes about ten minutes.</li><li>Then read one of his ${p.id==="buffett"?"letters":"originals"} in full, from the list near the end.</li></ol></div></div>`; }
+  const st=(typeof STOOD!=="undefined"&&STOOD[p.id])||null, R=(p.record||[]).slice(0,2);
+  return `<div class="phero"><h1>${esc(p.name)}</h1>${st?`<p class="stood" aria-label="What he stood for">${st.map(t=>`<b>• ${esc(t)}</b>`).join(" ")}</p>`:""}<p class="hook">${esc(HOOK[p.id])}</p>
+  <div class="t30"><div class="t30h">In 30 seconds</div><ul>${t30Lines(p).map(x=>`<li>${x}</li>`).join("")}</ul>${R.length?`<div class="t30r">${R.map(([a,c])=>`<div><b class="cnt">${esc(a)}</b><span>${esc(c)}</span></div>`).join("")}</div>`:""}
+  <div class="t30a">${goBtn("five",null,"5-minute version ↓","btn")}${goBtn("ideas",null,`All ${p.themes.length} ideas ↓`,"ghostbtn")}</div></div>
+  <p class="trust">${p.upd?`Updated ${fmtDate(p.upd)} · `:""}<b>${p.units.length}</b> ${UNITS_WORD[p.id]} · <b>${p.themes.length}</b> big ideas · <b>${n}</b> lessons · <a href="https://alienspacex.com/corrections.html" target="_top">Corrections</a> · <button class="sharebtn" data-share="page">Share ↗</button></p>
+  ${(D.profiles||{})[p.id]?`<details class="glwrap"><summary>Bio facts: born, education, career</summary>${glance(p)}</details>`:""}</div>`; }
 function lifeList(rows){ return `<ul class="life">${rows.map(([y,t])=>`<li><span>${esc(String(y))}</span>${esc(t)}</li>`).join("")}</ul>`; }
 function invFive(p){ const b=p.big||{}; let h="";
   if(p.id==="buffett"){ h+=`<h3>What never changed</h3>${bl(b.constant.map(esc),"plain")}<h3>What changed over thirty years</h3><ul class="pairs">${b.changed.map(([a,c])=>`<li><b>${esc(a)}</b> ${esc(c)}</li>`).join("")}</ul>`; }
   else if(p.id==="munger"){ h+=`<p>${esc(p.start.lede)}</p><ul class="pairs">${b.map.map(([a,c])=>`<li><b>${esc(a)}.</b> ${esc(c)}</li>`).join("")}</ul>`; }
   else if(p.id==="lynch"){ h+=`<p>${esc(p.start.lede)}</p><div class="rec">${p.record.map(([a,c])=>`<div><b>${esc(a)}</b><span>${esc(c)}</span></div>`).join("")}</div>
     <h3>His path, in five steps</h3><ol class="path">${p.stages.map(s=>`<li><b>${esc(s.name)}:</b> ${esc(s.blurb)} <span class="ideas-of">${s.themes.map(n=>goBtn("ideas","idea-"+n,"Idea "+n)).join(" ")}</span></li>`).join("")}</ol>`; }
-  else { h+=`<p>${esc(p.start.lede)}</p>${p.record?`<div class="rec">${p.record.map(([a,c])=>`<div><b>${esc(a)}</b><span>${esc(c)}</span></div>`).join("")}</div>`:""}
+  else { h+=`<p>${esc(p.start.lede)}</p>${p.record&&p.record.length>2?`<div class="rec">${p.record.map(([a,c])=>`<div><b>${esc(a)}</b><span>${esc(c)}</span></div>`).join("")}</div>`:""}
     ${b.map?`<h3>His thinking, one line each</h3><ul class="pairs">${b.map.map(([a,c])=>`<li><b>${esc(a)}.</b> ${esc(c)}</li>`).join("")}</ul>`:""}`; }
   if(b.timeline) h+=acc("life", sumRow(null,"His life and career in brief", b.timeline.length+" moments"), lifeList(b.timeline), "mini");
   return h; }
@@ -2772,7 +2779,35 @@ document.addEventListener("input", e=>{ const t=e.target;
   if(t.id && t.id.startsWith("peg-")){ const k=t.id.slice(4), v=parseFloat(t.value); LT.peg[k]=isNaN(v)?0:Math.max(0,v); const o=document.getElementById("pegOut"); if(o) o.innerHTML=pegOut(); return; } });
 document.addEventListener("change", e=>{ const t=e.target; if(t.id==="drillKind"){ LT.drillKind=t.value; render(); } });
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") closeMenu(); });
-window.addEventListener("hashchange", ()=>{ closeMenu(); navigate(route()); });
+window.addEventListener("hashchange", ()=>{ closeMenu(); navigate(route()); if(location.hash==="#search") setTimeout(()=>{ const q=document.getElementById("q"); if(q){ try{ q.focus({preventScroll:true}); }catch(_){ q.focus(); } q.scrollIntoView({block:"center"}); } },200); });
+/* ---------- batch 1 (30 Nov 2026): share, motion when in view, count-up, header that tucks away ---------- */
+function v4toast(m){ const t=document.getElementById("toast"); if(!t) return; t.textContent=m; t.classList.add("show"); clearTimeout(v4toast.t); v4toast.t=setTimeout(()=>t.classList.remove("show"),1900); }
+function pageUrl(){ const p=(V4.page||"").startsWith("inv")&&CUR?CUR:null; return p?`https://alienspacex.com/${p}.html`:"https://alienspacex.com/"; }
+function doShare(kind, el){ const p=CUR&&PACKS[CUR], url=pageUrl();
+  let title=p?`${p.name}: ideas in plain words`:"The Alien's Guide to Earth", text=p?(HOOK[p.id]||""):"Great investors, space, life and money, explained in plain words.";
+  if(kind==="quote"){ const bq=el.closest("blockquote"); const q=bq.querySelector("p").textContent, c=bq.querySelector("cite").textContent; text=`${q} (${p?p.name:""}${c?", "+c:""})`; }
+  if(navigator.share){ navigator.share({title, text, url}).catch(()=>{}); return; }
+  if(kind==="quote"){ window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`,"_blank","noopener"); return; }
+  (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>v4toast("Link copied")).catch(()=>{ window.prompt("Copy this link:", url); }); }
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-share]"); if(!b) return; e.preventDefault(); doShare(b.dataset.share, b); });
+const V4IO = ("IntersectionObserver" in window) ? new IntersectionObserver(es=>{ es.forEach(x=>{ if(!x.isIntersecting) return; const el=x.target; V4IO.unobserve(el);
+    if(el.classList.contains("cnt")) countUp(el); else el.classList.add("inview"); }); }, {threshold:.25}) : null;
+const BOTLIKE=/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)||navigator.webdriver; /* robots and screenshot tools always see the exact final numbers */
+function countUp(el){ const t=el.textContent, nums=t.match(/\d[\d,]*(?:\.\d+)?/g);
+  if(REDUCED||BOTLIKE||!nums||nums.length!==1||/→|–|−/.test(t)||/^(1[5-9]|20)\d\d$/.test(nums[0])) return;
+  const i=t.indexOf(nums[0]), pre=t.slice(0,i), post=t.slice(i+nums[0].length), raw=nums[0].replace(/,/g,""), end=parseFloat(raw), dec=(raw.split(".")[1]||"").length, comma=nums[0].includes(",");
+  if(!isFinite(end)||end<=1) return;
+  const t0=performance.now(), D=900, fmt=v=>{ let x=v.toFixed(dec); if(comma) x=Number(x).toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec}); return pre+x+post; };
+  (function f(n){ const k=Math.min(1,(n-t0)/D), e=1-Math.pow(1-k,3); el.textContent=k<1?fmt(end*e):t; if(k<1) requestAnimationFrame(f); })(t0); }
+function v4watch(root){ if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
+  (root||document).querySelectorAll("figure.dg:not(.inview), figure.trfig:not(.inview), .cnt").forEach(x=>V4IO.observe(x)); }
+const _v4mo=new MutationObserver(()=>{ clearTimeout(_v4mo.t); _v4mo.t=setTimeout(()=>v4watch(document.getElementById("app")),60); });
+{ const appEl=document.getElementById("app"); if(appEl) _v4mo.observe(appEl,{childList:true,subtree:true}); setTimeout(()=>v4watch(appEl),50); }
+/* header tucks away while you read, comes back the moment you scroll up */
+let _hrY=window.scrollY; window.addEventListener("scroll", ()=>{ const y=window.scrollY, h=document.querySelector(".home>nav.sect2, .topbar"), cm=document.getElementById("cMenu");
+  if(cm&&!cm.hidden){ _hrY=y; return; } /* while the Contents menu is open, the bar stays put */
+  if(h){ const dn=y>_hrY+4, up=y<_hrY-4;
+  if(dn && y>140){ h.classList.add("hid"); const d=h.querySelector("details[open]"); if(d) d.open=false; closeMenu(); } else if(up||y<=140) h.classList.remove("hid"); } if(Math.abs(y-_hrY)>4) _hrY=y; }, {passive:true});
 const topBtn=document.getElementById("toTop");
 let toTopY=window.scrollY; window.addEventListener("scroll", ()=>{ const y=window.scrollY; if(topBtn){ if(y<=900) topBtn.classList.remove("show"); else if(y<toTopY-2) topBtn.classList.add("show"); else if(y>toTopY+2) topBtn.classList.remove("show"); } toTopY=y; }, {passive:true}); /* shows only while scrolling back up, so it never sits on text you are reading */
 if(topBtn) topBtn.addEventListener("click", ()=>window.scrollTo({top:0, behavior:"smooth"}));
