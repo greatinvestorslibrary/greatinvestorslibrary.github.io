@@ -2298,7 +2298,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
 </g></svg></div>
   <h1 class="logo">The Alien&#39;s Guide<br>to <span class="earth">Earth</span></h1>
   <p class="tagline">The greatest investors, traders and business leaders of all time, <b>in plain words</b>. Every claim sourced.</p>
-  <div class="search hsearch"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search people, ideas and words…" aria-label="Search the library: people, ideas and words" value="${esc(V4.q)}"><span class="runner" aria-hidden="true"><svg viewBox="0 0 40 44"><g class="rb"><path d="M15 6 Q13 2 10 1" fill="none" stroke="#45a873" stroke-width="1.6" stroke-linecap="round"/><path d="M25 6 Q27 2 30 1" fill="none" stroke="#45a873" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="1.6" r="2" fill="#ffd84d"/><circle cx="30" cy="1.6" r="2" fill="#ffd84d"/><ellipse cx="20" cy="31" rx="7" ry="5.5" fill="#8fdcae" stroke="#45a873" stroke-width="1.4"/><path d="M20 5 C33 5 37 14 34 21 C31 27 25 31 20 31.5 C15 31 9 27 6 21 C3 14 7 5 20 5 Z" fill="#a6ecc2" stroke="#45a873" stroke-width="1.4"/><circle cx="14" cy="17" r="4.6" fill="#1b2542"/><circle cx="26" cy="17" r="4.6" fill="#1b2542"/><circle cx="12.6" cy="15.4" r="1.6" fill="#fff"/><circle cx="24.6" cy="15.4" r="1.6" fill="#fff"/><circle cx="14" cy="17" r="6" fill="none" stroke="#c0712b" stroke-width="1.2"/><circle cx="26" cy="17" r="6" fill="none" stroke="#c0712b" stroke-width="1.2"/><path d="M17.5 24.5 Q20 26.5 22.5 24.5" fill="none" stroke="#1b2542" stroke-width="1.3" stroke-linecap="round"/></g><path class="l1" d="M17 35 L15 42" stroke="#45a873" stroke-width="2.6" stroke-linecap="round"/><path class="l2" d="M23 35 L25 42" stroke="#45a873" stroke-width="2.6" stroke-linecap="round"/></svg></span></div>
+  <div class="search hsearch"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search people, ideas and words" aria-label="Search the library: people, ideas and words" value="${esc(V4.q)}"></div>
   <div id="qres">${searchHTML(V4.q)}</div>
   <div class="hstats"><div><b class="cnt">${INV.length}</b><span>great minds</span></div><div><b class="cnt">${INV.reduce((s,pid)=>s+((PACKS[pid].themes||[]).length),0).toLocaleString("en-US")}</b><span>big ideas</span></div><div class="hfree"><b>Free</b><span>No sign-up<br>No ads</span></div></div>
 <div class="explore">
@@ -2920,17 +2920,5 @@ function go(){try{if(HTMLScriptElement.supports&&HTMLScriptElement.supports("spe
 function later(){(window.requestIdleCallback||function(f){setTimeout(f,1200)})(go,{timeout:3000});}
 if(document.readyState==="complete")later();else addEventListener("load",later);})();/*/SECTJS*/
 
-/* typing alien in the search box: types once, performs once, then rests */
-(function(){var TXT="Search people, ideas and words…",R=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,cv=document.createElement("canvas").getContext("2d"),st={n:0,ph:0,w:0},q0=null,played=false,tm=null;
-function place(q,r,n){var cs=getComputedStyle(q);cv.font=cs.fontSize+" "+cs.fontFamily;var pad=parseFloat(cs.paddingLeft)||22;r.style.left=(pad+9+cv.measureText(TXT.slice(0,n)).width)+"px";}
-function rest(q,r){q.placeholder=TXT;place(q,r,TXT.length);r.classList.remove("show");r.classList.add("go","done");}
-function step(){var q=document.getElementById("q"),r=q&&q.parentNode.querySelector(".runner");if(!q||!r)return;
- if(q!==q0){q0=q;st={n:0,ph:played?3:0,w:0};if(played){r.style.transition="none";rest(q,r);void r.offsetWidth;r.style.transition="";}}
- if(R){q.placeholder=TXT;return;}
- if(st.ph===3){if(tm){clearInterval(tm);tm=null;}return;}
- if(document.activeElement===q||q.value){q.placeholder=TXT;played=true;st.ph=3;rest(q,r);return;}
- if(st.ph===0){q.placeholder=TXT.slice(0,st.n);place(q,r,st.n);r.classList.add("go");st.n++;if(st.n>TXT.length){st.ph=1;st.w=0;r.classList.add("show");}}
- else if(st.ph===1){st.w++;if(st.w>=34){st.ph=3;played=true;rest(q,r);}}}
-tm=setInterval(step,90);
-document.addEventListener("click",function(){if(played&&!tm){tm=setInterval(step,90);setTimeout(function(){if(tm&&st.ph===3){clearInterval(tm);tm=null;}},400);}},true);})();
+/* search box: plain placeholder, no animation */
 
