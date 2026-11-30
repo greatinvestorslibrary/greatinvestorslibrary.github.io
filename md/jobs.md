@@ -2,7 +2,7 @@
 
 > Started Apple in a garage, was fired from it at 30, and came back when it was close to collapse to cut it down to four products before the iMac, iPod and iPhone.
 
-Source page: https://alienspacex.com/jobs.html · Section: the business leaders · Updated 2026-11-29
+Source page: https://alienspacex.com/jobs.html · Section: the business leaders · Updated 2026-11-30
 
 ## Core idea
 

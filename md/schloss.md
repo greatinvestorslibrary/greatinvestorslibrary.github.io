@@ -2,7 +2,7 @@
 
 > Never went to college, never visited a company, owned a hundred cheap shares at a time, and beat the market for 47 years.
 
-Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-11-29
+Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-11-30
 
 ## Core idea
 

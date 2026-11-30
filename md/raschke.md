@@ -2,7 +2,7 @@
 
 > Scanned charts for her father as a girl, traded options on the floor from 1981, became the first woman Market Wizard, and published setups such as Turtle Soup.
 
-Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-11-29
+Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-11-30
 
 **For adults (18+). Trading is risky.** This page is about a short-term trader who reads chart patterns in futures and stocks. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Short-term trading is costly and fast, and futures can lose more than you put in. Her published setups have no reliable, independently tested win rate.
 

@@ -2,7 +2,7 @@
 
 > Started on the shop floor at Tata Steel, led the Tata Group for 21 years as India opened up, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
 
-Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-11-29
+Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-11-30
 
 ## Core idea
 

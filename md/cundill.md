@@ -2,7 +2,7 @@
 
 > Read Graham on a plane in 1973, then hunted the world for shares below their liquidation value: the Indiana Jones of Canadian money managers.
 
-Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-11-29
+Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-11-30
 
 ## Core idea
 

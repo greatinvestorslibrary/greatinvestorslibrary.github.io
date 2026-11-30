@@ -2,7 +2,7 @@
 
 > Launched the first index fund for ordinary investors, was mocked for it, and spent his life cutting the costs that eat savers' returns.
 
-Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-11-29
+Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-11-30
 
 ## Core idea
 
