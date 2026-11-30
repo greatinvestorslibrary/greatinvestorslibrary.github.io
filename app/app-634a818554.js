@@ -2826,7 +2826,8 @@ document.addEventListener("click", e=>{ const a=e.target.closest(".tsq"); if(!a|
 const V4IO = ("IntersectionObserver" in window) ? new IntersectionObserver(es=>{ es.forEach(x=>{ if(!x.isIntersecting) return; const el=x.target; V4IO.unobserve(el);
     if(el.classList.contains("cnt")) countUp(el); else el.classList.add("inview"); }); }, {threshold:.25}) : null;
 const BOTLIKE=/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)||navigator.webdriver; /* robots and screenshot tools always see the exact final numbers */
-function countUp(el){ const t=el.textContent, nums=t.match(/\d[\d,]*(?:\.\d+)?/g);
+function countUp(el){ if(el.dataset.cu) return; el.dataset.cu="1"; /* once only: a second run mid-count would freeze a wrong number */
+  const t=el.textContent, nums=t.match(/\d[\d,]*(?:\.\d+)?/g);
   if(REDUCED||BOTLIKE||!nums||nums.length!==1||/→|–|−/.test(t)||/^(1[5-9]|20)\d\d$/.test(nums[0])) return;
   const i=t.indexOf(nums[0]), pre=t.slice(0,i), post=t.slice(i+nums[0].length), raw=nums[0].replace(/,/g,""), end=parseFloat(raw), dec=(raw.split(".")[1]||"").length, comma=nums[0].includes(",");
   if(!isFinite(end)||end<=1) return;
@@ -2870,7 +2871,7 @@ document.addEventListener("click", e=>{ const t=e.target.closest(".gterm"); if(!
   const below=r.bottom+8, h=g.offsetHeight; g.style.top=((below+h<window.innerHeight-8)?below:Math.max(8,r.top-h-8))+"px"; });
 window.addEventListener("scroll", ()=>{ if(document.getElementById("gpop")) gpopClose(); }, {passive:true});
 function v4watch(root){ try{ enrich(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
-  (root||document).querySelectorAll("figure.dg:not(.inview), figure.trfig:not(.inview), .cnt").forEach(x=>V4IO.observe(x)); }
+  (root||document).querySelectorAll("figure.dg:not(.inview), figure.trfig:not(.inview), .cnt:not([data-cu])").forEach(x=>V4IO.observe(x)); }
 const _v4mo=new MutationObserver(()=>{ clearTimeout(_v4mo.t); _v4mo.t=setTimeout(()=>v4watch(document.getElementById("app")),60); });
 { const appEl=document.getElementById("app"); if(appEl) _v4mo.observe(appEl,{childList:true,subtree:true}); setTimeout(()=>v4watch(appEl),50); }
 /* header tucks away while you read, comes back the moment you scroll up */
@@ -2908,7 +2909,7 @@ if(topBtn) topBtn.addEventListener("click", ()=>window.scrollTo({top:0, behavior
   run(document); try{ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{ if(n.nodeType===1){ if(n.matches&&n.matches('a[href^="#"]')) fix(n); run(n); } }))).observe(document.body,{childList:true,subtree:true}); }catch(_){}
 })();
 navigate(route());
-if(location.hash==="#traders"||location.hash==="#leaders") setTimeout(()=>{ if(window.scrollY<10) toList(); },80);
+/* coming back via "‹ Library" lands at the top of the home page, with that section's tile already selected */
 if(location.hash==="#search") setTimeout(()=>{ const q=document.getElementById("q"); if(q){ try{ q.focus({preventScroll:true}); }catch(_){ q.focus(); } q.scrollIntoView({block:"center"}); } },150);
 
 /*SECTJS*/(function(){try{if(location.hostname!=="alienspacex.com")return;var c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||"")))return;}catch(e){return}
