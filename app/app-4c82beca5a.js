@@ -2470,6 +2470,7 @@ function invOriginals(p){ const word=p.id==="buffett"?"letter":"source", BK=(win
   const reading = p.id==="munger" ? `<h3>Books he recommended</h3>${bl(p.big.reading.map(esc),"plain")}` : p.id==="lynch" ? `<h3>His books</h3>${bl(p.big.reading.map(esc),"plain")}` : "";
   const bkLine = bkN ? `<p class="bkline"><b>Our summaries:</b> ${p.units.filter(u=>BK[u.key]).map(u=>`<a href="${esc(BK[u.key])}">${esc(p.id==="buffett"?String(u.key):u.title.split(",")[0].split(":")[0])}</a>`).join(" · ")}</p>` : "";
   return `<p>${esc(p.readHow)}</p>${bkLine}<div class="accs">${p.units.map(u=>acc("src-"+u.key, sumRow(null, esc(p.id==="buffett"?u.title:u.title.split(",")[0].split(":")[0]+(u.year?" ("+u.year+")":"")), esc(p.id==="buffett"?u.summary:(u.chip||""))), body(u))).join("")}</div>${reading}`; }
+function invFaq(p){ return `<div class="accs">${p.faq.map(([q,a],i)=>acc("faq-"+i, sumRow(null, esc(q), ""), `<p>${esc(a)}</p>`)).join("")}</div>`; }
 function invTest(p){ return `<p>Answer out loud, or write two lines. If you get stuck, reopen the idea and try again tomorrow.</p><ol class="test">${p.selftest.map(q=>`<li>${esc(q)}</li>`).join("")}</ol>`; }
 function invPlan(p){ const uw=k=>{ const u=p.units.find(x=>x.key===k); return u?(u.chip||k):k; };
   return `<p>${esc(p.start.para)}</p><ol class="plan">${p.plan.map(w=>`<li><b>Week ${w.n}: ${esc(w.label)}</b><span>${w.themes.map(t=>{ const th=p.themes.find(x=>x.id===t); return th?goBtn("ideas","idea-"+th.num,"Idea "+th.num):""; }).join(" ")}${w.units.length?` <span class="muted">Then read: ${w.units.map(k=>esc(uw(k))).join(", ")}</span>`:""}${w.extra?` <span class="muted">${esc(w.extra)}</span>`:""}</span></li>`).join("")}</ol>`; }
@@ -2482,6 +2483,7 @@ function invPage(pid){ CUR=pid; V4.country=ctryOf(pid); const p=P(), same=INV.fi
     sec("ideas","The big ideas","Tap an idea to open it. Each one comes with his lessons, a picture where it helps, and questions to ask yourself.",()=>invIdeas(p)),
     sec("special",spT,spS,()=>invSpecial(p), pid==="lynch"||pid==="bolton"||(p.sp||[]).some(b=>b.k==="checks"||b.k==="gtests"||b.k==="stages"||b.k==="pairs"||b.k==="reveal"||b.k==="cycle")),
     ...((p.quotes||[]).length?[sec("words",(p.wordsHead||[])[0]||"In his own words",(p.wordsHead||[])[1]||"Short lines, exactly as he wrote or said them.",()=>invWords(p))]:[]),
+    ...((p.faq||[]).length?[sec("faq","Questions people ask","Short answers to what people search for. Tap a question.",()=>invFaq(p))]:[]),
     sec("originals","Read the originals",`All ${p.units.length} ${UNITS_WORD[pid]}, with what each is best for.`,()=>invOriginals(p)),
     sec("test","Test yourself",`${capW(p.selftest.length)} questions. If you can answer them, you understand him.`,()=>invTest(p)),
     sec("plan",`A ${numW(p.plan.length)}-week plan`,"About an hour a week, if you want a routine.",()=>invPlan(p)),
