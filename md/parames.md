@@ -2,7 +2,7 @@
 
 > Taught himself value investing from Peter Lynch and Buffett's letters, then beat Spain's market for 21 years, survived his worst years, and kept going.
 
-Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-11-29
+Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-11-30
 
 ## Core idea
 

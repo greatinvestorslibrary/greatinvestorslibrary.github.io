@@ -2,7 +2,7 @@
 
 > A refugee from Hungary who was at Intel from its first day, took it out of memory chips into microprocessors, and wrote Only the Paranoid Survive.
 
-Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-11-29
+Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-11-30
 
 ## Core idea
 

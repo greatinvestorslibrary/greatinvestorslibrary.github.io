@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 53 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
+- [Great investors (interactive)](https://alienspacex.com/): 55 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -101,6 +101,8 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Verghese Kurien](https://alienspacex.com/kurien.html): An engineer posted against his will to a Gujarat creamery in 1949, who stayed to help farmers build Amul, then spread the model across India until it became the world's largest milk producer.
 - [Kazuo Inamori](https://alienspacex.com/inamori.html): Founded Kyocera at 27 with 28 colleagues, split it into small teams that each know their own profit, took on Japan's phone monopoly, and at 78 rescued Japan Airlines without pay.
 - [Konosuke Matsushita](https://alienspacex.com/matsushita.html): Left school at nine, started making sockets at 23, refused to sack anyone in the Depression, and set a 250-year mission for the company now called Panasonic.
+- [Soichiro Honda](https://alienspacex.com/hhonda.html): Toyota rejected his first piston rings and a bomb and an earthquake wrecked his factories. He still built Honda and the Super Cub, the most-produced motor vehicle ever.
+- [Akio Morita](https://alienspacex.com/morita.html): Turned down a 100,000-radio order to keep the Sony name, moved his family to New York to understand Americans, and backed the Walkman when colleagues doubted it.
 
 ## Timelines
 

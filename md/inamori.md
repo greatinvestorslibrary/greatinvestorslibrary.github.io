@@ -2,7 +2,7 @@
 
 > Founded Kyocera at 27 with 28 colleagues, split it into small teams that each know their own profit, took on Japan's phone monopoly, and at 78 rescued Japan Airlines without pay.
 
-Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-11-29
+Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-11-30
 
 ## Core idea
 

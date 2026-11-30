@@ -1,7 +1,7 @@
 {
  "site": "The Alien's Guide to Earth",
  "url": "https://alienspacex.com",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "license": "CC BY 4.0 for text written for this site",
  "disclaimer": "Education only; not investment advice.",
  "people": [
@@ -6740,6 +6740,366 @@
     {
      "title": "Panasonic Holdings timeline (in Japanese)",
      "url": "https://the-shashi.com/tse/6752/timeline/"
+    }
+   ]
+  },
+  {
+   "id": "hhonda",
+   "name": "Soichiro Honda",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Toyota rejected his first piston rings and a bomb and an earthquake wrecked his factories. He still built Honda and the Super Cub, the most-produced motor vehicle ever.",
+   "core_idea": "Fail, then reflect. Success is the 1% left after 99% failure.",
+   "page": "https://alienspacex.com/hhonda.html",
+   "markdown": "https://alienspacex.com/md/hhonda.md",
+   "big_ideas": [
+    {
+     "title": "The boy who chased a car",
+     "idea": "Honda was born in 1906 in a village near Hamamatsu, the son of a blacksmith who later repaired bicycles. As a boy he saw a Model T car drive past and ran after it down the road. At 15 he left for Tokyo to be an apprentice at Art Shokai, a car repair shop, and in 1928 he opened his own branch of it in Hamamatsu.",
+     "page": "https://alienspacex.com/ideas/hhonda-01-the-boy-who-chased-a-car.html"
+    },
+    {
+     "title": "Three rings out of fifty",
+     "idea": "In 1936 he started Tokai Seiki to make piston rings, then worth more than silver. He had no training in metals, and of the first 50 rings he sent to Toyota only 3 passed. So he studied at a technical school and visited factories, and by 1941 he could mass-produce rings Toyota accepted.",
+     "page": "https://alienspacex.com/ideas/hhonda-02-three-rings-out-of-fifty.html"
+    },
+    {
+     "title": "A bomb, an earthquake and a year off",
+     "idea": "In 1944 a bombing raid destroyed one of his plants, and in 1945 the Mikawa earthquake brought down another. He sold what was left to Toyota and took a year off, which Honda's history calls his 'human holiday'. In October 1946 he opened a small research institute fitting surplus engines to bicycles, and on 24 September 1948 founded Honda Motor with ¥1 million and 34 people.",
+     "page": "https://alienspacex.com/ideas/hhonda-03-a-bomb-an-earthquake-and-a-year-off.html"
+    },
+    {
+     "title": "The maker and the seller",
+     "idea": "In August 1949 a friend introduced him to Takeo Fujisawa, a salesman. Fujisawa joined two months later and ran sales and money while Honda ran engineering. In 1952 Honda began selling its Cub F clip-on engine through bicycle shops, and its outlets grew from 400 to 13,000. The partnership lasted 25 years.",
+     "page": "https://alienspacex.com/ideas/hhonda-04-the-maker-and-the-seller.html"
+    },
+    {
+     "title": "A bet bigger than the company",
+     "idea": "In 1952 Honda ordered imported machine tools worth ¥450 million, many times the company's capital, to mass-produce engines. Others in the industry called it reckless. Two years later a new scooter sold badly and cash ran short. He answered the crisis with an even bigger goal.",
+     "page": "https://alienspacex.com/ideas/hhonda-05-a-bet-bigger-than-the-company.html"
+    },
+    {
+     "title": "Declaring for the Isle of Man",
+     "idea": "In March 1954 he pledged that Honda would enter and win the Isle of Man TT, the world's toughest motorcycle race. That June he went to watch, and saw machines with about three times the power he had planned. Honda first raced there in 1959, and in 1961 took the top five places in both the 125cc and 250cc classes.",
+     "page": "https://alienspacex.com/ideas/hhonda-06-declaring-for-the-isle-of-man.html"
+    },
+    {
+     "title": "Something that fits in the hand",
+     "idea": "Honda asked for a motorcycle that would 'fit in the hand': small, light and easy for anyone. The Super Cub of 1958 had a four-stroke engine and an automatic clutch, so there was no clutch lever to work. It was 1 million built by 1961 and 100 million by October 2017, a world record. In 1959 Honda set up American Honda in Los Angeles.",
+     "page": "https://alienspacex.com/ideas/hhonda-07-something-that-fits-in-the-hand.html"
+    },
+    {
+     "title": "No to the ministry",
+     "idea": "In 1961 Japan's trade ministry drafted a law to merge carmakers and keep newcomers out. Honda, still only a motorcycle maker, would have been shut out for good. He argued with officials and rushed out a mini truck and a sports car; Honda showed them in 1962 and launched its first car, the T360, in 1963.",
+     "page": "https://alienspacex.com/ideas/hhonda-08-no-to-the-ministry.html"
+    },
+    {
+     "title": "The day he was wrong",
+     "idea": "He loved air-cooled engines and pushed one into his H1300 car, which sold poorly. Young engineers led by Tadashi Kume argued that water-cooling was needed for cleaner exhaust. Fujisawa went to see him and asked: do you want to stay as president, or as an engineer? After a silence Honda chose president, and let the engineers decide. Their water-cooled CVCC engine, completed in 1972, was the first to meet the US Clean Air Act.",
+     "page": "https://alienspacex.com/ideas/hhonda-09-the-day-he-was-wrong.html"
+    },
+    {
+     "title": "Leaving together, and saying thank you",
+     "idea": "About 1971 a colleague nervously suggested he hand over the reins. Honda wiped away tears and said: thank you for telling me. In 1973 Fujisawa decided to retire, and Honda said he could not stay without him. They left together, at 65 and 61, and the new president was a 45-year-old engineer related to neither. Honda never offered his successor advice. He died in 1991, and asked for thank-you gatherings rather than a funeral that would cause traffic jams.",
+     "page": "https://alienspacex.com/ideas/hhonda-10-leaving-together-and-saying-thank-you.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The 'Joy of Manufacturing' (1936)",
+     "url": "https://global.honda/heritage/episodes/1936joyofmanufacturing.html"
+    },
+    {
+     "title": "Soichiro Honda",
+     "url": "https://www.asme.org/topics-resources/content/soichiro-honda"
+    },
+    {
+     "title": "Late great engineers: Soichiro Honda",
+     "url": "https://www.theengineer.co.uk/late-great-engineers-soichiro-honda"
+    },
+    {
+     "title": "75-year history, chapter 1: founding and pioneering",
+     "url": "https://global.honda/en/about/history-digest/75years-history/chapter1/section1/"
+    },
+    {
+     "title": "Honda Soichiro and the rise of Japan's postwar motor vehicle industry",
+     "url": "https://www.asianstudies.org/eaa/honda-soichiro-and-the-rise-of-japans-postwar-motor-vehicle-industry/"
+    },
+    {
+     "title": "Honda",
+     "url": "https://en.wikipedia.org/wiki/Honda"
+    },
+    {
+     "title": "Soichiro Honda",
+     "url": "https://en.wikipedia.org/wiki/Soichiro_Honda"
+    },
+    {
+     "title": "Do you remember September 24, 1948?",
+     "url": "https://global.honda/en/heritage/episodes/1948doyouremember.html"
+    },
+    {
+     "title": "Honda Soichiro",
+     "url": "https://kids.britannica.com/students/article/Honda-Soichiro/311722"
+    },
+    {
+     "title": "Takeo Fujisawa joins Honda (1949)",
+     "url": "https://global.honda/en/heritage/episodes/1949entrepreneur.html"
+    },
+    {
+     "title": "Takeo Fujisawa inducted into the Automotive Hall of Fame",
+     "url": "https://global.honda/en/topics/2023/ce_2023-07-26eng.html"
+    },
+    {
+     "title": "Trajectory of challenges: the 1950s",
+     "url": "https://global.honda/en/about/history-digest/1950/"
+    },
+    {
+     "title": "Honda Soichiro: from mechanic to visionary auto magnate",
+     "url": "https://www.nippon.com/en/japan-topics/g00635/"
+    },
+    {
+     "title": "Honda's passion: the racing spirit",
+     "url": "https://global.honda/en/motorsports/racing-spirit/"
+    },
+    {
+     "title": "The first 'racing laboratory on wheels'",
+     "url": "https://global.honda/heritage/episodes/1955mountasama.html"
+    },
+    {
+     "title": "100 million Super Cubs",
+     "url": "https://global.honda/en/newsroom/news/2017/c171019aeng.html"
+    },
+    {
+     "title": "Launching the S360 and T360 (1962)",
+     "url": "https://global.honda/en/heritage/episodes/1962autoproduction.html"
+    },
+    {
+     "title": "Trajectory of challenges: the 1960s",
+     "url": "https://global.honda/en/about/history-digest/1960/"
+    },
+    {
+     "title": "Honda and Fujisawa retire; Kawashima becomes president (1973)",
+     "url": "https://global.honda/en/heritage/episodes/1973companyleaders.html"
+    },
+    {
+     "title": "75-year history: the CVCC engine",
+     "url": "https://global.honda/en/about/history-digest/75years-history/chapter3/section2_8/"
+    },
+    {
+     "title": "75-year history: the founders hand over",
+     "url": "https://global.honda/en/about/history-digest/75years-history/chapter1/section2/"
+    },
+    {
+     "title": "Honda Philosophy",
+     "url": "https://global.honda/en/about/philosophy/"
+    },
+    {
+     "title": "Honda Philosophy (2013 report, quoting 1951)",
+     "url": "https://global.honda/sustainability/cq_img/report/pdf/2013/report_2013-03.pdf"
+    },
+    {
+     "title": "Honda at 50",
+     "url": "https://issues.cycleworld.com/article/1997/12/1/honda-at-50"
+    },
+    {
+     "title": "Hosting 'Orei-no-kai' (1991)",
+     "url": "https://global.honda/en/heritage/episodes/1991oreinokai.html"
+    },
+    {
+     "title": "The time Soichiro Honda threw a woman out of a window",
+     "url": "https://jalopnik.com/soichiro-honda-threw-a-woman-out-of-a-window-1843203543"
+    },
+    {
+     "title": "Honda: company history",
+     "url": "https://the-shashi.com/tse/7267"
+    },
+    {
+     "title": "Honda: founding and early years",
+     "url": "https://the-shashi.com/tse/7267/founding/"
+    },
+    {
+     "title": "Honda: long-term financial history",
+     "url": "https://the-shashi.com/tse/7267/financials/"
+    }
+   ]
+  },
+  {
+   "id": "morita",
+   "name": "Akio Morita",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Turned down a 100,000-radio order to keep the Sony name, moved his family to New York to understand Americans, and backed the Walkman when colleagues doubted it.",
+   "core_idea": "Own your name. Sell under your brand, even when it costs you.",
+   "page": "https://alienspacex.com/morita.html",
+   "markdown": "https://alienspacex.com/md/morita.md",
+   "big_ideas": [
+    {
+     "title": "The heir who chose physics",
+     "idea": "Morita was born in Nagoya in 1921, the eldest son and expected 15th-generation head of a family that had brewed sake for centuries. From boyhood his father brought him into the business, but he was hooked on electronics and nearly failed school. After a year of hard study he got into a top high school, studied physics at Osaka Imperial University, and became a navy technical lieutenant.",
+     "page": "https://alienspacex.com/ideas/morita-01-the-heir-who-chose-physics.html"
+    },
+    {
+     "title": "A shop in a burned-out store",
+     "idea": "During the war he met Masaru Ibuka, an engineer 13 years older, on a research committee. After the war Ibuka opened a shop in the bombed-out Shirokiya department store in Tokyo. Morita joined him, and in May 1946 they founded Tokyo Tsushin Kogyo with ¥190,000, about 20 people and money from Morita's father. Their first product, a rice cooker, failed.",
+     "page": "https://alienspacex.com/ideas/morita-02-a-shop-in-a-burned-out-store.html"
+    },
+    {
+     "title": "A name the world could say",
+     "idea": "On his first overseas trip in 1953, Morita toured Philips in the Netherlands and decided the company must go global. He later admitted that when the company began exporting it was ashamed of the words 'Made in Japan' and printed them as small as possible. He wanted a short name anyone could say, and joined 'sonus', Latin for sound, with 'sonny'. The change was unpopular inside and outside the company; it became Sony in January 1958.",
+     "page": "https://alienspacex.com/ideas/morita-03-a-name-the-world-could-say.html"
+    },
+    {
+     "title": "The 100,000-radio no",
+     "idea": "In 1955 a big American watch company, Bulova, offered to buy 100,000 radios, an order worth more than the whole company. The condition: Bulova's name, not Sony's. Ibuka and the Tokyo team wanted to accept. Morita refused. When the buyer boasted of its 50-year history, he replied that in fifty years Sony would be as famous. He saw that a maker for others can compete only on price.",
+     "page": "https://alienspacex.com/ideas/morita-04-the-100-000-radio-no.html"
+    },
+    {
+     "title": "Pocketable",
+     "idea": "Sony set out to put the new transistor into radios. Morita closed the licence deal with Western Electric in New York, and the trade ministry approved the $25,000 fee after first saying no. The TR-55 of 1955 was Japan's first transistor radio. The TR-63 of 1957 was the world's smallest and the first Sony-branded product sold in North America. Sony called it 'pocketable', though it was slightly too big for a standard shirt pocket.",
+     "page": "https://alienspacex.com/ideas/morita-05-pocketable.html"
+    },
+    {
+     "title": "Moving to New York",
+     "idea": "Morita became president of Sony Corporation of America in 1960. In 1961 Sony became the first Japanese company to offer its shares in the US, and in 1962 it opened a showroom on Fifth Avenue. In June 1963 he moved his whole family to New York, something unheard of for a Japanese vice-president, to live among Americans and understand them. In 1970 Sony listed on the New York Stock Exchange, a first for a Japanese company.",
+     "page": "https://alienspacex.com/ideas/morita-06-moving-to-new-york.html"
+    },
+    {
+     "title": "Lead the public",
+     "idea": "Morita believed customers cannot ask for what they do not know is possible. Ibuka asked engineers to modify a reporter's tape recorder so he could hear music on flights. Morita loved it and pushed it out as the Walkman, though staff and shops doubted a player that could not record. Only 3,000 sold in July 1979, but the first 30,000 sold out in under three months.",
+     "page": "https://alienspacex.com/ideas/morita-07-lead-the-public.html"
+    },
+    {
+     "title": "Never mind school records",
+     "idea": "In 1966 Morita wrote a book called Never Mind School Records, arguing that people should be judged on ability, not on which university they went to, their age, gender or nationality. He defended Japan's habit of keeping staff, telling Time that once Japanese companies hire people they cannot lay them off, and said firms that sack workers without remorse never become truly competitive.",
+     "page": "https://alienspacex.com/ideas/morita-08-never-mind-school-records.html"
+    },
+    {
+     "title": "Won in court, lost the market",
+     "idea": "Sony's Betamax home video recorder came out in 1975. In 1976 Universal and Disney sued to stop it, and in January 1984 the US Supreme Court ruled 5 to 4 for Sony: taping a show to watch later was not infringement. But Matsushita's VHS format, launched in 1977, won the market. Sony drew a lesson: own the films and music, not just the machines.",
+     "page": "https://alienspacex.com/ideas/morita-09-won-in-court-lost-the-market.html"
+    },
+    {
+     "title": "Columbia, a stroke and the end",
+     "idea": "In 1989 Sony paid $3.4 billion for Columbia Pictures, a move Morita set in motion. It went badly: in November 1994 Sony wrote off $2.7 billion. Morita had suffered a stroke while playing tennis in 1993 and stepped down as chairman that month. He died of pneumonia on 3 October 1999, aged 78. Time named him one of the 20 most influential business people of the century.",
+     "page": "https://alienspacex.com/ideas/morita-10-columbia-a-stroke-and-the-end.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chronology",
+     "url": "https://akiomorita.com/?p=411"
+    },
+    {
+     "title": "Akio Morita",
+     "url": "https://ebsco.com/research-starters/history/akio-morita"
+    },
+    {
+     "title": "Sony's Morita Akio: 100 years since his birth",
+     "url": "https://www.nippon.com/en/articles/-/16008"
+    },
+    {
+     "title": "The day Sony's founder refused to become a supplier to a US brand",
+     "url": "https://www.tbsnews.net/features/panorama/day-sonys-founder-refused-become-supplier-us-brand-267256"
+    },
+    {
+     "title": "Akio Morita",
+     "url": "https://en.wikipedia.org/wiki/Akio_Morita"
+    },
+    {
+     "title": "About Akio Morita",
+     "url": "https://anaheim.edu/about-akio-morita.html"
+    },
+    {
+     "title": "The birth of Sony",
+     "url": "https://commoncog.com/c/cases/birth-of-sony/"
+    },
+    {
+     "title": "Sony: history, chapter 1",
+     "url": "https://the-shashi.com/tse/6758/chapter-1/"
+    },
+    {
+     "title": "Morita, Akio",
+     "url": "https://www.encyclopedia.com/education/economics-magazines/morita-akio"
+    },
+    {
+     "title": "Sony's history",
+     "url": "https://www.sony.com.hk/aboutsony/html/en/history.jsp"
+    },
+    {
+     "title": "Sony Corporation",
+     "url": "https://encyclopedia.com/books/politics-and-business-magazines/sony-corporation"
+    },
+    {
+     "title": "Exporting under the Sony brand (1955)",
+     "url": "https://the-shashi.com/en/tse/6758/decisions/sony-brand-export-1955/"
+    },
+    {
+     "title": "Akio Morita",
+     "url": "https://www.entrepreneur.com/growing-a-business/akio-morita/197676"
+    },
+    {
+     "title": "Morita licenses transistor technology",
+     "url": "https://ebsco.com/research-starters/history/morita-licenses-transistor-technology"
+    },
+    {
+     "title": "Sony celebrates 75 years",
+     "url": "https://www.tokyoweekender.com/entertainment/tech-trends/on-this-day-in-japan-sony-celebrates-75-years/"
+    },
+    {
+     "title": "Transistor radio, model TR-63",
+     "url": "https://collections.vam.ac.uk/item/O1749735/transistor-radio-model-tr-63-radio-sony"
+    },
+    {
+     "title": "Akio Morita: guru of gadgets",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,989790-2,00.html"
+    },
+    {
+     "title": "Walkman story: the early years",
+     "url": "https://www.nippon.com/en/japan-topics/g00726/"
+    },
+    {
+     "title": "The first Sony Walkman goes on sale",
+     "url": "https://www.history.com/this-day-in-history/july-1/the-first-sony-walkman-goes-on-sale"
+    },
+    {
+     "title": "Flashback 1979: Sony's Walkman is born",
+     "url": "https://www.soundandvision.com/content/flashback-1979-sony-s-iconic-walkman-born"
+    },
+    {
+     "title": "How Japan does it",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,922519-7,00.html"
+    },
+    {
+     "title": "Sony Corp. of America v. Universal City Studios",
+     "url": "https://en.wikipedia.org/wiki/Sony_Corp._of_America_v._Universal_City_Studios,_Inc."
+    },
+    {
+     "title": "Betamax case",
+     "url": "https://www.museum.tv/tvencyclopedia2/betamax-case"
+    },
+    {
+     "title": "Sony on the brink",
+     "url": "https://money.cnn.com/magazines/fortune/fortune_archive/1995/06/12/203840/index.htm"
+    },
+    {
+     "title": "In the matter of Sony Corporation",
+     "url": "https://www.sec.gov/files/litigation/admin/3440305.txt"
+    },
+    {
+     "title": "Sony: end of an era as Morita bows out",
+     "url": "https://www.themoscowtimes.com/archive/sony-end-of-an-era-as-morita-bows-out"
+    },
+    {
+     "title": "Made in Japan: Akio Morita and Sony",
+     "url": "https://en.wikipedia.org/wiki/Made_in_Japan:_Akio_Morita_and_Sony"
+    },
+    {
+     "title": "Sony: company history and timeline",
+     "url": "https://the-shashi.com/tse/6758/timeline/"
+    },
+    {
+     "title": "Sony annual report on Form 20-F (2001)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000313838/000095014401503960/k00178e20-f.htm"
     }
    ]
   }

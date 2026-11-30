@@ -2,7 +2,7 @@
 
 > Joined Microsoft in 1992, became its chief executive in 2014 when it looked like a fading giant, made peace with old rivals, wrote off a failed phone business and bet on the cloud and AI.
 
-Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-11-29
+Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-11-30
 
 ## Core idea
 

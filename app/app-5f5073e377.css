@@ -1125,7 +1125,7 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 
 .ldban{text-align:left;font-size:.85rem;color:var(--muted);border-left:3px solid var(--accent);padding:6px 10px;margin:8px 0 12px;background:var(--card)}
 
-.cfmlist{display:grid;gap:8px;margin:10px 0 12px}.cfm{display:block;padding:10px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--card);cursor:pointer;line-height:1.4}.cfm input{width:18px;height:18px;vertical-align:-3px;margin-right:4px;accent-color:var(--acc,#2e6b4f)}
+.cfmlist{display:grid;gap:8px;margin:10px 0 12px}.cfm{display:block;padding:10px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--card);cursor:pointer;line-height:1.4}.cfm input{width:18px;height:18px;vertical-align:-3px;margin-right:4px;accent-color:var(--accent,#2e6b4f)}
 
 .doorwrap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.doorside{padding:12px;border:1px solid var(--rule);border-radius:14px;background:var(--card);transition:opacity .4s}.doorside.dim{opacity:.62}.doorside b{display:block;margin-bottom:6px}.doorside ul{margin:0;padding-left:18px;font-size:.92rem;line-height:1.4}.doorside li{margin:4px 0}@media (max-width:420px){.doorwrap{grid-template-columns:1fr}}
 
@@ -1184,6 +1184,21 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 .phero .stood{margin:.15em 0 .55em;font-size:1.06rem;line-height:1.5;color:var(--ink)}
 .phero .stood b{white-space:nowrap;margin-right:.9em}
 .pick .pt .pstood{font-size:.95rem;font-weight:600;color:#2e6b4f;margin-top:3px}
+
+/* leaders batch 6: flip cards and fork (30 Nov 2026) */
+.flipgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.flipc{display:flex;flex-direction:column;gap:6px;text-align:left;min-height:118px;padding:12px;border:1px solid var(--rule);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;font-size:.92rem;line-height:1.35;cursor:pointer;transition:background .3s,border-color .3s}
+.flipc .fy{font-weight:700;font-size:.8rem;letter-spacing:.02em;color:var(--muted,#6b6f76)}
+.flipc .ft{margin-top:auto;font-size:.8rem;color:var(--accent,#2e6b4f);font-weight:600}
+.flipc.on{border-color:var(--accent,#2e6b4f);background:color-mix(in srgb,var(--accent,#2e6b4f) 9%,var(--card))}
+.flipc .fb i{display:block;font-style:normal;font-weight:700;font-size:.8rem;color:var(--accent,#2e6b4f);margin-bottom:3px}
+@media (max-width:380px){.flipgrid{grid-template-columns:1fr}.flipc{min-height:0}}
+.forkbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.forkbtns button{padding:12px 10px;border:1px solid var(--rule);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.forkbtns button.btn{background:var(--accent,#2e6b4f);color:#fff;border-color:var(--accent,#2e6b4f)}
+.forkout{padding:12px 14px;border:1px dashed var(--rule);border-radius:14px;background:var(--card)}
+.forkout.real{border-style:solid;border-color:var(--accent,#2e6b4f)}
+.forkout ol{margin:6px 0 0;padding-left:20px;font-size:.92rem;line-height:1.45}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
@@ -1330,3 +1345,5 @@ html:root[data-pack="timeline"] .aM .dot,html:root[data-pack="timeline"] .aB .do
 .ava.a-kurien,.gl-ava.a-kurien{background:#2b6e8f;color:#ffffff}
 .ava.a-inamori,.gl-ava.a-inamori{background:#8a3b2e;color:#ffffff}
 .ava.a-matsushita,.gl-ava.a-matsushita{background:#1f4e8c;color:#ffffff}
+.ava.a-hhonda,.gl-ava.a-hhonda{background:#b3261e;color:#ffffff}
+.ava.a-morita,.gl-ava.a-morita{background:#3a3f8f;color:#ffffff}
