@@ -1228,6 +1228,32 @@ figure.dg:not(.inview) .pp,figure.trfig:not(.inview) .pp{animation-play-state:pa
 /* start-here paths: swipeable cards on phones */
 @media (max-width:640px){ .starth .paths{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:10px;margin:0 -20px;padding:0 20px 6px;border:0;background:none;border-radius:0;-webkit-overflow-scrolling:touch;scrollbar-width:none}.starth .paths::-webkit-scrollbar{display:none}.starth .pathc:last-child{margin-right:20px} .starth .pathc+.pathc{border-left:1px solid var(--rule)} .starth .pathc{flex:0 0 72%;scroll-snap-align:start;border:1px solid var(--rule);border-radius:14px;padding:12px 14px;background:var(--card);text-align:left} .starth .pathc ol{padding-left:20px} }
 
+/* batch 2: up next */
+.upnext{margin:40px 0 6px}.upnext h2{font-size:1.3rem;margin:0 0 10px}
+.ung{display:grid;gap:10px}@media (min-width:640px){.ung{grid-template-columns:1fr 1fr}}
+.unc{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:14px;padding:12px 16px;background:var(--card)}
+.unc small{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent,#2e6b4f)}
+.unc b{font-size:1.04rem}.unc span{font-size:.86rem;line-height:1.4;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.unc:active{opacity:.75}
+.upnext+.nextp{margin-top:14px}
+
+/* batch 2: picture near the top */
+figure.heroviz{margin:12px 0 8px}
+.heroviz .hvh{font:700 .74rem/1.35 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 4px 8px}
+.heroviz svg{display:block;width:100%;height:auto}
+.heroviz .hvt{font:600 13px system-ui,sans-serif;fill:var(--muted)}.heroviz .hvb{fill:var(--ink)}
+.heroviz figcaption{margin-top:6px}
+.heroviz .golink.btnlink{font-size:.86rem}
+.heroviz .hvp{stroke-dasharray:1;stroke-dashoffset:0}.heroviz.inview .hvp{animation:hvdraw 1.2s ease-out both}@keyframes hvdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.heroviz.inview .hvp{animation:none}}
+
+/* batch 2: in-text links and word meanings */
+a.plink{color:inherit;text-decoration:underline;text-decoration-color:var(--accent,#2e6b4f);text-decoration-thickness:1.5px;text-underline-offset:3px}
+button.gterm{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-decoration:underline dotted;text-decoration-color:var(--muted);text-decoration-thickness:1.5px;text-underline-offset:3px;line-height:inherit;vertical-align:baseline}
+#gpop{position:fixed;z-index:120;background:var(--card,#fff);color:var(--ink);border:1px solid var(--rule);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:12px 14px;font-size:.92rem;line-height:1.45;animation:gpin .15s ease-out}
+#gpop p{margin:.3em 0 .5em}#gpop .golink{font-size:.84rem}
+@keyframes gpin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#gpop{animation:none}}
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */
