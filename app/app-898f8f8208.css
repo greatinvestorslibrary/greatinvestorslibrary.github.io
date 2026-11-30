@@ -1200,6 +1200,8 @@ table.t.ldgrid tbody td{text-align:center;padding:14px 8px;background:var(--acce
 .forkout.real{border-style:solid;border-color:var(--accent,#2e6b4f)}
 .forkout ol{margin:6px 0 0;padding-left:20px;font-size:.92rem;line-height:1.45}
 
+.vsline{max-width:680px;margin:18px auto 6px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;font-size:.92rem;line-height:1.6;color:var(--ink)}.vsline a{color:var(--accent,#2e6b4f);font-weight:600;white-space:nowrap}
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */
