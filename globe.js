@@ -87,11 +87,15 @@ function build(host,G,link,opt){
       h+= n ? '<g class="gl-pin'+(c===sel?" on":"")+'" data-iso="'+c+'" style="opacity:'+a.toFixed(2)+'" transform="translate('+x+' '+y+')"><circle r="'+(n>9?13:11)+'"/><text dy="4">'+n+'</text></g>'
             : '<g class="gl-pin bp" data-iso="'+c+'" style="opacity:'+a.toFixed(2)+'" transform="translate('+x+' '+y+')"><circle r="5"/></g>'; });
     gPins.innerHTML=h; }
+  // fling: after a flick, the globe keeps turning at the finger's speed and slows down gently (friction)
+  var fling=0;
   function loop(t){ raf=0; if(!visible) return; var dt=last?Math.min(64,t-last):16; last=t;
-    if(spinning){ lam+=dt*0.00010; draw(); } if(spinning||anim) raf=requestAnimationFrame(loop); }
+    if(fling){ lam+=fling*dt; fling*=Math.pow(0.965,dt/16); if(Math.abs(fling)<0.00010){ if(fling>0&&!sel&&!RM){ fling=0; spinning=true; } else fling=0; } draw(); }
+    else if(spinning){ lam+=dt*0.00010; draw(); }
+    if(spinning||anim||fling) raf=requestAnimationFrame(loop); }
   function kick(){ if(!raf&&visible){ last=0; raf=requestAnimationFrame(loop); } }
   var anim=null;
-  function spinTo(c,done){ var k=K[c]; if(!k){ if(done) done(); return; } var l1=k[2]*D2R, p1=Math.max(-50*D2R,Math.min(50*D2R,k[3]*D2R)), l0=lam, p0=phi;
+  function spinTo(c,done){ fling=0; var k=K[c]; if(!k){ if(done) done(); return; } var l1=k[2]*D2R, p1=Math.max(-50*D2R,Math.min(50*D2R,k[3]*D2R)), l0=lam, p0=phi;
     var dl=((l1-l0+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI; if(RM){ lam=l0+dl; phi=p1; draw(); if(done) done(); return; }
     var t0=performance.now(), T=850; anim=true;
     (function step(t){ var u=Math.min(1,(t-t0)/T), e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; lam=l0+dl*e; phi=p0+(p1-p0)*e; draw(); if(u<1) requestAnimationFrame(step); else { anim=null; if(done) done(); } })(t0); }
@@ -113,11 +117,16 @@ function build(host,G,link,opt){
   function clear(){ sel=null; svg.classList.remove("focus"); lift.classList.remove("up"); Object.keys(paths).forEach(function(i){ paths[i].classList.remove("sel"); }); panel.classList.remove("open");
     root.querySelectorAll(".gl-chips button").forEach(function(b){ b.setAttribute("aria-pressed","false"); }); hint.textContent="Tap a green country, or spin the globe"; draw(); }
   // pointer: drag to spin, tap to pick
-  var down=null, moved=0;
-  svg.addEventListener("pointerdown",function(e){ down={x:e.clientX,y:e.clientY,l:lam,p:phi}; moved=0; spinning=false; try{svg.setPointerCapture(e.pointerId);}catch(_){} });
+  var down=null, moved=0, hist=[], pend=0;
+  function paint(){ pend=0; draw(); }
+  svg.addEventListener("pointerdown",function(e){ down={x:e.clientX,y:e.clientY,l:lam,p:phi}; moved=0; spinning=false; fling=0; hist=[[performance.now(),lam]]; try{svg.setPointerCapture(e.pointerId);}catch(_){} });
   svg.addEventListener("pointermove",function(e){ if(!down) return; var dx=e.clientX-down.x, dy=e.clientY-down.y; moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
-    if(moved>5){ var w=svg.getBoundingClientRect().width||S, k=(S/w)/R; lam=down.l-dx*k; if(e.pointerType==="mouse") phi=Math.max(-60*D2R,Math.min(60*D2R,down.p+dy*k)); draw(); } });
+    if(moved>5){ var w=svg.getBoundingClientRect().width||S, k=(S/w)/R; lam=down.l-dx*k; if(e.pointerType==="mouse") phi=Math.max(-60*D2R,Math.min(60*D2R,down.p+dy*k));
+      var now=performance.now(); hist.push([now,lam]); while(hist.length>2&&now-hist[0][0]>100) hist.shift();
+      if(!pend) pend=requestAnimationFrame(paint); } });
   function up(e){ if(!down) return; var tap=moved<=6; down=null; try{svg.releasePointerCapture(e.pointerId);}catch(_){}
+    if(!tap&&!RM&&hist.length>1){ var now=performance.now(), a0=hist[0], a1=hist[hist.length-1], span=a1[0]-a0[0];
+      if(span>0&&now-a1[0]<80){ var v=(a1[1]-a0[1])/span; if(Math.abs(v)>0.0004){ fling=Math.max(-0.014,Math.min(0.014,v)); kick(); } } }
     if(tap){ var t=document.elementFromPoint(e.clientX,e.clientY), g=t&&t.closest&&t.closest("[data-iso]"), c=g&&g.getAttribute("data-iso");
       if(c&&(by[c]||born[c])) select(c); else if(c){ var s=shapes.find(function(x){return x.iso===c;}); hint.textContent=(s?s.name:"That country")+": no one in the library yet"; } }
     clearTimeout(idleT); if(!sel&&!RM) idleT=setTimeout(function(){ if(!sel){ spinning=true; kick(); } },5000); }
