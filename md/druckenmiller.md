@@ -8,7 +8,7 @@ Source page: https://alienspacex.com/druckenmiller.html · Section: the traders 
 
 ## Core idea
 
-Look ahead. Picture the world 18 months from now; the present is in the price.
+Look ahead. He pictures the world 18 months from now; the present is already in the price.
 
 ## Summary
 
@@ -162,7 +162,7 @@ He gives on a large scale, chairs the Harlem Children's Zone, and still speaks o
 
 **Replay Black Wednesday** Step through 15 and 16 September 1992 as the Bank of England fought to hold the pound. Watch the interest rate it set, and why a bet against the pound had little to lose and much to gain.
 
-**How much when right, how much when wrong?** His lesson from Soros: being right often matters less than the size of your wins and losses. Put in how often trades win and how much a win makes compared with a loss, and see the average result.
+**How much when right, how much when wrong?** His lesson from Soros: being right often matters less than the size of your wins and losses. Try made-up numbers for how often trades win and how much a win makes compared with a loss, and see the average result.
 
 **Fed or earnings? Tap your answer**
 

@@ -121,9 +121,9 @@ He believed prices move along the line of least resistance: once a trend is set,
 He started with a small trial position. Only if the price moved his way did he add more. He never bought more of something that was losing: never average losses.
 
 - **Never average.** It is foolhardy to make a second trade if your first shows a loss, he wrote: never average losses. (Kitco, 2023)
-- **Rule 12.** Never average losses is rule 12 of the 21 in his 1940 book. (Ritholtz · Advisor Perspectives, 2026)
+- **Rule 12.** 'Never average losses' is rule 12 of the 21 in his 1940 book. (Ritholtz · Advisor Perspectives, 2026)
 - **A clear exit.** Before each trade, know where you will sell if the market moves against you. (Kitco, 2023)
-- **High and low.** Never buy a share because it has fallen a lot, and never sell one just because it seems high-priced. (Advisor Perspectives, 2026)
+- **High and low.** His rules: never buy a share because it has fallen a lot, and never sell one just because it seems high-priced. (Advisor Perspectives, 2026)
   Web page: https://alienspacex.com/ideas/livermore-07-test-then-add-never-average-losses.html
 
 ### 8. 1929: the Great Bear
@@ -164,13 +164,13 @@ In 1940 he set out his method in How to Trade in Stocks, with 21 rules. Later th
 **A selection of his 21 rules (1940)**
 
 - Nothing new ever happens in speculation. What happens today has happened before and will again.
-- Money cannot be made trading every day or week. Big chances are rare; wait for them.
+- Money cannot be made trading every day or week. Big chances are rare, so he waited for them.
 - Markets are never wrong; opinions often are. When the price goes against you, the price wins.
 - Never buy a share because it has fallen a lot. A big fall can be the start of a bigger one.
 - Never sell a share because it seems high-priced. Strong shares can keep rising.
-- Never average losses. Do not buy more of something that is going against you.
+- Never average losses. He would not buy more of something going against him.
 - The human side is the greatest enemy. Hope, fear and greed cause most mistakes.
-- Wishful thinking must be banished. Trade what is, not what you want.
+- Wishful thinking must be banished. He tried to trade what is, not what he wanted.
 - Big movements take time to develop. Once right, sit tight.
 
 **His rule or his mistake? Tap your answer**

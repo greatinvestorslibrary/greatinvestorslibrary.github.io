@@ -8,7 +8,7 @@ Source page: https://alienspacex.com/minervini.html · Section: the traders · U
 
 ## Core idea
 
-Study the winners. Copy what the biggest winners looked like before they ran.
+Study the winners. He studies what the biggest winners looked like before they ran.
 
 ## Summary
 
@@ -157,14 +157,14 @@ He now writes books and sells trading education. His record has fans and critics
 
 ## Special section
 
-**Run the Trend Template** Type in a stock's numbers from any charting site, or keep our made-up example. The checker runs his eight tests and shows which pass.
+**Run the Trend Template** Try it with the made-up example, or with numbers you look up yourself. The checker runs his eight tests and shows which pass.
 
 **The VCP in four steps**
 
 - A Stage 2 stock: it must already pass the Trend Template.
 - It pauses and pulls back, then each pullback is smaller than the last.
 - Volume dries up as the swings tighten.
-- Buy the breakout above the last tight range, with a stop just below it.
+- The breakout: he buys as the price clears the last tight range, with a stop just below it.
 
 **Leader or laggard? Tap your answer**
 

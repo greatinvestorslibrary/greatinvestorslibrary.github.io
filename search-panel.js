@@ -26,7 +26,7 @@ function rank(r,has){ var k=r[0]; return (k==="Person"&&has(r[1]))?0:(k==="Compa
 function show(q){ q=(q||"").trim().toLowerCase(); last=q;
   if(q.length<2){ res.innerHTML='<p class="spn">Search every person, idea, word, comparison, book summary and chapter.</p><div class="spq">'+TRY.map(function(t){return '<button type="button" data-spq="'+esc(t)+'">'+esc(t)+'</button>';}).join("")+'</div>'; return; }
   if(!idx){ res.innerHTML='<p class="spn">Loading…</p>'; load().then(function(){ if(last===q) show(q); }).catch(function(){ res.innerHTML='<p class="spn">Search could not load. <a href="/#search">Open the library search</a>.</p>'; }); return; }
-  var W=q.split(/\s+/).filter(Boolean), has=function(s){ s=String(s).toLowerCase(); return W.every(function(w){return s.indexOf(w)>=0;}); };
+  var NZ=function(s){ return String(s).toLowerCase().replace(/[-\u2010\u2013'\u2019]/g,""); }, W=q.split(/\s+/).filter(Boolean), NW=W.map(NZ), has=function(s){ s=NZ(s); return NW.every(function(w){return s.indexOf(w)>=0;}); };
   var hits=[]; for(var i=0;i<idx.length;i++){ var r=idx[i]; if(has(r[1]+" "+r[2])) hits.push([rank(r,has),i,r]); }
   hits.sort(function(a,b){return a[0]-b[0]||a[1]-b[1];});
   var mark=function(s){ var o=esc(s); W.forEach(function(w){ if(w.length>2&&!/^(the|and|for|with|from)$/.test(w)) o=o.replace(new RegExp("("+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig"),"<mark>$1</mark>"); }); return o; };

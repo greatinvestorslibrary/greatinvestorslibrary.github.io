@@ -101,14 +101,14 @@ Her Holy Grail setup buys the first pullback in a strong trend: the ADX trend-st
 She says her style is based on George Taylor's Taylor Trading Technique from the 1950s: markets tend to swing in two-to-three-day cycles of buying days and selling days, judged by odds rather than prediction.
 
 - **Taylor.** She says her style is based on the Taylor Trading Technique, a short-term method that relies on odds. (TradersLog)
-- **Buy day, sell day.** Look for a buying day two days after a swing high, or a selling day two days after a swing low. (TradersLog)
+- **Buy day, sell day.** She looks for a buying day two days after a swing high, or a selling day two days after a swing low. (TradersLog)
 - **2-period ROC.** Her 2-period rate of change tracks the same two-to-three-day swing. (TradingView)
 - **Objective points.** She uses the previous day's high and low as reference points. (TradersLog)
   Web page: https://alienspacex.com/ideas/raschke-07-taylors-rhythm.html
 
 ### 8. Never average a loss
 
-Her first rule is not to try to make a profit on a bad trade but to find the best way out. Never average a loss, never carry a losing trade overnight, and scratching a trade is always fine.
+Her first rule is not to try to make a profit on a bad trade but to find the best way out. She never averages a loss, never carries a losing trade overnight, and says scratching a trade is always fine.
 
 - **The bad trade.** Her number one rule is not to try to make a profit on a bad trade. (The 7 Circles)
 - **Never average.** Her first golden rule is never to average a loss. (TradersLog)
@@ -150,9 +150,9 @@ In 2018 she published a memoir, Trading Sardines, named after an old joke about 
 
 **Five of her published patterns**
 
-- Turtle Soup. Trade against a new 20-day high or low that fails.
-- 80-20s. After a day that opens near one end of its range and closes near the other, look for a reversal.
-- The Holy Grail. In a strong trend (ADX above 30), buy the first pullback to the 20-period average.
+- Turtle Soup. A trade against a new 20-day high or low that fails.
+- 80-20s. After a day that opens near one end of its range and closes near the other, she looks for a reversal.
+- The Holy Grail. In a strong trend (ADX above 30), she buys the first pullback to the 20-period average.
 - The Anti. Another retracement setup: a pause against a recent burst of momentum, then a turn back with it.
 - 2-period rate of change. A short-term momentum gauge that follows two-to-three-day swings.
 

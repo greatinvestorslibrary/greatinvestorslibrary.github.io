@@ -8,7 +8,7 @@ Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated
 
 ## Core idea
 
-Defence first. Protect what you have; profits follow.
+Defence first. He protects what he has first; profits follow.
 
 ## Summary
 
@@ -99,11 +99,11 @@ In 1987 his deputy Peter Borish mapped that year's market against the run-up to 
 
 ### 5. Defence first
 
-His most repeated lesson: protect what you have before trying to make more. Never add to a losing position.
+His most repeated lesson: protect what you have before trying to make more, and never add to a losing position.
 
-- **Losers average losers.** Never add to a position that is losing money. (Benzinga)
-- **Trade smaller when it hurts.** Cut your trading when you are trading badly; increase it when you are trading well. (Benzinga)
-- **Stay in control.** Avoid trades where you cannot control your risk. (Benzinga)
+- **Losers average losers.** He never adds to a position that is losing money. (Benzinga)
+- **Trade smaller when it hurts.** He cuts his trading when he is trading badly, and increases it when he is trading well. (Benzinga)
+- **Stay in control.** He avoids trades where he cannot control the risk. (Benzinga)
 - **A shallow worst month.** In nearly 14 years of SEC-filed monthly results, the employee fund's worst month was a fall of 9.62%, in July 1990. (SEC, 2004)
   Web page: https://alienspacex.com/ideas/ptj-05-defence-first.html
 
@@ -122,7 +122,7 @@ He watches the 200-day moving average of closing prices. If something falls belo
 
 - **His metric.** The 200-day moving average of closing prices is his metric for everything. (Robbins, 2014 · 25iq)
 - **Why.** He has seen too many stocks and commodities go to zero. (25iq)
-- **The rule.** Get out of anything that falls below it. (Robbins, 2014)
+- **The rule.** He gets out of anything that falls below it. (Robbins, 2014)
   Web page: https://alienspacex.com/ideas/ptj-07-the-200-day-line.html
 
 ### 8. Everything is connected
@@ -157,16 +157,16 @@ After the 1987 crash he co-founded the Robin Hood Foundation to fight poverty. H
 
 ## Special section
 
-**What does five to one really mean?** Put in how often your trades win and how much they make compared with what they risk. The calculator shows the average result per trade and the win rate you need just to break even.
+**What does five to one really mean?** Try made-up numbers: how often trades win, and how much they make compared with what they risk. The calculator shows the average result per trade and the win rate you need just to break even.
 
 **His rules, in short**
 
-- Defence first: protect what you have.
-- Never average losers: do not add to a losing trade.
-- Trade smaller when it is going badly, bigger when it is going well.
-- Look for five to one: risk one to make five.
-- Respect the 200-day line: below it, get out.
-- Never risk everything on one trade.
+- Defence first: he protects what he has.
+- Never average losers: he does not add to a losing trade.
+- Smaller when it is going badly, bigger when it is going well.
+- Five to one: he risks one to make five.
+- The 200-day line: below it, he gets out.
+- He never risks everything on one trade.
 
 **Defence or offence? Tap your answer**
 

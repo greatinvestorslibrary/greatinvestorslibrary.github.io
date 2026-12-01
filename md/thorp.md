@@ -8,7 +8,7 @@ Source page: https://alienspacex.com/thorp.html · Section: the traders · Updat
 
 ## Core idea
 
-Find a real edge. Only play when the odds are on your side.
+Find a real edge. He played only when the odds were on his side.
 
 ## Summary
 
