@@ -2,7 +2,7 @@
 
 > Shined shoes in a São Paulo tenement, then built his own pension one dividend share at a time, and became Brazil's biggest individual investor.
 
-Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-11-30
+Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-01
 
 ## Core idea
 

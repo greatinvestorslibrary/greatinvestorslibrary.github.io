@@ -2,7 +2,7 @@
 
 > Started as a sub-broker in 1979, became India's voice of behavioural finance, and built a fund with one scheme and his own money in it.
 
-Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-11-30
+Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-01
 
 ## Core idea
 

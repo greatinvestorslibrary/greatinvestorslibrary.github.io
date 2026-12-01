@@ -2,7 +2,7 @@
 
 > Rose 10% at Fidelity while the 1962 market crashed, founded South Africa's biggest private fund firm and Orbis, then gave his control to charity.
 
-Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-11-30
+Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-01
 
 ## Core idea
 

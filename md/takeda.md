@@ -2,7 +2,7 @@
 
 > Made Japan's favourite baby biscuit, then became a patient shareholder in over a hundred companies, treating each as a field to tend.
 
-Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-11-30
+Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-01
 
 ## Core idea
 

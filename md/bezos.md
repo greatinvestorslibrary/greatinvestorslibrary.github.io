@@ -2,7 +2,7 @@
 
 > Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and grew it into one of the largest companies in the world.
 
-Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-11-30
+Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-01
 
 ## Core idea
 
