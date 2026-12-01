@@ -2163,7 +2163,21 @@ const stripHead = h => h.replace(/^\s*<span class="eyebrow">[^<]*<\/span><h2>[^<
 function renderSecs(secs){ return secs.map((s,i)=>`<section class="psec" id="s-${s.id}"><header class="psh"><span class="psn">${i+1}</span><div><h2>${esc(s.title)}</h2>${s.sub?`<p class="ssub">${esc(s.sub)}</p>`:""}</div></header><div class="sb" id="sb-${s.id}">${s.html()}</div></section>`).join(""); }
 function topbar(title){ return `<div class="topbar"><div class="topbar-in"><a class="tback" href="${V4.country==="traders"||V4.country==="leaders"?"#"+V4.country:"#"}" aria-label="Back to the library">‹ Library</a><span class="bt">${esc(title)}</span><a class="tsq" href="#search" aria-label="Search the library"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a><button class="cbtn" id="cBtn" aria-expanded="false" aria-controls="cMenu">Contents</button></div>
   <nav class="cmenu" id="cMenu" hidden><div class="cmh">On this page</div><ol>${V4.secs.map(s=>`<li><button data-go="${s.id}">${esc(s.title)}</button></li>`).join("")}</ol><div class="cmh">Elsewhere</div><div class="cmx"><a href="#">${li("home")}Library home</a><a href="#traders">${li("trd")}Traders</a><a href="#leaders">${li("ldr")}Leaders</a><a href="https://alienspacex.com/economics/" target="_top">${li("eco")}Economics</a><a href="https://alienspacex.com/space/" target="_top">${li("spa")}Space</a><a href="https://alienspacex.com/evolution/" target="_top">${li("evo")}Evolution</a><a href="https://alienspacex.com/compare.html" target="_top">${li("cmp")}Compare</a><a href="#search">${li("srch")}Search</a></div></nav></div>`; }
-function footNote(){ return `<footer class="foot"><p>The Alien's Guide to Earth is a free, independent study guide, for education only. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator. No warranty of accuracy, and no liability for any loss from its use. Not affiliated with or endorsed by any person or company named; trademarks belong to their owners.</p><p class="flinks"><a href="#about">About and disclaimer</a><a href="corrections.html">Corrections</a><a href="glossary.html">Glossary</a><a href="#privacy">Privacy</a><a href="#terms">Terms of use</a></p></footer>`; }
+/* Share row on every page (Dec 2026): same buttons as the static pages */
+const SHROW='<section class="shrow" aria-label="Share this page"><p class="shrow-h">Liked this? Share it</p><div class="shrow-b"><button type="button" data-sh="wa">WhatsApp</button><button type="button" data-sh="x">X</button><button type="button" data-sh="tg">Telegram</button><button type="button" data-sh="li">LinkedIn</button><button type="button" data-sh="fb">Facebook</button><button type="button" data-sh="copy">Copy link</button><button type="button" data-sh="more" hidden>More apps</button></div><p class="shrow-n">Instagram and other apps: tap More apps on your phone, or copy the link.</p></section>';
+window.__shareUrl=()=>{ try{ return pageUrl(); }catch(_){ return location.href; } };
+function shareUrl(){try{if(window.__shareUrl)return window.__shareUrl();}catch(_){}var c=document.querySelector('link[rel=canonical]');return (c&&c.href)||location.href.split('#')[0];}
+function shareTitle(){var u=shareUrl();if(/^https?:\/\/[^\/]+\/?(index\.html)?$/.test(u))return "The Alien's Guide to Earth: the greatest investors, traders and business leaders, in plain words";var t=document.title||"The Alien's Guide to Earth";return t.replace(/\s*[|·–]\s*(The )?Alien's Guide.*$/,"")||t;}
+function shToast(m){var d=document.createElement('div');d.textContent=m;d.setAttribute('role','status');d.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1f2328;color:#fff;padding:10px 16px;border-radius:999px;font:600 14px system-ui;z-index:99';document.body.appendChild(d);setTimeout(function(){d.remove()},1800);}
+if(!window.__shjs){window.__shjs=1;document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-sh]');if(!b)return;e.preventDefault();var u=shareUrl(),t=shareTitle(),E=encodeURIComponent,k=b.getAttribute('data-sh'),go=null;
+ if(k==='wa')go='https://wa.me/?text='+E(t+'\n'+u);else if(k==='x')go='https://x.com/intent/post?text='+E(t)+'&url='+E(u);else if(k==='tg')go='https://t.me/share/url?url='+E(u)+'&text='+E(t);
+ else if(k==='li')go='https://www.linkedin.com/sharing/share-offsite/?url='+E(u);else if(k==='fb')go='https://www.facebook.com/sharer/sharer.php?u='+E(u);
+ else if(k==='copy'){(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){shToast('Link copied')},function(){window.prompt('Copy this link:',u)});return;}
+ else if(k==='more'){if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});return;}
+ if(go)window.open(go,'_blank','noopener');});}
+function shReveal(){if(navigator.share)document.querySelectorAll('[data-sh="more"]').forEach(function(x){x.hidden=false;});}
+
+function footNote(){ return SHROW+`<footer class="foot"><p>The Alien's Guide to Earth is a free, independent study guide, for education only. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator. No warranty of accuracy, and no liability for any loss from its use. Not affiliated with or endorsed by any person or company named; trademarks belong to their owners.</p><p class="flinks"><a href="#about">About and disclaimer</a><a href="corrections.html">Corrections</a><a href="glossary.html">Glossary</a><a href="#privacy">Privacy</a><a href="#terms">Terms of use</a></p></footer>`; }
 
 /* ---------- home ---------- */
 function searchIndex(){ if(searchIndex.v) return searchIndex.v; const out=[];
@@ -2252,6 +2266,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
   <nav class="picks" aria-label="${TRD?"Traders":LDR?"Business leaders":"Investors from "+esc(C.name)}">
     ${C.picks.map(x=>pick(...x)).join("")}
   </nav>
+  ${SHROW}
   <p class="hlinks"><a href="#journey">About me</a><span>·</span><a href="#about">About this site</a></p>
   </div>`; }
 
@@ -2832,7 +2847,7 @@ function globeWatch(){ const h=document.getElementById("globeHost"); if(!h||h.da
     if(window.AGGlobe){ run(); return; } const sc=document.createElement("script"); sc.src="/globe.js"; sc.onload=run; sc.onerror=()=>{ h.innerHTML=`<a class="glout" href="/world-map.html">${li("map")}Open the globe ›</a>`; }; document.head.appendChild(sc); };
   if(!("IntersectionObserver" in window)){ go(); return; }
   if(GLIO) GLIO.disconnect(); GLIO=new IntersectionObserver(es=>{ if(es[0].isIntersecting){ GLIO.disconnect(); go(); } },{rootMargin:"500px 0px"}); GLIO.observe(h); }
-function v4watch(root){ try{ enrich(); }catch(_){ } try{ globeWatch(); }catch(_){ } try{ dtocWatch(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
+function v4watch(root){ try{ enrich(); }catch(_){ } try{ globeWatch(); }catch(_){ } try{ dtocWatch(); }catch(_){ } try{ shReveal(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
   (root||document).querySelectorAll("figure.dg:not(.inview), figure.trfig:not(.inview), .cnt:not([data-cu])").forEach(x=>V4IO.observe(x)); }
 const _v4mo=new MutationObserver(()=>{ clearTimeout(_v4mo.t); _v4mo.t=setTimeout(()=>v4watch(document.getElementById("app")),60); });
 { const appEl=document.getElementById("app"); if(appEl) _v4mo.observe(appEl,{childList:true,subtree:true}); setTimeout(()=>v4watch(appEl),50); }
