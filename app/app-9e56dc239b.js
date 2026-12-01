@@ -2309,6 +2309,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
    <a class="sm" href="https://alienspacex.com/space/" target="_top" data-bg="#05060c"><span class="ei">🪐</span><span><b>Space</b><small>Big Bang to you</small></span></a>
    <a class="sm" href="https://alienspacex.com/evolution/" target="_top" data-bg="#05060c"><span class="ei">🧬</span><span><b>Evolution</b><small>First cell to you</small></span></a>
   </div>
+  <section class="globecard" aria-labelledby="glh"><h2 id="glh" class="sech">Explore by country</h2><p class="glsub">${INV.length} great minds on one globe. Tap a country to meet its people.</p><div id="globeHost"></div></section>
   ${iodHTML(MODE)}
   ${MODE==="inv"?startHereHTML():""}
   <h2 class="sech">${TRD?"Great traders":LDR?"Great business leaders":"Great investors"}</h2>
@@ -2872,7 +2873,15 @@ document.addEventListener("click", e=>{ const t=e.target.closest(".gterm"); if(!
   let left=Math.max(12, Math.min(window.innerWidth-gw-12, r.left+r.width/2-gw/2)); g.style.left=left+"px";
   const below=r.bottom+8, h=g.offsetHeight; g.style.top=((below+h<window.innerHeight-8)?below:Math.max(8,r.top-h-8))+"px"; });
 window.addEventListener("scroll", ()=>{ if(document.getElementById("gpop")) gpopClose(); }, {passive:true});
-function v4watch(root){ try{ enrich(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
+/* home: the "Explore by country" globe loads only when it scrolls near the screen, and only on the live site */
+let GLIO=null;
+function globeWatch(){ const h=document.getElementById("globeHost"); if(!h||h.dataset.gl) return; h.dataset.gl="1";
+  if(!/(^|\.)alienspacex\.com$|^localhost$|^127\./.test(location.hostname)){ h.innerHTML=`<a class="glout" href="https://alienspacex.com/world-map.html" target="_top">🌍 Open the interactive globe on alienspacex.com ›</a>`; return; }
+  const go=()=>{ const run=()=>window.AGGlobe&&window.AGGlobe.mount(h,{data:"/globe-data.json",link:id=>"#"+id});
+    if(window.AGGlobe){ run(); return; } const sc=document.createElement("script"); sc.src="/globe.js"; sc.onload=run; sc.onerror=()=>{ h.innerHTML=`<a class="glout" href="/world-map.html">🌍 Open the globe ›</a>`; }; document.head.appendChild(sc); };
+  if(!("IntersectionObserver" in window)){ go(); return; }
+  if(GLIO) GLIO.disconnect(); GLIO=new IntersectionObserver(es=>{ if(es[0].isIntersecting){ GLIO.disconnect(); go(); } },{rootMargin:"500px 0px"}); GLIO.observe(h); }
+function v4watch(root){ try{ enrich(); }catch(_){ } try{ globeWatch(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
   (root||document).querySelectorAll("figure.dg:not(.inview), figure.trfig:not(.inview), .cnt:not([data-cu])").forEach(x=>V4IO.observe(x)); }
 const _v4mo=new MutationObserver(()=>{ clearTimeout(_v4mo.t); _v4mo.t=setTimeout(()=>v4watch(document.getElementById("app")),60); });
 { const appEl=document.getElementById("app"); if(appEl) _v4mo.observe(appEl,{childList:true,subtree:true}); setTimeout(()=>v4watch(appEl),50); }
