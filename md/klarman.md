@@ -2,7 +2,7 @@
 
 > Wrote a book that sold 5,000 copies and became a legend, and built a firm on one rule above all: avoid losing money.
 
-Source page: https://alienspacex.com/klarman.html · Section: the United States · Updated 2026-11-30
+Source page: https://alienspacex.com/klarman.html · Section: the United States · Updated 2026-12-01
 
 ## Core idea
 

@@ -2,7 +2,7 @@
 
 > Dalal Street's famous bear turned patient investor, then built DMart from one Mumbai store on low costs, owned shops and fast payments.
 
-Source page: https://alienspacex.com/damani.html · Section: India · Updated 2026-11-30
+Source page: https://alienspacex.com/damani.html · Section: India · Updated 2026-12-01
 
 ## Core idea
 

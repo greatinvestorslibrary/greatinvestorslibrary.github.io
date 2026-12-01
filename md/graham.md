@@ -2,7 +2,7 @@
 
 > Taught Buffett, wrote the two founding books of value investing, and turned a near-ruinous 1929 into rules for never being ruined again.
 
-Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-11-30
+Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-12-01
 
 ## Core idea
 

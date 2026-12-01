@@ -2,7 +2,7 @@
 
 > Started trading with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners, the Turtles.
 
-Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-11-30
+Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-01
 
 **For adults (18+). Trading is risky.** This page is about a man who traded futures by following price trends, and who taught his rules to beginners. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His own public funds lost nearly half their value in one year.
 

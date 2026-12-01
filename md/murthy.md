@@ -2,7 +2,7 @@
 
 > Started Infosys in 1981 with ₹10,000 borrowed from his wife, refused to sell it for $1 million, shared its shares with his staff and made it the first India-registered company listed in the US.
 
-Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-11-30
+Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-01
 
 ## Core idea
 

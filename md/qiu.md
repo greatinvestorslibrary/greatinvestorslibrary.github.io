@@ -2,7 +2,7 @@
 
 > Boiled investing down to three questions, why cheap, why good, why now, and built one of China's largest private fund firms on them.
 
-Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-11-30
+Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-01
 
 ## Core idea
 
