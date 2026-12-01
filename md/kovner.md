@@ -8,7 +8,7 @@ Source page: https://alienspacex.com/kovner.html · Section: the traders · Upda
 
 ## Core idea
 
-Imagine other worlds. Picture how things could change, and believe it could happen.
+Imagine other worlds. He pictured how things could change, and believed it could happen.
 
 ## Summary
 
@@ -150,11 +150,11 @@ He found trading hard to teach: of about thirty people he trained, only four or 
 
 **His five pieces of advice for beginners**
 
-- Undertrade. Trade well below the size you think is right.
-- Risk 1% to 2%. Never more on a single trade.
-- Stop first. Set the stop where the idea is wrong, then size the trade.
+- Undertrade. He advised trading well below the size that feels right.
+- Risk 1% to 2%. He would not risk more on a single trade.
+- Stop first. He set the stop where the idea is wrong, then sized the trade.
 - Don't take it personally. The market does not care whether you make money.
-- No impulse trades. Avoid trades made on a whim; cut size after losses.
+- No impulse trades. He avoided trades made on a whim and cut size after losses.
 
 **An honest note.** His returns, 21% a year at Caxton and 87% a year for ten years before it, are as he reported them and as Market Wizards told them; we could not find an independent audit. One blog says Caxton had only one losing year, 1994; we could not confirm it from a primary source. Caxton Associates still operates under Andrew Law, and this library has no connection to it. Wikipedia reports no regulatory or legal issues, and our searches found none. His trading was done at a scale, with access to markets and leverage, that ordinary investors do not have. We include this because the library puts integrity first.
 

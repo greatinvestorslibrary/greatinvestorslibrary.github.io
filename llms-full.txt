@@ -1984,7 +1984,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kla
 
 # Walter Schloss
 
-> Never went to college, never visited a company, owned a hundred cheap shares at a time, and beat the market for 47 years.
+> Never went to college, never visited a company, owned a hundred cheap shares at a time, and beat the market over 47 years.
 
 Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-01
 
@@ -5898,7 +5898,7 @@ Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated
 
 ## Core idea
 
-Defence first. Protect what you have; profits follow.
+Defence first. He protects what he has first; profits follow.
 
 ## Summary
 
@@ -5989,11 +5989,11 @@ In 1987 his deputy Peter Borish mapped that year's market against the run-up to 
 
 ### 5. Defence first
 
-His most repeated lesson: protect what you have before trying to make more. Never add to a losing position.
+His most repeated lesson: protect what you have before trying to make more, and never add to a losing position.
 
-- **Losers average losers.** Never add to a position that is losing money. (Benzinga)
-- **Trade smaller when it hurts.** Cut your trading when you are trading badly; increase it when you are trading well. (Benzinga)
-- **Stay in control.** Avoid trades where you cannot control your risk. (Benzinga)
+- **Losers average losers.** He never adds to a position that is losing money. (Benzinga)
+- **Trade smaller when it hurts.** He cuts his trading when he is trading badly, and increases it when he is trading well. (Benzinga)
+- **Stay in control.** He avoids trades where he cannot control the risk. (Benzinga)
 - **A shallow worst month.** In nearly 14 years of SEC-filed monthly results, the employee fund's worst month was a fall of 9.62%, in July 1990. (SEC, 2004)
   Web page: https://alienspacex.com/ideas/ptj-05-defence-first.html
 
@@ -6012,7 +6012,7 @@ He watches the 200-day moving average of closing prices. If something falls belo
 
 - **His metric.** The 200-day moving average of closing prices is his metric for everything. (Robbins, 2014 · 25iq)
 - **Why.** He has seen too many stocks and commodities go to zero. (25iq)
-- **The rule.** Get out of anything that falls below it. (Robbins, 2014)
+- **The rule.** He gets out of anything that falls below it. (Robbins, 2014)
   Web page: https://alienspacex.com/ideas/ptj-07-the-200-day-line.html
 
 ### 8. Everything is connected
@@ -6047,16 +6047,16 @@ After the 1987 crash he co-founded the Robin Hood Foundation to fight poverty. H
 
 ## Special section
 
-**What does five to one really mean?** Put in how often your trades win and how much they make compared with what they risk. The calculator shows the average result per trade and the win rate you need just to break even.
+**What does five to one really mean?** Try made-up numbers: how often trades win, and how much they make compared with what they risk. The calculator shows the average result per trade and the win rate you need just to break even.
 
 **His rules, in short**
 
-- Defence first: protect what you have.
-- Never average losers: do not add to a losing trade.
-- Trade smaller when it is going badly, bigger when it is going well.
-- Look for five to one: risk one to make five.
-- Respect the 200-day line: below it, get out.
-- Never risk everything on one trade.
+- Defence first: he protects what he has.
+- Never average losers: he does not add to a losing trade.
+- Smaller when it is going badly, bigger when it is going well.
+- Five to one: he risks one to make five.
+- The 200-day line: below it, he gets out.
+- He never risks everything on one trade.
 
 **Defence or offence? Tap your answer**
 
@@ -6146,7 +6146,7 @@ Source page: https://alienspacex.com/minervini.html · Section: the traders · U
 
 ## Core idea
 
-Study the winners. Copy what the biggest winners looked like before they ran.
+Study the winners. He studies what the biggest winners looked like before they ran.
 
 ## Summary
 
@@ -6295,14 +6295,14 @@ He now writes books and sells trading education. His record has fans and critics
 
 ## Special section
 
-**Run the Trend Template** Type in a stock's numbers from any charting site, or keep our made-up example. The checker runs his eight tests and shows which pass.
+**Run the Trend Template** Try it with the made-up example, or with numbers you look up yourself. The checker runs his eight tests and shows which pass.
 
 **The VCP in four steps**
 
 - A Stage 2 stock: it must already pass the Trend Template.
 - It pauses and pulls back, then each pullback is smaller than the last.
 - Volume dries up as the swings tighten.
-- Buy the breakout above the last tight range, with a stop just below it.
+- The breakout: he buys as the price clears the last tight range, with a stop just below it.
 
 **Leader or laggard? Tap your answer**
 
@@ -6391,7 +6391,7 @@ Source page: https://alienspacex.com/druckenmiller.html · Section: the traders 
 
 ## Core idea
 
-Look ahead. Picture the world 18 months from now; the present is in the price.
+Look ahead. He pictures the world 18 months from now; the present is already in the price.
 
 ## Summary
 
@@ -6545,7 +6545,7 @@ He gives on a large scale, chairs the Harlem Children's Zone, and still speaks o
 
 **Replay Black Wednesday** Step through 15 and 16 September 1992 as the Bank of England fought to hold the pound. Watch the interest rate it set, and why a bet against the pound had little to lose and much to gain.
 
-**How much when right, how much when wrong?** His lesson from Soros: being right often matters less than the size of your wins and losses. Put in how often trades win and how much a win makes compared with a loss, and see the average result.
+**How much when right, how much when wrong?** His lesson from Soros: being right often matters less than the size of your wins and losses. Try made-up numbers for how often trades win and how much a win makes compared with a loss, and see the average result.
 
 **Fed or earnings? Tap your answer**
 
@@ -6644,7 +6644,7 @@ Source page: https://alienspacex.com/oneil.html · Section: the traders · Updat
 
 ## Core idea
 
-Study the winners. Find what the biggest winners had in common before they rose.
+Study the winners. He studied what the biggest winners had in common before they rose.
 
 ## Summary
 
@@ -6742,7 +6742,7 @@ CAN SLIM is his checklist. C: big profit growth in the latest quarter. A: strong
 - **C.** Quarterly earnings per share up at least 25% on a year earlier, ideally speeding up. (CFI · Wikipedia)
 - **A.** Yearly earnings rising, by 25% or more over the past three years. (CFI)
 - **N, S, L, I.** Something new, more buyers than sellers, a leader in its group, and big funds buying. (CFI · Wikipedia)
-- **M.** Buy only when the market is rising: a share can pass the other six and still sink in a falling market. (CFI)
+- **M.** He bought only when the market was rising: a share can pass the other six and still sink in a falling market. (CFI)
   Web page: https://alienspacex.com/ideas/oneil-05-can-slim-seven-letters.html
 
 ### 6. The cup with handle
@@ -6757,9 +6757,9 @@ His best-known chart pattern. After a rise, the share dips and recovers in a rou
 
 ### 7. Cut every loss at 7 to 8%
 
-His golden rule: if a share falls 7 to 8% below what you paid, sell it, no exceptions. Take many profits at 20% to 25%, but hold the fastest risers longer.
+His golden rule: if a share fell 7 to 8% below what he paid, he sold it, no exceptions. He took many profits at 20% to 25%, but held the fastest risers longer.
 
-- **The rule.** Always sell a share if it falls 7% to 8% below what you paid; IBD says the rule comes from a study of more than 130 years. (IBD)
+- **The rule.** His rule was to sell a share if it fell 7% to 8% below what he paid; IBD says the rule comes from a study of more than 130 years. (IBD)
 - **Take profits.** He suggested selling many shares when they are up 20% to 25%. (AAII Journal)
 - **The arithmetic.** Three 25% gains in a row will nearly double your money, he wrote. (AAII Journal)
 - **Eight weeks.** If a share gains 20% within three weeks of a breakout, hold it at least eight weeks. (IBD · AAII Journal)
@@ -7017,9 +7017,9 @@ He believed prices move along the line of least resistance: once a trend is set,
 He started with a small trial position. Only if the price moved his way did he add more. He never bought more of something that was losing: never average losses.
 
 - **Never average.** It is foolhardy to make a second trade if your first shows a loss, he wrote: never average losses. (Kitco, 2023)
-- **Rule 12.** Never average losses is rule 12 of the 21 in his 1940 book. (Ritholtz · Advisor Perspectives, 2026)
+- **Rule 12.** 'Never average losses' is rule 12 of the 21 in his 1940 book. (Ritholtz · Advisor Perspectives, 2026)
 - **A clear exit.** Before each trade, know where you will sell if the market moves against you. (Kitco, 2023)
-- **High and low.** Never buy a share because it has fallen a lot, and never sell one just because it seems high-priced. (Advisor Perspectives, 2026)
+- **High and low.** His rules: never buy a share because it has fallen a lot, and never sell one just because it seems high-priced. (Advisor Perspectives, 2026)
   Web page: https://alienspacex.com/ideas/livermore-07-test-then-add-never-average-losses.html
 
 ### 8. 1929: the Great Bear
@@ -7060,13 +7060,13 @@ In 1940 he set out his method in How to Trade in Stocks, with 21 rules. Later th
 **A selection of his 21 rules (1940)**
 
 - Nothing new ever happens in speculation. What happens today has happened before and will again.
-- Money cannot be made trading every day or week. Big chances are rare; wait for them.
+- Money cannot be made trading every day or week. Big chances are rare, so he waited for them.
 - Markets are never wrong; opinions often are. When the price goes against you, the price wins.
 - Never buy a share because it has fallen a lot. A big fall can be the start of a bigger one.
 - Never sell a share because it seems high-priced. Strong shares can keep rising.
-- Never average losses. Do not buy more of something that is going against you.
+- Never average losses. He would not buy more of something going against him.
 - The human side is the greatest enemy. Hope, fear and greed cause most mistakes.
-- Wishful thinking must be banished. Trade what is, not what you want.
+- Wishful thinking must be banished. He tried to trade what is, not what he wanted.
 - Big movements take time to develop. Once right, sit tight.
 
 **His rule or his mistake? Tap your answer**
@@ -7156,7 +7156,7 @@ Source page: https://alienspacex.com/dennis.html · Section: the traders · Upda
 
 ## Core idea
 
-Follow the trend. Buy what breaks out above its range, sell what breaks below.
+Follow the trend. The Turtles bought what broke out above its range and sold what broke below.
 
 ## Summary
 
@@ -7257,10 +7257,10 @@ They put advertisements in the newspapers, tested and interviewed the applicants
 
 The Turtles got a complete written system: when to buy and sell, how big a position to take, where to put the stop, when to add and when to get out. Nothing was left to taste.
 
-- **Two entries.** Buy when the price breaks its 20-day high (System 1) or 55-day high (System 2); sell short on the matching lows. (MQL5, 2026 · IG)
+- **Two entries.** The Turtles bought when the price broke its 20-day high (System 1) or 55-day high (System 2), and sold short on the matching lows. (MQL5, 2026 · IG)
 - **N.** N is the average daily price move; each unit is sized so a move of one N is 1% of the account. (MQL5, 2026 · LiteFinance)
 - **The stop.** Every position has a stop 2 N away, so a stop-out costs about 2% of the account. (MQL5, 2026)
-- **Add and exit.** Add a unit every half N in your favour, up to four; exit on a 10-day or 20-day opposite breakout. (MQL5, 2026 · IG)
+- **Add and exit.** They added a unit every half N in their favour, up to four, and exited on a 10-day or 20-day opposite breakout. (MQL5, 2026 · IG)
   Web page: https://alienspacex.com/ideas/dennis-07-the-rules-written-down.html
 
 ### 8. Rules are easy, discipline is hard
@@ -7297,13 +7297,13 @@ He came back in the 1990s and closed those funds after losses in 2000. His lasti
 
 **Run the Turtle rules, day by day** An invented price path, not a real market. Drag through the days or jump from event to event, and watch System 1 at work: buy on a 20-day high, add every half N up to four units, keep the stop 2 N below the last unit, and sell on a 10-day low.
 
-**Size a position the Turtle way** Type your account size, the share price, and N, the share's average daily move in rupees. See how many shares make one unit, what the 2 N stop would cost, and how much money four units would tie up.
+**Size a position the Turtle way** Try a made-up account size, share price and N, the share's average daily move in rupees. See how many shares make one unit, what the 2 N stop would cost, and how much money four units would tie up.
 
 **Rule or feeling? Tap what the rules say**
 
 - The price breaks its 20-day high, but it feels too high to buy. Answer: Buy. The rule says buy the breakout. 'Too high' is a feeling.
 - You are long, and the price falls 2 N below your last unit. Answer: Sell. The 2 N stop is decided in advance. It caps the loss at about 2% of the account.
-- You hold two units, and the price moves another half N your way. Answer: Add a unit. Add a unit every half N in your favour, up to four.
+- You hold two units, and the price moves another half N your way. Answer: Add a unit. The Turtles added a unit every half N in their favour, up to four.
 - A trade is well up, but the price falls below its 10-day low. Answer: Sell. System 1 exits on a 10-day low. Waiting for a bounce is hope.
 - After four losing breakouts in a row, a fifth signal appears. Answer: Take it. System 1 only skips a signal when the last one would have been a winner. A few big trends pay for many small losses.
 
@@ -7525,9 +7525,9 @@ He has never sought publicity or published a full track record, yet Jack Schwage
 
 **His five rules**
 
-- Cut losses. Take small losses quickly; set the stop when you enter.
-- Ride winners. Let profitable trends run instead of grabbing small profits.
-- Keep bets small. Size every trade so a losing run cannot knock you out.
+- Cut losses. Small losses, taken quickly, with the stop set at entry.
+- Ride winners. Profitable trends are left to run instead of grabbing small profits.
+- Keep bets small. Every trade is sized so a losing run cannot knock the trader out.
 - Follow the rules without question. A system only works if you obey it.
 - Know when to break the rules. The hardest one: judgment still matters, rarely.
 
@@ -7939,14 +7939,14 @@ Her Holy Grail setup buys the first pullback in a strong trend: the ADX trend-st
 She says her style is based on George Taylor's Taylor Trading Technique from the 1950s: markets tend to swing in two-to-three-day cycles of buying days and selling days, judged by odds rather than prediction.
 
 - **Taylor.** She says her style is based on the Taylor Trading Technique, a short-term method that relies on odds. (TradersLog)
-- **Buy day, sell day.** Look for a buying day two days after a swing high, or a selling day two days after a swing low. (TradersLog)
+- **Buy day, sell day.** She looks for a buying day two days after a swing high, or a selling day two days after a swing low. (TradersLog)
 - **2-period ROC.** Her 2-period rate of change tracks the same two-to-three-day swing. (TradingView)
 - **Objective points.** She uses the previous day's high and low as reference points. (TradersLog)
   Web page: https://alienspacex.com/ideas/raschke-07-taylors-rhythm.html
 
 ### 8. Never average a loss
 
-Her first rule is not to try to make a profit on a bad trade but to find the best way out. Never average a loss, never carry a losing trade overnight, and scratching a trade is always fine.
+Her first rule is not to try to make a profit on a bad trade but to find the best way out. She never averages a loss, never carries a losing trade overnight, and says scratching a trade is always fine.
 
 - **The bad trade.** Her number one rule is not to try to make a profit on a bad trade. (The 7 Circles)
 - **Never average.** Her first golden rule is never to average a loss. (TradersLog)
@@ -7988,9 +7988,9 @@ In 2018 she published a memoir, Trading Sardines, named after an old joke about 
 
 **Five of her published patterns**
 
-- Turtle Soup. Trade against a new 20-day high or low that fails.
-- 80-20s. After a day that opens near one end of its range and closes near the other, look for a reversal.
-- The Holy Grail. In a strong trend (ADX above 30), buy the first pullback to the 20-period average.
+- Turtle Soup. A trade against a new 20-day high or low that fails.
+- 80-20s. After a day that opens near one end of its range and closes near the other, she looks for a reversal.
+- The Holy Grail. In a strong trend (ADX above 30), she buys the first pullback to the 20-period average.
 - The Anti. Another retracement setup: a pause against a recent burst of momentum, then a turn back with it.
 - 2-period rate of change. A short-term momentum gauge that follows two-to-three-day swings.
 
@@ -8068,7 +8068,7 @@ Source page: https://alienspacex.com/thorp.html · Section: the traders · Updat
 
 ## Core idea
 
-Find a real edge. Only play when the odds are on your side.
+Find a real edge. He played only when the odds were on his side.
 
 ## Summary
 
@@ -8291,7 +8291,7 @@ Source page: https://alienspacex.com/kovner.html · Section: the traders · Upda
 
 ## Core idea
 
-Imagine other worlds. Picture how things could change, and believe it could happen.
+Imagine other worlds. He pictured how things could change, and believed it could happen.
 
 ## Summary
 
@@ -8433,11 +8433,11 @@ He found trading hard to teach: of about thirty people he trained, only four or 
 
 **His five pieces of advice for beginners**
 
-- Undertrade. Trade well below the size you think is right.
-- Risk 1% to 2%. Never more on a single trade.
-- Stop first. Set the stop where the idea is wrong, then size the trade.
+- Undertrade. He advised trading well below the size that feels right.
+- Risk 1% to 2%. He would not risk more on a single trade.
+- Stop first. He set the stop where the idea is wrong, then sized the trade.
 - Don't take it personally. The market does not care whether you make money.
-- No impulse trades. Avoid trades made on a whim; cut size after losses.
+- No impulse trades. He avoided trades made on a whim and cut size after losses.
 
 **An honest note.** His returns, 21% a year at Caxton and 87% a year for ten years before it, are as he reported them and as Market Wizards told them; we could not find an independent audit. One blog says Caxton had only one losing year, 1994; we could not confirm it from a primary source. Caxton Associates still operates under Andrew Law, and this library has no connection to it. Wikipedia reports no regulatory or legal issues, and our searches found none. His trading was done at a scale, with access to markets and leverage, that ordinary investors do not have. We include this because the library puts integrity first.
 
@@ -8607,7 +8607,7 @@ His best trades had three things lined up: fundamentals showing a shortage or su
 
 He set his exit when he entered, because that is when he was most objective. If he lost confidence in a trade, he got out, knowing he could always get back in, and often did the next day with a clearer head.
 
-- **Stop at entry.** Set your exit when you enter, when you are most objective. (Topstep)
+- **Stop at entry.** He set his exit when he entered, when he was most objective. (Topstep)
 - **Unsure? Out.** If you lose confidence after entering, get out. (Topstep)
 - **Back in.** You can always get back in; he often re-entered the next day. (Topstep)
 - **Objectivity.** He called objectivity the raw ingredient of a good trader. (Topstep)
@@ -8647,11 +8647,11 @@ At Commodities Corporation he hired and trained Bruce Kovner, who went on to fou
 
 **Lessons he took from Ed Seykota**
 
-- Stay with the trend. Hold a trend until it changes.
-- Be patient. Wait for clearly defined opportunities.
-- Stops at entry. Set a protective stop when you enter, and move it to lock in profits.
+- Stay with the trend. He held a trend until it changed.
+- Be patient. He waited for clearly defined opportunities.
+- Stops at entry. He set a protective stop at entry and moved it to lock in profits.
 - Re-enter. Getting back into a trend after a stop is part of the method.
-- No sure things. Ignore anyone who claims a sure thing.
+- No sure things. He ignored anyone who claimed a sure thing.
 
 **An honest note.** The headline figure, $30,000 turned into $80 million in under 20 years, is described even by Wikipedia as reputed; it comes from Market Wizards and Martin Schwartz's memoir Pit Bull, not an audit. Accounts of his early years disagree: one says his plywood trade started with $1,400 and his first capital was $3,000, Wikipedia says $7,000. We follow Wikipedia where sources conflict. The report of his death in March 2023 comes from Wikipedia, which cites a video by his son. Our searches found no regulatory action against him. We include this because the library puts integrity first.
 
@@ -8660,7 +8660,7 @@ Nothing on this page is a trading signal or a recommendation. The case in the to
 ## In their own words (short quotes)
 
 - “I was doing everything wrong.” (On his early trading, Market Wizards (1989), as quoted by TurtleTrader.com)
-- “You can always get back in.” (On getting out when unsure, as quoted by Topstep)
+- “He could always get back in.” (On getting out when unsure, as quoted by Topstep)
 
 ## Read the originals
 
@@ -9021,8 +9021,8 @@ He was born in Albuquerque in 1964 and grew up in Houston and Miami. After study
 To decide whether to quit, he imagined himself at 80 looking back. He would not regret trying and failing; he would regret never trying. He called it, with a smile, a regret minimisation framework.
 
 - **The name.** He said only a nerd would call it a regret minimisation framework. (Fortune, 2026)
-- **Not carpe diem.** In 1999 he told 60 Minutes he did not go in for carpe diem, but for minimising regret. (Benzinga)
-- **The decision.** That framework is how he decided to leave Wall Street and start Amazon. (Benzinga · Fortune, 2026)
+- **Not carpe diem.** In 1999 he told 60 Minutes he did not go in for carpe diem, but for minimising regret. (Benzinga, 60 Minutes)
+- **The decision.** That framework is how he decided to leave Wall Street and start Amazon. (Benzinga, 60 Minutes · Fortune, 2026)
 - **The gamble.** Failing, he reckoned, would sting less than never trying. (Benzinga / AOL, 2025)
   Web page: https://alienspacex.com/ideas/bezos-02-the-regret-minimisation-framework.html
 
@@ -9041,7 +9041,7 @@ In 1994 he drove from New York to Seattle, founded the company that became Amazo
 His first letter to shareholders, in 1997, said Amazon would judge itself by the value it created over the long term, even if that meant short-term losses. He attached it to every letter afterwards.
 
 - **The heading.** The 1997 letter's key section is titled It's All About the Long Term. (Letter, 1997)
-- **Every year.** He attached the 1997 letter to his letters for the next two decades. (Quartz · Benzinga)
+- **Every year.** He attached the 1997 letter to his letters for the next two decades. (Quartz · Benzinga, letters)
 - **Long-term value.** He wrote that the fundamental measure of success would be shareholder value over the long term. (Letter, 1997 · Quartz)
 - **The growth.** Amazon's sales rose from $148 million in 1997 to $386 billion in 2020. (Macrotrends)
   Web page: https://alienspacex.com/ideas/bezos-04-its-all-about-the-long-term.html
@@ -9062,7 +9062,7 @@ He repeated that Amazon should start with the customer and work backward, rather
 
 - **Customers or skills?** Asked whether to focus on its skills or its customers, his answer was customers, always. (Motley Fool, 2018)
 - **Day 1 defences.** In 2016 he named customer obsession as the first defence against becoming a Day 2 company. (GeekWire, 2017)
-- **Terrified of customers.** He told staff to wake up worried about customers, not competitors, his letters say. (Motley Fool, 2018 · Benzinga)
+- **Terrified of customers.** He told staff to wake up worried about customers, not competitors, his letters say. (Motley Fool, 2018 · Benzinga, letters)
 - **Long-term trust.** On a long time scale, he argued, the interests of shareholders and customers line up. (Quartz)
   Web page: https://alienspacex.com/ideas/bezos-06-customers-first.html
 
@@ -9071,9 +9071,9 @@ He repeated that Amazon should start with the customer and work backward, rather
 In his 2015 letter he split decisions into two kinds. A few are one-way doors: hard to undo, so decide slowly. Most are two-way doors: if you are wrong, you can walk back, so decide fast.
 
 - **One-way doors.** Consequential, irreversible decisions must be made carefully and slowly; he called them Type 1. (Motley Fool, 2018)
-- **Two-way doors.** Most decisions are changeable and reversible: Type 2, to be made quickly by small groups. (Motley Fool, 2018 · Benzinga)
+- **Two-way doors.** Most decisions are changeable and reversible: Type 2, to be made quickly by small groups. (Motley Fool, 2018 · Benzinga, letters)
 - **No one size.** Never use a one-size-fits-all decision process, he wrote in 2016. (Axios, 2017)
-- **The danger.** Big companies often treat every decision as Type 1, and slow to a crawl. (Benzinga)
+- **The danger.** Big companies often treat every decision as Type 1, and slow to a crawl. (Benzinga, letters)
   Web page: https://alienspacex.com/ideas/bezos-07-one-way-and-two-way-doors.html
 
 ### 8. Day 1 and Day 2
@@ -9090,8 +9090,8 @@ In 2016 an employee asked him what Day 2 looks like. His answer: Day 2 is stasis
 
 He argued that invention needs experiments, and most experiments fail. In business, unlike baseball, one hit can score a thousand runs, and a few big winners pay for many failures.
 
-- **A thousand runs.** In baseball you score at most four runs a hit; in business one bet can return a thousand, he wrote in 2015. (Benzinga)
-- **The winners.** A handful of big bets, such as AWS, Alexa and Prime, paid for many failures. (Benzinga)
+- **A thousand runs.** In baseball you score at most four runs a hit; in business one bet can return a thousand, he wrote in 2015. (Benzinga, letters)
+- **The winners.** A handful of big bets, such as AWS, Alexa and Prime, paid for many failures. (Benzinga, letters)
 - **Invention.** His letters return again and again to experiments and accepting failure. (Motley Fool, 2018)
 - **Long-term lens.** Patience lets you place bets that take years to pay off. (Letter, 1997)
   Web page: https://alienspacex.com/ideas/bezos-09-big-bets-and-failures.html

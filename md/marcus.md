@@ -110,7 +110,7 @@ His best trades had three things lined up: fundamentals showing a shortage or su
 
 He set his exit when he entered, because that is when he was most objective. If he lost confidence in a trade, he got out, knowing he could always get back in, and often did the next day with a clearer head.
 
-- **Stop at entry.** Set your exit when you enter, when you are most objective. (Topstep)
+- **Stop at entry.** He set his exit when he entered, when he was most objective. (Topstep)
 - **Unsure? Out.** If you lose confidence after entering, get out. (Topstep)
 - **Back in.** You can always get back in; he often re-entered the next day. (Topstep)
 - **Objectivity.** He called objectivity the raw ingredient of a good trader. (Topstep)
@@ -150,11 +150,11 @@ At Commodities Corporation he hired and trained Bruce Kovner, who went on to fou
 
 **Lessons he took from Ed Seykota**
 
-- Stay with the trend. Hold a trend until it changes.
-- Be patient. Wait for clearly defined opportunities.
-- Stops at entry. Set a protective stop when you enter, and move it to lock in profits.
+- Stay with the trend. He held a trend until it changed.
+- Be patient. He waited for clearly defined opportunities.
+- Stops at entry. He set a protective stop at entry and moved it to lock in profits.
 - Re-enter. Getting back into a trend after a stop is part of the method.
-- No sure things. Ignore anyone who claims a sure thing.
+- No sure things. He ignored anyone who claimed a sure thing.
 
 **An honest note.** The headline figure, $30,000 turned into $80 million in under 20 years, is described even by Wikipedia as reputed; it comes from Market Wizards and Martin Schwartz's memoir Pit Bull, not an audit. Accounts of his early years disagree: one says his plywood trade started with $1,400 and his first capital was $3,000, Wikipedia says $7,000. We follow Wikipedia where sources conflict. The report of his death in March 2023 comes from Wikipedia, which cites a video by his son. Our searches found no regulatory action against him. We include this because the library puts integrity first.
 
@@ -163,7 +163,7 @@ Nothing on this page is a trading signal or a recommendation. The case in the to
 ## In their own words (short quotes)
 
 - “I was doing everything wrong.” (On his early trading, Market Wizards (1989), as quoted by TurtleTrader.com)
-- “You can always get back in.” (On getting out when unsure, as quoted by Topstep)
+- “He could always get back in.” (On getting out when unsure, as quoted by Topstep)
 
 ## Read the originals
 

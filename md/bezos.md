@@ -76,8 +76,8 @@ He was born in Albuquerque in 1964 and grew up in Houston and Miami. After study
 To decide whether to quit, he imagined himself at 80 looking back. He would not regret trying and failing; he would regret never trying. He called it, with a smile, a regret minimisation framework.
 
 - **The name.** He said only a nerd would call it a regret minimisation framework. (Fortune, 2026)
-- **Not carpe diem.** In 1999 he told 60 Minutes he did not go in for carpe diem, but for minimising regret. (Benzinga)
-- **The decision.** That framework is how he decided to leave Wall Street and start Amazon. (Benzinga · Fortune, 2026)
+- **Not carpe diem.** In 1999 he told 60 Minutes he did not go in for carpe diem, but for minimising regret. (Benzinga, 60 Minutes)
+- **The decision.** That framework is how he decided to leave Wall Street and start Amazon. (Benzinga, 60 Minutes · Fortune, 2026)
 - **The gamble.** Failing, he reckoned, would sting less than never trying. (Benzinga / AOL, 2025)
   Web page: https://alienspacex.com/ideas/bezos-02-the-regret-minimisation-framework.html
 
@@ -96,7 +96,7 @@ In 1994 he drove from New York to Seattle, founded the company that became Amazo
 His first letter to shareholders, in 1997, said Amazon would judge itself by the value it created over the long term, even if that meant short-term losses. He attached it to every letter afterwards.
 
 - **The heading.** The 1997 letter's key section is titled It's All About the Long Term. (Letter, 1997)
-- **Every year.** He attached the 1997 letter to his letters for the next two decades. (Quartz · Benzinga)
+- **Every year.** He attached the 1997 letter to his letters for the next two decades. (Quartz · Benzinga, letters)
 - **Long-term value.** He wrote that the fundamental measure of success would be shareholder value over the long term. (Letter, 1997 · Quartz)
 - **The growth.** Amazon's sales rose from $148 million in 1997 to $386 billion in 2020. (Macrotrends)
   Web page: https://alienspacex.com/ideas/bezos-04-its-all-about-the-long-term.html
@@ -117,7 +117,7 @@ He repeated that Amazon should start with the customer and work backward, rather
 
 - **Customers or skills?** Asked whether to focus on its skills or its customers, his answer was customers, always. (Motley Fool, 2018)
 - **Day 1 defences.** In 2016 he named customer obsession as the first defence against becoming a Day 2 company. (GeekWire, 2017)
-- **Terrified of customers.** He told staff to wake up worried about customers, not competitors, his letters say. (Motley Fool, 2018 · Benzinga)
+- **Terrified of customers.** He told staff to wake up worried about customers, not competitors, his letters say. (Motley Fool, 2018 · Benzinga, letters)
 - **Long-term trust.** On a long time scale, he argued, the interests of shareholders and customers line up. (Quartz)
   Web page: https://alienspacex.com/ideas/bezos-06-customers-first.html
 
@@ -126,9 +126,9 @@ He repeated that Amazon should start with the customer and work backward, rather
 In his 2015 letter he split decisions into two kinds. A few are one-way doors: hard to undo, so decide slowly. Most are two-way doors: if you are wrong, you can walk back, so decide fast.
 
 - **One-way doors.** Consequential, irreversible decisions must be made carefully and slowly; he called them Type 1. (Motley Fool, 2018)
-- **Two-way doors.** Most decisions are changeable and reversible: Type 2, to be made quickly by small groups. (Motley Fool, 2018 · Benzinga)
+- **Two-way doors.** Most decisions are changeable and reversible: Type 2, to be made quickly by small groups. (Motley Fool, 2018 · Benzinga, letters)
 - **No one size.** Never use a one-size-fits-all decision process, he wrote in 2016. (Axios, 2017)
-- **The danger.** Big companies often treat every decision as Type 1, and slow to a crawl. (Benzinga)
+- **The danger.** Big companies often treat every decision as Type 1, and slow to a crawl. (Benzinga, letters)
   Web page: https://alienspacex.com/ideas/bezos-07-one-way-and-two-way-doors.html
 
 ### 8. Day 1 and Day 2
@@ -145,8 +145,8 @@ In 2016 an employee asked him what Day 2 looks like. His answer: Day 2 is stasis
 
 He argued that invention needs experiments, and most experiments fail. In business, unlike baseball, one hit can score a thousand runs, and a few big winners pay for many failures.
 
-- **A thousand runs.** In baseball you score at most four runs a hit; in business one bet can return a thousand, he wrote in 2015. (Benzinga)
-- **The winners.** A handful of big bets, such as AWS, Alexa and Prime, paid for many failures. (Benzinga)
+- **A thousand runs.** In baseball you score at most four runs a hit; in business one bet can return a thousand, he wrote in 2015. (Benzinga, letters)
+- **The winners.** A handful of big bets, such as AWS, Alexa and Prime, paid for many failures. (Benzinga, letters)
 - **Invention.** His letters return again and again to experiments and accepting failure. (Motley Fool, 2018)
 - **Long-term lens.** Patience lets you place bets that take years to pay off. (Letter, 1997)
   Web page: https://alienspacex.com/ideas/bezos-09-big-bets-and-failures.html

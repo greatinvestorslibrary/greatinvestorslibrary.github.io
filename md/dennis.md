@@ -8,7 +8,7 @@ Source page: https://alienspacex.com/dennis.html · Section: the traders · Upda
 
 ## Core idea
 
-Follow the trend. Buy what breaks out above its range, sell what breaks below.
+Follow the trend. The Turtles bought what broke out above its range and sold what broke below.
 
 ## Summary
 
@@ -109,10 +109,10 @@ They put advertisements in the newspapers, tested and interviewed the applicants
 
 The Turtles got a complete written system: when to buy and sell, how big a position to take, where to put the stop, when to add and when to get out. Nothing was left to taste.
 
-- **Two entries.** Buy when the price breaks its 20-day high (System 1) or 55-day high (System 2); sell short on the matching lows. (MQL5, 2026 · IG)
+- **Two entries.** The Turtles bought when the price broke its 20-day high (System 1) or 55-day high (System 2), and sold short on the matching lows. (MQL5, 2026 · IG)
 - **N.** N is the average daily price move; each unit is sized so a move of one N is 1% of the account. (MQL5, 2026 · LiteFinance)
 - **The stop.** Every position has a stop 2 N away, so a stop-out costs about 2% of the account. (MQL5, 2026)
-- **Add and exit.** Add a unit every half N in your favour, up to four; exit on a 10-day or 20-day opposite breakout. (MQL5, 2026 · IG)
+- **Add and exit.** They added a unit every half N in their favour, up to four, and exited on a 10-day or 20-day opposite breakout. (MQL5, 2026 · IG)
   Web page: https://alienspacex.com/ideas/dennis-07-the-rules-written-down.html
 
 ### 8. Rules are easy, discipline is hard
@@ -149,13 +149,13 @@ He came back in the 1990s and closed those funds after losses in 2000. His lasti
 
 **Run the Turtle rules, day by day** An invented price path, not a real market. Drag through the days or jump from event to event, and watch System 1 at work: buy on a 20-day high, add every half N up to four units, keep the stop 2 N below the last unit, and sell on a 10-day low.
 
-**Size a position the Turtle way** Type your account size, the share price, and N, the share's average daily move in rupees. See how many shares make one unit, what the 2 N stop would cost, and how much money four units would tie up.
+**Size a position the Turtle way** Try a made-up account size, share price and N, the share's average daily move in rupees. See how many shares make one unit, what the 2 N stop would cost, and how much money four units would tie up.
 
 **Rule or feeling? Tap what the rules say**
 
 - The price breaks its 20-day high, but it feels too high to buy. Answer: Buy. The rule says buy the breakout. 'Too high' is a feeling.
 - You are long, and the price falls 2 N below your last unit. Answer: Sell. The 2 N stop is decided in advance. It caps the loss at about 2% of the account.
-- You hold two units, and the price moves another half N your way. Answer: Add a unit. Add a unit every half N in your favour, up to four.
+- You hold two units, and the price moves another half N your way. Answer: Add a unit. The Turtles added a unit every half N in their favour, up to four.
 - A trade is well up, but the price falls below its 10-day low. Answer: Sell. System 1 exits on a 10-day low. Waiting for a bounce is hope.
 - After four losing breakouts in a row, a fifth signal appears. Answer: Take it. System 1 only skips a signal when the last one would have been a winner. A few big trends pay for many small losses.
 

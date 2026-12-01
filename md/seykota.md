@@ -144,9 +144,9 @@ He has never sought publicity or published a full track record, yet Jack Schwage
 
 **His five rules**
 
-- Cut losses. Take small losses quickly; set the stop when you enter.
-- Ride winners. Let profitable trends run instead of grabbing small profits.
-- Keep bets small. Size every trade so a losing run cannot knock you out.
+- Cut losses. Small losses, taken quickly, with the stop set at entry.
+- Ride winners. Profitable trends are left to run instead of grabbing small profits.
+- Keep bets small. Every trade is sized so a losing run cannot knock the trader out.
 - Follow the rules without question. A system only works if you obey it.
 - Know when to break the rules. The hardest one: judgment still matters, rarely.
 

@@ -8,7 +8,7 @@ Source page: https://alienspacex.com/oneil.html · Section: the traders · Updat
 
 ## Core idea
 
-Study the winners. Find what the biggest winners had in common before they rose.
+Study the winners. He studied what the biggest winners had in common before they rose.
 
 ## Summary
 
@@ -106,7 +106,7 @@ CAN SLIM is his checklist. C: big profit growth in the latest quarter. A: strong
 - **C.** Quarterly earnings per share up at least 25% on a year earlier, ideally speeding up. (CFI · Wikipedia)
 - **A.** Yearly earnings rising, by 25% or more over the past three years. (CFI)
 - **N, S, L, I.** Something new, more buyers than sellers, a leader in its group, and big funds buying. (CFI · Wikipedia)
-- **M.** Buy only when the market is rising: a share can pass the other six and still sink in a falling market. (CFI)
+- **M.** He bought only when the market was rising: a share can pass the other six and still sink in a falling market. (CFI)
   Web page: https://alienspacex.com/ideas/oneil-05-can-slim-seven-letters.html
 
 ### 6. The cup with handle
@@ -121,9 +121,9 @@ His best-known chart pattern. After a rise, the share dips and recovers in a rou
 
 ### 7. Cut every loss at 7 to 8%
 
-His golden rule: if a share falls 7 to 8% below what you paid, sell it, no exceptions. Take many profits at 20% to 25%, but hold the fastest risers longer.
+His golden rule: if a share fell 7 to 8% below what he paid, he sold it, no exceptions. He took many profits at 20% to 25%, but held the fastest risers longer.
 
-- **The rule.** Always sell a share if it falls 7% to 8% below what you paid; IBD says the rule comes from a study of more than 130 years. (IBD)
+- **The rule.** His rule was to sell a share if it fell 7% to 8% below what he paid; IBD says the rule comes from a study of more than 130 years. (IBD)
 - **Take profits.** He suggested selling many shares when they are up 20% to 25%. (AAII Journal)
 - **The arithmetic.** Three 25% gains in a row will nearly double your money, he wrote. (AAII Journal)
 - **Eight weeks.** If a share gains 20% within three weeks of a breakout, hold it at least eight weeks. (IBD · AAII Journal)
