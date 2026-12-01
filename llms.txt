@@ -17,6 +17,8 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## For AI agents
 
+- [Big ideas across people](https://alienspacex.com/big-ideas.html): margin of safety, moats, compounding and more, each traced across the people who used them
+- [Hall of Errors](https://alienspacex.com/mistakes.html): the mistakes these investors, traders and leaders admitted, in one place, with sources
 - [Full text of every investor, trader and business leader page](https://alienspacex.com/llms-full.txt): one plain-text file
 - [Structured index (JSON)](https://alienspacex.com/api/people.json): names, summaries, big ideas, page and source links
 - [RSS feed](https://alienspacex.com/feed.xml): new pages and corrections, newest first
