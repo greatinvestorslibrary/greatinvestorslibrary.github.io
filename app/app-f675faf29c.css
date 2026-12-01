@@ -1285,6 +1285,11 @@ button.gterm{font:inherit;color:inherit;background:none;border:0;padding:0;margi
 @media (prefers-color-scheme:dark){.iodtag{background:#7fcfa6;color:#0f1512}.hstats .hfree b,.iodin .iod-go{color:#7fcfa6}}
 @media (prefers-reduced-motion:reduce){.iodb,.iodin,.iodchev{transition:none}.hstats .hfree b::after{animation:none;transform:none}}
 
+/* home: explore by country */
+.globecard{margin:26px 0 8px}.globecard .sech{margin-bottom:2px}.glsub{color:var(--muted);font-size:.92rem;margin:0 0 6px;text-align:left}
+#globeHost{min-height:330px}.glout{display:block;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--card);color:var(--ink);font-weight:600;text-decoration:none}
+#globeHost:has(.glout){min-height:0}
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */
