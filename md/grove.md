@@ -1,6 +1,6 @@
 # Andy Grove
 
-> A refugee from Hungary who was at Intel from its first day, took it out of memory chips into microprocessors, and wrote Only the Paranoid Survive.
+> A refugee from Hungary who was at Intel from day one, moved it from memory chips to microprocessors, and wrote Only the Paranoid Survive.
 
 Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-12-02
 

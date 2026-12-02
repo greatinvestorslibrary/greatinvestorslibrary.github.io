@@ -1,6 +1,6 @@
 # Verghese Kurien
 
-> An engineer posted against his will to a Gujarat creamery in 1949, who stayed to help farmers build Amul, then spread the model across India until it became the world's largest milk producer.
+> Posted against his will to a Gujarat creamery in 1949, he stayed to help farmers build Amul and helped India become the world's largest milk producer.
 
 Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-02
 

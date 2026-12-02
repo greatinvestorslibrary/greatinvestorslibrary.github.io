@@ -1,6 +1,6 @@
 # Mark Minervini
 
-> Lost all his capital in the 1980s, then studied history's biggest winning stocks and won the U.S. Investing Championship twice, in 1997 and 2021.
+> Went broke in the 1980s, then studied history's biggest winning stocks and won the U.S. Investing Championship twice, in 1997 and 2021.
 
 Source page: https://alienspacex.com/minervini.html · Section: the traders · Updated 2026-12-02
 

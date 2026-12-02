@@ -1,6 +1,6 @@
 # Seiroku Honda
 
-> A poor farmer's son who saved a quarter of every pay cheque from 25, invested it, and gave almost all of it away when he retired.
+> Saved a quarter of every pay cheque from age 25 and invested it. The poor farmer's son grew rich, then gave almost all of it away.
 
 Source page: https://alienspacex.com/honda.html · Section: Japan · Updated 2026-12-02
 

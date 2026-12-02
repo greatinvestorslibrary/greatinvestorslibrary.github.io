@@ -1,6 +1,6 @@
 # Wahei Takeda
 
-> Made Japan's favourite baby biscuit, then became a patient shareholder in over a hundred companies, treating each as a field to tend.
+> Made Japan's favourite baby biscuit, then quietly owned slices of over a hundred companies, tending each like a field.
 
 Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-02
 

@@ -1,6 +1,6 @@
 # Michael Marcus
 
-> Lost everything several times, then learned from Ed Seykota, reputedly turned $30,000 into $80 million, and trained Bruce Kovner.
+> Lost everything several times before Ed Seykota taught him, then reputedly turned $30,000 into $80 million and trained Bruce Kovner.
 
 Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-12-02
 

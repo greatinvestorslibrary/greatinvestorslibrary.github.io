@@ -1,6 +1,6 @@
 # Akio Morita
 
-> Turned down a 100,000-radio order to keep the Sony name, moved his family to New York to understand Americans, and backed the Walkman when colleagues doubted it.
+> Turned down an order for 100,000 radios to keep the Sony name, moved his family to New York, and backed the Walkman when colleagues doubted it.
 
 Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-02
 

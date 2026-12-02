@@ -1,6 +1,6 @@
 # Paul Tudor Jones
 
-> Lost most of his clients' money on one cotton trade in 1979, built his rules around defence, and made a reported 125.9% after fees in 1987, the year of the crash.
+> The accounts he ran lost 60 to 70% on one cotton trade in 1979. He rebuilt his rules around defence; in the 1987 crash year his flagship fund reported 125.9% after fees.
 
 Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-02
 

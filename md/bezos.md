@@ -1,6 +1,6 @@
 # Jeff Bezos
 
-> Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and grew it into one of the largest companies in the world.
+> Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and built one of the world's largest companies.
 
 Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-02
 
