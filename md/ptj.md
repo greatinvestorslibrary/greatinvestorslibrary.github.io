@@ -2,7 +2,7 @@
 
 > Lost most of his clients' money on one cotton trade in 1979, built his rules around defence, and made a reported 125.9% after fees in 1987, the year of the crash.
 
-Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-01
+Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-02
 
 **For adults (18+). Trading is risky.** This page is about a professional trader who uses futures, leverage and derivatives. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
