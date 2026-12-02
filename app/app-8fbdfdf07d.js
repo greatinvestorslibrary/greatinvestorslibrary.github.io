@@ -2913,4 +2913,6 @@ function later(){(window.requestIdleCallback||function(f){setTimeout(f,1200)})(g
 if(document.readyState==="complete")later();else addEventListener("load",later);})();/*/SECTJS*/
 
 /* search box: plain placeholder, no animation */
+/* keyboard: / or Cmd/Ctrl+K focuses search; skip link focuses the page heading without changing the route */
+(function(){if(window.__keyjs)return;window.__keyjs=1;document.addEventListener("keydown",function(e){var t=e.target||{},typing=t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName||"");var hit=(e.key==="/"&&!typing&&!e.metaKey&&!e.ctrlKey&&!e.altKey)||((e.metaKey||e.ctrlKey)&&!e.altKey&&(e.key==="k"||e.key==="K"));if(!hit)return;var q=document.getElementById("q");if(q&&q.offsetParent!==null){e.preventDefault();q.focus();try{q.select()}catch(x){}return}var b=document.querySelector("[data-opensearch]");if(b){e.preventDefault();b.click()}});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.skip");if(!a)return;e.preventDefault();var m=document.querySelector("main h1")||document.querySelector("main h2")||document.querySelector("main");if(!m)return;if(!m.hasAttribute("tabindex"))m.setAttribute("tabindex","-1");m.focus();m.scrollIntoView({block:"start"})});})();
 
