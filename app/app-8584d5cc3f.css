@@ -1295,6 +1295,22 @@ button.gterm{font:inherit;color:inherit;background:none;border:0;padding:0;margi
 #globeHost{min-height:330px}.glout{display:block;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--card);color:var(--ink);font-weight:600;text-decoration:none}
 #globeHost:has(.glout){min-height:0}
 
+/* mascot moods */
+.amood{flex:none;display:inline-block;vertical-align:middle;width:48px;height:48px}
+.vmood{display:flex;align-items:center;gap:10px}
+.rvwhy.vmood .amood{width:42px;height:42px}
+.jmas{display:flex;gap:14px;align-items:flex-start}
+.jmas-a{flex:none;width:64px}
+.jmas .amood{width:64px;height:64px;animation:none!important}
+.jroute{margin:8px 0 0;padding-left:1.3em}
+.jroute li{margin:0 0 10px}
+.jroute li a b{font-size:1rem}
+.jroute .jrq{display:block;font-style:italic}
+.jroute .jrl{display:block;color:var(--muted,#666);font-size:.92rem}
+@media (prefers-reduced-motion:no-preference){.amood.happy{animation:ahop .7s ease-out 1}.amood.sad{transform-origin:50% 90%;animation:adroop .6s ease-out 1}}
+@keyframes ahop{0%,55%,100%{transform:translateY(0)}30%{transform:translateY(-6px)}75%{transform:translateY(-3px)}}
+@keyframes adroop{0%,100%{transform:rotate(0)}40%{transform:rotate(-8deg)}}
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */
