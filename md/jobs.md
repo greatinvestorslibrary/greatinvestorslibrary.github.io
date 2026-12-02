@@ -198,7 +198,7 @@ Start with the full text of his 2005 Stanford commencement speech, then read abo
 - [How Steve Jobs saved Apple](https://www.nbcnews.com/news/amp/wbna45095399): 'Which ones do I tell my friends to buy?', and cutting Apple's products by 70%.
 - [Steve Jobs's seven key decisions](https://www.macworld.com/article/219225/steve-jobs-s-seven-key-decisions.html): The four-square grid, cancelling the Newton, and killing more than 70% of products.
 - [Steve Jobs and the return to Apple](https://www.theregister.co.uk/2011/10/06/steve_jobs_bio_1/?page=11): From 15 platforms to four, the G3s of November 1997 and the iMac of May 1998.
-- [When Steve Jobs returned to Apple](https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/when-steve-jobs-returned-to-apple-transcript.pdf): Apple in 1997, the products he cut, and paring it down to four computers.
+- [When Steve Jobs returned to Apple](): Apple in 1997, the products he cut, and paring it down to four computers.
 - [Steve Jobs](https://en.wikipedia.org/wiki/Steve_Jobs): Dates of his life, NeXT and Pixar, and his death in 2011.
 - [Steve Jobs](https://www.britannica.com/summary/Steve-Jobs): Adopted in infancy, Reed College, Atari, Apple in 1976, NeXT in 1985.
 - [Steve Jobs (1955–2011)](https://www.nature.com/articles/479042a): Adopted by Paul and Clara Jobs, one semester at Reed, ousted in 1985.

@@ -207,7 +207,7 @@ Start with the story of the 1985 conversation with Gordon Moore, from Only the P
 - [About Andy Grove](https://www.ccny.cuny.edu/engineering/about-andy-grove): Leaving Hungary in 1956, and recognising a crisis in Only the Paranoid Survive.
 - [Intel annual report 1985](https://intel.com/content/www/us/en/history/history-1985-annual-report.html): A miserable year: losses, layoffs, plant closings and pay cuts; earnings of one cent a share.
 - [Intel annual report, financial summary](https://capedge.com/filing/s3-content/0001047469-99-011450/4): Net revenues from 1989 to 1998.
-- [Intel revenue history](https://tickerleague.com/companies/INTC/financials/revenue): Intel's revenue from 1985.
+- [Intel revenue history](): Intel's revenue from 1985.
 - [Book excerpt: Escape from Budapest](https://fortune.com/article/book-excerpt-escape-from-budapest/): CEO from 1987, and a 44% average annual return to shareholders.
 - [A very important strategic question to ask yourself](https://sunwords.com/2012/07/16/a-very-important-strategic-question-to-ask-yourself/): The 1985 conversation with Gordon Moore about what a new chief executive would do.
 - [Walk out the door and walk back in (column)](https://www.inkl.com/news/chicago-tribune-phil-rosenthal-column-1cb638b2-be7d-4167-b653-d9257a7d6834): Grove's question to Moore, and why an outsider's view helps.
@@ -215,7 +215,7 @@ Start with the story of the 1985 conversation with Gordon Moore, from Only the P
 - [Intel's three-year struggle](https://risewithdrew.com/intels-three-year-struggle-how-andy-groves-hard-pivot-made-intel-a-giant/): The whole inflection point took three years.
 - [Andy Grove on the importance of an outsider's perspective](https://awealthofcommonsense.com/2016/03/andy-grove-on-the-importance-of-an-outsiders-perspective/): A strategic inflection point is not a point but a long, tortuous struggle.
 - [Only the Paranoid Survive (book notes)](https://commoncog.com/only-the-paranoid-survive/): A strategic inflection point is when a company has to act in response to a 10× change.
-- [Exploiting crisis points (talk)](https://infinite.mit.edu/video/andrew-grove-%E2%80%9Cexploiting-crisis-points-challenging-every-company-and-career-mit-sloan-industry): Why he called it a 10× force: ten times bigger than the other forces.
+- [Exploiting crisis points (talk)](): Why he called it a 10× force: ten times bigger than the other forces.
 - [High Output Management](https://en.wikipedia.org/wiki/High_Output_Management): His 1983 book, and the objectives and key results (OKRs) he used at Intel.
 - [High Output Management: 8 key takeaways](https://mooncamp.com/blog/high-output-management-book-summary): A manager's output is the output of the units under their supervision or influence.
 - [High Output Management (book note)](https://echai.ventures/startingup/r/high-output-management--t5-su-people-r026): One-to-ones run by the report, and spending time on high-leverage activities.

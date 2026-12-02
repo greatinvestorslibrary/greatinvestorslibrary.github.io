@@ -192,7 +192,7 @@ Start with Panasonic's history page for 1932, when he announced the company's mi
 - [Fighting the Depression with a positive approach](https://holdings.panasonic/global/corporate/about/history/chronicle/1931.html): 'Cut production by half … but do not dismiss even a single employee'; stock cleared in two months.
 - [Matsushita announces the true mission of the company](https://holdings.panasonic/global/corporate/about/history/chronicle/1932.html): Goods as plentiful and inexpensive as tap water, and a 250-year plan.
 - [The Basic Business Philosophy: our mission](https://holdings.panasonic/global/corporate/about/philosophy/2.html): Ten phases of 25 years; material and spiritual affluence.
-- [Matsushita Konosuke's aspiration (in Japanese)](https://holdings.panasonic/jp/corporate/about/history/panasonic-museum/pdf/2014/PART1j-1.pdf): Each 25-year phase split into 10 years of building, 10 of activity and 5 of contribution.
+- [Matsushita Konosuke's aspiration (in Japanese)](https://holdings.panasonic/global/corporate/about/history/panasonic-museum/konosuke.html): Each 25-year phase split into 10 years of building, 10 of activity and 5 of contribution.
 - ['With a true mission, we can sustain our journey'](https://news.panasonic.com/global/stories/18597): He gathered 168 employees on 5 May 1932; that day became Foundation Day.
 - [Konosuke Matsushita institutes the divisional system](https://holdings.panasonic/global/corporate/about/history/chronicle/1933.html): Three autonomous divisions from May 1933: radios, lamps and batteries, wiring and heaters.
 - [Radio manufacturing and the multidivisional structure at Matsushita](https://www.jstage.jst.go.jp/article/bhsj1966/35/2/35_2_22/_article/-char/en): The 1933 divisional reform was the earliest in Japan.
@@ -200,18 +200,18 @@ Start with Panasonic's history page for 1932, when he announced the company's mi
 - [Making people before products](https://holdings.panasonic/global/corporate/about/history/panasonic-museum/konosuke/words/word_08.html): An enterprise whose people do not grow will not succeed, he said.
 - [1941: the war years](https://holdings.panasonic/global/corporate/about/history/chronicle/1941.html): The company built 56 wooden ships and three wooden aircraft before the war ended.
 - [Postwar period of hardship](https://holdings.panasonic/global/corporate/about/history/chronicle/1946.html): Designated a zaibatsu and purged for wartime activities; over 50 objections filed with SCAP.
-- [Establishing the labour union](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita/story3-01.html): The union, shops and affiliates petitioned to cancel his purge.
+- [Establishing the labour union](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita.html): The union, shops and affiliates petitioned to cancel his purge.
 - [1956: the five-year plan](https://holdings.panasonic/global/corporate/about/history/chronicle/1956.html): Sales of ¥22 billion to rise to ¥80 billion; staff from 11,000 to 18,000.
 - ['Make collective wisdom the power to grow'](https://news.panasonic.com/global/stories/19027): Sales reached ¥105.4 billion in the plan's final year; he stepped down as president in 1961.
 - [The Atami conference](https://holdings.panasonic/global/corporate/about/history/chronicle/1964.html): Profits fell for the first time since 1950; sales companies were in the red.
-- [A three-day conference with every sales company](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita/story4-04.html): After Atami he came back to run sales himself and rebuilt the system.
+- [A three-day conference with every sales company](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita.html): After Atami he came back to run sales himself and rebuilt the system.
 - [The Atami conference: 'Matsushita was at fault'](https://the-shashi.com/en/tse/6752/decisions/atami-conference-1964/): He apologised in front of about 170 company heads, then reformed sales.
-- [Announcing 'dam management'](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita/story4-05.html): Reserves of equipment, capital and more, like dams, to ride out bad times.
+- [Announcing 'dam management'](https://holdings.panasonic/global/corporate/about/history/konosuke-matsushita.html): Reserves of equipment, capital and more, like dams, to ride out bad times.
 - [Inamori's chronology: the thinker](https://global.kyocera.com/inamori/about/history/thinker.html): Kazuo Inamori was deeply inspired by Matsushita's dam approach to management.
 - [1965: new sales network and the five-day week](https://holdings.panasonic/global/corporate/about/history/chronicle/1965.html): Japan's first major maker to adopt a five-day week, announced five years ahead.
 - [1970: Expo '70 and a consumer boycott](https://holdings.panasonic/global/corporate/about/history/chronicle/1970.html): Consumer groups boycotted the company's products over the gap between list and selling prices.
 - [Konosuke Matsushita retires](https://holdings.panasonic/global/corporate/about/history/chronicle/1973.html): He retired in July 1973; ¥5 billion was donated to social welfare across Japan.
-- [The Matsushita Group](https://sjsu.edu/faculty/watkins/matsushita.htm): Accused of copying rivals' products with small changes: 'Maneshita'.
+- [The Matsushita Group](): Accused of copying rivals' products with small changes: 'Maneshita'.
 - [Konosuke Matsushita](https://www.chinadaily.com.cn/a/201808/09/WS5b6b7a9ea310add14f384b66_2.html): He spent ¥7 billion of his own money on an institute to train future leaders.
 - [Fiscal 2026 results: key points](https://news.panasonic.com/global/stories/18722): Sales of ¥8.0487 trillion in the year to March 2026.
 - [Panasonic Holdings timeline (in Japanese)](https://the-shashi.com/tse/6752/timeline/): Sales for each fiscal year, including 1970 and 1973.

@@ -226,7 +226,7 @@ Start with his first email as chief executive, then read Wharton's interview abo
 - [Microsoft CEO apologises over 'karma' remark](https://www.thedrum.com/news/2014/10/19/microsoft-ceo-apologises-suggesting-women-should-not-ask-raises-instead-wait-karma): His memo: the advice was just plain wrong, and it underestimated bias.
 - [Microsoft is laying off around 10,000 workers](https://fortune.com/2023/01/18/microsoft-layoffs-10000-jobs/): Almost 5% of the workforce, as tech firms cut back after the pandemic.
 - [Microsoft CEO addresses employees after layoffs](https://americanbazaaronline.com/2025/07/31/microsoft-ceo-addresses-employees-following-layoffs-465704/): About 9,000 jobs cut in July, more than 15,000 in the year, while the company was thriving.
-- [Review of the Summer 2023 Microsoft Exchange Online Intrusion](https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf): A China-linked group read officials' email; the board blamed a cascade of security failures.
+- [Review of the Summer 2023 Microsoft Exchange Online Intrusion](https://www.cisa.gov/resources-tools/resources/cyber-safety-review-board-releases-report-microsoft-online-exchange-incident-summer-2023): A China-linked group read officials' email; the board blamed a cascade of security failures.
 
 ## Words to know
 

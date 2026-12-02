@@ -209,7 +209,7 @@ Start with the transcript of his January 2015 talk at the Lost Tree Club, then h
 - [Stanley Druckenmiller closing up shop](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897): About 11% in 2008 and 10% in 2009, the $1 billion pound trade, and why size became a problem.
 - [Looking back at Duquesne's gains](https://inv.institutionalinvestor.com/article/2btg9q9g36fylzuyqy1vk/premium/looking-back-at-duquesnes-gains-and-och-ziffs-losses): An investor's figures: about 3% in 2008, up about 18% by November 2009.
 - [Looking back on Druckenmiller's departure](https://institutionalinvestor.com/article/2bszizi14bzefg8gb8w74/premium/looking-back-on-druckenmillers-departure-and-pirates-peak): On track for a first losing year, he ended 2010 up 4.5%.
-- [A shakeup at Soros funds](https://money.cnn.com/2000/04/28/mutualfunds/soros/): Quantum down 22% for the year after big losses in technology shares.
+- [A shakeup at Soros funds](): Quantum down 22% for the year after big losses in technology shares.
 - [Soros revamps Quantum as Druckenmiller, Roditi resign](https://webhome.auburn.edu/~pughwi1/soros.html): His resignation, and the Nasdaq's fall of as much as 37% from 10 March to 17 April.
 - [Even Druckenmiller bought the top](https://safalniveshak.com/?p=21207): His own account of buying technology shares at the top in March 2000.
 - [Nasdaq surpasses internet-bubble peak](https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/): The 5,048.62 record of March 2000, the 1,114.11 low of 2002, and the 78.4% fall.

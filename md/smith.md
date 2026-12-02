@@ -134,8 +134,8 @@ Start with the Owner's Manual (about twenty pages) and the latest annual letter.
 - [Fundsmith Equity Fund Owner's Manual](https://www.fundsmith.co.uk/media/mv3abv1h/owners-manual.pdf): The rulebook: what the fund buys, what it never does, and why the biggest risk to your returns is you.
 - [Annual letters to fund owners](https://www.fundsmith.co.uk/media/4hcfd1pg/2025-fef-annual-letter-web.pdf): Each letter gives the results, the portfolio's quality numbers, the biggest winners and losers, and plain explanations when things go wrong.
 - [Ten golden rules of investment](https://www.fundsmith.co.uk/news/2013/2070-financial-times-ten-golden-rules-of-investment/): His ten rules for private investors, from 'if you don't understand it, don't invest' to 'switch off the screen'.
-- [Accounting for Growth](https://www.worldofbooks.com/en-au/books/terry-smith/accounting-for-growth/9780712657648): The book that exposed how British companies of the 1980s flattered their profits, and cost him his job.
-- [Investing for Growth](https://www.panmacmillan.com/authors/terry-smith/investing-for-growth/9780857199010): Ten years of his writing in one place, including the golden rules and his case for buying only the best companies.
+- [Accounting for Growth](): The book that exposed how British companies of the 1980s flattered their profits, and cost him his job.
+- [Investing for Growth](https://www.harriman-house.com/authors/terry-smith/investing-for-growth/9780857199027): Ten years of his writing in one place, including the golden rules and his case for buying only the best companies.
 
 ## Words to know
 

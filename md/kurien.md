@@ -211,7 +211,7 @@ Start with his memoir I Too Had a Dream. Then watch Manthan (1976), the film hal
 - [White revolution (India)](https://en.wikipedia.org/wiki/White_revolution_(India)): Launched on 13 January 1970; three phases to 1996; India passed the US in 1998.
 - [Milk production and per capita availability of milk in India](https://www.nddb.coop/sites/default/files/Milk-prod_PCA.pdf): Milk production and milk per person each year from 1950-51 to 2015-16.
 - [Father of the white revolution](https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2022/Nov/2nd/English/files/basic-html/page9.html): Milk production of 209.96 million tonnes in 2020-21.
-- [Basic Animal Husbandry Statistics 2025 (brochure)](https://dahd.gov.in/sites/default/files/2025-11/BAHS2025Brochure.pdf): Milk production of 247.87 million tonnes in 2024-25, up from 239.30.
+- [Basic Animal Husbandry Statistics 2025 (brochure)](https://dahd.gov.in/sites/default/files/2026-02/BAHS2025.pdf): Milk production of 247.87 million tonnes in 2024-25, up from 239.30.
 - [Milk imperialism: a critique of Operation Flood](https://archives.sochara.org/s/communityhealth/item/1673): The aid in phase one: 126,000 tonnes of milk powder and 42,000 tonnes of butter oil.
 - [Towards a macro-spatial interpretation of Operation Flood](https://pjatkins.webspace.durham.ac.uk/wp-content/uploads/sites/201/2022/07/Towards-a-macro-spatial-interpretation-of-Operation-Flood-1993.pdf): The plan's phases, and critics who said it helped better-off farmers more than the poor.
 - [Review of Shanti George, Operation Flood: An Appraisal of Current Indian Dairy Policy](https://www.proquest.com/docview/1311306658): A review of the 1985 book, one of the best-known critiques of Operation Flood.

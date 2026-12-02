@@ -1,6 +1,6 @@
 # Howard Marks
 
-> Has written memos since 1990 that Buffett opens first: on risk, cycles, and thinking differently from the crowd.
+> Has written memos since 1990 that Buffett said he opened first: on risk, cycles, and thinking differently from the crowd.
 
 Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-02
 
@@ -10,7 +10,7 @@ Second-level thinking. Ask not just what is good, but what everyone else already
 
 ## Summary
 
-Howard Marks co-founded Oaktree Capital in 1995 and is best known for his memos to clients, which he has written since 1990. Buffett says they are the first thing he opens. Marks's message: you cannot predict the future, but you can know where you stand in the cycle, avoid big losses, and think differently from the crowd.
+Howard Marks co-founded Oaktree Capital in 1995 and is best known for his memos to clients, which he has written since 1990. Buffett said they were the first thing he opened. Marks's message: you cannot predict the future, but you can know where you stand in the cycle, avoid big losses, and think differently from the crowd.
 
 ## Record at a glance
 
@@ -115,7 +115,7 @@ His memos are how he thinks. He is candid about uncertainty and avoids flat pred
 - **Since 1990.** He has written memos to clients since 1990, and they are posted publicly on Oaktree's website. (Memo, 1990 · Memo, 2023)
 - **Never 'get out'.** He says he never tells clients anything as flatly negative as to get out of the market. (CFA, 2019)
 - **Admit ignorance.** When asked something he can't answer, he says he doesn't know. (CFA, 2019)
-- **Buffett reads first.** Buffett has written that Marks's memos are the first thing he opens in his mail. (Book, 2011)
+- **Buffett read them first.** Buffett wrote that Marks's memos were the first thing he opened in his mail. (Book, 2011)
   Web page: https://alienspacex.com/ideas/marks-10-writing-to-think-and-saying-i-dont-know.html
 
 ## Special section

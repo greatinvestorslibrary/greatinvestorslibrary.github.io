@@ -195,7 +195,7 @@ Start with Trade Like a Stock Market Wizard (2013), then Think & Trade Like a Ch
 - [2021 championship nine-month results](https://www.businesswire.com/news/home/20211026005502/en): Leading after nine months with +277%.
 - [2021 championship eleven-month results](https://www.businesswire.com/news/home/20211222005142/en): Leading through November with +325.2%.
 - [2025 U.S. Investing Championship first-half results](https://www.webull.com/news/13249512026235904): Notes that J Law set a new record of +353.9% in 2024, beating Minervini's +334.8%.
-- [How early stock losses built a champion stock trader](https://inkl.com/news/how-early-stock-losses-built-a-champion-stock-trader): His first stock in 1983, losing all his capital by the end of the 1980s, and the rule he made afterwards.
+- [How early stock losses built a champion stock trader](): His first stock in 1983, losing all his capital by the end of the 1980s, and the rule he made afterwards.
 - [Expanded MarketWatch interview with Mark Minervini](https://michaelsincere.com/articles/my-marketwatch-interview-with-stock-market-wizard-mark-minervini): Losing money for almost six years, and the 'leadership profile' of winning stocks he built.
 - [Mark Minervini: lessons from a stock market wizard](https://www.stockopedia.com/academy/articles/secrets-stock-market-wizard-minervini): His influences (Richard Love, William Jiler, Stan Weinstein), and why he expects to be right only about half the time.
 - [Mark Minervini interview: how to trade like a champion](https://stockopedia.com/blog/mark-minervini-interview-how-to-trade-like-a-champion-353963): Risk management and staggered stop losses.

@@ -141,7 +141,7 @@ Nothing on this page is a recommendation to buy, sell or hold any security or fu
 Start with Investing for the Long Term (Wiley, 2018), chapters 1 and 7. Then read the Cobas letters of late 2018 and early 2020, written during his worst years.
 
 - [Investing for the Long Term](https://www.oreilly.com/library/view/investing-for-the/9781119431190/): His life as an investor in part one; Austrian economics, risk, passive versus active, and how he picks shares in part two.
-- [Francisco García Paramés: quotations and references](https://moiglobal.com/francisco-garcia-parames-quotations-references/): His path from an uninspired first job to Lynch, Buffett's letter and Bestinver, and his long record.
+- [Francisco García Paramés: quotations and references](): His path from an uninspired first job to Lynch, Buffett's letter and Bestinver, and his long record.
 - [The treasure? Stay in the stock market](https://www.cobasam.com/wp-content/uploads/The-Treasure-Stay-in-the-stock-market.pdf): His record from 1993 to 2014, his 100% equity stance, and why he never predicts markets or economies.
 - [What is the 'Warren Buffett of Europe' up to?](https://rpc.cfainstitute.org/blogs/enterprising-investor/2013/what-is-the-warren-buffett-of-europe-up-to/): How Bestinver judged quality with return on capital employed, and its focus on corporate governance.
 - [Cobas comment, fourth quarter 2018](https://www.cobasam.com/wp-content/uploads/CAM_Coment_4T_2018_ENG.pdf): A bad year explained: why large losses and mispricing had happened before in his 30 years, and why he stayed the course.

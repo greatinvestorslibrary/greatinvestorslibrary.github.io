@@ -188,7 +188,7 @@ Nothing on this page is a recommendation to buy, sell or hold any share or produ
 Start with Patagonia's page on its new ownership, then read the 1972 catalog essay on clean climbing. For his philosophy, read the excerpt from Let My People Go Surfing in Outside.
 
 - [Yvon Chouinard](https://en.wikipedia.org/wiki/Yvon_Chouinard): Born 9 November 1938 in Lewiston, Maine; pitons sold from his car; Chouinard Equipment and its later bankruptcy.
-- [He's in his element in the elements](https://vault.si.com/vault/1991/02/11/hes-in-his-element-in-the-elements-yvon-chouinard-the-man-behind-patagonia-outfitters-does-his-best-work-in-the-rugged-outdoors): French-Canadian parents, a French-speaking school, and a lonely boyhood in California.
+- [He's in his element in the elements](): French-Canadian parents, a French-speaking school, and a lonely boyhood in California.
 - [Our history](https://www.patagonia.com.hk/pages/our-history): The forge and anvil, $1.50 pitons, clean climbing, the 1991 layoffs, organic cotton and the 2022 ownership change.
 - [Yvon Chouinard: some stories](https://gearpatrol.com/2020/04/11/yvon-chouinard-some-stories/): A coal-fired forge, an anvil and tools from a California junkyard in 1957.
 - [On writing: the 1972 Chouinard catalog](https://signalvnoise.com/posts/2776-on-writing-the-1972-chouinard-catalog-that-changed-a-business-and-climbing-forever): The largest US climbing hardware supplier by 1970, the damage to the rock, and a rugby shirt from Scotland.

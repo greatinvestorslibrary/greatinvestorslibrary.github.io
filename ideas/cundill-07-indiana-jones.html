@@ -18,7 +18,7 @@ if(!window.__shjs){window.__shjs=1;document.addEventListener('click',function(e)
  else if(k==='copy'){(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){shToast('Link copied')},function(){window.prompt('Copy this link:',u)});return;}
  else if(k==='more'){if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});return;}
  if(go)window.open(go,'_blank','noopener');});}
-function shReveal(){if(navigator.share)document.querySelectorAll('[data-sh="more"]').forEach(function(x){x.hidden=false;});}
+function shReveal(){if(navigator.share)document.querySelectorAll('[data-sh="more"]').forEach(function(x){x.hidden=false;});else document.querySelectorAll('.shrow-n').forEach(function(n){n.textContent='For Instagram and other apps, copy the link and paste it there.';});}
 function shInsert(){if(!document.querySelector('.shrow')&&!document.querySelector('#app')){var h=window.__SHROW,dk=document.querySelector('nav.sect2.dk');if(dk)h=h.replace('class="shrow"','class="shrow dk"');
  var f=document.querySelector('footer')||document.querySelector('details#srcs')||[].slice.call(document.querySelectorAll('details.panel')).filter(function(d){return /Sources/.test(d.textContent)})[0]||document.querySelector('.foot');
  if(f)f.insertAdjacentHTML('beforebegin',h);else document.body.insertAdjacentHTML('beforeend','<div style="max-width:680px;margin:0 auto;padding:0 18px">'+h+'</div>');}shReveal();}

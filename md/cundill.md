@@ -151,9 +151,9 @@ Start with There's Always Something to Do (Christopher Risso-Gill, McGill-Queen'
 - [An interview with Peter Cundill](https://www.theglobeandmail.com/report-on-business/rob-magazine/an-interview-with-peter-cundill/article566267/): His first loss, his best investment, his worst, how he invested in retirement, and his advice to ordinary investors.
 - [Three lessons from a Canadian investing legend](https://www.morningstar.ca/ca/news/191149/three-lessons-from-a-canadian-investing-legend.aspx): His criteria, and the stories of J. Walter Thompson, Bethlehem Copper and Cleveland-Cliffs.
 - [Peter Cundill of Ivy Cundill Global Value Fund](https://www.thinkadvisor.com/2004/11/17/peter-cundill-of-ivy-cundill-global-value-fund/): Why a third of the fund was in Japan and a third in cash, and why bargains were scarce.
-- [Investor Peter Cundill shook up money management industry](https://www.mcgill.ca/desautels/node/59467): His education and career, the founding of his fund, his book, and the history prize his foundation created.
+- [Investor Peter Cundill shook up money management industry](): His education and career, the founding of his fund, his book, and the history prize his foundation created.
 - [Desautels alumnus Peter Cundill was a Canadian Warren Buffett](https://mcgill.ca/channels/channels/news/desautels-alumnus-peter-cundhill-was-canadian-warren-buffett-268762): How he weighed share prices against liquidation value, bet on the year's worst market, and his career award.
-- [Global value investor Peter Cundill dies](https://www.investmentexecutive.com/news/people/global-value-investor-peter-cundill-dies): The sale of his firm to Mackenzie in 2006, his later role, and his final book.
+- [Global value investor Peter Cundill dies](): The sale of his firm to Mackenzie in 2006, his later role, and his final book.
 
 ## Words to know
 

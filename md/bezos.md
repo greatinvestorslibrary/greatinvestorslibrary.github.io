@@ -210,7 +210,7 @@ Start with his 1997 letter to shareholders, 'It's All About the Long Term', then
 - [Jeff Bezos explains how to avoid becoming a 'Day 2' company (full text)](https://www.geekwire.com/2017/full-text-annual-letter-amazon-ceo-jeff-bezos-explains-avoid-becoming-day-2-company/): The 2016 letter in full: what Day 2 looks like and how to fend it off.
 - [Jeff Bezos's regret minimization framework](https://fortune.com/2026/11/03/jeff-bezos-regret-framework-career-guidance-quit-wall-street-found-amazon-now-billionaire/): How he decided to quit his hedge fund job to start Amazon.
 - [Bezos on his 'regret minimization framework'](https://www.benzinga.com/z/39666069): Why he did not go in for carpe diem but for minimising regret.
-- [Jeff Bezos became a billionaire after taking this leap of faith](https://www.aol.com/finance/jeff-bezos-became-billionaire-taking-213558517.html): Princeton, D. E. Shaw, $20,000 a week of early orders, and the 1997 listing at $18.
+- [Jeff Bezos became a billionaire after taking this leap of faith](): Princeton, D. E. Shaw, $20,000 a week of early orders, and the 1997 listing at $18.
 - [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos): Born in Albuquerque, Princeton in 1986, Amazon in 1994, stepping down as chief executive on 5 July 2021.
 - [Jeff Bezos](https://www.britannica.com/biography/Jeff-Bezos): His education and roles at D. E. Shaw and Amazon.
 - [Jeff Bezos](https://www.biography.com/business-leaders/jeff-bezos): Opening Amazon.com to the public on 16 July 1995, aged 31.

@@ -151,7 +151,7 @@ Start with Bloomberg's 2018 story of the people he inspired, then The Japan Time
 - [What the Sawakami Fund chairman calls ideal investing](https://life.oricon.co.jp/rank_certificate/news/2061842/): Money-rolling versus long-term investing, buying as prices fall, how pensions became short-term, and his fund's record.
 - [Bit actor-bum managing $2.7 billion Japanese fund](https://www.japantimes.co.jp/news/2016/09/30/business/corporate-business/bit-actor-bum-managing-2-7-billion-japanese-fund): How he hired his successor, handed over, refused pension money, and waits years to judge.
 - [One man's fight against the lions of Japanese investing](https://www.bloombergquint.com/amp/business/one-man-s-fight-against-the-lions-of-japanese-investing): Japan's first evangelist of long-term investing, through the eyes of a fund founder he pushed to keep going.
-- [Long-term investing in the new NISA era](https://president.jp/growth/archives/133): His view of Japan's new tax-free accounts, index funds, and how beginners should think about long-term investing.
+- [Long-term investing in the new NISA era](): His view of Japan's new tax-free accounts, index funds, and how beginners should think about long-term investing.
 - [Administrative action against Sawakami Investment Trust](https://www.fsa.go.jp/news/newsj/17/syouken/20060330-3.html): The regulator's findings and orders: a one-month halt to new advisory contracts, and a business improvement order.
 
 ## Words to know

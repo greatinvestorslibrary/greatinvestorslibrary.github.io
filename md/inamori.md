@@ -214,7 +214,7 @@ Start with the Kyocera page on the young employees' demand in 1961, then the one
 - [Reviving Japan Airlines (2010)](https://global.kyocera.com/inamori/profile/episode/episode10.html): JAL went bankrupt with ¥2.3 trillion of debt; it relisted in September 2012.
 - [JAL's bumpy ride: from bankruptcy to relisting](https://nippon.com/en/currents/d00051): An operating loss of ¥133.7 billion in fiscal 2009 became a profit of ¥204.9 billion in fiscal 2011.
 - [JAL completes its court-supervised reorganization](https://www.businesstravelnews.com/Business-Travel/Japan-Airlines-announced-the-completion-of-its-court-supervised-corporate-reorganization): About a third of the workforce cut, more than 100 aircraft retired, dozens of routes dropped.
-- [Japan Airlines makes a swift recovery ten years after bankruptcy](https://www.arabnews.jp/en/japan/article_9067): ¥350 billion of public funds, ¥521.5 billion of debt written off, and amoebas at JAL.
+- [Japan Airlines makes a swift recovery ten years after bankruptcy](): ¥350 billion of public funds, ¥521.5 billion of debt written off, and amoebas at JAL.
 - [Now-healthy JAL marks first anniversary of relisting](https://www.japantimes.co.jp/news/2013/09/20/business/corporate-business/now-healthy-jal-marks-first-anniversary-of-relisting/): Rival ANA called the publicly funded recovery unfair.
 - [Ex-Japan Airlines pilots, cabin crew file lawsuit](https://www.sunstar.com.ph/bacolod/ex-japan-airlines-pilots-cabin-crew-file-lawsuit-): 165 staff dismissed; he apologised but called it a necessary step.
 - [Inamori: avoiding the dismissals was not impossible](https://www.japan-press.co.jp/s/news/?id=2249): He repeated in court a remark from February that keeping the 165 was not impossible.
