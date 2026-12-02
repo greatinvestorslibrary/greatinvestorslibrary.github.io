@@ -2,7 +2,7 @@
 
 > Ran Fidelity Special Situations for 28 years, about 19.5% a year, by buying good companies the crowd had given up on.
 
-Source page: https://alienspacex.com/bolton.html · Section: the United Kingdom · Updated 2026-12-01
+Source page: https://alienspacex.com/bolton.html · Section: the United Kingdom · Updated 2026-12-02
 
 ## Core idea
 

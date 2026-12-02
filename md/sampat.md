@@ -2,7 +2,7 @@
 
 > India's original value investor: left the family business in the 1950s, bought the Indian arms of global companies cheaply, and taught a generation.
 
-Source page: https://alienspacex.com/sampat.html · Section: India · Updated 2026-12-01
+Source page: https://alienspacex.com/sampat.html · Section: India · Updated 2026-12-02
 
 ## Core idea
 

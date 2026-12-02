@@ -2,7 +2,7 @@
 
 > Learned investing at Yale under David Swensen, founded Hillhouse with $20 million, and preaches long-term bets on great entrepreneurs.
 
-Source page: https://alienspacex.com/zhanglei.html · Section: China · Updated 2026-12-01
+Source page: https://alienspacex.com/zhanglei.html · Section: China · Updated 2026-12-02
 
 ## Core idea
 

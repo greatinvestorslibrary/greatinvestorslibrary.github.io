@@ -2,7 +2,7 @@
 
 > The century's most famous economist failed at forecasting markets, changed his method, and beat the UK market for a quarter of a century.
 
-Source page: https://alienspacex.com/keynes.html · Section: the United Kingdom · Updated 2026-12-01
+Source page: https://alienspacex.com/keynes.html · Section: the United Kingdom · Updated 2026-12-02
 
 ## Core idea
 

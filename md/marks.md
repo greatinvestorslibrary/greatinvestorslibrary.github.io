@@ -2,7 +2,7 @@
 
 > Has written memos since 1990 that Buffett opens first: on risk, cycles, and thinking differently from the crowd.
 
-Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-01
+Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-02
 
 ## Core idea
 

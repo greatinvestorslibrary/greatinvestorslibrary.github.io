@@ -2,7 +2,7 @@
 
 > A self-taught blacksmith who told climbers to stop buying his best seller, built Patagonia almost by accident, nearly lost it by growing too fast, and in 2022 gave it away to fight climate change.
 
-Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-01
+Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-02
 
 ## Core idea
 

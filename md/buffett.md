@@ -2,7 +2,7 @@
 
 > Ran Berkshire Hathaway for sixty years and explained every decision in a yearly letter to its owners.
 
-Source page: https://alienspacex.com/buffett.html · Section: the United States · Updated 2026-12-01
+Source page: https://alienspacex.com/buffett.html · Section: the United States · Updated 2026-12-02
 
 ## Core idea
 

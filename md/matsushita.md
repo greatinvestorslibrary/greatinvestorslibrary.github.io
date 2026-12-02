@@ -2,7 +2,7 @@
 
 > Left school at nine, started making sockets at 23, refused to sack anyone in the Depression, and set a 250-year mission for the company now called Panasonic.
 
-Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-01
+Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-02
 
 ## Core idea
 
