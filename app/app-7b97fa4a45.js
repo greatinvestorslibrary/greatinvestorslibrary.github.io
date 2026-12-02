@@ -2179,7 +2179,7 @@ if(!window.__shjs){window.__shjs=1;document.addEventListener('click',function(e)
  if(go)window.open(go,'_blank','noopener');});}
 function shReveal(){if(navigator.share)document.querySelectorAll('[data-sh="more"]').forEach(function(x){x.hidden=false;});else document.querySelectorAll('.shrow-n').forEach(function(n){n.textContent='For Instagram and other apps, copy the link and paste it there.';});}
 
-function footNote(){ return SHROW+`<footer class="foot"><p>The Alien's Guide to Earth is a free, independent study guide, for education only. Edited by <a href="#about">Surya</a>, a pen name; researched with AI and checked against sources. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator. No warranty of accuracy, and no liability for any loss from its use. Not affiliated with or endorsed by any person or company named; trademarks belong to their owners.</p><p class="flinks"><a href="#about">About and disclaimer</a><a href="corrections.html">Corrections</a><a href="glossary.html">Glossary</a><a href="#privacy">Privacy</a><a href="#terms">Terms of use</a></p></footer>`; }
+function footNote(){ return SHROW+`<footer class="foot"><p class="fpriv"><svg class="flk" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>No&nbsp;cookies · No&nbsp;sign-up · No&nbsp;ads · Nothing&nbsp;sold.</b> <a href="#privacy">How we count visits</a></p><p>The Alien's Guide to Earth is a free, independent study guide, for education only. Edited by <a href="#about">Surya</a>, a pen name; researched with AI and checked against sources. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator. No warranty of accuracy, and no liability for any loss from its use. Not affiliated with or endorsed by any person or company named; trademarks belong to their owners.</p><p class="flinks"><a href="#about">About and disclaimer</a><a href="corrections.html">Corrections</a><a href="glossary.html">Glossary</a><a href="#privacy">Privacy</a><a href="#terms">Terms of use</a></p></footer>`; }
 
 /* ---------- home ---------- */
 function searchIndex(){ if(searchIndex.v) return searchIndex.v; const out=[];
@@ -2248,7 +2248,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
   <p class="thesis">Great investors, traders and leaders.<br>Patience wins. Survival comes first.</p>
   <div class="search hsearch"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search people, ideas and words" aria-label="Search the library: people, ideas and words" value="${esc(V4.q)}"></div>
   <div id="qres">${searchHTML(V4.q)}</div>
-  <div class="hstats"><div><b class="cnt">${INV.length}</b><span>great minds</span></div><div><b class="cnt">${INV.reduce((s,pid)=>s+((PACKS[pid].themes||[]).length),0).toLocaleString("en-US")}</b><span>big ideas</span></div><div class="hfree"><b>Free</b><span>No sign-up<br>No ads</span></div></div>${trailHTML()}
+  <div class="hstats"><div><b class="cnt">${INV.length}</b><span>great minds</span></div><div><b class="cnt">${INV.reduce((s,pid)=>s+((PACKS[pid].themes||[]).length),0).toLocaleString("en-US")}</b><span>big ideas</span></div><a class="hfree" href="#privacy" aria-label="Free. No sign-up, no ads, no cookies. Read how we count visits."><b>Free</b><span>No sign-up<br>No ads<br>No cookies</span></a></div>${trailHTML()}
 <div class="explore">
    ${big("inv",V4.lastInv||"usa",li("inv"),"Investors","Great investors worldwide")}
    ${big("trd","traders",li("trd"),"Traders","Risk first, adults only (18+)")}
@@ -2270,7 +2270,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
   </nav>
   ${SHROW}
   <p class="hlinks"><a href="#journey">About me</a><span>·</span><a href="#about">About this site</a></p>
-  <p class="hdisc">A free study guide, for education only. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator.</p>
+  <p class="fpriv"><svg class="flk" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>No&nbsp;cookies · No&nbsp;sign-up · No&nbsp;ads · Nothing&nbsp;sold.</b> <a href="#privacy">How we count visits</a></p><p class="hdisc">A free study guide, for education only. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator.</p>
   </div>`; }
 
 /* ---------- idea of the day: picked on the reader's phone from today's date (no rebuild needed) ---------- */
