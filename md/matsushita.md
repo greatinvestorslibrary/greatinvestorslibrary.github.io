@@ -1,6 +1,6 @@
 # Konosuke Matsushita
 
-> Left school at nine, started making sockets at 23, refused to sack anyone in the Depression, and set a 250-year mission for the company now called Panasonic.
+> Left school at nine, refused to sack anyone in the Depression, and gave the company now called Panasonic a 250-year mission.
 
 Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-02
 

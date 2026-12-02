@@ -1,6 +1,6 @@
 # Cheah Cheng Hye
 
-> Sold pineapples as a boy in Penang, spent 17 years as a journalist, then built Value Partners from under US$5 million: Asia's Warren Buffett.
+> Asia's Warren Buffett: sold pineapples as a boy in Penang, spent 17 years as a journalist, then built Value Partners from under US$5 million.
 
 Source page: https://alienspacex.com/cheah.html · Section: the wider world · Updated 2026-12-02
 

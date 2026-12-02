@@ -1,6 +1,6 @@
 # André Kostolany
 
-> A speculator, not a value investor: rich twice, broke in between, and the man who taught Germany how crowds move markets.
+> Rich twice, broke in between: the speculator who taught Germany how crowds move markets.
 
 Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-02
 

@@ -1,6 +1,6 @@
 # Richard Dennis
 
-> Started trading with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners, the Turtles.
+> Started with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners: the Turtles.
 
 Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-02
 

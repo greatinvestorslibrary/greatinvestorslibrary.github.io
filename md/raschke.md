@@ -1,6 +1,6 @@
 # Linda Raschke
 
-> Scanned charts for her father as a girl, traded options on the floor from 1981, became the first woman Market Wizard, and published setups such as Turtle Soup.
+> The first woman in the Market Wizards books: traded options on the floor from 1981 and published setups such as Turtle Soup.
 
 Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-12-02
 

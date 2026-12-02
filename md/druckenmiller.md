@@ -1,6 +1,6 @@
 # Stanley Druckenmiller
 
-> Ran George Soros's Quantum Fund, came up with the 1992 bet against the pound, and reported about 30% a year at his own fund without a losing year.
+> Came up with the 1992 bet against the pound at Soros's Quantum Fund, then reported about 30% a year at his own fund without a losing year.
 
 Source page: https://alienspacex.com/druckenmiller.html · Section: the traders · Updated 2026-12-02
 

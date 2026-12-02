@@ -1,6 +1,6 @@
 # William Eckhardt
 
-> A mathematician who bet Richard Dennis that great traders are born, lost, then ran a fund with a public record since 1991 and gave $30 million to science.
+> Bet Richard Dennis that great traders are born, not made, and lost. Then ran a fund with a public record since 1991.
 
 Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-12-02
 

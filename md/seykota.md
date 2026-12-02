@@ -1,6 +1,6 @@
 # Ed Seykota
 
-> Tested trading ideas on punched-card computers in 1970, built one of the first computer trading systems for client money, and grew one reported account more than 250,000%.
+> A pioneer of computer trading: tested ideas on punched cards in 1970 and grew one reported account more than 250,000%.
 
 Source page: https://alienspacex.com/seykota.html · Section: the traders · Updated 2026-12-02
 

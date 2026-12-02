@@ -1,6 +1,6 @@
 # Ed Thorp
 
-> A mathematician who beat blackjack by counting cards, built the first wearable computer with Claude Shannon, and ran one of the first quantitative hedge funds.
+> Beat blackjack by counting cards, built the first wearable computer with Claude Shannon, then took the maths to Wall Street.
 
 Source page: https://alienspacex.com/thorp.html · Section: the traders · Updated 2026-12-02
 

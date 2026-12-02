@@ -1,6 +1,6 @@
 # William O'Neil
 
-> Turned $5,000 into $200,000 in 1962 and 1963, bought a stock exchange seat at 30, and founded Investor's Business Daily to share his CAN SLIM method.
+> Turned $5,000 into $200,000 in 1962 and 1963, then founded Investor's Business Daily to teach his method, CAN SLIM.
 
 Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-02
 

@@ -1,6 +1,6 @@
 # Soichiro Honda
 
-> Toyota rejected his first piston rings and a bomb and an earthquake wrecked his factories. He still built Honda and the Super Cub, the most-produced motor vehicle ever.
+> Toyota rejected his first piston rings, and a bomb and an earthquake wrecked his factories. He still built Honda and the Super Cub, the most-produced motor vehicle ever.
 
 Source page: https://alienspacex.com/hhonda.html · Section: the business leaders · Updated 2026-12-02
 

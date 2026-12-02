@@ -1,6 +1,6 @@
 # Bruce Kovner
 
-> A Harvard-trained former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
+> A former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
 
 Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-12-02
 

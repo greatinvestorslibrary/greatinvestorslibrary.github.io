@@ -1,6 +1,6 @@
 # Jesse Livermore
 
-> Made about $1 million in a day in 1907 and about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
+> Made about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
 
 Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-02
 

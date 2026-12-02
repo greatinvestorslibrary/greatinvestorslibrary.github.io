@@ -1,6 +1,6 @@
 # Luiz Barsi Filho
 
-> Shined shoes in a São Paulo tenement, then built his own pension one dividend share at a time, and became Brazil's biggest individual investor.
+> From shoeshine boy in São Paulo to Brazil's biggest individual investor, built one dividend share at a time.
 
 Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-02
 
