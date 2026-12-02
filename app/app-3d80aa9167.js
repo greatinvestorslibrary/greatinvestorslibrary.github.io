@@ -2245,8 +2245,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
 <path transform="translate(20 36) scale(0.9)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/><path transform="translate(140 30) scale(1)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/>
 </g></svg></div>
   <h1 class="logo">The Alien&#39;s Guide<br>to <span class="earth">Earth</span></h1>
-  <p class="tagline">The greatest investors, traders and business leaders of all time, <b>in plain words</b>. Every claim sourced.</p>
-  <p class="thesis">Seen from up here: patience wins, records beat stories, and survival comes first.</p>
+  <p class="thesis">Great investors, traders and leaders.<br>Patience wins. Survival comes first.</p>
   <div class="search hsearch"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search people, ideas and words" aria-label="Search the library: people, ideas and words" value="${esc(V4.q)}"></div>
   <div id="qres">${searchHTML(V4.q)}</div>
   <div class="hstats"><div><b class="cnt">${INV.length}</b><span>great minds</span></div><div><b class="cnt">${INV.reduce((s,pid)=>s+((PACKS[pid].themes||[]).length),0).toLocaleString("en-US")}</b><span>big ideas</span></div><div class="hfree"><b>Free</b><span>No sign-up<br>No ads</span></div></div>${trailHTML()}
