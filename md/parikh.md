@@ -1,6 +1,6 @@
 # Parag Parikh
 
-> Started as a sub-broker in 1979, became India's voice of behavioural finance, and built a fund with one scheme and his own money in it.
+> India's pioneer of behavioural finance: told clients to sell tech shares in 1999, then launched a fund with one scheme and his own money in it.
 
 Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-02
 

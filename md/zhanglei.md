@@ -1,6 +1,6 @@
 # Zhang Lei
 
-> Learned investing at Yale under David Swensen, founded Hillhouse with $20 million, and preaches long-term bets on great entrepreneurs.
+> Started Hillhouse with $20 million from Yale; by 2020 it had made Yale about $2.4 billion. An early backer of Tencent and JD.com.
 
 Source page: https://alienspacex.com/zhanglei.html · Section: China · Updated 2026-12-02
 

@@ -1,6 +1,6 @@
 # Qiu Guolu
 
-> Boiled investing down to three questions, why cheap, why good, why now, and built one of China's largest private fund firms on them.
+> Three questions run his whole method: why is it cheap, why is it good, why buy now? He built Gaoyi past ¥100 billion on them.
 
 Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-02
 
