@@ -1,6 +1,6 @@
 # Howard Marks
 
-> Has written memos since 1990 that Buffett said he opened first: on risk, cycles, and thinking differently from the crowd.
+> The Oaktree co-founder whose memos Buffett said he opened first: risk, market cycles and second-level thinking, in plain words.
 
 Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-02
 

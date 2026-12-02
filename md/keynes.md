@@ -1,6 +1,6 @@
 # John Maynard Keynes
 
-> The century's most famous economist failed at forecasting markets, changed his method, and beat the UK market for a quarter of a century.
+> The 20th century's most famous economist failed at forecasting markets, then picked a few cheap shares and averaged 16% a year to the UK market's 10.4%.
 
 Source page: https://alienspacex.com/keynes.html · Section: the United Kingdom · Updated 2026-12-02
 

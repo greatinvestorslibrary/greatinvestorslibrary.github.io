@@ -1273,11 +1273,11 @@ button.gterm{font:inherit;color:inherit;background:none;border:0;padding:0;margi
 .hstats .hfree b::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;border-radius:3px;background:linear-gradient(90deg,#e8c25a,#f3dd8f);transform:scaleX(0);transform-origin:left;animation:freeLine .9s .5s ease-out forwards}
 @keyframes freeLine{to{transform:scaleX(1)}}
 .home .explore{margin-top:20px}
-.iod2{margin:16px 0 22px;border:1px solid var(--rule);border-radius:14px;background:var(--card);overflow:hidden;text-align:left}
-.iodh{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:10px 14px;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
-.iodtag{flex:none;font:700 .8rem/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#2e6b4f;padding:6px 8px 5px;border-radius:4px}
-.iodwho{flex:1;min-width:0;font:600 .95rem/1.25 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.iodchev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px);transition:transform .3s ease}
+.iod2{margin:16px 0 22px;border:1px solid #c9a227;border-radius:16px;background:linear-gradient(135deg,#fff8e1,#eef5f1);overflow:hidden;text-align:left}
+.iodh{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:12px 14px;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.iod2 .ei{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:#fff}.iod2 .ei .li{width:22px;height:22px;margin:0;stroke:#2e6b4f;opacity:1}
+.iodtx{flex:1;min-width:0}.iodtx b{display:block;font-size:.98rem;line-height:1.2}.iodtx small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.8rem;line-height:1.3;color:var(--muted);margin-top:2px}
+.iodchev{flex:none;width:9px;height:9px;margin:0 4px 0 2px;border-right:2px solid #2e6b4f;border-bottom:2px solid #2e6b4f;transform:rotate(45deg) translate(-2px,-2px);transition:transform .3s ease}
 .iod2.open .iodchev{transform:rotate(225deg) translate(-2px,-2px)}
 .iodb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.2,.7,.2,1)}
 .iod2.open .iodb{grid-template-rows:1fr}
@@ -1287,7 +1287,7 @@ button.gterm{font:inherit;color:inherit;background:none;border:0;padding:0;margi
 .iodt{font:700 1.18rem/1.3 var(--display)}
 .iodin .iod-x{color:var(--muted);font-size:.95rem;line-height:1.5}
 .iodin .iod-go{font-weight:600;color:#2e6b4f;text-decoration:none;margin-top:2px}
-@media (prefers-color-scheme:dark){.iodtag{background:#7fcfa6;color:#0f1512}.hstats .hfree b,.iodin .iod-go{color:#7fcfa6}}
+@media (prefers-color-scheme:dark){.iod2{background:linear-gradient(135deg,#2a2410,#1d2a24);border-color:#8a7422}.iod2 .ei{background:#1d2a24}.iod2 .ei .li,.explore .wide .ei .li{stroke:#9fdcbc}.iodchev{border-color:#9fdcbc}.hstats .hfree b,.iodin .iod-go{color:#7fcfa6}}
 @media (prefers-reduced-motion:reduce){.iodb,.iodin,.iodchev{transition:none}.hstats .hfree b::after{animation:none;transform:none}}
 
 /* home: explore by country */
