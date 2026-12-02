@@ -136,7 +136,7 @@ His China fund went badly at first. How he explained it teaches as much as his y
 Both books are in print or easy to find second-hand. The Spectator article, the MoneyWeek interview and the 2025 podcast are free online.
 
 - [Investing Against the Tide](https://www.pearson.com/store/p/investing-against-the-tide/P200000009635/9781292129280): His own book: the principles he used for 28 years, then stories of memorable meetings and of his best and worst investments. Short and practical.
-- [Investing with Anthony Bolton](https://harriman-house.com/investing-with-anthony-bolton): A study of his methods and record by the financial writer Jonathan Davis, with a chapter of lessons in Bolton's own words.
+- [Investing with Anthony Bolton](https://harriman-house.com/authors/anthony-bolton/investing-with-anthony-bolton/9781905641116): A study of his methods and record by the financial writer Jonathan Davis, with a chapter of lessons in Bolton's own words.
 - [Remember the wisdom of Keynes and Mark Twain](https://archive.spectator.co.uk/article/9th-june-2007/22/remember-the-wisdom-of-keynes-and-mark-twain): In his own words: meeting two or three companies a day, keeping notes, and what candid managers look like.
 - [The guru who believes in charts](https://moneyweek.com/10642/anthony-bolton-the-guru-who-believes-in-charts): How he combined meetings with management, going against the herd, and charts as a second opinion.
 - [What he learnt in three decades of investing](https://www.morningstar.in/posts/35426/investing-against-the-tide.aspx): His three big lessons, the valuation measures he used, recovery shares, and his three reasons to sell.

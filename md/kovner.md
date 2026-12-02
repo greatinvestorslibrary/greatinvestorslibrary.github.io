@@ -177,7 +177,7 @@ Start with a summary of his Market Wizards chapter, The World Trader, then read 
 - [Market Wizards (Jack D. Schwager)](https://bookshop.org/p/books/market-wizards-interviews-with-top-traders-jack-d-schwager/60b9b171754b53eb): His chapter, 'The world trader': global macro, small risks per trade, and his record.
 - [Lessons from Market Wizard Bruce Kovner](https://newtraderu.com/2016/09/15/lessons-market-wizard-bruce-kovner): A predetermined stop, set on a technical basis, decides the size of every trade.
 - [A Market Wizard on risk management](https://www.newtraderu.com/2019/05/06/a-market-wizard-on-risk-managment/): Caxton at about 21% a year, one losing year reported, and close to 90% a year before that.
-- [Money management lessons from Bruce Kovner](https://e.topstep.com/4-smart-money-management-techniques-traders): He did not risk more than 1% of his portfolio on any single trade.
+- [Money management lessons from Bruce Kovner](): He did not risk more than 1% of his portfolio on any single trade.
 - [Bruce Kovner: from $3,000 on a credit card to Caxton](https://www.turtletrader.com/?p=1948): His line from Market Wizards on what Michael Marcus taught him.
 - [Caxton founders retire, tap CIO as successor](https://www.ai-cio.com/news/caxton-founders-retire-tap-cio-as-successor/): A compound return of more than 21%, and more than $12 billion returned to investors.
 - [Kovner retires as Caxton faces an uncertain future](https://www.institutionalinvestor.com/article/2bszvai0b3vnle9nc54w0/premium/kovner-retires-as-caxton-faces-an-uncertain-future): Kovner hands the firm, launched in 1983, to Andrew Law.

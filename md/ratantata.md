@@ -169,7 +169,7 @@ Nothing on this page is a recommendation to buy, sell or hold any share. Figures
 
 Start with the Tata Group's profile of him, then read a report on his 2012 retirement and an account of how he ran global acquisitions with a 'feather touch'.
 
-- [Ratan N. Tata](https://tata.com/management-team/rnt): His roles across the group, and revenue of more than $100 billion in 2011-12.
+- [Ratan N. Tata](https://www.tata.com/about-us/tata-group-our-heritage/tata-titans/ratan-naval-tata): His roles across the group, and revenue of more than $100 billion in 2011-12.
 - [Ratan N. Tata and the Hoover Medal](https://www.asme.org/About-ASME/Honors-Awards/Joint-Awards/Hoover-Awards/2022): Chairman of Tata Sons from 1991 until 28 December 2012, and of the Tata Trusts.
 - [Ratan Tata ends 50-year career](https://www.deccanherald.com/business/ratan-tata-ends-50-year-2381305): Revenue from about ₹10,000 crore to ₹4,75,721 crore, market value from ₹7,943 crore, and $58 billion abroad.
 - [Ratan Tata retires: from ₹14,000 crore to a $100 billion empire](https://www.cardekho.com/india-car-news/ratan-tata-retires-a-journey-from-rs-14000-crore-to-100-billion-empire-9454.htm): A different 1991 figure, and AM Naik's 43 times sales and 50 times profit.

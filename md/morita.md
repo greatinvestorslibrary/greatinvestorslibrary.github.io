@@ -211,7 +211,7 @@ Start with the chronology at the Akio Morita Library, then Nippon.com's centenar
 - [How Japan does it](https://content.time.com/time/subscriber/article/0,33009,922519-7,00.html): Morita: 'In Japan, once we hire people we cannot lay them off.'
 - [Sony Corp. of America v. Universal City Studios](https://en.wikipedia.org/wiki/Sony_Corp._of_America_v._Universal_City_Studios,_Inc.): The Supreme Court ruled in January 1984 that taping TV shows at home to watch later was not infringement.
 - [Betamax case](https://www.museum.tv/tvencyclopedia2/betamax-case): Sony lost the lead in home video to Matsushita's VHS format, introduced in 1977.
-- [Sony on the brink](https://money.cnn.com/magazines/fortune/fortune_archive/1995/06/12/203840/index.htm): Morita set in motion the $3.4 billion purchase of Columbia; it left $3.2 billion of write-offs and losses.
+- [Sony on the brink](): Morita set in motion the $3.4 billion purchase of Columbia; it left $3.2 billion of write-offs and losses.
 - [In the matter of Sony Corporation](https://www.sec.gov/files/litigation/admin/3440305.txt): Sony wrote off $2.7 billion of goodwill from Columbia in November 1994 and had disclosed too little beforehand.
 - [Sony: end of an era as Morita bows out](https://www.themoscowtimes.com/archive/sony-end-of-an-era-as-morita-bows-out): He asked to stand down a day before Sony announced a ¥265.2 billion write-off on Columbia.
 - [Made in Japan: Akio Morita and Sony](https://en.wikipedia.org/wiki/Made_in_Japan:_Akio_Morita_and_Sony): His 1986 autobiography with Edwin Reingold and Mitsuko Shimomura, translated into 12 languages.

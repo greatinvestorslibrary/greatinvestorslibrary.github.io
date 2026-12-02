@@ -199,11 +199,11 @@ Nothing on this page is a recommendation to buy, sell or trade anything, and non
 Start with his own article for AAII, 'When to Sell and Nail Down Your Profits', then Investor's Business Daily's guide to the cup with handle. For his story, read IBD's obituary of May 2023.
 
 - [When to sell and nail down your profits, while you still have them](https://www.aaii.com/journal/article/when-to-sell-and-nail-down-your-profits-while-you-still-have-them): Selling many winners at 20% to 25%, cutting every loss at 7% or 8%, and the eight-week exception.
-- [Why Chrysler was a huge stock market winner](https://inkl.com/news/william-o-neil-on-growth-stocks-why-chrysler-was-a-huge-stock-market-winner): His first big winner in 1962, a classic cup with handle, and the fund manager who bought it too.
-- [Syntex: how to find and own America's greatest opportunities](https://www.inkl.com/news/syntex-how-to-find-own-america-s-greatest-opportunities): Being shaken out of an earlier winner, and the rule he then applied to Syntex.
+- [Why Chrysler was a huge stock market winner](): His first big winner in 1962, a classic cup with handle, and the fund manager who bought it too.
+- [Syntex: how to find and own America's greatest opportunities](): Being shaken out of an earlier winner, and the rule he then applied to Syntex.
 - [William J. O'Neil, Investor's Business Daily founder, dies at 90](https://www.wealthmanagement.com/people/william-j-o-neil-investor-s-business-daily-founder-dies-90): His early life, his computer-aided study of winners, and the $5,000-to-$200,000 run that Jack Schwager described.
-- [William O'Neil, legendary investor and founder of Investor's Business Daily, dies at 90](https://www.inkl.com/news/william-o-neil-legendary-investor-and-founder-of-investor-s-business-daily-dies-at-90): From Oklahoma to Dallas, the Air Force, the 1962 trades and the stock exchange seat at 30.
-- [William J. O'Neil: live with purpose, learn from the best](https://www.inkl.com/news/william-j-o-neil-live-with-purpose-learn-from-the-best): Profits of more than $200,000 in 1962, founding his firm on 7 November 1963, the Vatican as a client, and meeting Gerald Loeb.
+- [William O'Neil, legendary investor and founder of Investor's Business Daily, dies at 90](): From Oklahoma to Dallas, the Air Force, the 1962 trades and the stock exchange seat at 30.
+- [William J. O'Neil: live with purpose, learn from the best](): Profits of more than $200,000 in 1962, founding his firm on 7 November 1963, the Vatican as a client, and meeting Gerald Loeb.
 - [William O'Neil](https://en.wikipedia.org/wiki/William_O%27Neil): Dates of his life, Hayden, Stone in 1958, Harvard's management programme in 1960, and the 1991 renaming of his paper.
 - [William O'Neil + Company announces the passing of William J. O'Neil](https://www.businesswire.com/news/home/20230529005167/en/): Odd jobs from the age of six, the youngest exchange seat at 30, and a newspaper to rival The Wall Street Journal.
 - [SMU remembers William J. O'Neil '55](https://www.smu.edu/news/latest/smu-remembers-william-j-oneil): His marketing degree, and a paper meant to level the field between Wall Street and Main Street.
@@ -211,11 +211,11 @@ Start with his own article for AAII, 'When to Sell and Nail Down Your Profits', 
 - [William J. O'Neil: his vision, his work and his legacy](https://wjolegacy.williamoneil.com/): His childhood in the Depression and Dust Bowl, and his optimism.
 - [CAN SLIM](https://corporatefinanceinstitute.com/resources/knowledge/trading-investing/can-slim): Each of the seven letters, with the 25% earnings guides and the market-direction warning.
 - [CAN SLIM](https://en.wikipedia.org/wiki/CAN_SLIM): The seven parts of the acronym and how strong companies tend to behave.
-- [Many stock market winners emerge from this chart pattern](https://inkl.com/news/many-stock-market-winners-emerge-from-this-chart-pattern): The cup with handle: a 30% rise first, a 12% to 33% U-shaped dip, a handle and the buy point.
+- [Many stock market winners emerge from this chart pattern](): The cup with handle: a 30% rise first, a 12% to 33% U-shaped dip, a handle and the buy point.
 - [Why some cup base patterns don't form a handle](https://www.nasdaq.com/articles/how-find-great-stocks-why-some-cup-base-patterns-dont-form-handle-2017-10-16): Fundamentals about 80% and charts about 20%, the 10-cent buy point and breakout volume.
-- [Everything you need to know about handles in bases](https://www.inkl.com/news/how-to-buy-stocks-everything-you-need-to-know-about-handles-in-bases): The highest price in the handle plus 10 cents is the new buy point.
-- [When to sell stocks: stick to these time-tested rules](https://inkl.com/news/when-to-sell-stocks): Always sell a share 7% to 8% below what you paid, based on a study of more than 130 years.
-- [8-week hold rule helps latch on to big winners](https://inkl.com/news/how-to-invest-8-week-hold-rule-helps-latch-on-to-big-winners): Take profits at 20% to 25%, cut losses at 7% to 8%, and the exception for very fast risers.
+- [Everything you need to know about handles in bases](): The highest price in the handle plus 10 cents is the new buy point.
+- [When to sell stocks: stick to these time-tested rules](): Always sell a share 7% to 8% below what you paid, based on a study of more than 130 years.
+- [8-week hold rule helps latch on to big winners](): Take profits at 20% to 25%, cut losses at 7% to 8%, and the exception for very fast risers.
 - [A tribute to William O'Neil: revisiting the CAN SLIM strategy](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy): Twenty years of AAII screens based on his method, and how they did in 2023.
 - [CAN SLIM: seven attributes that set market leaders apart](https://www.aaii.com/stockideas/article/454702-can-slim-seven-attributes-that-set-market-leaders-apart): The CAN SLIM No Float screen: 13.4% a year since 1998, against 7.3% for the S&P 500.
 - [CapForce IBD 50 ETF (FFTY): prospectus](https://www.sec.gov/Archives/edgar/data/0002104659/000121390026046996/ea0286847-03_497.htm): Started on 8 April 2015 as the Innovator IBD 50 ETF and has tracked the IBD 50 Index since 20 November 2017. Run by CapForce since April 2026, with a net fee of 0.80% a year (0.70% before).

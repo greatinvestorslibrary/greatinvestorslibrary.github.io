@@ -138,7 +138,7 @@ Chapter 12 of The General Theory is free online. The 1934 letter is reproduced i
 - [Keynes the stock market investor](https://www.jbs.cam.ac.uk/insight/2013/investing-in-2013-ask-john-maynard-keynes): His record rebuilt from the King's archives: what he owned, how it did, and how he changed his method.
 - [Keynes the investor: lessons to be learned](https://blogs.cfainstitute.org/eic/2014/10/20/keynes-the-investor-lessons-to-be-learned/): The numbers behind his record and eight lessons for investors today.
 - [If you're so smart: Keynes and currency speculation](https://www.jbs.cam.ac.uk/2016/if-youre-so-smart/): A study of his 354 currency trades from 1919 to 1939: usually right on direction, poor on timing.
-- [Maynard Keynes in King's College](https://www.kings.cam.ac.uk/node/16149): His life at the college: student, Fellow, Bursar from 1919 and First Bursar from 1924 to 1946.
+- [Maynard Keynes in King's College](): His life at the college: student, Fellow, Bursar from 1919 and First Bursar from 1924 to 1946.
 - [The market can remain irrational…: who said it?](https://quoteinvestigator.com/2011/08/09/remain-solvent/): Why the most famous 'Keynes' line about markets probably isn't his.
 - [Keynesian eugenics and the goodness of the world](https://www.cambridge.org/core/product/1D1FE14255DA18E1DA28ED94E9680198): Research on Keynes's long involvement with eugenics, including as director of the Eugenics Society.
 

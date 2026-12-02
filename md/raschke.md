@@ -176,7 +176,7 @@ Start with a summary of her New Market Wizards chapter, The Music of the Markets
 - [Linda Raschke (the music of the markets)](https://the7circles.uk/?p=25250): Her father's charts, the floor, the 1986 accident, piano, short-term swings and her rules on bad trades.
 - [Linda Raschke (Turtle Soup and the first woman Market Wizard)](https://completetradersedge.com/linda-raschke-turtle-soup-pattern-trader/): Pasadena, Occidental, the Philadelphia floor, the Granat Fund and Turtle Soup as an inversion of the Turtle rules.
 - [Lessons from Linda Bradford Raschke](https://wallstreettrader.substack.com/p/lessons-from-linda-bradford-raschke): Scanning her father's charts, the riding accident, and music as patterns with variations.
-- [The aim of the game: trading like an athlete](https://cmcmarkets.com/en-ca/podcasts/series-1/the-aim-of-the-game-trading-like-an-athlete): Her fund ranked 17th of 4,500 for five-year performance, and her retirement as a CTA and CPO in 2015.
+- [The aim of the game: trading like an athlete](): Her fund ranked 17th of 4,500 for five-year performance, and her retirement as a CTA and CPO in 2015.
 - [Linda Raschke (speaker profile)](https://www.moneyshow.com/expert/2030spk/lindaraschke/): Forty years of trading, Market Wizards, and her fund ranked in the top 1% by BarclayHedge.
 - [Swing trading: rules and philosophy](https://www.traderslog.com/swing-trading-rules): Her own article: the Taylor Trading Technique, the buy day and sell day, and her golden rules on losses.
 - [Linda Raschke trading quotes](https://newtraderu.com/2020/09/13/linda-raschke-trading-quotes): Her lines on short-term swings, price targets and writing down your trades, and a summary of her rules.

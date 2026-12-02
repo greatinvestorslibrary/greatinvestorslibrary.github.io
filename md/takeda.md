@@ -153,7 +153,7 @@ Nothing on this page is a recommendation to buy, sell or hold any security or fu
 If you read Japanese, start with 花のタネは真夏に播くな (Don't Sow Flower Seeds in Midsummer), a book of long interviews with him. If not, start with the MUFG Securities profile.
 
 - [Japan's top individual shareholder speaks](https://gendai.media/articles/-/42374): His views at 82: investing versus speculation, the price he pays, dividends, staying calm, what he sells, and why he cut his holdings.
-- [Learning from the masters: Wahei Takeda](https://www.sc.mufg.jp/market/mnl/pdf/mnl202406/mnl_moneyphil_202406.pdf): His life, how he began investing, the collapse that changed him, the danna idea, his farming image, and his gold medals.
+- [Learning from the masters: Wahei Takeda](): His life, how he began investing, the collapse that changed him, the danna idea, his farming image, and his gold medals.
 - [花のタネは真夏に播くな (Don't Sow Flower Seeds in Midsummer)](https://books.bunshun.jp/ud/book/num/9784167756017): How a poor confectioner became Japan's biggest individual investor, and his 'danna-style' investing philosophy.
 - [人生を拓く「百尊」の教え](https://www.kodansha.co.jp/book/products/0000182722): His teaching on virtue, built around gold coins he had struck of a hundred great figures from Japanese history.
 - [How Wahei Takeda succeeded](https://life.oricon.co.jp/rank_certificate/news/2061107/): His aim of steady growth and dividends, and choosing companies whose success you would be truly glad of.

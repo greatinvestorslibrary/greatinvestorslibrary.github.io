@@ -47,8 +47,8 @@ All investors together own the market. So, before costs, they earn the market's 
 
 - **Before and after costs.** As a group, investors earn exactly the market's return before costs, and less after them. Someone's gain over the average is someone else's loss. (Book, 2007)
 - **A loser's game.** Trying to beat the market is a loser's game for most, he wrote: the more the managers and brokers take, the less investors make. (Book, 2007)
-- **Buffett's bet.** Buffett bet that an S&P 500 index fund would beat five funds of hedge funds over ten years. By 2016, $1 million in the index fund had gained $854,000; the hedge funds, $220,000. (Buffett, 2017)
-- **Buffett agrees.** Buffett told both large and small investors to stick with low-cost index funds. (Buffett, 2017)
+- **Buffett's bet.** Buffett bet that an S&P 500 index fund would beat five funds of hedge funds over ten years. By 2016, $1 million in the index fund had gained $854,000; the hedge funds, $220,000. (Buffett, 2016 letter)
+- **Buffett agrees.** Buffett told both large and small investors to stick with low-cost index funds. (Buffett, 2016 letter)
   Web page: https://alienspacex.com/ideas/bogle-03-the-simple-arithmetic.html
 
 ### 4. Bogle's folly
@@ -113,8 +113,8 @@ He believed managing other people's money is a duty, not just a business, and sp
 
 He took far less from his work than he could have, survived years of heart disease, and was honoured by Buffett as the person who did most for American investors.
 
-- **The statue.** Buffett wrote that if a statue is ever built for the person who did most for American investors, it should be of Bogle. (Buffett, 2017)
-- **A modest fortune.** Buffett noted that Bogle's low-cost funds earned him only a tiny share of the wealth that flowed to managers who charged far more. (Buffett, 2017)
+- **The statue.** Buffett wrote that if a statue is ever built for the person who did most for American investors, it should be of Bogle. (Buffett, 2016 letter)
+- **A modest fortune.** Buffett noted that Bogle's low-cost funds earned him only a tiny share of the wealth that flowed to managers who charged far more. (Buffett, 2016 letter)
 - **A new heart.** He received a heart transplant in 1996, a month after handing Vanguard to John Brennan. (Vanguard, 2019)
 - **No more to give.** In 2012 he said his one regret was not having more to give away. (Telegraph, 2019)
   Web page: https://alienspacex.com/ideas/bogle-10-a-statue-a-heart-and-enough.html

@@ -206,11 +206,11 @@ Start with his ten rules for building a business, which Walmart publishes, then 
 - [History of Walmart](https://en.wikipedia.org/wiki/History_of_Walmart): 125 stores in 1975 and 882 in 1985, with sales and staff numbers.
 - [Our history](https://corporate.walmart.com/about/history): 24 stores in 1967, the New York Stock Exchange in 1972, and the 1980s.
 - [10 rules for building a better business](https://corporate.walmart.com/about/sam-walton/10-rules-for-building-a-better-business): Sam Walton's ten rules, from his autobiography.
-- [Sam Walton's ten rules](https://ame.org/node/37198): The ten rules listed in full, and his idea of associates as partners.
+- [Sam Walton's ten rules](): The ten rules listed in full, and his idea of associates as partners.
 - [Sam Walton and the Wal-Mart timeline](https://www.pbs.org/newshour/updates/business-july-dec04-timeline_08-20/): 38 stores and $44.2 million in 1970; America's No. 1 retailer with $26 billion in 1990.
 - [Sam Walton](https://www.pbs.org/newshour/economy/business-july-dec04-sam-walton_08-20): Valuing associates, and the philosophy in Made in America.
 - [History of Walmart: timeline and facts](https://finance.yahoo.com/markets/stocks/articles/history-walmart-company-timeline-facts-163700296.html): Public on 1 October 1970 at $16.50 a share; $1 billion in sales by January 1980.
-- [Walmart's success story by the numbers](https://www.aol.com/walmart-success-story-numbers-120016629.html): Forbes named him the richest man in America in 1985.
+- [Walmart's success story by the numbers](): Forbes named him the richest man in America in 1985.
 - [Lessons from Made in America](https://www.rightattitudes.com/2015/11/10/cost-price-competitive-advantage/): Selling three times as many at $1.00 as at $1.20, at half the profit per item.
 - [Sam Walton's early years (magazine feature)](https://issuu.com/ayisaboutyou/docs/amp_january_2023/s/17901357): Buying direct from manufacturers instead of paying 25% more through a middleman.
 - [Operation Rollback: Wal-Mart's world of business](https://www.thenation.com/?p=77330): Stores built near interstates, in places other chains thought too thin.
