@@ -1,6 +1,6 @@
 # Charlie Munger
 
-> Buffett's partner for over forty years, and the clearest thinker on why smart people make bad decisions.
+> Buffett's partner for over four decades and the master of mental models: ask what would make you fail, then avoid it.
 
 Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-12-02
 

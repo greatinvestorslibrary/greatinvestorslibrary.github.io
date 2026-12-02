@@ -1,6 +1,6 @@
 # Seth Klarman
 
-> Wrote a book that sold 5,000 copies and became a legend, and built a firm on one rule above all: avoid losing money.
+> His book Margin of Safety had a first print of 5,000; used copies later sold for over $1,000. His first rule: avoid losing money.
 
 Source page: https://alienspacex.com/klarman.html · Section: the United States · Updated 2026-12-02
 

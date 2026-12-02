@@ -1,6 +1,6 @@
 # John Bogle
 
-> Launched the first index fund for ordinary investors, was mocked for it, and spent his life cutting the costs that eat savers' returns.
+> Critics called his first index fund “Bogle's folly”. Buffett later said he deserved a statue for helping American investors.
 
 Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-12-02
 

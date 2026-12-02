@@ -1,6 +1,6 @@
 # Peter Lynch
 
-> Ran the Magellan Fund from 1977 to 1990, beat the market by a mile, and showed ordinary people how to find good stocks.
+> Averaged 29.2% a year at Fidelity's Magellan Fund, about double the S&P 500, then taught ordinary people to find stocks his way.
 
 Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-12-02
 

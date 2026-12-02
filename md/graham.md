@@ -1,6 +1,6 @@
 # Benjamin Graham
 
-> Taught Buffett, wrote the two founding books of value investing, and turned a near-ruinous 1929 into rules for never being ruined again.
+> The father of value investing and Buffett's teacher. The 1929 crash nearly wiped him out, so he wrote rules for never being ruined.
 
 Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-12-02
 

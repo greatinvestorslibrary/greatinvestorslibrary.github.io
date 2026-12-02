@@ -1,6 +1,6 @@
 # John Templeton
 
-> Bought 104 cheap shares as war broke out in 1939, then searched the whole world for bargains at the point of maximum pessimism.
+> Bought 104 shares at $1 or less as war broke out in 1939, and only four became worthless: buying at maximum pessimism.
 
 Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-12-02
 

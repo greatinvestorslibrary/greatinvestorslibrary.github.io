@@ -333,7 +333,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/buf
 
 # Charlie Munger
 
-> Buffett's partner for over forty years, and the clearest thinker on why smart people make bad decisions.
+> Buffett's partner for over four decades and the master of mental models: ask what would make you fail, then avoid it.
 
 Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-12-02
 
@@ -637,7 +637,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mun
 
 # Peter Lynch
 
-> Ran the Magellan Fund from 1977 to 1990, beat the market by a mile, and showed ordinary people how to find good stocks.
+> Averaged 29.2% a year at Fidelity's Magellan Fund, about double the S&P 500, then taught ordinary people to find stocks his way.
 
 Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-12-02
 
@@ -873,7 +873,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/lyn
 
 # Benjamin Graham
 
-> Taught Buffett, wrote the two founding books of value investing, and turned a near-ruinous 1929 into rules for never being ruined again.
+> The father of value investing and Buffett's teacher. The 1929 crash nearly wiped him out, so he wrote rules for never being ruined.
 
 Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-12-02
 
@@ -1053,7 +1053,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/gra
 
 # Philip Fisher
 
-> Ran his own firm for 68 years, found great companies by talking to everyone around them, and held Motorola for nearly half a century.
+> Bought Motorola in 1955 and still owned it when he died in 2004: the investor Buffett said made him “15% Fisher”.
 
 Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-02
 
@@ -1261,7 +1261,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/fis
 
 # John Templeton
 
-> Bought 104 cheap shares as war broke out in 1939, then searched the whole world for bargains at the point of maximum pessimism.
+> Bought 104 shares at $1 or less as war broke out in 1939, and only four became worthless: buying at maximum pessimism.
 
 Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-12-02
 
@@ -1454,7 +1454,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/tem
 
 # John Bogle
 
-> Launched the first index fund for ordinary investors, was mocked for it, and spent his life cutting the costs that eat savers' returns.
+> Critics called his first index fund “Bogle's folly”. Buffett later said he deserved a statue for helping American investors.
 
 Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-12-02
 
@@ -1634,7 +1634,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bog
 
 # Howard Marks
 
-> Has written memos since 1990 that Buffett said he opened first: on risk, cycles, and thinking differently from the crowd.
+> The Oaktree co-founder whose memos Buffett said he opened first: risk, market cycles and second-level thinking, in plain words.
 
 Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-02
 
@@ -1811,7 +1811,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mar
 
 # Seth Klarman
 
-> Wrote a book that sold 5,000 copies and became a legend, and built a firm on one rule above all: avoid losing money.
+> His book Margin of Safety had a first print of 5,000; used copies later sold for over $1,000. His first rule: avoid losing money.
 
 Source page: https://alienspacex.com/klarman.html · Section: the United States · Updated 2026-12-02
 
@@ -1986,7 +1986,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kla
 
 # Walter Schloss
 
-> Never went to college, never visited a company, owned a hundred cheap shares at a time, and beat the market over 47 years.
+> Beat the market for 47 years with no college degree, no company visits and no inside talk: just cheap shares, about a hundred at a time.
 
 Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-02
 
@@ -2507,7 +2507,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/smi
 
 # John Maynard Keynes
 
-> The century's most famous economist failed at forecasting markets, changed his method, and beat the UK market for a quarter of a century.
+> The 20th century's most famous economist failed at forecasting markets, then picked a few cheap shares and averaged 16% a year to the UK market's 10.4%.
 
 Source page: https://alienspacex.com/keynes.html · Section: the United Kingdom · Updated 2026-12-02
 

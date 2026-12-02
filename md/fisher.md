@@ -1,6 +1,6 @@
 # Philip Fisher
 
-> Ran his own firm for 68 years, found great companies by talking to everyone around them, and held Motorola for nearly half a century.
+> Bought Motorola in 1955 and still owned it when he died in 2004: the investor Buffett said made him “15% Fisher”.
 
 Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-02
 
