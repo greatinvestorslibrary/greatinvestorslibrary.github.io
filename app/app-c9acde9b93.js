@@ -2262,7 +2262,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
   ${iodHTML(MODE)}
   </div></div>
   ${MODE==="inv"?startHereHTML():""}
-  <h2 class="sech">${TRD?"Great traders":LDR?"Great business leaders":"Great investors"}</h2>
+  <h2 class="sech" id="lsth">${TRD?"Great traders":LDR?"Great business leaders":"Great investors"}</h2>
   ${TRD?`<aside class="riskban" role="note"><b>For adults (18+). Trading is risky.</b><p>Traders take risks most people should not. Most individuals who trade lose money: in India, SEBI found 93% of individual equity F&amp;O traders lost money between FY22 and FY24. These pages are for education, not trading advice.</p></aside>`:LDR?`<p class="ldban">Founders and chief executives chosen for integrity and a public record of their own words and results. Each page charts the company they led and ends with an honest note. Education, not investment advice.</p>`:`<div class="ctry" role="group" aria-label="Choose a country">${COUNTRIES.filter(c=>c.id!=="traders"&&c.id!=="leaders").map(c=>`<a href="${window.__MULTI?"":"https://alienspacex.com/"}${c.id}.html" data-country="${c.id}" class="cb${c.id===C.id?" on":""}"${c.id===C.id?' aria-current="true"':""}><span aria-hidden="true">${c.flag}</span> ${esc(c.name)}</a>`).join("")}</div>`}
   <nav class="picks" aria-label="${TRD?"Traders":LDR?"Business leaders":"Investors from "+esc(C.name)}">
     ${C.picks.map(x=>pick(...x)).join("")}
@@ -2690,7 +2690,7 @@ function fillLazy(d){ const b=d.querySelector(":scope > .accb"); if(!b || b.chil
   else if(d.id==="lives-chart") b.innerHTML=`<figure class="tl-lives">${tlLivesSVG()}<figcaption>${tlLegend("Shaded bands: "+esc(TL.labels.leaders))}</figcaption></figure>`; labelSvgs(b); }
 
 /* ---------- home: after switching Investors/Traders, glide to the list so the change is visible ---------- */
-function toList(){ const h=document.querySelector(".home h2.sech"); if(!h) return; const bar=document.querySelector(".home>.sect"), off=(bar?bar.offsetHeight:0)+12;
+function toList(){ const h=document.getElementById("lsth"); if(!h) return; /* the people list, not the first heading on the page (the globe has one too) */ const bar=document.querySelector(".home>.sect"), off=(bar?bar.offsetHeight:0)+12;
   const y=Math.max(0,h.getBoundingClientRect().top+window.scrollY-off), y0=window.scrollY; if(Math.abs(y-y0)<4) return;
   if(REDUCED){ window.scrollTo(0,y); return; } const t0=performance.now(), D=260;
   (function f(t){ const k=Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,3); window.scrollTo(0,y0+(y-y0)*e); if(k<1) requestAnimationFrame(f); })(t0); }
@@ -2711,7 +2711,8 @@ document.addEventListener("click", e=>{
   const tt=e.target.closest("[data-trtab]"); if(tt){ V4.tr.tab=tt.dataset.trtab; const p=P(); if(p&&p.rec){ const f=document.getElementById("trEq"); if(f) f.innerHTML=trEquitySVG(p.rec); document.querySelectorAll("[data-trtab]").forEach(b=>{ const on=b.dataset.trtab===V4.tr.tab; b.classList.toggle("on",on); b.setAttribute("aria-selected",String(on)); }); } return; }
   const cb=e.target.closest("#cBtn"); if(cb){ const m=document.getElementById("cMenu"); m.hidden=!m.hidden; cb.setAttribute("aria-expanded", String(!m.hidden)); return; }
   const g=e.target.closest("[data-go]"); if(g){ e.preventDefault(); closeMenu(); const el = g.dataset.open ? openEl(g.dataset.open) : document.getElementById("s-"+g.dataset.go); scrollToEl(el, true); return; }
-  const cc=e.target.closest("[data-country]"); if(cc){ e.preventDefault(); V4.country=cc.dataset.country; const app=document.getElementById("app"); app.innerHTML=homeHTML();
+  const cc=e.target.closest("[data-country]"); if(cc){ e.preventDefault(); V4.country=cc.dataset.country; const app=document.getElementById("app"), oldG=document.getElementById("globeHost"); app.innerHTML=homeHTML();
+    { const nG=document.getElementById("globeHost"); if(oldG&&oldG.dataset.gl&&nG) nG.replaceWith(oldG); } /* keep the globe as it is: rebuilding it would push the list down mid-scroll */
     try{ history.replaceState(history.state,"",V4.country==="usa"?location.pathname+location.search:"#"+V4.country); }catch(_){}
     if(cc.closest(".explore,.sect")) toList(); return; }
   const qb=e.target.closest("[data-q]"); if(qb){ const i=document.getElementById("q"); if(i){ i.value=qb.dataset.q; V4.q=i.value; document.getElementById("qres").innerHTML=searchHTML(V4.q); } return; }
@@ -2849,6 +2850,7 @@ window.addEventListener("scroll", ()=>{ if(document.getElementById("gpop")) gpop
 /* home: the "Explore by country" globe loads only when it scrolls near the screen, and only on the live site */
 let GLIO=null;
 function globeWatch(){ const h=document.getElementById("globeHost"); if(!h||h.dataset.gl) return; h.dataset.gl="1";
+  if(!h.style.minHeight) h.style.minHeight=(Math.min(h.clientWidth||350,360)+118)+"px"; /* hold the globe's space so nothing below it jumps when it loads */
   if(!/(^|\.)alienspacex\.com$|^localhost$|^127\./.test(location.hostname)){ h.innerHTML=`<a class="glout" href="https://alienspacex.com/world-map.html" target="_top">${li("map")}Open the interactive globe on alienspacex.com ›</a>`; return; }
   const go=()=>{ const run=()=>window.AGGlobe&&window.AGGlobe.mount(h,{data:"/globe-data.json",link:id=>"#"+id});
     if(window.AGGlobe){ run(); return; } const sc=document.createElement("script"); sc.src="/globe.js"; sc.onload=run; sc.onerror=()=>{ h.innerHTML=`<a class="glout" href="/world-map.html">${li("map")}Open the globe ›</a>`; }; document.head.appendChild(sc); };
