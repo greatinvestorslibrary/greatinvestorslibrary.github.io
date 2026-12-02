@@ -1,6 +1,6 @@
 # Prem Watsa
 
-> Reached Canada from Hyderabad with almost nothing, turned a failing insurer into Fairfax, and grew its book value 18.7% a year for forty years.
+> Called Canada's Warren Buffett: arrived from Hyderabad with almost no money and grew Fairfax's book value about 18.7% a year for 40 years.
 
 Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-02
 

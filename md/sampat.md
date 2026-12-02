@@ -1,6 +1,6 @@
 # Chandrakant Sampat
 
-> India's original value investor: left the family business in the 1950s, bought the Indian arms of global companies cheaply, and taught a generation.
+> India's original value investor: bought Gillette's Indian arm at ₹16, jogged 7 km a day, and taught Parag Parikh and Radhakishan Damani.
 
 Source page: https://alienspacex.com/sampat.html · Section: India · Updated 2026-12-02
 

@@ -1,6 +1,6 @@
 # Radhakishan Damani
 
-> Dalal Street's famous bear turned patient investor, then built DMart from one Mumbai store on low costs, owned shops and fast payments.
+> Dalal Street's famous bear turned patient investor, then built DMart from two stores to 365, owning its shops and paying suppliers fast.
 
 Source page: https://alienspacex.com/damani.html · Section: India · Updated 2026-12-02
 
