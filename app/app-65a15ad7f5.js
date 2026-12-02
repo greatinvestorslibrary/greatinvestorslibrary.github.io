@@ -2256,7 +2256,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
    <a class="sm" href="https://alienspacex.com/economics/" target="_top" data-bg="#ffffff"><span class="ei">${li("eco")}</span><span><b>Economics</b><small>Lemonade to world GDP</small></span></a>
    <a class="sm" href="https://alienspacex.com/space/" target="_top" data-bg="#05060c"><span class="ei">${li("spa")}</span><span><b>Space</b><small>Big Bang to you</small></span></a>
    <a class="sm" href="https://alienspacex.com/evolution/" target="_top" data-bg="#05060c"><span class="ei">${li("evo")}</span><span><b>Evolution</b><small>First cell to you</small></span></a>
-   <a class="wide" href="https://alienspacex.com/who-thinks-like-you.html" target="_top"><span class="ei">${li("wtlp")}</span><span><b>Who thinks like you?</b><small>10 quick questions. Which great investor answers most like you?</small></span><span class="wgo" aria-hidden="true">›</span></a>
+   <a class="wide" href="https://alienspacex.com/who-thinks-like-you.html" target="_top"><span class="ei eal">${li("wtl")}</span><span><b>Who thinks like you?</b><small>10 quick questions. Which great investor answers most like you?</small></span><span class="wgo" aria-hidden="true">›</span></a>
   </div>
   </div><div class="hcol2">
   <section class="globecard" aria-labelledby="glh"><h2 id="glh" class="sech">Explore by country</h2><p class="glsub">${INV.length} great minds on one globe. Tap a country to meet its people.</p><div id="globeHost"></div></section>
