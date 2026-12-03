@@ -1317,6 +1317,20 @@ button.gterm{font:inherit;color:inherit;background:none;border:0;padding:0;margi
 
 .fpriv{font-size:.92rem;margin:0 0 .9em;padding-bottom:.9em;border-bottom:1px solid var(--rule,#e2e6df)}.fpriv .flk{vertical-align:-2px;margin-right:5px}.fpriv b{font-weight:700}
 .hstats>a.hfree{display:flex;flex-direction:column;align-items:center;gap:3px;padding:0 4px;border-left:1px solid var(--rule);color:inherit;text-decoration:none;border-radius:10px;-webkit-tap-highlight-color:transparent}@media(hover:hover){.hstats>a.hfree:hover span{color:var(--ink)}}
+/* Walton upgrade: fact charts, statement table, drawn store */
+.kcbox{margin:4px 0 10px}.kctabs{margin:6px 0 6px}.kcfig{margin-top:4px}.kcfig .hvh{font-size:.8rem;font-weight:700;color:var(--muted);margin:0 0 6px}
+svg[data-kcsvg]{touch-action:pan-y;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.kcout{margin:4px 0 2px;min-height:1.4em}
+.ftw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);border-radius:12px;margin:8px 0 6px;background:var(--card)}
+table.ft{border-collapse:separate;border-spacing:0;font-size:.8rem;font-variant-numeric:tabular-nums;min-width:720px;width:100%}
+table.ft th,table.ft td{padding:6px 9px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--rule)}
+table.ft th[scope=row],table.ft thead th:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1;white-space:normal;min-width:8em;max-width:9.5em;font-weight:600;box-shadow:1px 0 0 var(--rule)}
+table.ft thead th{color:var(--muted);font-weight:700}
+table.ft tr.ftsec th{text-align:left;background:var(--grey);color:var(--muted);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;position:static;box-shadow:none}
+table.ft td:last-child{font-weight:700;color:var(--accent)}
+table.ft tbody tr:last-child th,table.ft tbody tr:last-child td{border-bottom:0}
+figure.wart svg{max-width:560px;border-radius:12px}
+figure.heroviz.wart{padding-bottom:10px}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
