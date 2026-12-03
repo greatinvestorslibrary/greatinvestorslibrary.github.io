@@ -366,7 +366,7 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
  <span class="chip">Chapter 1</span>
  <h2>Inflation: why prices creep up 🍋</h2>
  <p class="lead">Inflation is the rise in the general level of prices. When it is 5%, the same basket of things costs 5% more than a year ago.</p>
- <p>Sunny's lemonade cost 10 rupees last summer. This summer lemons, sugar and cups all cost a bit more, so Sunny charges 10.50. That is 5% inflation, for one glass.</p>
+ <p>Sunny's lemonade cost $10 last summer. This summer lemons, sugar and cups all cost a bit more, so Sunny charges $10.50. That is 5% inflation, for one glass.</p>
  <p>Governments measure inflation with a <b>consumer price index</b> (CPI): a big imaginary shopping basket of food, rent, fuel, clothes, school fees and more, priced every month.</p>
  <div class="vis lc">
   <h3>Inflation every year: India and America, 1975 to 2024</h3>
@@ -406,7 +406,7 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
  <span class="chip">Chapter 2</span>
  <h2>Interest rates: the price of money</h2>
  <p class="lead">Interest is rent for money. Borrowers pay it; savers earn it.</p>
- <p>Sunny wants a bigger stand that costs 10,000 rupees. A bank lends the money, and Sunny pays it back with interest. Meanwhile Sunny's friend Pip puts savings in the same bank and earns interest. The bank sits in the middle, charging borrowers more than it pays savers.</p>
+ <p>Sunny wants a bigger stand that costs $10,000. A bank lends the money, and Sunny pays it back with interest. Meanwhile Sunny's friend Pip puts savings in the same bank and earns interest. The bank sits in the middle, charging borrowers more than it pays savers.</p>
  <h3>The central bank's lever</h3>
  <p>The Reserve Bank of India sets a key rate (the <b>repo rate</b>) at which banks borrow from it. Raise it, and loans across the country slowly get dearer:</p>
  <div class="lever"><div><span class="e">🏦</span><b>Repo rate up</b>RBI raises its rate</div><div><span class="e">💳</span><b>Loans cost more</b>Home and business loans</div><div><span class="e">🛍️</span><b>Less spending</b>People and firms borrow less</div><div><span class="e">🌡️</span><b>Prices cool</b>Inflation eases</div></div>
@@ -419,7 +419,7 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
  <div class="vis calc">
   <h3>Loan calculator (EMI)</h3>
   <p class="sub">The fixed monthly payment on a loan, and how much of it is interest.</p>
-  <div class="irow"><label for="emP">Loan (₹)</label><input type="number" id="emP" value="1000000" step="10000" min="0"></div>
+  <div class="irow"><label for="emP">Loan ($)</label><input type="number" id="emP" value="300000" step="10000" min="0"></div>
   <div class="irow"><label for="emR">Interest rate a year (%)</label><input type="number" id="emR" value="9" step="0.25" min="0"></div>
   <div class="irow"><label for="emN">Years</label><input type="number" id="emN" value="20" step="1" min="1"></div>
   <div class="out"><div>Monthly payment<b id="emE"></b></div><div>Total paid<b id="emT"></b></div><div>Of which interest<b id="emI"></b></div></div>
@@ -597,8 +597,8 @@ document.querySelectorAll(".gov").forEach(el=>{ const g=GOV[+el.dataset.i]; el.q
 
 /* EMI */
 function emi(){ const P=num("emP"), r=num("emR")/1200, n=Math.round(num("emN")*12); if(!P||!n){ return; } const E=r? P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1) : P/n, T=E*n;
-  $("emE").textContent=inr(E); $("emT").textContent=inr(T); $("emI").textContent=inr(T-P);
-  const r2=r+0.01/12, E2=P*r2*Math.pow(1+r2,n)/(Math.pow(1+r2,n)-1); $("emMsg").textContent=`If the rate rose by just 1 point, the monthly payment would go up by about ${inr(E2-E)}, or ${inr((E2-E)*n)} over the whole loan. That is how a central bank's rate rise reaches families.`; }
+  $("emE").textContent=usd(E); $("emT").textContent=usd(T); $("emI").textContent=usd(T-P);
+  const r2=r+0.01/12, E2=P*r2*Math.pow(1+r2,n)/(Math.pow(1+r2,n)-1); $("emMsg").textContent=`If the rate rose by just 1 point, the monthly payment would go up by about ${usd(E2-E)}, or ${usd((E2-E)*n)} over the whole loan. That is how a central bank's rate rise reaches families.`; }
 ["emP","emR","emN"].forEach(id=>$(id).addEventListener("input",emi)); emi();
 function fd(){ const r=num("fdR"), i=num("fdI"), real=((1+r/100)/(1+i/100)-1)*100; $("fdOut").textContent=(real>=0?"+":"")+real.toFixed(1)+"% a year, real";
   $("fdMsg").textContent= real>=0 ? `Your money grows about ${real.toFixed(1)}% a year in what it can buy. In 10 years that is about ${((Math.pow(1+real/100,10)-1)*100).toFixed(0)}% more buying power.` : `Your balance grows, but its buying power shrinks about ${(-real).toFixed(1)}% a year.`; }
@@ -653,7 +653,7 @@ document.querySelectorAll("[data-quiz]").forEach(box=>{ const qs=Q[box.dataset.q
       const w=qq.querySelector(".qw"); w.hidden=false; w.textContent=(j===q[2]?"✓ Right. ":"✗ Not quite. ")+q[3]; box.querySelectorAll(".amood").forEach(e=>e.remove()); box.querySelectorAll(".vmood").forEach(e=>e.classList.remove("vmood")); if(j!==q[2]){ w.classList.add("vmood"); w.insertAdjacentHTML("afterbegin",AMOOD.sad); } if(done===qs.length){ const s=box.querySelector(".qs"); s.hidden=false; s.textContent=`You got ${right} of ${qs.length}`+(right===qs.length?" 🍋🏆":right>=qs.length*0.7?" 👍":" · try again after rereading"); if(right===qs.length) s.insertAdjacentHTML("afterbegin",AMOOD.happy); if(window.scoreShare) s.insertAdjacentHTML("beforeend",window.scoreShare(right,qs.length,(box.querySelector("h3")||{}).textContent||"quiz")); } })); }); });
 
 /* puzzles */
-const PZ=[["A glass of lemonade costs <b>₹20</b> and prices rise <b>10%</b> a year for <b>2</b> years. What does it cost then, in rupees? (one decimal)",24.2,0.05,"20 × 1.1 × 1.1 = 24.2.","Multiply by 1.1 twice."],
+const PZ=[["A glass of lemonade costs <b>$20</b> and prices rise <b>10%</b> a year for <b>2</b> years. What does it cost then, in dollars? (one decimal)",24.2,0.05,"20 × 1.1 × 1.1 = 24.2.","Multiply by 1.1 twice."],
  ["Prices rise <b>7%</b> a year. With the rule of 70, about how many years until prices double?",10,0,"70 ÷ 7 = 10 years.","Divide 70 by the inflation rate."],
  ["Your bank pays <b>8%</b> and inflation is <b>5%</b>. Roughly what is your real return, in %?",3,0.2,"About 8 − 5 = 3% (exactly 2.86%).","Take inflation away from the interest rate."],
  ["The dollar costs <b>₹95</b>. A phone costs <b>$400</b> abroad. How many rupees is that?",38000,0,"400 × 95 = 38,000.","Multiply dollars by the exchange rate."],

@@ -2,7 +2,7 @@
 
 > Made about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
 
-Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-03
 
 **For adults (18+). Trading is risky.** This page is about a speculator who made and lost several fortunes, much of it with borrowed money and bets against the market. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. He went broke four times. Big, borrowed bets can wipe you out even if you are often right. Never trade with money you cannot afford to lose.
 
@@ -159,7 +159,7 @@ In 1940 he set out his method in How to Trade in Stocks, with 21 rules. Later th
 
 ## Special section
 
-**Test and add, or average down?** Two traders start the same way, buying 20 shares at ₹100. The first follows his rule: add 20 more only when the price makes a new high, and sell everything if it falls 8% below the latest buy. The second buys 20 more every day, whatever happens. Pick a path and step through the days.
+**Test and add, or average down?** Two traders start the same way, buying 20 shares at $100. The first follows his rule: add 20 more only when the price makes a new high, and sell everything if it falls 8% below the latest buy. The second buys 20 more every day, whatever happens. Pick a path and step through the days.
 
 **A selection of his 21 rules (1940)**
 

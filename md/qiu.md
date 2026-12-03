@@ -2,7 +2,7 @@
 
 > Three questions run his whole method: why is it cheap, why is it good, why buy now? He built Gaoyi past ¥100 billion on them.
 
-Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-02
+Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-03
 
 ## Core idea
 

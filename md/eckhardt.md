@@ -2,7 +2,7 @@
 
 > Bet Richard Dennis that great traders are born, not made, and lost. Then ran a fund with a public record since 1991.
 
-Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-12-03
 
 **For adults (18+). Trading is risky.** This page is about a mathematician who trades futures with systematic, computer-tested rules. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. Even his fund has had losing years and a fall of 27% from a peak.
 

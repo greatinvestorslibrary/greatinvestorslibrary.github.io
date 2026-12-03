@@ -2,7 +2,7 @@
 
 > Started with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners: the Turtles.
 
-Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-03
 
 **For adults (18+). Trading is risky.** This page is about a man who traded futures by following price trends, and who taught his rules to beginners. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His own public funds lost nearly half their value in one year.
 
@@ -149,7 +149,7 @@ He came back in the 1990s and closed those funds after losses in 2000. His lasti
 
 **Run the Turtle rules, day by day** An invented price path, not a real market. Drag through the days or jump from event to event, and watch System 1 at work: buy on a 20-day high, add every half N up to four units, keep the stop 2 N below the last unit, and sell on a 10-day low.
 
-**Size a position the Turtle way** Try a made-up account size, share price and N, the share's average daily move in rupees. See how many shares make one unit, what the 2 N stop would cost, and how much money four units would tie up.
+**Size a position the Turtle way** Try a made-up account size, share price and N, the share's average daily move in dollars. See how many shares make one unit, what the 2 N stop would cost, and how much money four units would tie up.
 
 **Rule or feeling? Tap what the rules say**
 

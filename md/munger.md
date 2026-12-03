@@ -2,7 +2,7 @@
 
 > Buffett's partner for over four decades and the master of mental models: ask what would make you fail, then avoid it.
 
-Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-12-02
+Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-12-03
 
 ## Core idea
 

@@ -2,7 +2,7 @@
 
 > Rich twice, broke in between: the speculator who taught Germany how crowds move markets.
 
-Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-03
 
 ## Core idea
 
