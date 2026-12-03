@@ -2,7 +2,7 @@
 
 > The only outside manager Charlie Munger said he ever invested with: Li Lu reached America in 1989 with little money and less English.
 
-Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-02
+Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-03
 
 ## Core idea
 

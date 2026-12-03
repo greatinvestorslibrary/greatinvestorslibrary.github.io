@@ -2,7 +2,7 @@
 
 > India's original value investor: bought Gillette's Indian arm at ₹16, jogged 7 km a day, and taught Parag Parikh and Radhakishan Damani.
 
-Source page: https://alienspacex.com/sampat.html · Section: India · Updated 2026-12-02
+Source page: https://alienspacex.com/sampat.html · Section: India · Updated 2026-12-03
 
 ## Core idea
 

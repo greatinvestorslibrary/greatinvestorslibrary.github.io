@@ -2,7 +2,7 @@
 
 > Taught himself from Peter Lynch and Buffett's letters, then beat Spain's market for 21 years and kept going through his worst ones.
 
-Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-03
 
 ## Core idea
 

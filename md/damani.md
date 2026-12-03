@@ -2,7 +2,7 @@
 
 > Dalal Street's famous bear turned patient investor, then built DMart from two stores to 365, owning its shops and paying suppliers fast.
 
-Source page: https://alienspacex.com/damani.html · Section: India · Updated 2026-12-02
+Source page: https://alienspacex.com/damani.html · Section: India · Updated 2026-12-03
 
 ## Core idea
 

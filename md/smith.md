@@ -2,7 +2,7 @@
 
 > Sacked in 1992 for exposing creative accounting, he built Fundsmith on three rules: buy good companies, don't overpay, do nothing.
 
-Source page: https://alienspacex.com/smith.html · Section: the United Kingdom · Updated 2026-12-02
+Source page: https://alienspacex.com/smith.html · Section: the United Kingdom · Updated 2026-12-03
 
 ## Core idea
 

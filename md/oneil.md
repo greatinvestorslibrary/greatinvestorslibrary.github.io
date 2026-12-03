@@ -2,7 +2,7 @@
 
 > Turned $5,000 into $200,000 in 1962 and 1963, then founded Investor's Business Daily to teach his method, CAN SLIM.
 
-Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-03
 
 **For adults (18+). Trading is risky.** This page is about a man who bought fast-growing shares as they broke out to new highs, and sold quickly when they did not work. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Growth shares can fall very fast. A fund built on his newspaper's list lost 51% in 2022. Never trade with money you cannot afford to lose.
 
@@ -176,7 +176,7 @@ In 1984 he launched Investor's Daily, renamed Investor's Business Daily, to give
 
 **Buy, wait or sell? Tap your answer**
 
-- A share you bought at ₹100 has fallen to ₹92. Answer: Sell. That is 8% below the buy price: his rule is to sell, no exceptions.
+- A share you bought at $100 has fallen to $92. Answer: Sell. That is 8% below the buy price: his rule is to sell, no exceptions.
 - A share clears its handle's high on volume 60% above normal, in a rising market. Answer: Buy point. Heavy volume through the handle's high is his classic buy signal, if bought within 5% of the buy point.
 - A share is down 50% from its high and looks cheap. Answer: Laggard. He bought leaders near new highs, not shares that had fallen hard.
 - Your share rose 22% in two weeks after a breakout. Answer: Hold for eight weeks. His exception: a share that gains 20% within three weeks is held at least eight weeks.

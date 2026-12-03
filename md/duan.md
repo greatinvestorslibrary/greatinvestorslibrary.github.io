@@ -2,7 +2,7 @@
 
 > Built the companies behind OPPO and vivo, paid $620,100 for lunch with Buffett, and keeps a list of things he will never do.
 
-Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-02
+Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-03
 
 ## Core idea
 

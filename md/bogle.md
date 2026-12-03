@@ -2,7 +2,7 @@
 
 > Critics called his first index fund “Bogle's folly”. Buffett later said he deserved a statue for helping American investors.
 
-Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-12-02
+Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-12-03
 
 ## Core idea
 

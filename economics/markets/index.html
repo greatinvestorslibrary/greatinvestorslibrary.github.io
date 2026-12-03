@@ -382,7 +382,7 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
   <div class="tg" id="sdTg"><button aria-pressed="false" data-k="heat">☀️ Heatwave</button><button aria-pressed="false" data-k="crop">🥀 Lemon crop fails</button></div>
   <div id="sdSvg"></div>
   <label for="sdP" class="sr">Price of a glass</label>
-  <input type="range" id="sdP" min="3" max="22" step="0.5" value="16" aria-label="Price of a glass in rupees">
+  <input type="range" id="sdP" min="3" max="22" step="0.5" value="16" aria-label="Price of a glass in dollars">
   <p class="callout" id="sdMsg"></p>
   <div class="btns"><button class="btn" type="button" id="sdEq">Snap to the market price</button></div>
   <p class="src">Made-up numbers for teaching. Blue line: how many glasses people want at each price. Gold line: how many Sunny will make.</p>
@@ -422,13 +422,13 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
  <span class="chip">Chapter 3</span>
  <h2>Competition and moats 🏰</h2>
  <p class="lead">Rivals push prices down towards cost. A "moat" is whatever stops them.</p>
- <p>Each glass costs Sunny ₹5 in lemons, sugar and cups, plus ₹100 a day for the stall. Charge too little and there is no margin; charge too much and customers walk away. Find the most profitable price, then see what a rival does to it.</p>
+ <p>Each glass costs Sunny $5 in lemons, sugar and cups, plus $100 a day for the stall. Charge too little and there is no margin; charge too much and customers walk away. Find the most profitable price, then see what a rival does to it.</p>
  <div class="vis pf">
   <h3>🎮 Pick your price</h3>
-  <div class="seg sm" id="cmSeg"><button aria-pressed="true" data-v="0">Only stand</button><button aria-pressed="false" data-v="1">Rival at ₹8</button><button aria-pressed="false" data-v="2">Rival + your secret recipe</button></div>
-  <div class="lread"><span class="yy" id="cmP">₹10</span><span>Glasses <b id="cmQ">–</b></span><span>Profit a day <b id="cmPr">–</b></span></div>
+  <div class="seg sm" id="cmSeg"><button aria-pressed="true" data-v="0">Only stand</button><button aria-pressed="false" data-v="1">Rival at $8</button><button aria-pressed="false" data-v="2">Rival + your secret recipe</button></div>
+  <div class="lread"><span class="yy" id="cmP">$10</span><span>Glasses <b id="cmQ">–</b></span><span>Profit a day <b id="cmPr">–</b></span></div>
   <div id="cmSvg"></div>
-  <input type="range" id="cmR" min="5" max="20" step="0.5" value="10" aria-label="Your price in rupees">
+  <input type="range" id="cmR" min="5" max="20" step="0.5" value="10" aria-label="Your price in dollars">
   <p class="callout" id="cmMsg"></p>
   <div class="btns"><button class="btn" type="button" id="cmBest">Show me the best price</button></div>
   <p class="src">A made-up model for teaching: people buy 200 − 10 × price glasses a day; with a rival, your share depends on how your price compares with theirs.</p>
@@ -464,11 +464,11 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
  <span class="chip">Chapter 5</span>
  <h2>The stock market and Mr. Market 📈</h2>
  <p class="lead">A share is a small slice of a business. Its price is set, second by second, by supply and demand.</p>
- <p>Suppose Sunny's stand makes about ₹1,000 profit a year, and a sensible price for the whole stand is about <b>₹10,000</b>. If Sunny sold it on a stock market, the price would move every day with the mood of buyers and sellers, even when nothing about the stand had changed.</p>
+ <p>Suppose Sunny's stand makes about $1,000 profit a year, and a sensible price for the whole stand is about <b>$10,000</b>. If Sunny sold it on a stock market, the price would move every day with the mood of buyers and sellers, even when nothing about the stand had changed.</p>
  <p>Benjamin Graham, Buffett's teacher, described the market as a business partner called <b>Mr. Market</b>. Every day he offers to buy your share or sell you his. Some days he is gloomy and offers a silly low price; some days he is excited and offers a silly high one. You do not have to trade with him. You can wait for a good offer. See <a href="https://alienspacex.com/graham.html">Graham's page</a>.</p>
  <div class="vis mm" id="mmBox">
   <h3>🎮 Deal with Mr. Market</h3>
-  <p class="sub">The stand is worth about ₹10,000. Buy when he is cheap, sell when he is dear, otherwise wait.</p>
+  <p class="sub">The stand is worth about $10,000. Buy when he is cheap, sell when he is dear, otherwise wait.</p>
   <div class="face" id="mmF">🙂</div>
   <div class="why" id="mmW"></div>
   <div class="quote" id="mmQ"></div>
@@ -556,7 +556,7 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
 const DATA={"grow":{"years":[1975,1976,1977,1978,1979,1980,1981,1982,1983,1984,1985,1986,1987,1988,1989,1990,1991,1992,1993,1994,1995,1996,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025],"gI":[9.15,1.66,7.25,5.71,-5.24,6.74,6.01,3.48,7.29,3.82,5.25,4.78,3.97,9.63,5.95,5.53,1.06,5.48,4.75,6.66,7.57,7.55,4.05,6.18,8.85,3.84,4.82,3.8,7.86,7.92,7.92,8.06,7.66,3.09,7.86,8.5,5.24,5.46,6.39,7.41,8.0,8.26,6.8,6.45,3.87,-5.78,9.69,7.61,7.21,7.1,7.57],"gU":[-0.2,5.4,4.6,5.5,3.2,-0.3,2.5,-1.8,4.6,7.2,4.2,3.5,3.5,4.2,3.7,1.9,-0.1,3.5,2.7,4.0,2.7,3.8,4.4,4.5,4.8,4.1,1.0,1.7,2.8,3.8,3.5,2.8,2.0,0.1,-2.6,2.7,1.6,2.3,2.1,2.5,2.9,1.8,2.5,3.0,2.6,-2.1,6.3,2.4,2.9,3.0,2.3]}}, G=DATA.grow;
 const RM=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
 const $=id=>document.getElementById(id);
-const inr=v=>(v<0?"−₹":"₹")+Math.round(Math.abs(v)).toLocaleString("en-IN");
+const inr=v=>(v<0?"−$":"$")+Math.round(Math.abs(v)).toLocaleString("en-US");
 const store={get(k){try{return JSON.parse(localStorage.getItem("eco-"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("eco-"+k,JSON.stringify(v))}catch(e){}}};
 function onView(el,fn,th){ if(!el) return; if(!("IntersectionObserver" in window)){fn();return;} const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){fn();io.disconnect();}})},{threshold:th||0.35}); io.observe(el); }
 function seg(id,fn){ const bs=[...$(id).querySelectorAll("button")]; bs.forEach(b=>b.addEventListener("click",()=>{ bs.forEach(x=>x.setAttribute("aria-pressed",String(x===b))); fn(b.dataset.v); })); }
@@ -567,7 +567,7 @@ $("heroArt").innerHTML=`<svg class="art" viewBox="0 0 360 150"><line x1="40" y1=
 <path d="M70 24 L306 120" stroke="#1d6fb8" stroke-width="4" fill="none" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" dur="1s" fill="freeze"/></path>
 <path d="M70 120 L306 24" stroke="#e0a000" stroke-width="4" fill="none" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" dur="1s" begin=".25s" fill="freeze"/></path>
 <circle cx="188" cy="72" r="0" fill="#1f2328"><animate attributeName="r" from="0" to="7" dur=".4s" begin="1.2s" fill="freeze"/></circle>
-${T(188,114,"₹11 a glass",'font-size="13" font-weight="800" fill="#1f2328" text-anchor="middle"')}${T(300,145,"glasses",'font-size="10.5" fill="#5f6368" text-anchor="end"')}${T(46,13,"price",'font-size="10.5" fill="#5f6368"')}${T(312,124,"want",'font-size="11" font-weight="700" fill="#1d6fb8"')}${T(312,28,"make",'font-size="11" font-weight="700" fill="#b07d00"')}</svg>`;
+${T(188,114,"$11 a glass",'font-size="13" font-weight="800" fill="#1f2328" text-anchor="middle"')}${T(300,145,"glasses",'font-size="10.5" fill="#5f6368" text-anchor="end"')}${T(46,13,"price",'font-size="10.5" fill="#5f6368"')}${T(312,124,"want",'font-size="11" font-weight="700" fill="#1d6fb8"')}${T(312,28,"make",'font-size="11" font-weight="700" fill="#b07d00"')}</svg>`;
 
 /* ---------- supply and demand ---------- */
 const sh={heat:false,crop:false};
@@ -575,7 +575,7 @@ const sdA=()=>sh.heat?156:120, sdB=()=>sh.crop?48:12;
 const Qd=p=>Math.max(0,sdA()-6*p), Qs=p=>Math.max(0,6*p-sdB()), pEq=()=>(sdA()+sdB())/12, qEq=()=>(sdA()-sdB())/2;
 function sd(){ const p=+$("sdP").value, W=360,H=230,L=40,R=12,Tp=12,B=30, X=q=>L+(W-L-R)*q/160, Y=v=>Tp+(H-Tp-B)*(1-v/24);
   let s="";
-  [0,6,12,18,24].forEach(t=>{ s+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#eee"/>`+T(L-5,Y(t)+3.5,"₹"+t,'font-size="9.5" fill="#888" text-anchor="end"'); });
+  [0,6,12,18,24].forEach(t=>{ s+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#eee"/>`+T(L-5,Y(t)+3.5,"$"+t,'font-size="9.5" fill="#888" text-anchor="end"'); });
   [0,40,80,120,160].forEach(q=>{ s+=T(X(q),H-14,q,'font-size="9.5" fill="#888" text-anchor="middle"'); });
   s+=T((L+W-R)/2,H-2,"glasses a day",'font-size="9.5" fill="#888" text-anchor="middle"');
   const A=sdA(),Bv=sdB(), pd=Math.min(24,A/6);
@@ -587,11 +587,11 @@ function sd(){ const p=+$("sdP").value, W=360,H=230,L=40,R=12,Tp=12,B=30, X=q=>L
   s+=`<line x1="${L}" x2="${W-R}" y1="${Y(p)}" y2="${Y(p)}" stroke="#1f2328" stroke-width="1" stroke-dasharray="2 3" opacity=".5"/>`;
   if(gap>0) s+=`<rect x="${X(lo)}" y="${Y(p)-5}" width="${X(hi)-X(lo)}" height="10" rx="4" fill="${q>d?"#d9534f":"#22794a"}" opacity=".28"/>`+T((X(lo)+X(hi))/2,Y(p)-9,q>d?"leftover "+gap:"queue "+gap,`font-size="10" font-weight="800" fill="${q>d?"#b03a2e":"#22794a"}" text-anchor="middle"`);
   s+=`<circle cx="${X(d)}" cy="${Y(p)}" r="5" fill="#1d6fb8"/><circle cx="${X(q)}" cy="${Y(p)}" r="5" fill="#e0a000"/>`;
-  s+=`<circle cx="${X(qEq())}" cy="${Y(pEq())}" r="4" fill="none" stroke="#1f2328" stroke-width="1.5"/>`+T(X(qEq())+7,Y(pEq())+12,"market price ₹"+pEq(),'font-size="9.5" font-weight="700" fill="#1f2328"');
+  s+=`<circle cx="${X(qEq())}" cy="${Y(pEq())}" r="4" fill="none" stroke="#1f2328" stroke-width="1.5"/>`+T(X(qEq())+7,Y(pEq())+12,"market price $"+pEq(),'font-size="9.5" font-weight="700" fill="#1f2328"');
   s+=T(X(A)-2,Y(0)-6,"want",'font-size="10" font-weight="800" fill="#1d6fb8" text-anchor="end"')+T(X(144-Bv)-4,Y(24)+12,"make",'font-size="10" font-weight="800" fill="#b07d00" text-anchor="end"');
   $("sdSvg").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Demand and supply lines for lemonade with your chosen price">${s}</svg>`;
-  const ev=sh.heat&&sh.crop?"With a heatwave and a bad crop together, the market price jumps to ₹"+pEq()+". ":sh.heat?"The heatwave pushes the want line right: the market price rises to ₹"+pEq()+" and more glasses are sold. ":sh.crop?"The bad crop pushes the make line left: the price rises to ₹"+pEq()+" but only "+qEq()+" glasses are sold. ":"";
-  $("sdMsg").textContent=ev+(gap===0?`At ₹${p}, people want ${Math.round(d)} glasses and Sunny makes ${Math.round(q)}. They match: this is the market price.`:q>d?`At ₹${p}, Sunny makes ${Math.round(q)} glasses but people want only ${Math.round(d)}. ${gap} are left over, so the price will drift down.`:`At ₹${p}, people want ${Math.round(d)} glasses but Sunny makes ${q===0?"none at that price":"only "+Math.round(q)}. ${gap} people go without, so the price will drift up.`); }
+  const ev=sh.heat&&sh.crop?"With a heatwave and a bad crop together, the market price jumps to $"+pEq()+". ":sh.heat?"The heatwave pushes the want line right: the market price rises to $"+pEq()+" and more glasses are sold. ":sh.crop?"The bad crop pushes the make line left: the price rises to $"+pEq()+" but only "+qEq()+" glasses are sold. ":"";
+  $("sdMsg").textContent=ev+(gap===0?`At $${p}, people want ${Math.round(d)} glasses and Sunny makes ${Math.round(q)}. They match: this is the market price.`:q>d?`At $${p}, Sunny makes ${Math.round(q)} glasses but people want only ${Math.round(d)}. ${gap} are left over, so the price will drift down.`:`At $${p}, people want ${Math.round(d)} glasses but Sunny makes ${q===0?"none at that price":"only "+Math.round(q)}. ${gap} people go without, so the price will drift up.`); }
 $("sdP").addEventListener("input",sd);
 document.querySelectorAll("#sdTg button").forEach(b=>b.addEventListener("click",()=>{ const k=b.dataset.k; sh[k]=!sh[k]; b.setAttribute("aria-pressed",String(sh[k])); sd(); }));
 $("sdEq").addEventListener("click",()=>{ $("sdP").value=pEq(); sd(); });
@@ -612,14 +612,14 @@ const prof=p=>(p-5)*cQ(p)*share(p)-100;
 function bestP(){ let b=5,bv=-1e9; for(let p=5;p<=20;p+=0.5){ const v=prof(p); if(v>bv+1e-9){ bv=v; b=p; } } return [b,bv]; }
 function cm(){ const p=+$("cmR").value, q=cQ(p)*share(p), pr=prof(p), W=360,H=190,L=44,R=12,Tp=12,B=26, X=v=>L+(W-L-R)*(v-5)/15, Y=v=>Tp+(H-Tp-B)*(1-(v+200)/700);
   let s=""; [-200,0,200,400].forEach(t=>{ s+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="${t===0?"#bbb":"#eee"}"/>`+T(L-5,Y(t)+3.5,inr(t),'font-size="9" fill="#888" text-anchor="end"'); });
-  [5,8,11,14,17,20].forEach(v=>{ s+=T(X(v),H-8,"₹"+v,'font-size="9.5" fill="#888" text-anchor="middle"'); });
+  [5,8,11,14,17,20].forEach(v=>{ s+=T(X(v),H-8,"$"+v,'font-size="9.5" fill="#888" text-anchor="middle"'); });
   const pts=[]; for(let v=5;v<=20;v+=0.5) pts.push(X(v).toFixed(1)+","+Y(Math.max(-200,prof(v))).toFixed(1));
   s+=`<polyline points="${pts.join(" ")}" fill="none" stroke="#22794a" stroke-width="2.6" stroke-linejoin="round"/>`;
-  if(cmMode) s+=`<line x1="${X(8)}" x2="${X(8)}" y1="${Tp}" y2="${H-B}" stroke="#d9534f" stroke-dasharray="3 3"/>`+T(X(8)+3,Tp+10,"rival ₹8",'font-size="9" font-weight="700" fill="#b03a2e"');
+  if(cmMode) s+=`<line x1="${X(8)}" x2="${X(8)}" y1="${Tp}" y2="${H-B}" stroke="#d9534f" stroke-dasharray="3 3"/>`+T(X(8)+3,Tp+10,"rival $8",'font-size="9" font-weight="700" fill="#b03a2e"');
   s+=`<circle cx="${X(p)}" cy="${Y(Math.max(-200,pr))}" r="6" fill="#1f2328"/>`;
   $("cmSvg").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily profit at each price, with your chosen price marked">${s}</svg>`;
-  $("cmP").textContent="₹"+(Number.isInteger(p)?p:p.toFixed(2)); $("cmQ").textContent=Math.round(q); $("cmPr").textContent=inr(pr);
-  const [bp,bv]=bestP(), msgs=["With no rival, the best price is around ₹12.50, for about ₹460 a day. Too cheap and the margin vanishes; too dear and customers stop coming.","The rival at ₹8 pulls the best price down to about ₹7.50 and the best profit to about ₹180 a day. That is competition: customers win, and profits shrink towards cost.","With a recipe customers love, Sunny can charge about ₹10.50, more than the rival, and still make about ₹370 a day. That is a moat."];
+  $("cmP").textContent="$"+(Number.isInteger(p)?p:p.toFixed(2)); $("cmQ").textContent=Math.round(q); $("cmPr").textContent=inr(pr);
+  const [bp,bv]=bestP(), msgs=["With no rival, the best price is around $12.50, for about $460 a day. Too cheap and the margin vanishes; too dear and customers stop coming.","The rival at $8 pulls the best price down to about $7.50 and the best profit to about $180 a day. That is competition: customers win, and profits shrink towards cost.","With a recipe customers love, Sunny can charge about $10.50, more than the rival, and still make about $370 a day. That is a moat."];
   $("cmMsg").textContent=(Math.abs(p-bp)<0.01?"🎯 That's the best price. ":"")+msgs[cmMode]; }
 seg("cmSeg",v=>{ cmMode=+v; cm(); }); $("cmR").addEventListener("input",cm);
 $("cmBest").addEventListener("click",()=>{ $("cmR").value=bestP()[0]; cm(); }); cm();
@@ -660,8 +660,8 @@ function mmShow(){ const m=MM[mi], fb=$("mmFb"); $("mmF").textContent=m[0]; $("m
 const mmBest=v=>v<8000?"b":v>12000?"s":"p";
 document.querySelectorAll("#mmBox .ch button").forEach(b=>b.addEventListener("click",()=>{ if(mi>=MM.length) return; const m=MM[mi], best=mmBest(m[2]), a=b.dataset.a, fb=$("mmFb");
   document.querySelectorAll("#mmBox .ch button").forEach(x=>{ x.disabled=true; if(x.dataset.a===best) x.classList.add("ok"); }); if(a!==best) b.classList.add("no"); else mscore++;
-  fb.hidden=false; fb.textContent=(a===best?"✓ ":"✗ ")+(best==="b"?`At ${inr(m[2])} you get a ₹10,000 stand at a big discount. Buy.`:best==="s"?`${inr(m[2])} is far above what the stand is worth. Sell to him.`:`${inr(m[2])} is close to fair value. No bargain either way, so wait.`);
-  mi++; setTimeout(()=>{ if(mi<MM.length) mmShow(); else { $("mmS").textContent=`You scored ${mscore} of ${MM.length}. `+(mscore>=5?"Graham would hire you. 🍋🏆":"The trick: ignore his mood and compare his price with the ₹10,000 value."); if(window.scoreShare) $("mmS").insertAdjacentHTML("beforeend",window.scoreShare(mscore,MM.length,"Mr. Market game")); $("mmF").textContent="🧐"; $("mmW").textContent="Game over. The stand's value never changed; only his mood did."; $("mmQ").textContent=""; } },1800); }));
+  fb.hidden=false; fb.textContent=(a===best?"✓ ":"✗ ")+(best==="b"?`At ${inr(m[2])} you get a $10,000 stand at a big discount. Buy.`:best==="s"?`${inr(m[2])} is far above what the stand is worth. Sell to him.`:`${inr(m[2])} is close to fair value. No bargain either way, so wait.`);
+  mi++; setTimeout(()=>{ if(mi<MM.length) mmShow(); else { $("mmS").textContent=`You scored ${mscore} of ${MM.length}. `+(mscore>=5?"Graham would hire you. 🍋🏆":"The trick: ignore his mood and compare his price with the $10,000 value."); if(window.scoreShare) $("mmS").insertAdjacentHTML("beforeend",window.scoreShare(mscore,MM.length,"Mr. Market game")); $("mmF").textContent="🧐"; $("mmW").textContent="Game over. The stand's value never changed; only his mood did."; $("mmQ").textContent=""; } },1800); }));
 mmShow();
 onView($("drop"),()=>document.querySelectorAll("#drop .fill").forEach(f=>f.style.width=f.dataset.w+"%"),0.5);
 
@@ -686,7 +686,7 @@ const Q={q1:[["When the price of lemonade goes up, the number of glasses people 
   ["A bad lemon crop makes lemonade…",["cheaper, with more glasses sold","dearer, with fewer glasses sold","dearer, with more glasses sold"],1,"Supply falls: price up, quantity down."],
   ["Pip makes 6 glasses or 6 cookies an hour; Sunny 20 glasses or 10 cookies. Who should bake the cookies?",["Sunny, who is faster at everything","Pip, whose cookies cost fewer glasses","Neither"],1,"Pip's opportunity cost per cookie is 1 glass; Sunny's is 2."],
   ["Why can both sides win from trade?",["Because one side always cheats","Because each can focus on what they give up least to make","Because prices are fixed"],1,"Comparative advantage."],
-  ["In the pricing game, what happened when the rival arrived?",["Sunny's best price and profit both fell","Sunny's profit rose","Nothing changed"],0,"From about ₹460 a day to about ₹180."],
+  ["In the pricing game, what happened when the rival arrived?",["Sunny's best price and profit both fell","Sunny's profit rose","Nothing changed"],0,"From about $460 a day to about $180."],
   ["Which country shrank in more years between 1975 and 2025?",["India","America","They were the same"],1,"America in six years, India in two (World Bank and BEA data)."],
   ["About how many times bigger did India's economy get in real terms from 1974 to 2025?",["About 4 times","About 17 times","About 100 times"],1,"About 5.8% a year for 51 years."],
   ["India's Sensex fell about how much from January 2008 to March 2009?",["About 10%","About 61%","About 95%"],1,"From 20,873 to about 8,160."],
@@ -699,10 +699,10 @@ document.querySelectorAll("[data-quiz]").forEach(box=>{ const qs=Q[box.dataset.q
       const w=qq.querySelector(".qw"); w.hidden=false; w.textContent=(j===q[2]?"✓ Right. ":"✗ Not quite. ")+q[3]; box.querySelectorAll(".amood").forEach(e=>e.remove()); box.querySelectorAll(".vmood").forEach(e=>e.classList.remove("vmood")); if(j!==q[2]){ w.classList.add("vmood"); w.insertAdjacentHTML("afterbegin",AMOOD.sad); } if(done===qs.length){ const s=box.querySelector(".qs"); s.hidden=false; s.textContent=`You got ${right} of ${qs.length}`+(right===qs.length?" 🍋🏆":right>=qs.length*0.7?" 👍":" · try again after rereading"); if(right===qs.length) s.insertAdjacentHTML("afterbegin",AMOOD.happy); if(window.scoreShare) s.insertAdjacentHTML("beforeend",window.scoreShare(right,qs.length,(box.querySelector("h3")||{}).textContent||"quiz")); } })); }); });
 
 /* ---------- puzzles ---------- */
-const PZ=[["People want <b>120 − 6 × price</b> glasses and Sunny makes <b>6 × price − 12</b>. At what price (₹) do they match?",11,0,"120 − 6p = 6p − 12, so 12p = 132 and p = 11.","Set the two equal and solve for the price."],
- ["At ₹15, people want 120 − 6 × 15 glasses and Sunny makes 6 × 15 − 12. How many glasses are left over?",48,0,"Want 30, make 78: 78 − 30 = 48 left over.","Work out both numbers, then subtract."],
+const PZ=[["People want <b>120 − 6 × price</b> glasses and Sunny makes <b>6 × price − 12</b>. At what price ($) do they match?",11,0,"120 − 6p = 6p − 12, so 12p = 132 and p = 11.","Set the two equal and solve for the price."],
+ ["At $15, people want 120 − 6 × 15 glasses and Sunny makes 6 × 15 − 12. How many glasses are left over?",48,0,"Want 30, make 78: 78 − 30 = 48 left over.","Work out both numbers, then subtract."],
  ["Pip makes 6 glasses or 6 cookies an hour. If Pip bakes cookies for 8 hours, how many glasses did Pip give up?",48,0,"8 hours × 6 glasses = 48 glasses: that is the opportunity cost.","What could Pip have made instead?"],
- ["Each glass costs ₹5 to make. Sunny sells 75 glasses at ₹12.50 and pays ₹100 for the stall. What is the profit, in rupees? (one decimal)",462.5,0.05,"(12.50 − 5) × 75 − 100 = 462.5.","Margin per glass × glasses − the stall."],
+ ["Each glass costs $5 to make. Sunny sells 75 glasses at $12.50 and pays $100 for the stall. What is the profit, in dollars? (one decimal)",462.5,0.05,"(12.50 − 5) × 75 − 100 = 462.5.","Margin per glass × glasses − the stall."],
  ["An index falls from 5,000 to 1,000. By how many percent must it rise to get back to 5,000?",400,0,"It must multiply by 5, a rise of 400%. Big falls need even bigger rises to recover.","From 1,000 to 5,000 is how many times?"]];
 const solved=store.get("k-pz")||{};
 $("pzList").innerHTML=PZ.map((p,i)=>`<div class="pz" data-i="${i}"><p class="q"><b>Puzzle ${i+1}.</b> ${p[0]}</p><div class="in"><input inputmode="decimal" aria-label="Your answer to puzzle ${i+1}"><button class="btn pri" type="button">Check</button><button class="lnk" type="button">Hint</button></div><div class="fb"></div></div>`).join("");

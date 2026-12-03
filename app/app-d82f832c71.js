@@ -1407,7 +1407,7 @@ function cupSVG(c){ const W=400,H=220, top=100, lip=99, bot=top*(1-c.d/100), hlo
   const vb=[10,12,9,11,8,7,9,10,8,6,7,6,5,5]; vb.forEach((v,i)=>{ b+=`<rect x="${20+i*20}" y="${(208-v*1.6).toFixed(1)}" width="12" height="${(v*1.6).toFixed(1)}" class="ink" style="opacity:.25"/>`; });
   const bv=8.5*(1+c.v/100); b+=`<rect x="340" y="${(208-Math.min(bv,24)*1.6).toFixed(1)}" width="14" height="${(Math.min(bv,24)*1.6).toFixed(1)}" class="acc pp"/>`+`<line x1="14" y1="${(208-8.5*1.6).toFixed(1)}" x2="386" y2="${(208-8.5*1.6).toFixed(1)}" class="lr" style="stroke-dasharray:3 3"/>`+T(386,170,"volume","s","end");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="A cup with handle drawn from your settings, with the buy point, sell line and profit zone">${b}</svg>`; }
-function cupOut(){ const c=cupVals(), bp=c.p+0.10, f=v=>"₹"+v.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});
+function cupOut(){ const c=cupVals(), bp=c.p+0.10, f=v=>"$"+v.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
   const ck=[[c.d>=12&&c.d<=33,`Cup depth ${c.d}%: ${c.d<12?"too shallow":c.d>33?"deeper than 33%; only deep bear markets allow 40% to 50%":"inside 12% to 33%"}`],
             [c.h<=12,`Handle depth ${c.h}%: ${c.h<=12?(c.h<8?"tight; fine":"inside the normal 8% to 12%"):"deeper than 12%"}`],
             [c.h<c.d/2,`Handle ${c.h<c.d/2?"sits in the upper half of the cup":"dips into the lower half of the cup: a warning sign"}`],
@@ -1415,9 +1415,9 @@ function cupOut(){ const c=cupVals(), bp=c.p+0.10, f=v=>"₹"+v.toLocaleString("
   const ok=ck.filter(x=>x[0]).length;
   return `<figure class="dg trfig">${cupSVG(c)}<figcaption><span class="lg"><i class="acc" style="opacity:.3"></i>Profit zone, +20% to +25%</span> <span class="lg"><i style="background:var(--due)"></i>Sell line, 7% to 8% below the buy point</span></figcaption></figure><ul class="ttl">${ck.map(([g,t])=>`<li class="${g?"ok":"no"}"><span>${g?"✓":"✗"}</span>${esc(t)}</li>`).join("")}</ul>
   <p class="verdict">${ok===4?"Passes all four checks. He would still want strong earnings and a rising market.":ok>=3?"Close, but one check fails. He would wait for a cleaner base.":"Fails too many checks. Not his kind of base."}</p>
-  <div class="tstats trtiles">${[["Buy point",f(bp),"handle high + 10 paise"],["Buy up to",f(bp*1.05),"5% above the buy point"],["Sell if it falls to",f(bp*0.92)+" – "+f(bp*0.93),"7% to 8% below"],["Profit zone",f(bp*1.2)+" – "+f(bp*1.25),"+20% to +25%"]].map(([a,v,l])=>`<div class="stat"><b>${v}</b><span>${a}: ${l}</span></div>`).join("")}</div>`; }
+  <div class="tstats trtiles">${[["Buy point",f(bp),"handle high + 10 cents"],["Buy up to",f(bp*1.05),"5% above the buy point"],["Sell if it falls to",f(bp*0.92)+" – "+f(bp*0.93),"7% to 8% below"],["Profit zone",f(bp*1.2)+" – "+f(bp*1.25),"+20% to +25%"]].map(([a,v,l])=>`<div class="stat"><b>${v}</b><span>${a}: ${l}</span></div>`).join("")}</div>`; }
 function cupHTML(p,B){ const C=V4.tr.cup, rng=(k,l,mn,mx)=>`<div class="qcrow"><label for="cup-${k}">${l}: <b id="cupv-${k}">${esc(C[k])}%</b></label><input id="cup-${k}" type="range" min="${mn}" max="${mx}" step="1" value="${esc(C[k])}"></div>`;
-  return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><p>${esc(B.text)}</p><div class="qctool">${rng("d","Cup depth",5,60)}${rng("h","Handle depth",2,25)}${rng("v","Breakout volume above average",0,150)}<div class="qcrow"><label for="cup-p">Handle's high price (₹)</label><input id="cup-p" type="number" inputmode="decimal" step="any" value="${esc(C.p)}"></div></div><div id="cupOut">${cupOut()}</div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
+  return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><p>${esc(B.text)}</p><div class="qctool">${rng("d","Cup depth",5,60)}${rng("h","Handle depth",2,25)}${rng("v","Breakout volume above average",0,150)}<div class="qcrow"><label for="cup-p">Handle's high price ($)</label><input id="cup-p" type="number" inputmode="decimal" step="any" value="${esc(C.p)}"></div></div><div id="cupOut">${cupOut()}</div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
 
 /* test-and-add against averaging down */
 const PYR={up:{t:"Price rises",px:[100,104,108,112,118,125]}, down:{t:"Price falls",px:[100,96,92,88,84,80]}, turn:{t:"Up, then down",px:[100,105,110,104,97,90]}};
@@ -1426,12 +1426,12 @@ function pyrRun(px){ const L={sh:0,cost:0,last:0,out:null,log:[]}, A={sh:0,cost:
     A.sh+=20; A.cost+=20*p; A.log.push("buys 20"); });
   return {L,A}; }
 function pyrInner(){ const st=V4.tr.pyr, P=PYR[st.path]||PYR.up, px=P.px, n=px.length, i=Math.max(0,Math.min(n-1,st.i)), R=pyrRun(px.slice(0,i+1)), p=px[i];
-  const lp=R.L.out?R.L.out.pl:R.L.sh*p-R.L.cost, ap=R.A.sh*p-R.A.cost, fi=v=>(v<0?"−":"+")+"₹"+Math.abs(Math.round(v)).toLocaleString("en-IN"), avg=(c,s)=>s?"₹"+(c/s).toFixed(2):"–";
+  const lp=R.L.out?R.L.out.pl:R.L.sh*p-R.L.cost, ap=R.A.sh*p-R.A.cost, fi=v=>(v<0?"−":"+")+"$"+Math.abs(Math.round(v)).toLocaleString("en-US"), avg=(c,s)=>s?"$"+(c/s).toFixed(2):"–";
   const W=400,H=150,L=34,Rr=12,Tp=14,B=24, mn=Math.min(...px)-4, mx=Math.max(...px)+4, X=k=>L+(W-L-Rr)*k/(n-1), Y=v=>Tp+(H-Tp-B)*(mx-v)/(mx-mn);
   let b=`<polyline points="${px.map((v,k)=>`${X(k).toFixed(1)},${Y(v).toFixed(1)}`).join(" ")}" fill="none" class="ln" style="stroke-width:1.6;opacity:.3"/><polyline points="${px.slice(0,i+1).map((v,k)=>`${X(k).toFixed(1)},${Y(v).toFixed(1)}`).join(" ")}" fill="none" class="ln" style="stroke-width:2.6"/>`;
   if(R.L.out){ const o=R.L.out; b+=`<circle cx="${X(o.i).toFixed(1)}" cy="${Y(o.p).toFixed(1)}" r="9" class="bad" style="opacity:.35"/>`+T(X(o.i),Y(o.p)+20,"he sells","s b","middle"); }
-  px.slice(0,i+1).forEach((v,k)=>{ b+=`<circle cx="${X(k).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="${k===i?6:4}" class="${k===i?"acc":"ink"}"/>`+T(X(k),H-8,"Day "+(k+1),"s"+(k===i?" b a":""),"middle")+T(X(k),Y(v)-9,"₹"+v,"s"+(k===i?" b":""),"middle"); });
-  const card=(name,s,c,pl,log,out)=>`<div class="stat"><b>${fi(pl)}</b><span>${name}: ${out?"sold everything at ₹"+out.p+" on day "+(out.i+1):s+" shares, average "+avg(c,s)}. Today ${log[log.length-1]}.</span></div>`;
+  px.slice(0,i+1).forEach((v,k)=>{ b+=`<circle cx="${X(k).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="${k===i?6:4}" class="${k===i?"acc":"ink"}"/>`+T(X(k),H-8,"Day "+(k+1),"s"+(k===i?" b a":""),"middle")+T(X(k),Y(v)-9,"$"+v,"s"+(k===i?" b":""),"middle"); });
+  const card=(name,s,c,pl,log,out)=>`<div class="stat"><b>${fi(pl)}</b><span>${name}: ${out?"sold everything at $"+out.p+" on day "+(out.i+1):s+" shares, average "+avg(c,s)}. Today ${log[log.length-1]}.</span></div>`;
   return `<div class="seg" role="group" aria-label="Price path">${Object.entries(PYR).map(([k,v])=>`<button type="button" data-pyrpath="${k}" class="${k===st.path?"on":""}" aria-pressed="${k===st.path}">${v.t}</button>`).join("")}</div>
   <figure class="dg trfig"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(P.t)}: share price over six days">${b}</svg></figure>
   <div class="tstats trtiles">${card("His way",R.L.sh,R.L.cost,lp,R.L.log,R.L.out)}${card("Averaging down",R.A.sh,R.A.cost,ap,R.A.log,null)}</div>
@@ -1454,7 +1454,7 @@ Object.assign(DIAG,{
     b+=`<rect x="70" y="${Y(93)}" width="220" height="${Y(92)-Y(93)}" rx="3" class="bad pp"/>`+T(298,Y(92.5)+4,"sell, no exceptions","s b");
     b+=`<line x1="70" y1="${Y(100)}" x2="290" y2="${Y(100)}" class="ln" style="stroke-width:2"/>`+T(298,Y(100)+4,"you buy","s b");
     b+=`<path d="M80,${Y(100)} C130,${Y(104)} 160,${Y(112)} 200,${Y(116)} S260,${Y(124)} 284,${Y(126)}" fill="none" class="la fd" style="stroke-width:2.4"/><path d="M80,${Y(100)} C110,${Y(98)} 140,${Y(95)} 180,${Y(92.3)}" fill="none" class="ln fd" style="stroke-width:2;stroke-dasharray:4 3;opacity:.7"/>`;
-    b+=T(6,Y(100)+4,"₹100","s b")+T(6,Y(122.5)+4,"₹120–125","s")+T(6,Y(92.5)+4,"₹92–93","s"); return svg(140,b); },
+    b+=T(6,Y(100)+4,"$100","s b")+T(6,Y(122.5)+4,"$120–125","s")+T(6,Y(92.5)+4,"$92–93","s"); return svg(140,b); },
   dow07(){ return trDowDropSVG([["1906 to 1907",102.9,53.08,"48"]],120); },
   dow29(){ const pts=[["3 Sep '29",381.17],["8 Jul '32",41.22],["23 Nov '54",381.17]], W=400,H=170,L=40,R=40,Tp=18,B=30, Y=v=>Tp+(H-Tp-B)*(420-v)/420, X=i=>L+(W-L-R)*i/2;
     let b=""; [100,200,300].forEach(v=>{ b+=`<line x1="${L}" y1="${Y(v)}" x2="${W-R}" y2="${Y(v)}" class="lr" style="opacity:.45"/>`+T(L-4,Y(v)+3,String(v),"s","end"); });
@@ -1512,12 +1512,12 @@ function seEmaRun(){ const st=V4.tr.ema, f=Math.max(2,Math.min(40,+st.f||10)), s
   return {f,s,F,S,pnl,trades,whip:trades.filter(x=>x.res<0).length,hold:P[P.length-1]-P[st0]}; }
 function seEmaSVG(R){ const W=400,H=190,L=34,Rr=8,Tp=10,B=20, n=SE_PX.length, X=t=>L+(W-L-Rr)*t/(n-1), mn=Math.min(...SE_PX)-3, mx=Math.max(...SE_PX)+3, Y=v=>Tp+(H-Tp-B)*(mx-v)/(mx-mn);
   let b=""; R.trades.forEach(tr=>{ const x0=X(tr.t), x1=X(Math.min(n-1,(R.trades[R.trades.indexOf(tr)+1]||{t:n-1}).t)); b+=`<rect x="${x0.toFixed(1)}" y="${Tp}" width="${Math.max(0.5,x1-x0).toFixed(1)}" height="${H-Tp-B}" class="${tr.dir>0?"acc":"bad"}" style="opacity:.08"/>`; });
-  [100,120,140].forEach(v=>{ if(v>mn&&v<mx) b+=`<line x1="${L}" y1="${Y(v).toFixed(1)}" x2="${W-Rr}" y2="${Y(v).toFixed(1)}" class="lr" style="opacity:.35"/>`+T(L-4,Y(v)+3,"₹"+v,"s","end"); });
+  [100,120,140].forEach(v=>{ if(v>mn&&v<mx) b+=`<line x1="${L}" y1="${Y(v).toFixed(1)}" x2="${W-Rr}" y2="${Y(v).toFixed(1)}" class="lr" style="opacity:.35"/>`+T(L-4,Y(v)+3,"$"+v,"s","end"); });
   const pl=a=>a.map((v,t)=>`${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
   b+=`<polyline points="${pl(SE_PX)}" fill="none" class="ln" style="stroke-width:1.4;opacity:.55"/><polyline points="${pl(R.F)}" fill="none" class="la" style="stroke-width:2"/><polyline points="${pl(R.S)}" fill="none" class="ln" style="stroke-width:2;stroke-dasharray:5 3"/>`;
   b+=T(L,H-5,"day 1","s")+T(W-Rr,H-5,"day "+n,"s","end");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Invented price path with a fast and a slow moving average; shading shows long or short">${b}</svg>`; }
-function seEmaInner(){ const R=seEmaRun(), f=v=>(v>=0?"+":"−")+"₹"+Math.abs(v).toFixed(1);
+function seEmaInner(){ const R=seEmaRun(), f=v=>(v>=0?"+":"−")+"$"+Math.abs(v).toFixed(1);
   return `<figure class="dg trfig">${seEmaSVG(R)}<figcaption><span class="lg"><i class="acc"></i>Fast average (${R.f} days)</span> <span class="lg"><i class="ink" style="opacity:.6"></i>Slow average (${R.s} days)</span> <span class="lg"><i class="acc" style="opacity:.25"></i>Long</span> <span class="lg"><i style="background:var(--due);opacity:.4"></i>Short</span></figcaption></figure>
   <div class="tstats trtiles"><div class="stat"><b>${R.trades.length}</b><span>trades</span></div><div class="stat"><b>${R.whip}</b><span>whipsaws: trades that lost</span></div><div class="stat"><b>${f(R.pnl)}</b><span>per share, from the first signal</span></div><div class="stat"><b>${f(R.hold)}</b><span>buy and hold over the same days</span></div></div>
   <p class="verdict">${R.pnl>R.hold?"The system beat buy and hold here, mostly by being short in the fall.":"Here buy and hold did better: whipsaws in the sideways stretches cost more than the trends paid."} Try a faster pair for more trades, a slower one for fewer.</p>`; }
@@ -1529,7 +1529,7 @@ function emaHTML(p,B){ const st=V4.tr.ema; return `<h3${B.id?` id="${B.id}"`:""}
 const SE_SEQ="WLLLLLLLWWLWLLWLWWLLWLWLLWWLLWLWLLWWLWLL".split("");
 function seBetRun(r){ const f=r/100; let e=100, pk=100, dd=0; const eq=[100]; SE_SEQ.forEach(c=>{ e*= c==="W"?1+2*f:1-f; eq.push(e); pk=Math.max(pk,e); dd=Math.min(dd,e/pk-1); }); return {eq,final:e,dd}; }
 function seBetSVG(r){ const W=400,H=170,L=40,R=8,Tp=12,B=20, A=seBetRun(r), S=seBetRun(2), n=SE_SEQ.length, all=[...A.eq,...S.eq], lo=Math.max(1,Math.min(...all)*0.8), hi=Math.max(...all)*1.2, X=i=>L+(W-L-R)*i/n, Y=v=>Tp+(H-Tp-B)*(Math.log10(hi)-Math.log10(v))/(Math.log10(hi)-Math.log10(lo));
-  let b=[1,10,100,1000].filter(v=>v>=lo&&v<=hi).map(v=>`<line x1="${L}" y1="${Y(v).toFixed(1)}" x2="${W-R}" y2="${Y(v).toFixed(1)}" class="lr" style="opacity:${v===100?.9:.35}"/>`+T(L-4,Y(v)+3,"₹"+v,"s","end")).join("");
+  let b=[1,10,100,1000].filter(v=>v>=lo&&v<=hi).map(v=>`<line x1="${L}" y1="${Y(v).toFixed(1)}" x2="${W-R}" y2="${Y(v).toFixed(1)}" class="lr" style="opacity:${v===100?.9:.35}"/>`+T(L-4,Y(v)+3,"$"+v,"s","end")).join("");
   const pl=a=>a.map((v,i)=>`${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
   if(r!==2) b+=`<polyline points="${pl(S.eq)}" fill="none" class="ln" style="stroke-width:1.6;opacity:.4"/>`;
   b+=`<polyline points="${pl(A.eq)}" fill="none" class="la" style="fill:none;stroke-width:2.6;${A.final<100?"stroke:var(--due)":""}"/>`+T(L,H-5,"trade 1","s")+T(W-R,H-5,"trade "+n,"s","end");
@@ -1537,7 +1537,7 @@ function seBetSVG(r){ const W=400,H=170,L=40,R=8,Tp=12,B=20, A=seBetRun(r), S=se
 function seBetInner(){ const r=Math.max(1,Math.min(50,+V4.tr.bet.r||2)), A=seBetRun(r), pc=v=>(v>=0?"+":"−")+Math.abs(v).toFixed(0)+"%";
   const verdict = A.final<100 ? "A winning system, and you still lost money: the bets were too big for the losing runs." : A.dd<-0.5 ? "It ends up, but a fall that deep makes most people quit or get a margin call long before the end." : r<=3 ? "Small bets: slower, but the losing run barely hurts, so you can keep following the rules." : "Bigger bets grew faster here, but look at the fall during the losing run.";
   return `<figure class="dg trfig">${seBetSVG(r)}<figcaption><span class="lg"><i class="acc"${A.final<100?' style="background:var(--due)"':""}></i>Risking ${r}% a trade</span>${r!==2?` <span class="lg"><i class="ink" style="opacity:.4"></i>Risking 2% a trade</span>`:""}</figcaption></figure>
-  <div class="tstats trtiles"><div class="stat"><b>₹${Math.round(A.final)}</b><span>from ₹100 after 40 trades (${pc(A.final-100)})</span></div><div class="stat"><b>${pc(A.dd*100)}</b><span>deepest fall from a peak</span></div></div><p class="verdict">${verdict}</p>`; }
+  <div class="tstats trtiles"><div class="stat"><b>$${Math.round(A.final)}</b><span>from $100 after 40 trades (${pc(A.final-100)})</span></div><div class="stat"><b>${pc(A.dd*100)}</b><span>deepest fall from a peak</span></div></div><p class="verdict">${verdict}</p>`; }
 function betsizeHTML(p,B){ const r=V4.tr.bet.r; return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><p>${esc(B.text)}</p>
   <div class="qcrow"><label for="bet-r">Risk per trade: <b id="betv">${r}%</b> of the account</label><input id="bet-r" type="range" min="1" max="50" step="1" value="${r}"></div>
   <div id="betBox">${seBetInner()}</div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
@@ -1631,23 +1631,23 @@ const SOUP_PX=[104,105,107,106,104,103,105,107,108,106,104,102,101,103,105,106,1
 function soupRun(){ const P=SOUP_PX, out=[]; let tu=null, tuRes=null, so=null, soRes=null, lowDay=null, oldLow=null;
   for(let t=0;t<P.length;t++){ const px=P[t], lo20=t>=20?Math.min(...P.slice(t-20,t)):null; let ev=[];
     if(lo20!==null && px<lo20 && lowDay===null){ lowDay=t; oldLow=lo20; }
-    if(!tu && tuRes===null && lo20!==null && px<lo20){ tu={e:px,stop:+(px+2).toFixed(1)}; ev.push(`Turtle: a new 20-day low (₹${px}, below ₹${lo20}). Sell short. Stop at ₹${tu.stop}.`); }
-    else if(tu){ const hi10=Math.max(...P.slice(t-10,t)); if(px>=tu.stop||px>hi10){ tuRes=tu.e-px; ev.push(`Turtle: stopped out at ₹${px}. Loss ₹${Math.abs(tuRes).toFixed(1)} a share.`); tu=null; } }
-    if(!so && soRes===null && lowDay!==null && t>lowDay && t<=lowDay+3 && px>oldLow){ so={e:px,stop:+(P[lowDay]-0.5).toFixed(1)}; ev.push(`Turtle Soup: the low failed (₹${px} is back above ₹${oldLow}). Buy. Stop at ₹${so.stop}.`); }
-    else if(so){ const lo5=Math.min(...P.slice(t-5,t)); if(px<=so.stop||px<lo5){ soRes=px-so.e; ev.push(`Turtle Soup: ₹${px} is below the 5-day low of ₹${lo5}. Sell. ${soRes>=0?"Profit":"Loss"} ₹${Math.abs(soRes).toFixed(1)} a share.`); so=null; } }
+    if(!tu && tuRes===null && lo20!==null && px<lo20){ tu={e:px,stop:+(px+2).toFixed(1)}; ev.push(`Turtle: a new 20-day low ($${px}, below $${lo20}). Sell short. Stop at $${tu.stop}.`); }
+    else if(tu){ const hi10=Math.max(...P.slice(t-10,t)); if(px>=tu.stop||px>hi10){ tuRes=tu.e-px; ev.push(`Turtle: stopped out at $${px}. Loss $${Math.abs(tuRes).toFixed(1)} a share.`); tu=null; } }
+    if(!so && soRes===null && lowDay!==null && t>lowDay && t<=lowDay+3 && px>oldLow){ so={e:px,stop:+(P[lowDay]-0.5).toFixed(1)}; ev.push(`Turtle Soup: the low failed ($${px} is back above $${oldLow}). Buy. Stop at $${so.stop}.`); }
+    else if(so){ const lo5=Math.min(...P.slice(t-5,t)); if(px<=so.stop||px<lo5){ soRes=px-so.e; ev.push(`Turtle Soup: $${px} is below the 5-day low of $${lo5}. Sell. ${soRes>=0?"Profit":"Loss"} $${Math.abs(soRes).toFixed(1)} a share.`); so=null; } }
     out.push({t,px,lo20,ev,tu:tu?{...tu}:null,tuRes,so:so?{...so}:null,soRes,tuOpen:tu?tu.e-px:tuRes,soOpen:so?px-so.e:soRes,lowDay,oldLow}); }
   return out; }
 const SOUP_R=soupRun();
 function soupSVG(d){ const W=400,H=190,L=34,R=10,Tp=12,B=22, n=SOUP_PX.length, X=t=>L+(W-L-R)*t/(n-1), mn=96, mx=116, Y=v=>Tp+(H-Tp-B)*(mx-v)/(mx-mn);
-  let b=[100,105,110,115].map(v=>`<line x1="${L}" y1="${Y(v)}" x2="${W-R}" y2="${Y(v)}" class="lr" style="opacity:.35"/>`+T(L-4,Y(v)+3,"₹"+v,"s","end")).join("");
+  let b=[100,105,110,115].map(v=>`<line x1="${L}" y1="${Y(v)}" x2="${W-R}" y2="${Y(v)}" class="lr" style="opacity:.35"/>`+T(L-4,Y(v)+3,"$"+v,"s","end")).join("");
   const lo=SOUP_R.slice(20,d+1).filter(r=>r.lo20!==null).map(r=>`${X(r.t).toFixed(1)},${Y(r.lo20).toFixed(1)}`); if(lo.length>1) b+=`<polyline points="${lo.join(" ")}" fill="none" class="ln" style="stroke-width:1.2;stroke-dasharray:3 3;opacity:.7"/>`;
   b+=`<polyline points="${SOUP_PX.map((v,t)=>`${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join(" ")}" fill="none" class="ln" style="stroke-width:1.4;opacity:.18"/><polyline points="${SOUP_PX.slice(0,d+1).map((v,t)=>`${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join(" ")}" fill="none" class="ln" style="stroke-width:2.2"/>`;
   SOUP_R.slice(0,d+1).forEach(r=>r.ev.forEach(e=>{ const up=e.startsWith("Turtle Soup: the low"), dn=e.startsWith("Turtle: a new"); if(up) b+=`<path d="M${X(r.t).toFixed(1)},${(Y(r.px)+12).toFixed(1)} l-5,8 l10,0 z" class="acc"/>`; if(dn) b+=`<path d="M${X(r.t).toFixed(1)},${(Y(r.px)+12).toFixed(1)} l-5,8 l10,0 z" style="fill:var(--due)" transform="rotate(180 ${X(r.t).toFixed(1)} ${(Y(r.px)+16).toFixed(1)})"/>`; }));
   b+=`<circle cx="${X(d).toFixed(1)}" cy="${Y(SOUP_PX[d]).toFixed(1)}" r="4.5" class="acc"/>`+T(X(0),H-6,"day 1","s")+T(X(n-1),H-6,"day "+n,"s","end");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Invented price path with the 20-day low, a failed breakout, and the two traders' entries up to day ${d+1}">${b}</svg>`; }
 function soupDay(){ const n=SOUP_PX.length, d=V4.tr.soup.d; return Math.max(18,Math.min(n-1,d==null?n-1:+d)); }
-function soupInner(){ const d=soupDay(), r=SOUP_R[d], m=v=>v==null?"—":(v>=0?"+":"−")+"₹"+Math.abs(v).toFixed(1);
-  const tuS=r.tu?`Short at ₹${r.tu.e}, stop ₹${r.tu.stop}`:r.tuRes!=null?"Out":"Waiting for a 20-day low", soS=r.so?`Long from ₹${r.so.e}, stop ₹${r.so.stop}`:r.soRes!=null?"Out":"Waiting for a failed low";
+function soupInner(){ const d=soupDay(), r=SOUP_R[d], m=v=>v==null?"—":(v>=0?"+":"−")+"$"+Math.abs(v).toFixed(1);
+  const tuS=r.tu?`Short at $${r.tu.e}, stop $${r.tu.stop}`:r.tuRes!=null?"Out":"Waiting for a 20-day low", soS=r.so?`Long from $${r.so.e}, stop $${r.so.stop}`:r.soRes!=null?"Out":"Waiting for a failed low";
   const evs=[...SOUP_R.slice(0,d+1)].reverse().find(x=>x.ev.length);
   return `<figure class="dg trfig">${soupSVG(d)}<figcaption><span class="lg"><i class="ink" style="opacity:.6"></i>20-day low</span> <span class="lg"><i style="background:var(--due)"></i>Turtle sells short</span> <span class="lg"><i class="acc"></i>Turtle Soup buys</span></figcaption></figure>
   <div class="tstats trtiles"><div class="stat"><b>${m(r.tuOpen)}</b><span>Turtle, a share: ${esc(tuS)}</span></div><div class="stat"><b>${m(r.soOpen)}</b><span>Turtle Soup, a share: ${esc(soS)}</span></div></div>
@@ -1682,12 +1682,12 @@ function hdgSVG(h){ const W=400,H=180,L=40,R=10,Tp=14,B=24, X=s=>L+(W-L-R)*(s-50
   const pl=fn=>{ const a=[]; for(let s=50;s<=150;s+=2) a.push(`${X(s).toFixed(1)},${Y(fn(s)).toFixed(1)}`); return a.join(" "); };
   if(h>0) b+=`<polyline points="${pl(s=>hdgPL(s,0))}" fill="none" class="ln" style="stroke-width:1.6;opacity:.4"/>`;
   b+=`<polyline points="${pl(s=>hdgPL(s,h))}" fill="none" class="la" style="stroke-width:2.6"/>`;
-  b+=T(X(50),H-6,"share ₹50","s")+T(X(100),H-6,"₹100 today","s","middle")+T(X(150),H-6,"₹150","s","end");
+  b+=T(X(50),H-6,"share $50","s")+T(X(100),H-6,"$100 today","s","middle")+T(X(150),H-6,"$150","s","end");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Profit or loss of the bond with ${h} shares sold short, as the share price moves">${b}</svg>`; }
-function hdgInner(){ const h=Math.max(0,Math.min(1,+V4.tr.hdg.h)), f=v=>(v>=0?"+":"−")+"₹"+Math.abs(v).toFixed(1), dn=hdgPL(70,h), up=hdgPL(130,h);
+function hdgInner(){ const h=Math.max(0,Math.min(1,+V4.tr.hdg.h)), f=v=>(v>=0?"+":"−")+"$"+Math.abs(v).toFixed(1), dn=hdgPL(70,h), up=hdgPL(130,h);
   const verdict = h<0.15 ? "Hardly hedged: you win if the share rises and lose if it falls, like owning the share." : h<0.4 ? "Partly hedged: a fall costs less, a rise still pays more." : h<=0.6 ? "About balanced: a big move either way makes money, and a quiet market costs little. This is the market-neutral idea." : h<0.85 ? "Leaning short: a fall now pays more than a rise." : "Over-hedged: you have bet against the share more than the bond bets on it.";
   return `<figure class="dg trfig">${hdgSVG(h)}<figcaption><span class="lg"><i class="acc"></i>Bond plus ${h.toFixed(2)} shares short</span>${h>0?` <span class="lg"><i class="ink" style="opacity:.4"></i>Bond alone</span>`:""}</figcaption></figure>
-  <div class="tstats trtiles">${rtTile(f(dn),"if the share falls 30% to ₹70")}${rtTile(f(hdgPL(100,h)),"if it stays at ₹100")}${rtTile(f(up),"if it rises 30% to ₹130")}</div>
+  <div class="tstats trtiles">${rtTile(f(dn),"if the share falls 30% to $70")}${rtTile(f(hdgPL(100,h)),"if it stays at $100")}${rtTile(f(up),"if it rises 30% to $130")}</div>
   <p class="verdict">${verdict}</p>`; }
 function hedgeHTML(p,B){ const h=V4.tr.hdg.h; return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><p>${esc(B.text)}</p>
   <div class="qcrow"><label for="hdg-h">Shares sold short for each bond: <b id="hdgv">${(+h).toFixed(2)}</b></label><input id="hdg-h" type="range" min="0" max="1" step="0.05" value="${h}"></div>
@@ -1711,7 +1711,7 @@ Object.assign(DIAG,{
   thhedge(){ const X=s=>30+340*(s-50)/100, Y=v=>100-v*2.2, pl=fn=>{ const a=[]; for(let s=50;s<=150;s+=4) a.push(`${X(s).toFixed(1)},${Y(fn(s)).toFixed(1)}`); return a.join(" "); };
     let b=`<line x1="30" y1="${Y(0)}" x2="370" y2="${Y(0)}" class="lr"/>`+T(26,Y(0)+4,"0","s","end");
     b+=`<polyline points="${pl(s=>hdgPL(s,0))}" fill="none" class="ln fd" style="stroke-width:2;opacity:.45"/><polyline points="${pl(s=>hdgPL(s,.5))}" fill="none" class="la fd" style="stroke-width:2.8"/>`;
-    b+=T(372,Y(hdgPL(150,0))-6,"bond alone","s","end")+T(372,Y(hdgPL(150,.5))+16,"bond + half a share short","s b a","end")+T(X(50),164,"share ₹50","s")+T(X(100),164,"₹100","s","middle")+T(X(150),164,"₹150","s","end");
+    b+=T(372,Y(hdgPL(150,0))-6,"bond alone","s","end")+T(372,Y(hdgPL(150,.5))+16,"bond + half a share short","s b a","end")+T(X(50),164,"share $50","s")+T(X(100),164,"$100","s","middle")+T(X(150),164,"$150","s","end");
     return svg(170,b); },
   thpnp(){ return rtGridSVG(230,3); },
 });
@@ -1786,16 +1786,16 @@ const TUR_PX=[100,101,99,98,100,102,101,99,97,98,100,101,103,102,100,99,98,100,1
 function turRun(){ const P=TUR_PX, out=[]; let units=[], last=null, stop=null, exited=null, result=0;
   for(let t=0;t<P.length;t++){ if(exited&&exited.t<t) units=[];
     const px=P[t], hi20=t>=20?Math.max(...P.slice(t-20,t)):null, lo10=t>=10?Math.min(...P.slice(t-10,t)):null; let ev="";
-    if(!units.length && !exited && hi20!==null && px>hi20){ units=[px]; last=px; stop=last-2*TUR_N; ev=`Breakout: ₹${px} is above the 20-day high of ₹${hi20}. Buy 1 unit. Stop at ₹${stop}.`; }
-    else if(units.length){ if(px<=stop){ exited={t,px}; ev=`Stop hit at ₹${px}: sell all ${units.length} units.`; }
-      else if(lo10!==null && px<lo10){ exited={t,px}; ev=`₹${px} is below the 10-day low of ₹${lo10}. Sell all ${units.length} units.`; }
-      else if(units.length<4 && px>=last+TUR_N/2){ units.push(px); last=px; stop=+(last-2*TUR_N).toFixed(1); ev=`Up half an N from the last buy: add unit ${units.length} at ₹${px}. Stop moves up to ₹${stop}.`; } }
+    if(!units.length && !exited && hi20!==null && px>hi20){ units=[px]; last=px; stop=last-2*TUR_N; ev=`Breakout: $${px} is above the 20-day high of $${hi20}. Buy 1 unit. Stop at $${stop}.`; }
+    else if(units.length){ if(px<=stop){ exited={t,px}; ev=`Stop hit at $${px}: sell all ${units.length} units.`; }
+      else if(lo10!==null && px<lo10){ exited={t,px}; ev=`$${px} is below the 10-day low of $${lo10}. Sell all ${units.length} units.`; }
+      else if(units.length<4 && px>=last+TUR_N/2){ units.push(px); last=px; stop=+(last-2*TUR_N).toFixed(1); ev=`Up half an N from the last buy: add unit ${units.length} at $${px}. Stop moves up to $${stop}.`; } }
     let open=result; if(units.length){ const ep=exited&&exited.t===t?exited.px:px; open=units.reduce((s,u)=>s+(ep-u)/TUR_N,0); if(exited&&exited.t===t) result=open; }
     out.push({t,px,hi20,lo10,units:units.slice(),stop:units.length&&!exited?stop:null,ev,open,exited:exited?{...exited}:null}); }
   return out; }
 const TUR_R=turRun();
 function turSVG(d){ const W=400,H=200,L=34,R=10,Tp=12,B=22, n=TUR_PX.length, X=t=>L+(W-L-R)*t/(n-1), mn=94, mx=124, Y=v=>Tp+(H-Tp-B)*(mx-v)/(mx-mn);
-  let b=[100,110,120].map(v=>`<line x1="${L}" y1="${Y(v)}" x2="${W-R}" y2="${Y(v)}" class="lr" style="opacity:.35"/>`+T(L-4,Y(v)+3,"₹"+v,"s","end")).join("");
+  let b=[100,110,120].map(v=>`<line x1="${L}" y1="${Y(v)}" x2="${W-R}" y2="${Y(v)}" class="lr" style="opacity:.35"/>`+T(L-4,Y(v)+3,"$"+v,"s","end")).join("");
   const seg=(k,cls,st)=>{ const pts=TUR_R.slice(20,d+1).filter(r=>r[k]!==null).map(r=>`${X(r.t).toFixed(1)},${Y(r[k]).toFixed(1)}`); return pts.length>1?`<polyline points="${pts.join(" ")}" fill="none" class="${cls}" style="${st}"/>`:""; };
   b+=seg("hi20","la","stroke-width:1.2;stroke-dasharray:3 3;opacity:.8")+seg("lo10","ln","stroke-width:1.2;stroke-dasharray:1 3;opacity:.6");
   b+=`<polyline points="${TUR_PX.map((v,t)=>`${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join(" ")}" fill="none" class="ln" style="stroke-width:1.4;opacity:.18"/><polyline points="${TUR_PX.slice(0,d+1).map((v,t)=>`${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join(" ")}" fill="none" class="ln" style="stroke-width:2.2"/>`;
@@ -1804,13 +1804,13 @@ function turSVG(d){ const W=400,H=200,L=34,R=10,Tp=12,B=22, n=TUR_PX.length, X=t
   b+=`<circle cx="${X(d).toFixed(1)}" cy="${Y(r.px).toFixed(1)}" r="4.5" class="acc"/>`+T(X(0),H-6,"day 1","s")+T(X(n-1),H-6,"day "+n,"s","end");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Invented price path with the 20-day high, 10-day low, buys, stop and exit up to day ${d+1}">${b}</svg>`; }
 function turInner(){ const d=Math.max(0,Math.min(TUR_PX.length-1,V4.tr.tur.d)), r=TUR_R[d], ex=r.exited, pct=v=>(v>=0?"+":"−")+Math.abs(v).toFixed(1)+"%";
-  const status = ex ? `Out since day ${ex.t+1}. Result: <b>${pct(r.open)}</b> of the account.` : r.units.length ? `Holding <b>${r.units.length}</b> unit${r.units.length>1?"s":""}, stop at ₹${r.stop}. Open profit: <b>${pct(r.open)}</b> of the account.` : "No position yet. Waiting for a 20-day high.";
+  const status = ex ? `Out since day ${ex.t+1}. Result: <b>${pct(r.open)}</b> of the account.` : r.units.length ? `Holding <b>${r.units.length}</b> unit${r.units.length>1?"s":""}, stop at $${r.stop}. Open profit: <b>${pct(r.open)}</b> of the account.` : "No position yet. Waiting for a 20-day high.";
   const lastEv=[...TUR_R.slice(0,d+1)].reverse().find(x=>x.ev);
   return `<figure class="dg trfig">${turSVG(d)}<figcaption><span class="lg"><i class="la" style="background:var(--accent)"></i>20-day high</span> <span class="lg"><i class="ink" style="opacity:.5"></i>10-day low</span> <span class="lg"><i style="background:var(--due)"></i>Stop / sell</span></figcaption></figure>
   <div class="ldcard"><span class="ldy">${r.ev?"Today":"Last event"+(lastEv?", day "+(lastEv.t+1):"")}</span><p>${esc(r.ev||(lastEv?lastEv.ev:"The first 20 days set the range."))}</p><p class="small">${status}</p></div>
   <div class="bwnav"><button type="button" data-tur="-1" ${d===0?"disabled":""}>‹ Back</button><span></span><button type="button" data-tur="1" ${d>=TUR_PX.length-1?"disabled":""}>Next event ›</button></div>
   ${d>=TUR_R.findIndex(x=>x.exited)&&TUR_R.findIndex(x=>x.exited)>=0?`<p class="verdict">The trend was worth about +28% of the account at its peak on day 47; the rules gave half of it back before selling. That is the price of never selling too early.</p>`:""}`; }
-function turLabel(){ const d=Math.max(0,Math.min(TUR_PX.length-1,V4.tr.tur.d)); return `Day ${d+1} of ${TUR_PX.length}: price ₹${TUR_PX[d]}`; }
+function turLabel(){ const d=Math.max(0,Math.min(TUR_PX.length-1,V4.tr.tur.d)); return `Day ${d+1} of ${TUR_PX.length}: price $${TUR_PX[d]}`; }
 function turtleHTML(p,B){ const d=Math.max(0,Math.min(TUR_PX.length-1,V4.tr.tur.d)); return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><p>${esc(B.text)}</p>
   <div class="qcrow"><label for="tur-day"><b id="turv">${esc(turLabel())}</b></label><input id="tur-day" type="range" min="0" max="${TUR_PX.length-1}" step="1" value="${d}"></div>
   <div id="turBox">${turInner()}</div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
@@ -1818,15 +1818,15 @@ function turStep(dir){ const d=V4.tr.tur.d, evs=TUR_R.filter(x=>x.ev).map(x=>x.t
   if(dir>0){ nd=evs.find(t=>t>d); if(nd===undefined) nd=TUR_PX.length-1; } else { nd=[...evs].reverse().find(t=>t<d); if(nd===undefined) nd=0; }
   V4.tr.tur.d=nd; }
 /* unit calculator */
-function ucOut(){ const U=V4.tr.uc, num=v=>{ const x=gtNum(v); return x===null||x<=0?null:x; }, a=num(U.a), p=num(U.p), n=num(U.n), f=v=>"₹"+Math.round(v).toLocaleString("en-IN");
+function ucOut(){ const U=V4.tr.uc, num=v=>{ const x=gtNum(v); return x===null||x<=0?null:x; }, a=num(U.a), p=num(U.p), n=num(U.n), f=v=>"$"+Math.round(v).toLocaleString("en-US");
   if(a===null||p===null||n===null) return `<p class="small">Enter all three numbers above zero.</p>`;
   const risk=a*0.01, sh=Math.floor(risk/n), cost=sh*p, stopLoss=sh*2*n;
   if(sh<1) return `<p class="verdict">One unit would be less than one share: N is larger than 1% of the account (${f(risk)}).</p>`;
-  return `<div class="tstats trtiles"><div class="stat"><b>${sh.toLocaleString("en-IN")} shares</b><span>one unit: 1% of the account (${f(risk)}) ÷ N (₹${n})</span></div><div class="stat"><b>${f(stopLoss)}</b><span>lost if the 2 N stop is hit: ${(stopLoss/a*100).toFixed(1)}% of the account</span></div>
+  return `<div class="tstats trtiles"><div class="stat"><b>${sh.toLocaleString("en-US")} shares</b><span>one unit: 1% of the account (${f(risk)}) ÷ N ($${n})</span></div><div class="stat"><b>${f(stopLoss)}</b><span>lost if the 2 N stop is hit: ${(stopLoss/a*100).toFixed(1)}% of the account</span></div>
   <div class="stat"><b>${f(cost)}</b><span>to buy one unit: ${(cost/a*100).toFixed(0)}% of the account</span></div><div class="stat"><b>${f(cost*4)}</b><span>to hold four units: ${(cost*4/a*100).toFixed(0)}% of the account</span></div></div>
   ${cost*4>a?`<p class="verdict">Four units would cost more than the whole account. The Turtles traded futures, which need only a deposit, so they could hold positions like this; that borrowed money is also why futures can lose more than you put in.</p>`:`<p class="verdict">The unit is small because the stop is set by volatility: a jumpier share (bigger N) gets fewer shares, so every trade risks about the same.</p>`}`; }
 function unitcalcHTML(p,B){ const U=V4.tr.uc, row=(k,l,ph)=>`<div class="qcrow"><label for="uc-${k}">${l}</label><input id="uc-${k}" type="number" inputmode="decimal" step="any" value="${esc(U[k])}" placeholder="${ph}"></div>`;
-  return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><p>${esc(B.text)}</p><div class="qctool">${row("a","Account size (₹)","1000000")}${row("p","Share price (₹)","500")}${row("n","N: average daily move (₹)","20")}</div><div id="ucOut">${ucOut()}</div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
+  return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><p>${esc(B.text)}</p><div class="qctool">${row("a","Account size ($)","1000000")}${row("p","Share price ($)","500")}${row("n","N: average daily move ($)","20")}</div><div id="ucOut">${ucOut()}</div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
 Object.assign(DIAG,{
   rdstake(){ const k=300/1600; let b=`<rect x="50" y="40" width="${1200*k}" height="46" rx="8" class="soft pp"/><rect x="${50+1200*k}" y="40" width="${400*k}" height="46" rx="8" class="acc pp" ${delay(1)}/>`;
     b+=T(50+600*k,68,"$1,200: exchange seat","s b","middle")+T(50+1400*k,68,"$400","b w","middle")+T(50,28,"$1,600 borrowed from his family","s b")+T(50+1400*k,108,"left to trade","s b a","middle");

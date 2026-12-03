@@ -2,7 +2,7 @@
 
 > Bought 104 shares at $1 or less as war broke out in 1939, and only four became worthless: buying at maximum pessimism.
 
-Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-12-02
+Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-12-03
 
 ## Core idea
 
