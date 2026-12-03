@@ -12265,6 +12265,215 @@ You are here (Today)
 
 ---
 
+## From the First Tool to You
+
+Web page: https://alienspacex.com/technology/
+
+A free scrolling timeline of technology: stone tools, fire, the wheel, writing, printing, steam, computers, the internet, smartphones, bitcoin and AI.
+
+1. Stone and fire
+The first stone tools (3.3 million years ago)
+ Someone struck one rock with another and kept the sharp flakes. These heavy, crude tools from Lomekwi in Kenya are the oldest technology found so far: an edge that teeth and nails could not give.
+Cutting tools that caught on (2.6 million years ago)
+ Early humans in Ethiopia began knocking sharp flakes off pebbles as a habit, to cut meat and crack bones for marrow. This simple kit, called Oldowan, stayed in use for more than a million years.
+The hand axe (1.76 million years ago)
+ A teardrop-shaped stone, worked carefully on both sides. To make one you must picture the finished tool hidden inside a raw rock. The design was so good it lasted over a million years, from Africa to India and Europe.
+Taming fire (About 1 million years ago)
+ Ash and burned bones deep inside Wonderwerk Cave in South Africa suggest humans were using fire about a million years ago. Fire gave warmth, light, safety from animals, and cooked food that is easier to chew and digest.
+Making fire on demand (About 400,000 years ago)
+ At Barnham in eastern England, people struck flint against iron pyrite to make sparks, and lit fires again and again in the same spot. It is the oldest clear evidence of humans making fire, not just borrowing it.
+The spear (About 200,000 years ago)
+ Long, balanced wooden spears, shaped from spruce and pine, lay next to the bones of hunted horses at Schöningen in Germany. Hunting big animals with spears takes planning and teamwork.
+The bow and arrow (About 64,000 years ago)
+ Tiny stone points from Sibudu Cave in South Africa carry the damage that arrows get when they hit, and traces of glue. Now a hunter could strike from a safe distance.
+The sewing needle (About 40,000 years ago)
+ Bone needles with eyes let people sew close-fitting, layered clothes. That made it possible to live through the ice-age cold of Siberia, and later to walk into the Americas.
+Pottery (About 20,000 years ago)
+ Pieces of clay pots from Xianrendong Cave in China are about 20,000 years old. Hunter-gatherers made them to cook and store food, more than 10,000 years before farming.
+2. Farms, metal and writing
+Farming begins (About 9500 BCE)
+ In the Fertile Crescent of the Middle East, people began sowing wheat and barley and herding sheep and goats. Farming was invented separately in at least half a dozen places, including China (rice and millet) and Mexico (maize).
+Melting metal (About 5000 BCE)
+ People learned to melt copper out of green rocks in very hot charcoal fires. Metal could be poured, shaped and sharpened again. Mixing in tin made bronze, much harder, by about 3300 BCE.
+The wheel (About 3500 BCE)
+ The potter's wheel came first, in Mesopotamia. Wheels on carts appear around 3500 BCE, from Poland to Mesopotamia, within a few centuries. The hard part was not the round wheel but the axle that fits it exactly.
+Writing (About 3200 BCE)
+ In Sumer, in today's Iraq, accountants pressed wedge shapes into wet clay to record grain, beer and debts. Writing began as bookkeeping. Within a few centuries it carried laws, letters and stories.
+Iron (About 1200 BCE)
+ Iron ore is everywhere, but iron needs hotter fires and a lot of hammering. Once smiths mastered it, cheap iron tools and ploughs spread widely, and the Iron Age began.
+Coins (About 600 BCE)
+ In Lydia, in today's Turkey, lumps of a natural gold-silver mix were stamped with a lion's head to guarantee their weight. Trust was built into the metal, and trade became far easier.
+3. Clever machines of the old world
+The Antikythera mechanism (About 100 BCE)
+ A shoebox-sized bronze machine with at least 30 interlocking gears, found in a Greek shipwreck. Turn its handle and it showed where the Sun and Moon would be, predicted eclipses, and even counted down to the Olympic Games.
+Paper (105 CE)
+ Cai Lun, an official at the Han court in China, presented a recipe for paper made from tree bark, hemp, rags and old fishing nets. Light and cheap, paper slowly spread west along the Silk Road and reached Europe about 1,000 years later.
+Zero, as a number (628 CE)
+ The Indian mathematician Brahmagupta wrote down rules for calculating with zero, including negative numbers. India's ten digits with place value made arithmetic simple. Arab scholars carried them west, so today we call them Arabic numerals.
+Gunpowder (About 850 CE)
+ Chinese alchemists hunting for a potion of long life mixed saltpetre, sulphur and charcoal and found the opposite: an explosive. It changed warfare and mining, and later lifted the first rockets.
+Movable type (About 1040)
+ Bi Sheng, a Chinese commoner, made single characters from baked clay, arranged them to print a page, then reused them. It was printing with reusable letters, 400 years before Gutenberg.
+The magnetic compass (1088)
+ Shen Kuo described a magnetised needle that points north. Within decades Chinese sailors used it to steer when clouds hid the stars. Arab and European ships had compasses by around 1200.
+Eyeglasses (About 1286)
+ Near Pisa in Italy, someone set two magnifying lenses in a frame. Scholars, scribes and craftsmen could keep reading and working into old age.
+4. Printing and new ways of seeing
+Gutenberg's printing press (About 1440)
+ In Mainz, Johannes Gutenberg brought together metal letters cast in moulds, oil-based ink and a press like those used for wine. Within 50 years Europe's presses had printed millions of books. Ideas could now spread faster than anyone could stop them.
+Double-entry bookkeeping (1494)
+ Luca Pacioli printed the first textbook on double-entry bookkeeping: every amount is written twice, as a debit and a credit, so mistakes stand out. It became the operating system of business.
+Shares anyone could buy (1602)
+ The Dutch East India Company (VOC) sold shares to the public, and traders in Amsterdam began buying and selling them every day. For the first time, ordinary people could own a slice of a giant business, and sell it on.
+The telescope (1608 to 1610)
+ Dutch spectacle makers put two lenses in a tube in 1608. A year later Galileo built a better one, turned it to the sky, and saw mountains on the Moon and four moons circling Jupiter. Earth was not the centre of everything.
+A machine that adds (1642)
+ Aged 19, Blaise Pascal built a box of gears that could add and subtract, to help his father with tax sums. It was among the first calculators ever sold, though few were: it was costly and delicate.
+The microscope finds hidden life (1676)
+ Antonie van Leeuwenhoek, a Dutch cloth merchant, ground tiny lenses that magnified more than 200 times. In a drop of water he saw swarms of 'little animals': bacteria and other microbes.
+Binary: everything in 0 and 1 (1703)
+ Gottfried Leibniz showed how any number can be written with just two digits, 0 and 1. He was delighted that the ancient Chinese I Ching used broken and unbroken lines in a similar way. Every computer today thinks in binary.
+5. Steam, steel and a computer on paper
+The steam engine (1712)
+ Thomas Newcomen built an engine that used steam and air pressure to pump water out of coal mines. It wasted fuel, but for the first time a machine turned heat into useful work, anywhere, day and night.
+Watt's better engine (1769)
+ James Watt added a separate condenser, so the cylinder no longer had to be cooled and reheated on every stroke. His engines burned far less coal. With his partner Matthew Boulton, steam power spread to mills, factories, ships and trains.
+The first vaccine (1796)
+ Edward Jenner noticed that milkmaids who caught mild cowpox did not catch deadly smallpox. He tested the idea on a boy, and it worked. Vaccination went on to wipe smallpox off the planet in 1980.
+Punched cards (1804)
+ Joseph-Marie Jacquard's loom read a chain of cards with holes punched in them. Each card told the threads what to do, so the loom could weave any pattern by itself. It was a program, stored on cards.
+The railway (1825 to 1830)
+ England's Stockton and Darlington Railway carried passengers behind a steam locomotive in 1825; in 1830 the Liverpool and Manchester line ran entirely on steam. Journeys of days became hours. Standard time zones were later invented to keep timetables straight.
+Babbage's Analytical Engine (1837)
+ Charles Babbage designed a steam-powered machine that would read instructions from punched cards, hold numbers in a memory he called the 'store', and calculate in a 'mill'. It had the parts of a modern computer, a hundred years early. It was never finished.
+The first computer program (1843)
+ Ada Lovelace translated an article about Babbage's engine and added notes three times longer, including step-by-step instructions for it to work out a series called Bernoulli numbers. She also saw that such a machine could handle music or letters, not just numbers.
+The telegraph (1844)
+ Samuel Morse sent 'What hath God wrought' along a wire from Washington to Baltimore, in dots and dashes. Within 22 years a cable crossed the Atlantic. News, prices and orders that had travelled at the speed of a ship now moved at the speed of electricity.
+Anaesthesia (1846)
+ In Boston, William Morton put a patient to sleep with ether while a surgeon removed a lump from his neck. The patient felt no pain. Surgery stopped being a race against screams.
+Cheap steel (1856)
+ Henry Bessemer blew air through molten iron to burn out the impurities, making steel in minutes instead of days. Cheap steel built railways, bridges, ships and skyscrapers.
+The telephone (1876)
+ Alexander Graham Bell patented the telephone and called his assistant with the first words: 'Mr Watson, come here, I want to see you.' Voices, not just dots and dashes, could travel along wires.
+The light bulb (1879)
+ Joseph Swan in England and Thomas Edison in the US both made glowing filament bulbs. Edison's team tested thousands of materials to find a filament that lasted. The night became usable time.
+6. The electric age
+The power station (1882)
+ Edison's Pearl Street Station in New York began selling electricity to its first few dozen customers. Within 50 years, electric light, motors and appliances reached most homes in rich countries.
+The motor car (1886)
+ Carl Benz patented a three-wheeled car with a petrol engine. In 1888 his wife Bertha drove it 106 km to her mother's house without telling him: the first long car journey, and proof it worked.
+X-rays (1895)
+ Wilhelm Röntgen noticed a screen glowing across his darkened lab and found invisible rays that pass through flesh but not bone. Within months, doctors were using them to find bullets and broken bones.
+Radio across the ocean (1901)
+ Guglielmo Marconi heard the letter S, three dots, sent by radio from Cornwall in England to Newfoundland in Canada. No wire crossed the Atlantic.
+Powered flight (17 December 1903)
+ At Kitty Hawk, Orville Wright flew for 12 seconds and 37 metres. The brothers' real breakthrough was control: they worked out how to steer and balance in all three directions. Sixty-six years later, people walked on the Moon.
+The moving assembly line (1913)
+ Henry Ford's factory moved each car past the workers instead of the workers around the car. Building a Model T fell from about 12 hours to about 1.5. Prices fell so far that his own workers could afford one.
+Penicillin (1928)
+ Alexander Fleming came back from holiday to find that a mould had killed the bacteria on one of his dishes. More than ten years later Howard Florey, Ernst Chain and Norman Heatley in Oxford turned it into a medicine. Infections that used to kill became curable.
+Turing's universal machine (1936)
+ Alan Turing, aged 24, imagined a simple machine that reads and writes symbols on a tape, and proved that one such machine can copy any other if given the right instructions. One machine, endless programs: that is the idea behind every computer.
+Electronic computers (1944 to 1945)
+ At Bletchley Park, the Colossus machines helped break German codes from 1944. In 1945 the US finished ENIAC: about 18,000 glowing vacuum tubes, 27 tonnes, and 5,000 additions a second.
+7. The silicon age
+The transistor (December 1947)
+ At Bell Labs, John Bardeen and Walter Brattain made a tiny switch from a crystal of germanium; William Shockley soon improved it. A transistor does the job of a fragile vacuum tube but is smaller, cooler, and almost never wears out. It is the brick of every chip.
+Computer memory (1953 onwards)
+ Early computers forgot quickly. At MIT, Jay Forrester's team threaded tiny magnetic rings on wires; each ring held one bit, a 0 or a 1, even with the power off. In 1966 Robert Dennard invented memory on a chip (DRAM), and in the 1980s Fujio Masuoka at Toshiba invented flash memory, now in every phone.
+Sputnik (October 1957)
+ The Soviet Union launched a beeping metal ball the size of a beach ball into orbit. The shock started the space race. The US answer included NASA and a research agency, ARPA, which later built the first version of the internet.
+The chip (1958 to 1959)
+ Jack Kilby at Texas Instruments put several parts on one sliver of germanium. Months later Robert Noyce at Fairchild made them flat on silicon, wired together inside the chip itself, ready to mass-produce. Silicon is made from sand: the commonest stuff on Earth became the brain of every machine.
+Moore's law (1965)
+ Gordon Moore noticed that the number of transistors on a chip was doubling every year (he later said every two years) and predicted it would continue. It did, for more than 50 years.
+The first internet message (29 October 1969)
+ A student at UCLA tried to type LOGIN to a computer at Stanford, over a new network called ARPANET. It crashed after two letters, so the first message ever sent was 'LO'.
+The microprocessor (November 1971)
+ Intel's 4004 put a whole computer processor on one chip the size of a fingernail, first made for a Japanese calculator company, Busicom. Now any machine could be given a small brain: cars, washing machines, phones.
+The first mobile phone call (3 April 1973)
+ On a New York street, Martin Cooper of Motorola called his rival at Bell Labs on a handheld phone weighing about 1.1 kg. Its battery gave about 30 minutes of talk and took 10 hours to charge.
+The personal computer (1977 to 1981)
+ The Apple II, with colour graphics, went on sale in 1977 alongside other home machines. The spreadsheet program VisiCalc (1979) gave businesses a reason to buy one, and IBM's PC in 1981 made them normal in offices.
+IVF: life begun in a lab dish (25 July 1978)
+ Louise Brown was born in England, the first baby conceived outside the body, by in vitro fertilisation. More than 12 million babies have since been born this way.
+8. The connected world
+The World Wide Web (1989 to 1991)
+ At CERN in Switzerland, Tim Berners-Lee proposed pages linked to each other that anyone could read with a browser. He gave it away free, with no patent. The first website opened in 1991; today there are over a billion, most of them inactive.
+Shopping and searching online (1995 to 1998)
+ Amazon and eBay began selling online in 1995. In 1998 Google ranked web pages by counting the links pointing to them, like votes. Finding anything, and buying almost anything, moved to the screen.
+Reading the human genome (2003)
+ An international team finished reading the 3 billion letters of human DNA, after 13 years and about $3 billion. Today a genome can be read in about a day for a few hundred dollars.
+The smartphone (January 2007)
+ Steve Jobs showed the iPhone: a phone, a music player and an internet device in one, controlled by touch. Android phones followed in 2008. More than half the world's people now use a smartphone.
+Bitcoin and the blockchain (2008 to 2009)
+ Weeks after the 2008 crash, someone calling themselves Satoshi Nakamoto published a nine-page plan for digital money with no bank in the middle. Bitcoin's first block, created on 3 January 2009, carried a newspaper headline about a second bank bailout. A 'blockchain' is a shared ledger that thousands of computers keep and check.
+9. Machines that learn
+Deep learning wakes up (2012)
+ A neural network called AlexNet, trained on gaming graphics chips, recognised objects in photos far better than any program before it. Neural networks, an old idea inspired by brain cells, finally had enough data and computing power to work.
+CRISPR: editing genes (2012)
+ Jennifer Doudna and Emmanuelle Charpentier showed that a bacterial defence system, CRISPR-Cas9, can be programmed to cut DNA at an exact spot, like find-and-replace for genes. In 2023 the first CRISPR medicine was approved, for sickle cell disease.
+A rocket lands itself (21 December 2015)
+ A SpaceX Falcon 9 booster launched satellites, then flew back and landed upright. Reusing rockets, like reusing aeroplanes, has since cut the cost of reaching orbit many times over.
+AlphaGo (March 2016)
+ The board game Go has more possible positions than there are atoms in the universe. DeepMind's AlphaGo beat champion Lee Sedol 4 games to 1 in Seoul. Its 37th move in game two looked like a mistake to experts, then won.
+Instant payments for a billion people (April 2016)
+ India's Unified Payments Interface (UPI) lets anyone send money from a phone in seconds, free, with just a QR code or a phone number. In 2026 it handled more than 20 billion payments a month, from street stalls to big shops.
+The Transformer (June 2017)
+ Eight Google researchers published 'Attention Is All You Need', a new design for neural networks that looks at all the words in a passage at once. It made training on vast amounts of text practical. The T in ChatGPT stands for Transformer.
+AlphaFold (November 2020)
+ Proteins are the machines of life, and their shape decides what they do. Working out a single shape could take years. DeepMind's AlphaFold predicted shapes from the DNA code in minutes, then released predictions for about 200 million proteins.
+mRNA vaccines (December 2020)
+ Within a year of a new virus appearing, vaccines that teach our cells to make one harmless piece of it were approved and given to millions. Decades of quiet research made the speed possible.
+ChatGPT (30 November 2022)
+ OpenAI released a chatbot built on a large language model. It reached an estimated 100 million users in about two months, then the fastest take-up of any consumer app. Talking to a computer in ordinary words became normal.
+Pig kidneys and brain chips (2024 to 2026)
+ In 2024 surgeons in Boston put a gene-edited pig kidney into a living patient; in 2025 formal trials began, and pig kidneys kept two patients alive until human kidneys could be found. Brain implants now let paralysed people move a cursor and type by thought.
+AI wins gold at the Maths Olympiad (July 2025)
+ AI systems from Google DeepMind and OpenAI each solved 5 of 6 problems at the International Mathematical Olympiad, a gold-medal score, writing their proofs in plain language. A year earlier, the best AI needed the problems translated into a special computer language.
+Quantum computers start to count (2025 to 2026)
+ Quantum computers use the strange rules of the very small to explore many possibilities at once. In October 2025 Google reported the first 'verifiable quantum advantage', and in July 2026 IBM and the University of Chicago ran 70 error-protected qubits on a problem ordinary computers cannot practically solve. Everyday uses are still years away.
+You are here (Today)
+ AI agents now write software and carry out research tasks for hours on their own; the length of task they can finish has been doubling roughly every seven months since 2019. Robotaxis give hundreds of thousands of paid rides a week in US and Chinese cities. Astronauts flew around the Moon in April 2026.
+10. Tomorrow
+AI that does a week's work on its own (Around 2028 to 2030)
+ If the measured trend holds, AI agents could finish tasks that take a skilled person a full working week before 2030. Many office jobs would change: people would direct teams of AI helpers instead of doing every step themselves.
+Fusion power on the grid (2028 to early 2030s)
+ Fusion powers the Sun. Companies are building pilot plants that aim to send fusion electricity to the grid: Helion promises power to Microsoft by 2028, and Commonwealth Fusion Systems plans a 400-megawatt plant in Virginia in the early 2030s.
+Spare organs and artificial wombs (2030s)
+ Pig kidneys may be approved for people within five to ten years, experts say. Artificial wombs are being designed for babies born far too early: not to grow a baby from scratch, but to let a tiny baby keep developing in fluid, as if still inside its mother.
+Robots everywhere (By the mid-2030s)
+ Driverless taxis already work in a few dozen cities. By the mid-2030s they may be ordinary in many more, and humanoid robots may do repetitive work in warehouses and factories. A robot that tidies a messy home is a much harder problem.
+A base on the Moon (2030s)
+ NASA's Artemis programme aims to land astronauts near the Moon's south pole, and China plans its own research station there in the 2030s. Ice in dark craters could give water, air and even rocket fuel.
+Humans on Mars (Late 2030s to 2040s)
+ SpaceX wants to send uncrewed Starships first and crews later; NASA's own plans point to the late 2030s or after. The trip takes about six months each way, and refuelling a ship in orbit, which the plan needs, had not yet been shown by late 2026.
+Medicine that repairs (2040s)
+ Gene editing, lab-grown tissue and brain implants could make many of today's incurable conditions treatable. Average life expectancy, 32 years in 1900 and 73 today, may keep climbing. Slowing ageing itself is far less certain.
+Machines that out-think us? (2047?)
+ In a 2023 survey of 2,778 AI researchers, the middle guess for when machines could beat humans at every task was 2047, with huge disagreement. Some lab leaders say much sooner; others say much later, or never. Keeping such systems safe, honest and fair is one of the great questions of this century.
+A probe to another star (Later this century)
+ The Breakthrough Starshot idea: wafer-thin probes on light sails, pushed by giant lasers to a fifth of the speed of light, reaching our nearest star system, Alpha Centauri, in about 20 years.
+A species of many worlds (Centuries from now)
+ If the pattern holds, each tool will keep building the next one, faster. People might live across the Solar System, and our machines may travel to the stars long before we do. Whatever we become, it started with a sharp stone.
+
+### Questions people ask
+
+**What was the first technology?** Stone tools. The oldest known, from Lomekwi in Kenya, are about 3.3 million years old, older than any fossil of our own genus. People were using fire about a million years ago and making it on demand by about 400,000 years ago.
+
+**Who invented the computer?** No single person. Charles Babbage designed a general-purpose computer in the 1830s, Ada Lovelace wrote the first program for it in 1843, Alan Turing described the universal computer in 1936, and the first electronic computers, Colossus and ENIAC, ran in 1944 and 1945.
+
+**When was the internet invented?** The first message on ARPANET, the internet's ancestor, was sent on 29 October 1969. The rules the internet still uses, TCP/IP, were designed in 1974, and Tim Berners-Lee's World Wide Web opened to the public in 1991.
+
+**What is Moore's law?** Gordon Moore's 1965 observation that the number of transistors on a chip doubles regularly, roughly every two years. It held for more than 50 years: from 2,300 transistors on the first microprocessor in 1971 to 208 billion on an AI chip in 2024.
+
+**When was Bitcoin created?** Its design was published on 31 October 2008 by someone using the name Satoshi Nakamoto, whose real identity is still unknown. The first block was created on 3 January 2009.
+
+**When will AI be smarter than humans?** Nobody knows. In a 2023 survey of 2,778 AI researchers, the middle estimate for machines beating humans at every task was 2047, with huge disagreement in both directions.
+
+---
+
 ## Economics: The Lemonade Stand
 
 Web page: https://alienspacex.com/economics/

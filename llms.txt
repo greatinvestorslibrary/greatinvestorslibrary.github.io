@@ -13,6 +13,7 @@ Every summary is written in the site's own words; exact quotations are short and
 - [How Markets Work](https://alienspacex.com/economics/markets/): supply and demand, opportunity cost and comparative advantage, competition and moats, booms and busts in India and the US since 1975, and Mr. Market
 - [From the Big Bang to You](https://alienspacex.com/space/): 13.8 billion years of cosmic history in one scroll
 - [From the First Cell to You](https://alienspacex.com/evolution/): the story of life and human evolution
+- [From the First Tool to You](https://alienspacex.com/technology/): 3.3 million years of technology, from stone tools to AI, with a clearly marked forecast
 - [All pages](https://alienspacex.com/library.html): every investor and every big idea, as plain text pages
 
 ## For AI agents
