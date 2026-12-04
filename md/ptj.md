@@ -2,7 +2,7 @@
 
 > The accounts he ran lost 60 to 70% on one cotton trade in 1979. He rebuilt his rules around defence; in the 1987 crash year his flagship fund reported 125.9% after fees.
 
-Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a professional trader who uses futures, leverage and derivatives. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 

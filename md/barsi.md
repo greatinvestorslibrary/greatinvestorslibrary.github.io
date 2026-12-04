@@ -2,7 +2,7 @@
 
 > From shoeshine boy in São Paulo to Brazil's biggest individual investor, built one dividend share at a time.
 
-Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 

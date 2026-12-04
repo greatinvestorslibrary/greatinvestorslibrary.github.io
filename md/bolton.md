@@ -2,7 +2,7 @@
 
 > £1,000 in his Fidelity fund grew to about £147,000 over 28 years, by buying good companies the crowd had given up on.
 
-Source page: https://alienspacex.com/bolton.html · Section: the United Kingdom · Updated 2026-12-03
+Source page: https://alienspacex.com/bolton.html · Section: the United Kingdom · Updated 2026-12-04
 
 ## Core idea
 

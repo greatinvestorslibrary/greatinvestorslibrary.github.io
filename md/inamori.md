@@ -2,7 +2,7 @@
 
 > Founded Kyocera at 27 and ran it as small teams that each knew their own profit. At 78, he rescued Japan Airlines without pay.
 
-Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 

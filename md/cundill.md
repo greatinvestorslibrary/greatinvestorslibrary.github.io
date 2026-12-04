@@ -2,7 +2,7 @@
 
 > The Indiana Jones of Canadian money: read Graham on a plane in 1973, then hunted the world for shares selling below their liquidation value.
 
-Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
