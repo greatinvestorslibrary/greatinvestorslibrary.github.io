@@ -1343,6 +1343,8 @@ figure.heroviz.wart{padding-bottom:10px}
 .sect2 .mm .mmxi a{padding:11px 16px 11px 28px;font-size:.94rem}
 .sect2 .mm .mmxi a+a{border-top:1px solid var(--rule)}
 
+.fbnote{margin:10px 0 14px;font-size:.85rem;line-height:1.7;color:var(--muted);text-align:center}.fbnote a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}.fbnote .xi{vertical-align:-1px;margin-left:2px}
+
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
    stars and soft nebula tints. In dark mode it keeps the night sky, so it always matches the other pages. */

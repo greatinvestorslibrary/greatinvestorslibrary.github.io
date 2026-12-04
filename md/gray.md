@@ -2,7 +2,7 @@
 
 > Built South Africa's biggest private fund firm and Orbis, then gave his control to charity. Earlier, his Fidelity fund rose 10% in the 1962 crash.
 
-Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 

@@ -2327,7 +2327,7 @@ function homeHTML(){ const total=INV.reduce((s,pid)=>s+(PACKS[pid].nN!=null&&!Ob
     ${C.picks.map(x=>pick(...x)).join("")}
   </nav>
   ${SHROW}
-  <p class="hlinks"><a href="#journey">About me</a><span>·</span><a href="#about">About this site</a></p>
+  <p class="hlinks"><a href="#journey">About me</a><span>·</span><a href="#about">About this site</a></p><p class="fbnote">Suggestions and brickbats welcome<br><a href="https://x.com/sunnylifer" target="_blank" rel="me noopener">@sunnylifer on X <svg class="xi" viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.6l-5.2-6.8L5.2 22H2l7.8-8.9L1.5 2h6.7l4.7 6.2zm-1.2 18h1.8L7.4 3.9H5.5z"/></svg></a></p>
   <p class="fpriv"><svg class="flk" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>No&nbsp;cookies · No&nbsp;sign-up · No&nbsp;ads · Nothing&nbsp;sold.</b> <a href="#privacy">How we count visits</a></p><p class="hdisc">A free study guide, for education only. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator.</p>
   </div>`; }
 
@@ -2622,7 +2622,7 @@ function journeyPage(){ const h=J.hero;
     sec("read","Please read","",()=>`<div class="disc">${J.disclaimer.map(d=>`<p>${esc(d)}</p>`).join("")}</div>`),
   ];
   return topbar("About me")+`<div class="wrap"><div class="phero"><span class="ava big a-journey">✎</span><h1>${esc(h.title)}</h1><p class="hook">${esc(h.sub)}</p></div>
-    ${renderSecs(V4.secs)}<p class="jx">If you'd like new pages as they come out, I post them on X: <a href="https://x.com/sunnylifer" target="_blank" rel="me noopener">@sunnylifer</a></p><nav class="nextp"><a href="#buffett"><small>Next</small>Warren Buffett ›</a><a class="ghost" href="#">‹ Back to the library</a></nav>${footNote()}</div>`; }
+    ${renderSecs(V4.secs)}<p class="jx">If you'd like new pages as they come out, I post them on X: <a href="https://x.com/sunnylifer" target="_blank" rel="me noopener">@sunnylifer</a>. Suggestions and brickbats are welcome there too.</p><nav class="nextp"><a href="#buffett"><small>Next</small>Warren Buffett ›</a><a class="ghost" href="#">‹ Back to the library</a></nav>${footNote()}</div>`; }
 
 /* ---------- about ---------- */
 function aboutPage(){

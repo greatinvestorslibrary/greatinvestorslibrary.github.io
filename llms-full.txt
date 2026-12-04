@@ -1,12 +1,12 @@
 # The Alien's Guide to Earth: full text of every investor, trader and business leader page, plus Space, Evolution and Economics
 
-Site: https://alienspacex.com · Updated 2026-12-03 · Education only, not advice. Text is CC BY 4.0; please cite the page URL.
+Site: https://alienspacex.com · Updated 2026-12-04 · Education only, not advice. Text is CC BY 4.0; please cite the page URL.
 
 # Warren Buffett
 
 > Ran Berkshire Hathaway for sixty years and explained every decision in a yearly letter to its owners.
 
-Source page: https://alienspacex.com/buffett.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/buffett.html · Section: the United States · Updated 2026-12-04
 
 **In memory (1930 – 2026).** Warren Buffett died peacefully on 1 December 2026, aged 96. He wrote to Berkshire's owners as partners, in plain words, and owned his mistakes as openly as his successes. Millions of people learned to invest from his letters. This page keeps his ideas as he explained them. Source: Berkshire Hathaway's announcement, 1 December 2026, https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus
 
@@ -335,7 +335,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/buf
 
 > Buffett's partner for over four decades and the master of mental models: ask what would make you fail, then avoid it.
 
-Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/munger.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -639,7 +639,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mun
 
 > Averaged 29.2% a year at Fidelity's Magellan Fund, about double the S&P 500, then taught ordinary people to find stocks his way.
 
-Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -875,7 +875,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/lyn
 
 > The father of value investing and Buffett's teacher. The 1929 crash nearly wiped him out, so he wrote rules for never being ruined.
 
-Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -1055,7 +1055,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/gra
 
 > Bought Motorola in 1955 and still owned it when he died in 2004: the investor Buffett said made him “15% Fisher”.
 
-Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -1263,7 +1263,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/fis
 
 > Bought 104 shares at $1 or less as war broke out in 1939, and only four became worthless: buying at maximum pessimism.
 
-Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/templeton.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -1456,7 +1456,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/tem
 
 > Critics called his first index fund “Bogle's folly”. Buffett later said he deserved a statue for helping American investors.
 
-Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/bogle.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -1636,7 +1636,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bog
 
 > The Oaktree co-founder whose memos Buffett said he opened first: risk, market cycles and second-level thinking, in plain words.
 
-Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -1813,7 +1813,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mar
 
 > His book Margin of Safety had a first print of 5,000; used copies later sold for over $1,000. His first rule: avoid losing money.
 
-Source page: https://alienspacex.com/klarman.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/klarman.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -1988,7 +1988,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kla
 
 > Beat the market for 47 years with no college degree, no company visits and no inside talk: just cheap shares, about a hundred at a time.
 
-Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
@@ -2163,7 +2163,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/sch
 
 > £1,000 in his Fidelity fund grew to about £147,000 over 28 years, by buying good companies the crowd had given up on.
 
-Source page: https://alienspacex.com/bolton.html · Section: the United Kingdom · Updated 2026-12-03
+Source page: https://alienspacex.com/bolton.html · Section: the United Kingdom · Updated 2026-12-04
 
 ## Core idea
 
@@ -2339,7 +2339,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bol
 
 > Sacked in 1992 for exposing creative accounting, he built Fundsmith on three rules: buy good companies, don't overpay, do nothing.
 
-Source page: https://alienspacex.com/smith.html · Section: the United Kingdom · Updated 2026-12-03
+Source page: https://alienspacex.com/smith.html · Section: the United Kingdom · Updated 2026-12-04
 
 ## Core idea
 
@@ -2509,7 +2509,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/smi
 
 > The 20th century's most famous economist failed at forecasting markets, then picked a few cheap shares and averaged 16% a year to the UK market's 10.4%.
 
-Source page: https://alienspacex.com/keynes.html · Section: the United Kingdom · Updated 2026-12-03
+Source page: https://alienspacex.com/keynes.html · Section: the United Kingdom · Updated 2026-12-04
 
 ## Core idea
 
@@ -2684,7 +2684,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/key
 
 > The only outside manager Charlie Munger said he ever invested with: Li Lu reached America in 1989 with little money and less English.
 
-Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-03
+Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-04
 
 ## Core idea
 
@@ -2887,7 +2887,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/lil
 
 > Built the companies behind OPPO and vivo, paid $620,100 for lunch with Buffett, and keeps a list of things he will never do.
 
-Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-03
+Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-04
 
 ## Core idea
 
@@ -3093,7 +3093,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/dua
 
 > Three questions run his whole method: why is it cheap, why is it good, why buy now? He built Gaoyi past ¥100 billion on them.
 
-Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-03
+Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-04
 
 ## Core idea
 
@@ -3296,7 +3296,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/qiu
 
 > Started Hillhouse with $20 million from Yale; by 2020 it had made Yale about $2.4 billion. An early backer of Tencent and JD.com.
 
-Source page: https://alienspacex.com/zhanglei.html · Section: China · Updated 2026-12-03
+Source page: https://alienspacex.com/zhanglei.html · Section: China · Updated 2026-12-04
 
 ## Core idea
 
@@ -3494,7 +3494,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/zha
 
 > India's original value investor: bought Gillette's Indian arm at ₹16, jogged 7 km a day, and taught Parag Parikh and Radhakishan Damani.
 
-Source page: https://alienspacex.com/sampat.html · Section: India · Updated 2026-12-03
+Source page: https://alienspacex.com/sampat.html · Section: India · Updated 2026-12-04
 
 ## Core idea
 
@@ -3676,7 +3676,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/sam
 
 > India's pioneer of behavioural finance: told clients to sell tech shares in 1999, then launched a fund with one scheme and his own money in it.
 
-Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-03
+Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-04
 
 ## Core idea
 
@@ -3868,7 +3868,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/par
 
 > Dalal Street's famous bear turned patient investor, then built DMart from two stores to 365, owning its shops and paying suppliers fast.
 
-Source page: https://alienspacex.com/damani.html · Section: India · Updated 2026-12-03
+Source page: https://alienspacex.com/damani.html · Section: India · Updated 2026-12-04
 
 ## Core idea
 
@@ -4046,7 +4046,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/dam
 
 > Saved a quarter of every pay cheque from age 25 and invested it. The poor farmer's son grew rich, then gave almost all of it away.
 
-Source page: https://alienspacex.com/honda.html · Section: Japan · Updated 2026-12-03
+Source page: https://alienspacex.com/honda.html · Section: Japan · Updated 2026-12-04
 
 ## Core idea
 
@@ -4229,7 +4229,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/hon
 
 > Made Japan's favourite baby biscuit, then quietly owned slices of over a hundred companies, tending each like a field.
 
-Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-03
+Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-04
 
 ## Core idea
 
@@ -4421,7 +4421,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/tak
 
 > Founded Japan's first independent fund company in 1999 and kept preaching patience for decades, when few in Japan would listen.
 
-Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-12-03
+Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-12-04
 
 ## Core idea
 
@@ -4607,7 +4607,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/saw
 
 > Called Canada's Warren Buffett: arrived from Hyderabad with almost no money and grew Fairfax's book value about 18.7% a year for 40 years.
 
-Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
@@ -4796,7 +4796,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/wat
 
 > Taught himself from Peter Lynch and Buffett's letters, then beat Spain's market for 21 years and kept going through his worst ones.
 
-Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
@@ -4978,7 +4978,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/par
 
 > Rich twice, broke in between: the speculator who taught Germany how crowds move markets.
 
-Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
@@ -5165,7 +5165,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kos
 
 > The Indiana Jones of Canadian money: read Graham on a plane in 1973, then hunted the world for shares selling below their liquidation value.
 
-Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
@@ -5351,7 +5351,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/cun
 
 > From shoeshine boy in São Paulo to Brazil's biggest individual investor, built one dividend share at a time.
 
-Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
@@ -5537,7 +5537,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bar
 
 > Built South Africa's biggest private fund firm and Orbis, then gave his control to charity. Earlier, his Fidelity fund rose 10% in the 1962 crash.
 
-Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
@@ -5713,7 +5713,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/gra
 
 > Asia's Warren Buffett: sold pineapples as a boy in Penang, spent 17 years as a journalist, then built Value Partners from under US$5 million.
 
-Source page: https://alienspacex.com/cheah.html · Section: the wider world · Updated 2026-12-03
+Source page: https://alienspacex.com/cheah.html · Section: the wider world · Updated 2026-12-04
 
 ## Core idea
 
@@ -5894,7 +5894,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/che
 
 > The accounts he ran lost 60 to 70% on one cotton trade in 1979. He rebuilt his rules around defence; in the 1987 crash year his flagship fund reported 125.9% after fees.
 
-Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a professional trader who uses futures, leverage and derivatives. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
@@ -6142,7 +6142,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/ptj
 
 > Went broke in the 1980s, then studied history's biggest winning stocks and won the U.S. Investing Championship twice, in 1997 and 2021.
 
-Source page: https://alienspacex.com/minervini.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/minervini.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a professional trader who buys and sells fast-moving shares, often in large positions, and sells quickly when they fall. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Contest wins are single years. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
@@ -6387,7 +6387,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/min
 
 > Came up with the 1992 bet against the pound at Soros's Quantum Fund, then reported about 30% a year at his own fund without a losing year.
 
-Source page: https://alienspacex.com/druckenmiller.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/druckenmiller.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a professional who traded currencies, bonds and shares with borrowed money and very large positions. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Big, concentrated bets can win big and lose big. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
@@ -6640,7 +6640,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/dru
 
 > Turned $5,000 into $200,000 in 1962 and 1963, then founded Investor's Business Daily to teach his method, CAN SLIM.
 
-Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a man who bought fast-growing shares as they broke out to new highs, and sold quickly when they did not work. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Growth shares can fall very fast. A fund built on his newspaper's list lost 51% in 2022. Never trade with money you cannot afford to lose.
 
@@ -6900,7 +6900,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/one
 
 > Made about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
 
-Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a speculator who made and lost several fortunes, much of it with borrowed money and bets against the market. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. He went broke four times. Big, borrowed bets can wipe you out even if you are often right. Never trade with money you cannot afford to lose.
 
@@ -7152,7 +7152,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/liv
 
 > Started with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners: the Turtles.
 
-Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a man who traded futures by following price trends, and who taught his rules to beginners. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His own public funds lost nearly half their value in one year.
 
@@ -7385,7 +7385,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/den
 
 > A pioneer of computer trading: tested ideas on punched cards in 1970 and grew one reported account more than 250,000%.
 
-Source page: https://alienspacex.com/seykota.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/seykota.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a man who pioneered computer-tested trend-following systems in the futures markets. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His famous record is one reported account, not an audited track record.
 
@@ -7594,7 +7594,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/sey
 
 > Bet Richard Dennis that great traders are born, not made, and lost. Then ran a fund with a public record since 1991.
 
-Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a mathematician who trades futures with systematic, computer-tested rules. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. Even his fund has had losing years and a fall of 27% from a peak.
 
@@ -7842,7 +7842,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/eck
 
 > The first woman in the Market Wizards books: traded options on the floor from 1981 and published setups such as Turtle Soup.
 
-Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a short-term trader who reads chart patterns in futures and stocks. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Short-term trading is costly and fast, and futures can lose more than you put in. Her published setups have no reliable, independently tested win rate.
 
@@ -8064,7 +8064,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/ras
 
 > Beat blackjack by counting cards, built the first wearable computer with Claude Shannon, then took the maths to Wall Street.
 
-Source page: https://alienspacex.com/thorp.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/thorp.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a mathematician who beat blackjack with card counting and then ran hedge funds built on mathematics. It is for education, not a trading course, a gambling guide or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Casinos are built so that almost every player loses over time, and they now guard against the methods described here. His fund used hedging and borrowed money that ordinary investors should not copy.
 
@@ -8287,7 +8287,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/tho
 
 > A former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
 
-Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a global macro trader who traded currencies, interest rates and commodities with borrowed money. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures and currencies are traded with leverage and can lose more than you put in. His lessons are mostly about how not to lose too much.
 
@@ -8501,7 +8501,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kov
 
 > Lost everything several times before Ed Seykota taught him, then reputedly turned $30,000 into $80 million and trained Bruce Kovner.
 
-Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-12-04
 
 **For adults (18+). Trading is risky.** This page is about a commodities and currency trader who lost everything several times before he succeeded. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. He borrowed to trade early on and lost it.
 
@@ -8709,7 +8709,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mar
 
 > Fired from Apple at 30, he came back when it was close to collapse, cut it to four products, then made the iMac, iPod and iPhone.
 
-Source page: https://alienspacex.com/jobs.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/jobs.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -8949,7 +8949,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/job
 
 > Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and built one of the world's largest companies.
 
-Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -9202,7 +9202,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bez
 
 > Started on the Tata Steel shop floor, led the group for 21 years, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
 
-Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -9422,7 +9422,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/rat
 
 > A refugee from Hungary who was at Intel from day one, moved it from memory chips to microprocessors, and wrote Only the Paranoid Survive.
 
-Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -9677,7 +9677,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/gro
 
 > Lost his first store when the landlord took it back. Then he opened the first Walmart in 1962 and built America's biggest retailer on low prices.
 
-Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -10180,7 +10180,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/wal
 
 > Took over Microsoft in 2014 when it looked like a fading giant, made peace with old rivals, wrote off a failed phone business and bet on the cloud and AI.
 
-Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -10439,7 +10439,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/nad
 
 > Told climbers to stop buying his best seller, built Patagonia almost by accident, and in 2022 gave the company away to fight climate change.
 
-Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -10687,7 +10687,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/cho
 
 > Started Infosys in 1981 with ₹10,000 borrowed from his wife, refused to sell it for $1 million, and shared its shares with his staff.
 
-Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -10966,7 +10966,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mur
 
 > Posted against his will to a Gujarat creamery in 1949, he stayed to help farmers build Amul and helped India become the world's largest milk producer.
 
-Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -11225,7 +11225,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kur
 
 > Founded Kyocera at 27 and ran it as small teams that each knew their own profit. At 78, he rescued Japan Airlines without pay.
 
-Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -11478,7 +11478,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/ina
 
 > Left school at nine, refused to sack anyone in the Depression, and gave the company now called Panasonic a 250-year mission.
 
-Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -11725,7 +11725,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mat
 
 > Toyota rejected his first piston rings, and a bomb and an earthquake wrecked his factories. He still built Honda and the Super Cub, the most-produced motor vehicle ever.
 
-Source page: https://alienspacex.com/hhonda.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/hhonda.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 
@@ -11973,7 +11973,7 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/hho
 
 > Turned down an order for 100,000 radios to keep the Sony name, moved his family to New York, and backed the Walkman when colleagues doubted it.
 
-Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-04
 
 ## Core idea
 

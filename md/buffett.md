@@ -2,7 +2,7 @@
 
 > Ran Berkshire Hathaway for sixty years and explained every decision in a yearly letter to its owners.
 
-Source page: https://alienspacex.com/buffett.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/buffett.html · Section: the United States · Updated 2026-12-04
 
 **In memory (1930 – 2026).** Warren Buffett died peacefully on 1 December 2026, aged 96. He wrote to Berkshire's owners as partners, in plain words, and owned his mistakes as openly as his successes. Millions of people learned to invest from his letters. This page keeps his ideas as he explained them. Source: Berkshire Hathaway's announcement, 1 December 2026, https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus
 

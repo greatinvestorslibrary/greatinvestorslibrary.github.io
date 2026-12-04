@@ -2,7 +2,7 @@
 
 > The Oaktree co-founder whose memos Buffett said he opened first: risk, market cycles and second-level thinking, in plain words.
 
-Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-03
+Source page: https://alienspacex.com/marks.html · Section: the United States · Updated 2026-12-04
 
 ## Core idea
 
