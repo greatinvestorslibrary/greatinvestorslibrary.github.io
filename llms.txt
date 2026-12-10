@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 57 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
+- [Great investors (interactive)](https://alienspacex.com/): 58 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -109,6 +109,7 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Akio Morita](https://alienspacex.com/morita.html): Turned down an order for 100,000 radios to keep the Sony name, moved his family to New York, and backed the Walkman when colleagues doubted it.
 - [Elon Musk](https://alienspacex.com/musk.html): Put his PayPal money into rockets and electric cars, came within days of losing both in 2008, then landed the first reusable orbital booster and took SpaceX to the largest IPO ever.
 - [Cao Dewang](https://alienspacex.com/cao.html): Left school at 14 and sold tobacco and fruit to survive, then built the world's largest maker of car glass, beat a US dumping case and gave away billions of yuan in shares.
+- [Mo Ibrahim](https://alienspacex.com/ibrahim.html): Helped build Britain's first mobile network, then built Celtel across Africa when banks would not lend, refused to pay a single bribe, sold it for $3.4 billion and funds a prize for leaders who leave on time.
 
 ## Timelines
 
