@@ -2,7 +2,7 @@
 
 > The father of value investing and Buffett's teacher. The 1929 crash nearly wiped him out, so he wrote rules for never being ruined.
 
-Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-12-04
+Source page: https://alienspacex.com/graham.html · Section: the United States · Updated 2026-12-10
 
 ## Core idea
 

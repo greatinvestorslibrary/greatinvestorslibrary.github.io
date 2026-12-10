@@ -2,7 +2,7 @@
 
 > A former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
 
-Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-12-04
+Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-12-10
 
 **For adults (18+). Trading is risky.** This page is about a global macro trader who traded currencies, interest rates and commodities with borrowed money. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures and currencies are traded with leverage and can lose more than you put in. His lessons are mostly about how not to lose too much.
 

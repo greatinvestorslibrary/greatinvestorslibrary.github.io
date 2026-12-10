@@ -2,7 +2,7 @@
 
 > India's pioneer of behavioural finance: told clients to sell tech shares in 1999, then launched a fund with one scheme and his own money in it.
 
-Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-04
+Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-10
 
 ## Core idea
 

@@ -2,7 +2,7 @@
 
 > Left school at nine, refused to sack anyone in the Depression, and gave the company now called Panasonic a 250-year mission.
 
-Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-04
+Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-10
 
 ## Core idea
 
