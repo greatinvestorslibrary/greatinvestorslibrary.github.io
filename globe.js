@@ -62,7 +62,7 @@ var CSS='.gl{--gl-acc:#2e6b4f;--gl-land:#dfe4dc;--gl-has:#9fd4b4;--gl-hasS:#2e6b
 +'.gl-ms{margin-left:auto;white-space:nowrap;color:var(--gl-mut);font-size:.76rem;font-variant-numeric:tabular-nums}.gl-mn{margin:4px 0 0;font-size:.68rem;color:var(--gl-mut)}'
 +'.gl-dot{flex:none;width:8px;height:8px;border-radius:50%;background:#9aa0a6}.gl-dot.o{background:#22a35a}.gl-dot.l{background:#e2a23b}'
 +'.gl-hint{text-align:center;font-size:.86rem;color:var(--gl-mut);margin:6px 0 10px;min-height:1.3em}'
-+'.gl-chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.gl-chips::-webkit-scrollbar{display:none}'
++'.gl-chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 8px}.gl-chips button{min-height:40px!important;padding:0 11px!important;font-size:.9rem;gap:5px!important}'
 +'.gl-chips button,.gl-f button{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 13px;border-radius:999px;border:1px solid var(--gl-rule);background:var(--gl-card);color:var(--gl-ink);font:600 .88rem system-ui,sans-serif;cursor:pointer;white-space:nowrap}'
 +'.gl-chips button b,.gl-f button b{font-weight:700;color:var(--gl-acc)}.gl-chips button[aria-pressed=true],.gl-f button[aria-pressed=true]{background:var(--gl-acc);border-color:var(--gl-acc);color:#fff}.gl-chips button[aria-pressed=true] b,.gl-f button[aria-pressed=true] b{color:#fff}'
 +'@media (prefers-color-scheme:dark){.gl-chips button[aria-pressed=true],.gl-f button[aria-pressed=true]{color:#0f1512}.gl-chips button[aria-pressed=true] b,.gl-f button[aria-pressed=true] b{color:#0f1512}.gl-stars{display:inline;fill:#cfd8e6}.gl-atmo{stroke:#5b8fd9;stroke-opacity:.45}.gl-pop{box-shadow:0 10px 30px rgba(0,0,0,.5)}.gl-ib{box-shadow:0 0 0 1px rgba(255,255,255,.25)}}'
@@ -99,7 +99,7 @@ function build(host,G,link,opt){
    +EX.map(function(e){ return '<div class="gl-mk"><i class="gl-dot"></i><span class="gl-mx"><b>'+esc(e[0])+'</b> <em>'+esc(e[1])+'</em></span><small class="gl-ms"></small></div>'; }).join("")
    +'<p class="gl-mn">Regular hours · holidays not shown</p></div></div>'
    +'<p class="gl-hint" aria-live="polite">'+HINT+'</p>'
-   +'<div class="gl-chips" role="group" aria-label="Countries">'+career.map(function(c){return '<button type="button" data-iso="'+c+'"><span>'+K[c][1]+'</span>'+esc(K[c][0])+' <b>'+by[c].length+'</b></button>';}).join("")+'</div>'
+   +'<div class="gl-chips" role="group" aria-label="Countries">'+career.map(function(c){return '<button type="button" data-iso="'+c+'" aria-label="'+esc(K[c][0])+', '+by[c].length+'"><span>'+K[c][1]+'</span>'+esc({USA:"USA",GBR:"UK"}[c]||K[c][0])+' <b>'+by[c].length+'</b></button>';}).join("")+'</div>'
    +'<p class="gl-prog"></p><div class="gl-panel" aria-live="polite"><div class="gl-pw"></div></div></div>';
   var root=host.querySelector(".gl"), ib=root.querySelector(".gl-ib"), pop=root.querySelector(".gl-pop"), stage=root.querySelector(".gl-stage"), hint=root.querySelector(".gl-hint"), prog=root.querySelector(".gl-prog"), panel=root.querySelector(".gl-panel"), pin=panel.firstChild;
   var rows=[].map.call(root.querySelectorAll(".gl-mk"),function(r){ return {el:r,dot:r.querySelector(".gl-dot"),st:r.querySelector(".gl-ms")}; });
