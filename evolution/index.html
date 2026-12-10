@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Human evolution explained simply: the first cell to you</title>
 <meta name="description" content="A free scrolling story of life and human evolution for kids: the first cell, mitochondria, fish to land, walking upright, bigger brains and Neanderthals.">
-<meta name="theme-color" content="#05060c">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://alienspacex.com/evolution/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="From the First Cell to You">
@@ -20,147 +20,147 @@
 <meta name="twitter:image" content="https://alienspacex.com/evolution/og-evolution.jpg">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxNTFhM2EiLz48cGF0aCBkPSJNMjQgMTkuNVEyMC41IDExLjUgMTQuNSA5LjVNNDAgMTkuNVE0My41IDExLjUgNDkuNSA5LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdmZDNhNiIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjEzLjgiIGN5PSI5LjIiIHI9IjQuMiIgZmlsbD0iI2ZmZDg0ZCIvPjxjaXJjbGUgY3g9IjUwLjIiIGN5PSI5LjIiIHI9IjQuMiIgZmlsbD0iI2ZmZDg0ZCIvPjxwYXRoIGQ9Ik0zMiAxNi41QzQ5IDE2LjUgNTUgMjcuNSA1MiAzNy41Yy0yLjQgOC42LTExIDE1LjQtMjAgMTYuNC05LTEtMTcuNi03LjgtMjAtMTYuNEM5IDI3LjUgMTUgMTYuNSAzMiAxNi41eiIgZmlsbD0iI2E2ZWNjMiIgc3Ryb2tlPSIjNDVhODczIiBzdHJva2Utd2lkdGg9IjMiLz48ZWxsaXBzZSBjeD0iMjMuNiIgY3k9IjM0LjUiIHJ4PSI2LjIiIHJ5PSI3LjQiIGZpbGw9IiMyMjMwNGYiLz48ZWxsaXBzZSBjeD0iNDAuNCIgY3k9IjM0LjUiIHJ4PSI2LjIiIHJ5PSI3LjQiIGZpbGw9IiMyMjMwNGYiLz48Y2lyY2xlIGN4PSIyNS43IiBjeT0iMzEuNCIgcj0iMi40IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDIuNSIgY3k9IjMxLjQiIHI9IjIuNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yOC40IDQ1LjJxMy42IDIuNiA3LjIgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIzMDRmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
 <style>
-:root{--bg:#05060c;--fg:#f3f5fa;--mut:#aeb7c8;--card:rgba(8,10,22,.84);--line:rgba(255,255,255,.13);--cc:#ffb347}
+:root{--bg:#ffffff;--fg:#202124;--mut:#5f6368;--card:#ffffff;--line:#e6e8eb;--soft:#f6f7f9;--cc:#9a6a2f;--fbg:#f2f3fc;--serif:Newsreader,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden}
-html,body{margin:0;background:var(--bg);color:var(--fg)}
-body{font:17px/1.56 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;overflow-x:hidden;width:100%;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--fg);transition:background-color 1.2s ease}
+body{font:17px/1.58 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;overflow-x:hidden;width:100%;-webkit-tap-highlight-color:transparent}
 @supports (overflow:clip){html,body{overflow-x:clip}}
-a{color:#9fc8ff}
+a{color:#1a5fb4}
 button{font:inherit;color:inherit}
-:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
-#sky{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:0;display:block;background:#000}
+:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+#sky{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:0;display:block;background:#fff}
 #helix{position:fixed;top:0;left:50%;width:56px;height:100vh;height:100lvh;margin-left:-28px;z-index:1;pointer-events:none;opacity:0;transition:opacity .8s}
 #helix.on{opacity:1}
 main{position:relative;z-index:2}
 /* HUD */
-#hud{position:fixed;top:0;left:0;right:0;z-index:6;padding:calc(6px + env(safe-area-inset-top)) 14px 0;background:#03040a;transform:translateY(-110%);transition:transform .45s ease}
-#hud::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;background:linear-gradient(#03040a,rgba(3,4,10,0));pointer-events:none}
+#hud{position:fixed;top:0;left:0;right:0;z-index:6;padding:calc(6px + env(safe-area-inset-top)) 14px 0;background:#fff;box-shadow:0 1px 0 var(--line),0 4px 18px rgba(32,33,36,.06);transform:translateY(-110%);transition:transform .45s ease,background-color 1.2s ease}
+#hud::after{display:none}
 #hud.on{transform:none}
 .hin{max-width:620px;margin:0 auto}
 .r1{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:32px}
 #chip{flex:1;min-width:0;font:800 11.5px/1.2 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--cc);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hb{flex:none;font:700 14px/1 system-ui,sans-serif;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 13px;min-height:34px;cursor:pointer}
+.hb{flex:none;font:700 14px/1 system-ui,sans-serif;color:var(--fg);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:8px 13px;min-height:34px;cursor:pointer}
 .r2{white-space:nowrap;overflow:hidden;line-height:1.15;margin-top:1px;font-variant-numeric:tabular-nums}
-#tv{font-weight:800;font-size:28px;letter-spacing:-.01em}
-#tu{font-weight:650;font-size:15px;color:#d3d9e6;margin-left:7px}
+#tv{font:700 28px/1.15 var(--serif);letter-spacing:-.01em}
+#tu{font-weight:650;font-size:15px;color:var(--mut);margin-left:7px}
 #cal{display:block;width:100%;text-align:left;background:none;border:0;color:var(--mut);font:500 13px/1.4 system-ui,sans-serif;padding:3px 0 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
-#cal u{text-decoration:none;border-bottom:1px dotted rgba(255,255,255,.35)}
-.bar{height:3px;background:rgba(255,255,255,.12);overflow:hidden;margin:0 -14px}
-#fill{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#ffb347,#f2c46d 14%,#ff7a45 28%,#5fd3c4 44%,#9bd36a 60%,#e8c27a 72%,#ff9c5b 84%,#8fb8ff)}
+#cal u{text-decoration:none;border-bottom:1px dotted rgba(32,33,36,.35)}
+.bar{height:3px;background:#eceef1;overflow:hidden;margin:0 -14px}
+#fill{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#9a6a2f,#5f7d1f 11%,#b0581c 22%,#7a4aa0 33%,#b03a3a 44%,#b07d00 55%,#1f66b0 66%,#0f8571 77%,#6a3fd0 88%,#3d5bd9)}
 /* hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:64px 20px 36px}
-.back{position:absolute;top:calc(14px + env(safe-area-inset-top));left:14px;color:#d6dbe6;text-decoration:none;font:600 14px system-ui,sans-serif;padding:8px 10px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
-.kick{font:800 12px system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#ffcf8a}
-.hero h1{font-size:clamp(34px,10vw,64px);line-height:1.04;margin:.25em 0 .3em;letter-spacing:-.025em;text-shadow:0 2px 30px rgba(0,0,0,.8)}
-.hero h1 span{background:linear-gradient(90deg,#c6f6ff,#63b3ed 45%,#b794f4);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{max-width:28em;color:#dde2ec;font-size:18px;margin:0 0 24px}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:64px 20px 36px}
+.back{position:absolute;top:calc(14px + env(safe-area-inset-top));left:14px;color:#3c4043;text-decoration:none;font:600 14px system-ui,sans-serif;padding:8px 10px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.kick{font:800 12px system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#9a6a2f}
+.hero h1{font:600 clamp(36px,10.5vw,66px)/1.04 var(--serif);margin:.25em 0 .3em;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,#9a6a2f,#b03a3a 40%,#1f66b0 70%,#6a3fd0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:27em;color:#3c4043;font-size:18px;margin:0 0 22px}
 .btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.btn{font:750 16px/1.2 system-ui,sans-serif;border-radius:999px;padding:14px 20px;border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.09);color:#fff;text-decoration:none;min-height:50px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
-.btn.pri{background:linear-gradient(135deg,#8fe3ff,#7f9cf5);color:#06142a;border:0;box-shadow:0 6px 30px rgba(99,179,237,.35)}
-.legend{margin:28px auto 0;max-width:30em;font-size:14px;color:var(--mut)}
+.btn{font:750 16px/1.2 system-ui,sans-serif;border-radius:999px;padding:14px 20px;border:1px solid var(--line);background:#fff;color:var(--fg);text-decoration:none;min-height:50px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 1px 2px rgba(32,33,36,.06)}
+.btn.pri{background:#1f5a3d;color:#fff;border:0;box-shadow:0 6px 22px rgba(31,90,61,.25)}
+.legend{margin:26px auto 0;max-width:31em;font-size:14px;color:var(--mut)}
 .legend .g{margin:3px 2px}
-.cue{margin-top:26px;font:600 13px system-ui,sans-serif;color:#b9c1d0;animation:bob 2.2s ease-in-out infinite}
+.cue{margin-top:24px;font:600 13px system-ui,sans-serif;color:#80868b;animation:bob 2.2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(6px)}}
 /* chapters */
-.chap{position:relative;overflow:hidden;min-height:72vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 22px;isolation:isolate}
-.chap::before{content:"";position:absolute;left:0;right:0;top:6%;bottom:6%;background:radial-gradient(ellipse 75% 50% at 50% 50%,rgba(0,0,0,.8),rgba(0,0,0,.45) 65%,rgba(0,0,0,0));z-index:-1}
-.chap .num{font:800 13px system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--cc);text-shadow:0 1px 8px rgba(0,0,0,.9)}
-.chap h2{font-size:clamp(32px,10vw,56px);line-height:1.05;margin:.22em 0 .32em;letter-spacing:-.02em;text-shadow:0 2px 24px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.9)}
-.chap p{font-size:18px;color:#eef1f7;max-width:22em;margin:0;text-shadow:0 1px 12px rgba(0,0,0,.95)}
-.chap .span{margin-top:16px;font:650 13.5px system-ui,sans-serif;color:#eef1f7;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 13px}
+.chap{position:relative;overflow:hidden;min-height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 22px;isolation:isolate}
+.chap::before{content:"";position:absolute;left:0;right:0;top:8%;bottom:8%;background:radial-gradient(ellipse 72% 48% at 50% 50%,var(--bg),rgba(255,255,255,.78) 55%,rgba(255,255,255,0));z-index:-1}
+.chap .num{font:800 13px system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--cc)}
+.chap h2{font:600 clamp(32px,10vw,56px)/1.05 var(--serif);margin:.22em 0 .32em;letter-spacing:-.02em}
+.chap p{font-size:18px;color:#3c4043;max-width:22em;margin:0}
+.chap .span{margin-top:16px;font:650 13.5px system-ui,sans-serif;color:#3c4043;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px}
 /* gaps + cards */
 .gap{display:flex;align-items:center;justify-content:center;padding:0 12px}
-.gp{font:650 13px/1.3 system-ui,sans-serif;color:#eef1f7;background:rgba(4,5,12,.74);border:1px solid rgba(255,255,255,.17);border-radius:999px;padding:7px 13px;text-align:center;max-width:100%}
-.ev{position:relative;width:min(calc(100% - 28px),560px);margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px 14px;box-shadow:0 14px 44px rgba(0,0,0,.45)}
+.gp{font:650 13px/1.3 system-ui,sans-serif;color:#3c4043;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:999px;padding:7px 13px;text-align:center;max-width:100%}
+.ev{position:relative;width:min(calc(100% - 28px),560px);margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px 12px;box-shadow:0 10px 34px rgba(32,33,36,.09)}
 .js .ev{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .js .ev.in{opacity:1;transform:none}
-.node{position:absolute;left:50%;top:-9px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--cc);box-shadow:0 0 0 4px rgba(5,6,12,.85),0 0 22px var(--cc)}
+.node{position:absolute;left:50%;top:-9px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--cc);box-shadow:0 0 0 4px #fff,0 0 0 5px var(--line)}
 .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
 .when{font:800 13.5px/1.35 system-ui,sans-serif;color:var(--cc)}
 .g{display:inline-flex;align-items:center;gap:5px;font:750 11.5px/1 system-ui,sans-serif;border-radius:999px;padding:6px 9px;white-space:nowrap;cursor:pointer;border:1px solid}
 .g::before{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid currentColor;flex:none}
 .gA::before{background:currentColor}.gB::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
-.gA{background:rgba(95,211,140,.15);color:#93f2b6;border-color:rgba(95,211,140,.4)}
-.gB{background:rgba(255,190,90,.13);color:#ffd396;border-color:rgba(255,190,90,.4)}
-.gC{background:rgba(190,160,255,.15);color:#d8c8ff;border-color:rgba(190,160,255,.4)}
-.ev h3{font-size:23px;line-height:1.2;margin:2px 0 8px;letter-spacing:-.01em}
+.gA{background:#e6f4ea;color:#137333;border-color:#b7e1c1}
+.gB{background:#fef7e0;color:#a05a00;border-color:#f6d98b}
+.gC{background:#f3e8fd;color:#7627bb;border-color:#dcc2f5}
+.ev h3{font:600 24px/1.2 var(--serif);margin:2px 0 8px;letter-spacing:-.01em}
 .ev p{margin:0 0 10px}
-.note{margin:12px 0 6px;padding:10px 12px;border-radius:12px;font-size:15.5px;line-height:1.5}
-.you{background:rgba(130,100,255,.14);border:1px solid rgba(170,150,255,.32)}
-.you b{color:#cdbfff}
-.wow{background:rgba(255,180,70,.1);border:1px solid rgba(255,180,70,.3)}
-.wow b{color:#ffd08a}
-.spc{background:rgba(90,150,255,.12);border:1px solid rgba(120,170,255,.32)}
-.spc b{color:#a9c8ff}
+.note{margin:10px 0 6px;padding:10px 12px;border-radius:12px;font-size:15.5px;line-height:1.5}
+.you{background:#f3f0fd;border:1px solid #e0d8fa}
+.you b{color:#5b3fb0}
+.wow{background:#fff8e6;border:1px solid #f6e0a8}
+.wow b{color:#8a5a00}
+.spc{background:#e8f0fe;border:1px solid #c6dafc}
+.spc b{color:#1a5fb4}
 .treesec{position:relative;padding:12vh 14px 4vh;text-align:center}
-.treesec h2{font-size:clamp(28px,8vw,46px);line-height:1.08;margin:0 0 .3em;text-shadow:0 2px 20px rgba(0,0,0,.9)}
-.treesec>p{max-width:30em;margin:0 auto 18px;font-size:17px;color:#eef1f7;text-shadow:0 1px 10px rgba(0,0,0,.95)}
-.tbox{width:min(100%,600px);margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 8px 8px}
+.treesec h2{font:600 clamp(28px,8vw,46px)/1.08 var(--serif);margin:0 0 .3em}
+.treesec>p{max-width:30em;margin:0 auto 18px;font-size:17px;color:#3c4043}
+.tbox{width:min(100%,600px);margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 8px 8px;box-shadow:0 10px 34px rgba(32,33,36,.09)}
 .tbox svg{display:block;width:100%;height:auto}
-.tbox .tk{font:600 10.5px system-ui,sans-serif;fill:#9aa3b5}
-.tbox .lb{font:700 11px system-ui,sans-serif;fill:#eef1f7;paint-order:stroke;stroke:#0a0c18;stroke-width:3px}
-.tbox .lb.us{fill:#9fd2ff;font-size:13px}
-.tbox .x{font:700 9px system-ui,sans-serif;fill:#ff9a9a}
-.tbox .mix{font:700 10px system-ui,sans-serif;fill:#ffd36b}
+.tbox .tk{font:600 10.5px system-ui,sans-serif;fill:#5f6368}
+.tbox .lb{font:700 11px system-ui,sans-serif;fill:#202124;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.tbox .lb.us{fill:#1a5fb4;font-size:13px}
+.tbox .x{font:700 9px system-ui,sans-serif;fill:#c5221f}
+.tbox .mix{font:700 10px system-ui,sans-serif;fill:#a05a00}
 .tbox .bn{cursor:pointer}
-.usbar{filter:drop-shadow(0 0 6px #63b3ed)}
-.tlegend{font-size:13px;color:#c2c9d6;margin:8px 4px 2px;text-align:left}
-.treesec h3{font-size:22px;margin:28px 0 10px;text-shadow:0 2px 14px rgba(0,0,0,.9)}
-.gant{width:min(100%,600px);margin:0 auto;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 12px}
-.gax{position:relative;height:20px;margin-left:calc(40% + 8px);font:700 11px system-ui,sans-serif;color:#9aa3b5}
+.usbar{filter:drop-shadow(0 0 4px rgba(26,95,180,.45))}
+.tlegend{font-size:13px;color:#5f6368;margin:8px 4px 2px;text-align:left}
+.treesec h3{font:600 22px var(--serif);margin:28px 0 10px}
+.gant{width:min(100%,600px);margin:0 auto;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 12px;box-shadow:0 10px 34px rgba(32,33,36,.09)}
+.gax{position:relative;height:20px;margin-left:calc(40% + 8px);font:700 11px system-ui,sans-serif;color:#5f6368}
 .gax span{position:absolute;top:2px;transform:translateX(-50%);white-space:nowrap}
 .gax span:first-child{transform:none}.gax span:last-child{transform:translateX(-100%)}
 .grow{border-top:1px solid var(--line);margin:0}
 .grow summary{display:flex;align-items:center;gap:8px;min-height:40px;list-style:none;cursor:pointer}
 .grow summary::before{display:none}
-.gn{width:40%;flex:none;font:650 13.5px/1.2 system-ui,sans-serif;color:#eef1f7}
-.gb{position:relative;flex:1;height:12px;border-radius:6px;background:rgba(255,255,255,.07)}
+.gn{width:40%;flex:none;font:650 13.5px/1.2 system-ui,sans-serif;color:#202124}
+.gb{position:relative;flex:1;height:12px;border-radius:6px;background:#eef0f3}
 .gb i{position:absolute;top:0;height:100%;border-radius:6px}
-.grow p{font-size:14.5px;margin:0 0 10px!important;color:#dfe5ef}
-.xlink{margin-top:18px;font:650 14px system-ui,sans-serif;color:#a9c8ff;text-decoration:none;border-bottom:1px dotted rgba(169,200,255,.5)}
+.grow p{font-size:14.5px;margin:0 0 10px!important;color:#3c4043}
+.xlink{margin-top:18px;font:650 14px system-ui,sans-serif;color:#1a5fb4;text-decoration:none;border-bottom:1px dotted rgba(26,95,180,.5)}
 details{margin-top:8px;border-top:1px solid var(--line)}
-summary{cursor:pointer;font:650 15px system-ui,sans-serif;color:#d6dce8;list-style:none;min-height:44px;display:flex;align-items:center;gap:8px}
+summary{cursor:pointer;font:650 15px system-ui,sans-serif;color:#3c4043;list-style:none;min-height:44px;display:flex;align-items:center;gap:8px}
 summary::-webkit-details-marker{display:none}
-summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.3);font-size:15px;line-height:1}
+summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1px solid #c7cacf;font-size:15px;line-height:1}
 details[open] summary::before{content:"−"}
-details p{font-size:15.5px;color:#e2e7f0;margin:0 0 8px!important}
+details p{font-size:15.5px;color:#3c4043;margin:0 0 8px!important}
 /* end */
-.end{position:relative;padding:22vh 20px 30px;text-align:center}
-.end h2{font-size:clamp(30px,9vw,50px);line-height:1.06;margin:0 0 .4em;text-shadow:0 2px 24px rgba(0,0,0,.9)}
-.end>p{max-width:26em;margin:0 auto 22px;font-size:18px;color:#eef1f7;text-shadow:0 1px 12px rgba(0,0,0,.95)}
-.panel{width:min(calc(100% - 28px),620px);margin:22px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:6px 16px 10px}
+.end{position:relative;padding:20vh 20px 30px;text-align:center}
+.end h2{font:600 clamp(30px,9vw,50px)/1.06 var(--serif);margin:0 0 .4em}
+.end>p{max-width:26em;margin:0 auto 18px;font-size:18px;color:#3c4043}
+.panel{width:min(calc(100% - 28px),620px);margin:22px auto 0;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 16px 10px}
 .panel summary{font-size:16px}
 .panel ol{margin:4px 0 10px;padding-left:20px;font-size:14.5px;line-height:1.5}
 .panel li{margin:0 0 8px}
 .panel a{overflow-wrap:anywhere}
-.disc{font-size:13.5px;color:#c2c9d6;line-height:1.55}
+.disc{font-size:13.5px;color:#5f6368;line-height:1.55}
 .disc p{margin:8px 0}
-.foot{padding:18px 20px calc(80px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#9aa3b5}
+.foot{padding:18px 20px calc(80px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#5f6368}
 /* floating */
-#zoom{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:5;font:650 12px/1.2 system-ui,sans-serif;color:#e3e8f1;background:rgba(4,5,12,.78);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:6px 11px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .5s;max-width:calc(100% - 24px);overflow:hidden;text-overflow:ellipsis}
+#zoom{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:5;font:650 12px/1.2 system-ui,sans-serif;color:#3c4043;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:999px;padding:6px 11px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .5s;max-width:calc(100% - 24px);overflow:hidden;text-overflow:ellipsis}
 #zoom.on{opacity:1}
-#play{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:7;display:none;gap:6px;background:rgba(10,12,26,.92);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+#play{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:7;display:none;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;box-shadow:0 8px 30px rgba(32,33,36,.18)}
 #play.on{display:flex}
-#play button{border:0;background:rgba(255,255,255,.1);color:#fff;border-radius:999px;min-width:48px;min-height:44px;padding:0 14px;font:750 15px system-ui,sans-serif;cursor:pointer}
-#play #pp{background:linear-gradient(135deg,#8fe3ff,#7f9cf5);color:#06142a}
-#sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6)}
+#play button{border:0;background:var(--soft);color:var(--fg);border-radius:999px;min-width:48px;min-height:44px;padding:0 14px;font:750 15px system-ui,sans-serif;cursor:pointer}
+#play #pp{background:#1f5a3d;color:#fff}
+#sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgba(32,33,36,.35)}
 #sheet[hidden]{display:none}
-.sh{width:min(100%,560px);max-height:88vh;overflow:auto;overscroll-behavior:contain;background:#0d1022;border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;padding:14px 16px calc(16px + env(safe-area-inset-bottom))}
-.sh h2{font-size:18px;margin:4px 0 6px;display:flex;justify-content:space-between;align-items:center}
+.sh{width:min(100%,560px);max-height:88vh;overflow:auto;overscroll-behavior:contain;background:#fff;border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;padding:14px 16px calc(16px + env(safe-area-inset-bottom))}
+.sh h2{font:600 19px var(--serif);margin:4px 0 6px;display:flex;justify-content:space-between;align-items:center}
 .erl{list-style:none;margin:0;padding:0}
 .erl button{width:100%;display:flex;gap:12px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 2px;cursor:pointer;min-height:56px}
-.erl .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 13px system-ui,sans-serif;background:var(--cc);color:#120a02;flex:none}
+.erl .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 13px system-ui,sans-serif;background:var(--cc);color:#fff;flex:none}
 .erl b{display:block;font-size:16px;line-height:1.25}
 .erl small{display:block;color:var(--mut);font-size:13px;line-height:1.35}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .row .btn{font-size:15px;padding:11px 16px;min-height:46px}
-#toast{position:fixed;left:50%;top:50%;z-index:30;width:min(calc(100% - 36px),420px);transform:translate(-50%,-46%);background:#12162e;border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:16px 16px 14px;font-size:15.5px;line-height:1.5;box-shadow:0 20px 60px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+#toast{position:fixed;left:50%;top:50%;z-index:30;width:min(calc(100% - 36px),420px);transform:translate(-50%,-46%);background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;font-size:15.5px;line-height:1.5;box-shadow:0 20px 60px rgba(32,33,36,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 #toast.on{opacity:1;transform:translate(-50%,-50%);pointer-events:auto}
 #toast b{display:block;font-size:16.5px;margin-bottom:4px}
-#toast .x{margin-top:10px;width:100%;min-height:42px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font-weight:700;cursor:pointer}
+#toast .x{margin-top:10px;width:100%;min-height:42px;border-radius:12px;border:1px solid var(--line);background:var(--soft);font-weight:700;cursor:pointer}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (min-width:700px){#tv{font-size:32px}.ev{padding:26px 26px 16px}.ev h3{font-size:26px}}
+@media (min-width:700px){#tv{font-size:32px}.ev{padding:26px 26px 14px}.ev h3{font-size:27px}}
 @media (prefers-reduced-motion:reduce){.js .ev{transition:none}.cue{animation:none}#hud{transition:none}}
 /*SECT*/.sect2{--g:#2e6b4f;--sk:#fff;--sk2:#ede9df;--si:#3d4148;--sb:#1f2328;--sm:#fff;--sr:#ececec;display:block;width:auto;max-width:none;margin:0 calc(50% - 50vw) 26px;padding:0;background:var(--sk);box-shadow:0 1px 0 rgba(0,0,0,.06);position:relative;z-index:30;text-align:left}
 body{overflow-x:clip}
@@ -206,8 +206,12 @@ nav.sect2.hid{transform:translateY(-115%)}
 @media print{.sect2{display:none}#navTop{display:none}}
 /*/SECT*/
 .shrow{margin:28px 0 8px;padding:16px;border:1px solid var(--rule,#e2e6df);border-radius:16px;background:var(--card,#fff);text-align:left}.shrow-h{margin:0 0 10px;font:600 1.1rem/1.3 Newsreader,Georgia,serif;color:var(--ink,#1c2420)}.shrow-b{display:flex;flex-wrap:wrap;gap:8px}.shrow-b button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule,#d9dfd6);background:var(--paper,#f7f5ef);color:var(--ink,#1c2420);font:600 .92rem system-ui,-apple-system,sans-serif;cursor:pointer}.shrow-b button[data-sh="wa"]{background:#0f7a40;border-color:#0f7a40;color:#fff}.shrow-b button[data-sh="more"]{background:#2e6b4f;border-color:#2e6b4f;color:#fff}.shrow-n{margin:10px 0 0;font-size:.82rem;color:var(--muted,#5b6861)}.shrow.dk{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}.shrow.dk .shrow-h{color:#fff}.shrow.dk .shrow-b button{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}.shrow.dk .shrow-b button[data-sh="wa"]{background:#0f7a40;border-color:#0f7a40}.shrow.dk .shrow-b button[data-sh="more"]{background:#ffd27a;border-color:#ffd27a;color:#1d2033}.shrow.dk .shrow-n{color:#c9cfdb}@media (prefers-color-scheme:dark){.shrow{background:#181e1b;border-color:#2a332e}.shrow-h{color:#e7ece9}.shrow-b button{background:#111513;color:#e7ece9;border-color:#2a332e}}.skip{position:absolute;left:-9999px;top:8px;z-index:1000;padding:10px 16px;border-radius:10px;background:#fff;color:#1f5a3d;font:600 1rem system-ui,sans-serif;border:2px solid #2e6b4f;text-decoration:none}.skip:focus{left:8px}.fpriv{font-size:.92rem;margin:0 0 .9em;padding-bottom:.9em;border-bottom:1px solid var(--rule,#e2e6df)}.fpriv .flk{vertical-align:-2px;margin-right:5px}.fpriv b{font-weight:700}
-.hero .sect{position:absolute;top:env(safe-area-inset-top);left:0;right:0;transform:none;margin:0;background:rgba(5,6,12,.6);--g:#9ad8b8;--sect-ink:rgba(255,255,255,.72);--sect-edge:rgba(255,255,255,.16);--sect-track:rgba(255,255,255,.08);--sect-edge:rgba(255,255,255,.16);--sect-inv:#9ad8b8;--sect-spa:#b9b4ff;--sect-evo:#ffb98a;--sect-eco:#ffd27a;z-index:3}
+.hero .sect{position:absolute;top:env(safe-area-inset-top);left:0;right:0;transform:none;margin:0;z-index:3}
 .ev,.chap{scroll-margin-top:120px}
+
+#sky{filter:invert(1) hue-rotate(180deg) saturate(.8);opacity:.42}
+.foot a{color:#1f5a3d}
+.note b{font-weight:750}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "From the First Cell to You", "headline": "Human evolution explained simply: the first cell to you", "description": "A free scrolling story of life and human evolution for kids: the first cell, mitochondria, fish to land, walking upright, bigger brains and Neanderthals.", "url": "https://alienspacex.com/evolution/", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Interactive resource", "educationalLevel": "Beginner", "audience": {"@type": "Audience", "audienceType": "Students, parents, teachers and curious beginners"}, "about": [{"@type": "Thing", "name": "Evolution"}, {"@type": "Thing", "name": "Human evolution"}, {"@type": "Thing", "name": "History of life"}, {"@type": "Thing", "name": "Neanderthals"}, {"@type": "Thing", "name": "Mitochondria"}], "isPartOf": {"@type": "WebSite", "name": "The Alien's Guide to Earth", "url": "https://alienspacex.com/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When did life on Earth begin?", "acceptedAnswer": {"@type": "Answer", "text": "At least 3.5 billion years ago, the age of the oldest widely accepted fossils of microbes. Some evidence hints at life even earlier, but that is still debated."}}, {"@type": "Question", "name": "Did humans evolve from monkeys?", "acceptedAnswer": {"@type": "Answer", "text": "No. Humans and today's apes share common ancestors. Our family line split from the line leading to chimpanzees roughly 6 to 7 million years ago, so chimps are our cousins, not our ancestors."}}, {"@type": "Question", "name": "When did humans start walking upright?", "acceptedAnswer": {"@type": "Answer", "text": "Signs of walking on two legs go back about 6 to 7 million years. By about 3.7 million years ago our relatives were clearly walking upright: their footprints are preserved in volcanic ash in Tanzania."}}, {"@type": "Question", "name": "When did modern humans (Homo sapiens) appear?", "acceptedAnswer": {"@type": "Answer", "text": "About 300,000 years ago in Africa, based on the oldest fossils found so far, from Morocco."}}, {"@type": "Question", "name": "Were Neanderthals our ancestors?", "acceptedAnswer": {"@type": "Answer", "text": "They were close relatives, a sister group rather than direct ancestors. Our species met them and had children together, so many people today whose ancestors came from outside Africa carry a small share of Neanderthal DNA, around 1 to 2 percent."}}, {"@type": "Question", "name": "What are mitochondria?", "acceptedAnswer": {"@type": "Answer", "text": "Tiny power stations inside our cells. They are descended from bacteria that were swallowed by another cell over a billion years ago and, instead of being digested, stayed and worked together with it."}}]}</script><style>.faqs{margin:18px 0 6px;text-align:left}.faqs h3{margin:0 0 8px;font-size:1.1rem}.faqq summary{font-weight:650}.faqq p{margin:.2em 0 .8em}#storyText .stxt{font-size:.9rem;text-align:left}#storyText h4{margin:1em 0 .3em}#storyText ol{padding-left:1.2em}#storyText li{margin:.35em 0}</style></head>
 <body>
@@ -223,7 +227,7 @@ nav.sect2.hid{transform:translateY(-115%)}
 </header>
 <main id="story">
  <section class="hero" id="top">
-  <a class="skip" href="#main">Skip to content</a><nav class="sect sect2 dk" aria-label="Library sections"><div class="sb"><a class="brand" href="https://alienspacex.com/" target="_top" data-bg="#ffffff" aria-label="The Alien's Guide to Earth, home">✦ The Alien's Guide <span>to Earth</span></a><span class="sbr"><button class="sq shr" type="button" data-sharepage aria-label="Share this page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button><a class="sq" data-opensearch href="https://alienspacex.com/#search" target="_top" data-bg="#ffffff" aria-label="Search the library"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></span></div><div class="st"><a class="s-inv" href="https://alienspacex.com/" target="_top" data-bg="#ffffff" aria-label="Investors: learn from the great investors">Investors</a><a class="s-trd" href="https://alienspacex.com/#traders" target="_top" data-bg="#ffffff" aria-label="Traders: great traders, with risk warnings">Traders</a><a class="s-ldr" href="https://alienspacex.com/#leaders" target="_top" data-bg="#ffffff" aria-label="Leaders: great business leaders">Leaders</a><details class="more on"><summary aria-label="Evolution. Open for more sections">Evolution</summary><div class="mm"><a class="s-eco" href="https://alienspacex.com/economics/" target="_top" data-bg="#ffffff"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.5"/><path d="M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8"/></svg>Economics</a><a class="s-spa" href="https://alienspacex.com/space/" target="_top" data-bg="#05060c"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5.2"/><path d="M6.9 9.4C3.4 9.6 1.3 10.6 1.6 11.9c.4 1.8 5.4 2.5 11.2 1.6 5.8-1 10.1-3.1 9.7-4.9-.3-1.3-2.7-1.8-6-1.5"/></svg>Space</a><span class="s-evo cur" aria-current="page"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2.5c0 4.7 10 4.7 10 9.5s-10 4.8-10 9.5"/><path d="M17 2.5c0 4.7-10 4.7-10 9.5s10 4.8 10 9.5"/><path d="M9.2 6h5.6M9.2 18h5.6"/></svg>Evolution <i>you are here</i></span><a class="s-tec" href="https://alienspacex.com/technology/" target="_top" data-bg="#ffffff"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2.5v3.5M15 2.5v3.5M9 18v3.5M15 18v3.5M2.5 9h3.5M2.5 15h3.5M18 9h3.5M18 15h3.5"/></svg>Technology</a><a class="s-wtl" href="https://alienspacex.com/who-thinks-like-you.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.4 5.6Q7.3 3.4 5.7 2.8M13.6 5.6Q14.7 3.4 16.3 2.8" fill="none" stroke="#45a873" stroke-width="1.2" stroke-linecap="round"/><circle cx="5.4" cy="2.7" r="1.35" fill="#ffd84d" stroke="#d99a00" stroke-width=".5"/><circle cx="16.6" cy="2.7" r="1.35" fill="#ffd84d" stroke="#d99a00" stroke-width=".5"/><path d="M5.6 23c.4-2.6 2.6-4 5.4-4s5 1.4 5.4 4" fill="#a6ecc2" stroke="#45a873" stroke-width="1.1"/><path d="M11 5C17 5 19 9.1 18 12.6c-.8 2.8-4 4.9-7 5.1-3-.2-6.2-2.3-7-5.1C3 9.1 5 5 11 5z" fill="#a6ecc2" stroke="#45a873" stroke-width="1.15"/><ellipse cx="8.1" cy="10.9" rx="1.95" ry="2.35" fill="#22304f" stroke="none"/><ellipse cx="13.9" cy="10.9" rx="1.95" ry="2.35" fill="#22304f" stroke="none"/><circle cx="8.8" cy="9.9" r=".8" fill="#fff" stroke="none"/><circle cx="14.6" cy="9.9" r=".8" fill="#fff" stroke="none"/><path d="M10.1 14.4q.9.6 1.8 0" fill="none" stroke="#22304f" stroke-width=".9" stroke-linecap="round"/><path d="M15.9 23l-1.2-3.4c-.3-.8-.2-1.6.4-2.1.7-.6 1.6-.4 1.9.4" fill="#a6ecc2" stroke="#45a873" stroke-width="1.05" stroke-linejoin="round"/><path d="M19.6 3.6a1.55 1.55 0 1 1 2.1 1.45c-.55.25-.75.6-.75 1.15" fill="none" stroke="#c0712b" stroke-width="1" stroke-linecap="round"/><circle cx="20.95" cy="7.9" r=".6" fill="#c0712b" stroke="none"/></svg>Who thinks like you?</a><details class="mmx"><summary><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h6.5a2 2 0 0 1 2 2V20a1.6 1.6 0 0 0-1.6-1.6H4z"/><path d="M20 4.5h-6.5a2 2 0 0 0-2 2V20a1.6 1.6 0 0 1 1.6-1.6H20z"/><path d="M6.5 8.5h3M6.5 11.5h3M14.5 8.5h3M14.5 11.5h3"/></svg>Resources</summary><div class="mmxi"><a class="s-map" href="https://alienspacex.com/world-map.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.9 3.2 2.9 14.8 0 18M12 3c-2.9 3.2-2.9 14.8 0 18"/></svg>Explore by country</a><a class="s-cmp" href="https://alienspacex.com/compare.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16"/><path d="M6.5 7L3.5 14a3 3 0 0 0 6 0z"/><path d="M17.5 7l-3 7a3 3 0 0 0 6 0z"/></svg>Compare everyone</a><a class="s-bix" href="https://alienspacex.com/big-ideas.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6.5" r="2.5"/><circle cx="18" cy="6.5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.4 8.7l3.4 7M16.6 8.7l-3.4 7M8.5 6.5h7"/></svg>Big ideas</a><a class="s-err" href="https://alienspacex.com/mistakes.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.4v.1"/></svg>Hall of Errors</a><a class="s-bks" href="https://alienspacex.com/books.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3-1.2 6-1 9 1v13.5c-3-2-6-2.2-9-1z"/><path d="M21 5.5c-3-1.2-6-1-9 1v13.5c3-2 6-2.2 9-1z"/></svg>Letters and books</a><a class="s-gls" href="https://alienspacex.com/glossary.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19l4.8-13.5L13 19M5.3 14.5h6"/><path d="M15.5 9h5M15.5 13.5h5M15.5 18h5"/></svg>Glossary</a><a class="s-all" href="https://alienspacex.com/library.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>All pages</a></div></details></div></details></div></nav><script>(function(){if(window.__navjs)return;window.__navjs=1;document.addEventListener("keydown",function(e){var t=e.target||{},typing=t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName||"");var hit=(e.key==="/"&&!typing&&!e.metaKey&&!e.ctrlKey&&!e.altKey)||((e.metaKey||e.ctrlKey)&&!e.altKey&&(e.key==="k"||e.key==="K"));if(!hit)return;var q=document.getElementById("q");if(q&&q.offsetParent!==null){e.preventDefault();q.focus();try{q.select()}catch(x){}return}var b=document.querySelector("[data-opensearch]");if(b){e.preventDefault();b.click()}});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.skip");if(!a)return;e.preventDefault();var m=document.querySelector("main h1")||document.querySelector("main h2")||document.querySelector("main");if(!m)return;if(!m.hasAttribute("tabindex"))m.setAttribute("tabindex","-1");m.focus();m.scrollIntoView({block:"start"})});
+  <a class="skip" href="#main">Skip to content</a><nav class="sect sect2" aria-label="Library sections"><div class="sb"><a class="brand" href="https://alienspacex.com/" target="_top" data-bg="#ffffff" aria-label="The Alien's Guide to Earth, home">✦ The Alien's Guide <span>to Earth</span></a><span class="sbr"><button class="sq shr" type="button" data-sharepage aria-label="Share this page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button><a class="sq" data-opensearch href="https://alienspacex.com/#search" target="_top" data-bg="#ffffff" aria-label="Search the library"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></span></div><div class="st"><a class="s-inv" href="https://alienspacex.com/" target="_top" data-bg="#ffffff" aria-label="Investors: learn from the great investors">Investors</a><a class="s-trd" href="https://alienspacex.com/#traders" target="_top" data-bg="#ffffff" aria-label="Traders: great traders, with risk warnings">Traders</a><a class="s-ldr" href="https://alienspacex.com/#leaders" target="_top" data-bg="#ffffff" aria-label="Leaders: great business leaders">Leaders</a><details class="more on"><summary aria-label="Evolution. Open for more sections">Evolution</summary><div class="mm"><a class="s-eco" href="https://alienspacex.com/economics/" target="_top" data-bg="#ffffff"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.5"/><path d="M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8"/></svg>Economics</a><a class="s-spa" href="https://alienspacex.com/space/" target="_top" data-bg="#ffffff"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5.2"/><path d="M6.9 9.4C3.4 9.6 1.3 10.6 1.6 11.9c.4 1.8 5.4 2.5 11.2 1.6 5.8-1 10.1-3.1 9.7-4.9-.3-1.3-2.7-1.8-6-1.5"/></svg>Space</a><span class="s-evo cur" aria-current="page"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2.5c0 4.7 10 4.7 10 9.5s-10 4.8-10 9.5"/><path d="M17 2.5c0 4.7-10 4.7-10 9.5s10 4.8 10 9.5"/><path d="M9.2 6h5.6M9.2 18h5.6"/></svg>Evolution <i>you are here</i></span><a class="s-tec" href="https://alienspacex.com/technology/" target="_top" data-bg="#ffffff"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2.5v3.5M15 2.5v3.5M9 18v3.5M15 18v3.5M2.5 9h3.5M2.5 15h3.5M18 9h3.5M18 15h3.5"/></svg>Technology</a><a class="s-wtl" href="https://alienspacex.com/who-thinks-like-you.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.4 5.6Q7.3 3.4 5.7 2.8M13.6 5.6Q14.7 3.4 16.3 2.8" fill="none" stroke="#45a873" stroke-width="1.2" stroke-linecap="round"/><circle cx="5.4" cy="2.7" r="1.35" fill="#ffd84d" stroke="#d99a00" stroke-width=".5"/><circle cx="16.6" cy="2.7" r="1.35" fill="#ffd84d" stroke="#d99a00" stroke-width=".5"/><path d="M5.6 23c.4-2.6 2.6-4 5.4-4s5 1.4 5.4 4" fill="#a6ecc2" stroke="#45a873" stroke-width="1.1"/><path d="M11 5C17 5 19 9.1 18 12.6c-.8 2.8-4 4.9-7 5.1-3-.2-6.2-2.3-7-5.1C3 9.1 5 5 11 5z" fill="#a6ecc2" stroke="#45a873" stroke-width="1.15"/><ellipse cx="8.1" cy="10.9" rx="1.95" ry="2.35" fill="#22304f" stroke="none"/><ellipse cx="13.9" cy="10.9" rx="1.95" ry="2.35" fill="#22304f" stroke="none"/><circle cx="8.8" cy="9.9" r=".8" fill="#fff" stroke="none"/><circle cx="14.6" cy="9.9" r=".8" fill="#fff" stroke="none"/><path d="M10.1 14.4q.9.6 1.8 0" fill="none" stroke="#22304f" stroke-width=".9" stroke-linecap="round"/><path d="M15.9 23l-1.2-3.4c-.3-.8-.2-1.6.4-2.1.7-.6 1.6-.4 1.9.4" fill="#a6ecc2" stroke="#45a873" stroke-width="1.05" stroke-linejoin="round"/><path d="M19.6 3.6a1.55 1.55 0 1 1 2.1 1.45c-.55.25-.75.6-.75 1.15" fill="none" stroke="#c0712b" stroke-width="1" stroke-linecap="round"/><circle cx="20.95" cy="7.9" r=".6" fill="#c0712b" stroke="none"/></svg>Who thinks like you?</a><details class="mmx"><summary><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h6.5a2 2 0 0 1 2 2V20a1.6 1.6 0 0 0-1.6-1.6H4z"/><path d="M20 4.5h-6.5a2 2 0 0 0-2 2V20a1.6 1.6 0 0 1 1.6-1.6H20z"/><path d="M6.5 8.5h3M6.5 11.5h3M14.5 8.5h3M14.5 11.5h3"/></svg>Resources</summary><div class="mmxi"><a class="s-map" href="https://alienspacex.com/world-map.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.9 3.2 2.9 14.8 0 18M12 3c-2.9 3.2-2.9 14.8 0 18"/></svg>Explore by country</a><a class="s-cmp" href="https://alienspacex.com/compare.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16"/><path d="M6.5 7L3.5 14a3 3 0 0 0 6 0z"/><path d="M17.5 7l-3 7a3 3 0 0 0 6 0z"/></svg>Compare everyone</a><a class="s-bix" href="https://alienspacex.com/big-ideas.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6.5" r="2.5"/><circle cx="18" cy="6.5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.4 8.7l3.4 7M16.6 8.7l-3.4 7M8.5 6.5h7"/></svg>Big ideas</a><a class="s-err" href="https://alienspacex.com/mistakes.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.4v.1"/></svg>Hall of Errors</a><a class="s-bks" href="https://alienspacex.com/books.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3-1.2 6-1 9 1v13.5c-3-2-6-2.2-9-1z"/><path d="M21 5.5c-3-1.2-6-1-9 1v13.5c3-2 6-2.2 9-1z"/></svg>Letters and books</a><a class="s-gls" href="https://alienspacex.com/glossary.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19l4.8-13.5L13 19M5.3 14.5h6"/><path d="M15.5 9h5M15.5 13.5h5M15.5 18h5"/></svg>Glossary</a><a class="s-all" href="https://alienspacex.com/library.html" target="_top"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>All pages</a></div></details></div></details></div></nav><script>(function(){if(window.__navjs)return;window.__navjs=1;document.addEventListener("keydown",function(e){var t=e.target||{},typing=t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName||"");var hit=(e.key==="/"&&!typing&&!e.metaKey&&!e.ctrlKey&&!e.altKey)||((e.metaKey||e.ctrlKey)&&!e.altKey&&(e.key==="k"||e.key==="K"));if(!hit)return;var q=document.getElementById("q");if(q&&q.offsetParent!==null){e.preventDefault();q.focus();try{q.select()}catch(x){}return}var b=document.querySelector("[data-opensearch]");if(b){e.preventDefault();b.click()}});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.skip");if(!a)return;e.preventDefault();var m=document.querySelector("main h1")||document.querySelector("main h2")||document.querySelector("main");if(!m)return;if(!m.hasAttribute("tabindex"))m.setAttribute("tabindex","-1");m.focus();m.scrollIntoView({block:"start"})});
 window.__SHROW=window.__SHROW||'<section class="shrow" aria-label="Share this page"><p class="shrow-h">Liked this? Share it</p><div class="shrow-b"><button type="button" data-sh="wa">WhatsApp</button><button type="button" data-sh="x">X</button><button type="button" data-sh="tg">Telegram</button><button type="button" data-sh="li">LinkedIn</button><button type="button" data-sh="fb">Facebook</button><button type="button" data-sh="copy">Copy link</button><button type="button" data-sh="more" hidden>More apps</button></div><p class="shrow-n">Instagram and other apps: tap More apps on your phone, or copy the link.</p></section>';
 function shareUrl(){try{if(window.__shareUrl)return window.__shareUrl();}catch(_){}var c=document.querySelector('link[rel=canonical]');return (c&&c.href)||location.href.split('#')[0];}
 function shareTitle(){var u=shareUrl();if(/^https?:\/\/[^\/]+\/?(index\.html)?$/.test(u))return "The Alien's Guide to Earth: the greatest investors, traders and business leaders, in plain words";var t=document.title||"The Alien's Guide to Earth";return t.replace(/\s*[|·–]\s*(The )?Alien's Guide.*$/,"")||t;}
@@ -273,7 +277,7 @@ addEventListener('scroll',function(){mkTop();var y=scrollY,dn=y>y0+4,up=y<y0-4; 
   <div class="kick">Bonus</div>
   <h2>The human family bush</h2>
   <p>Human evolution is not a ladder from ape to human. It is a bushy tree with many branches. Most died out. Only one is left: you. Tap any branch to learn more.</p>
-  <div class="tbox"><div id="bush"></div><p class="tlegend">Dashed lines: likely links that scientists still debate. ✕ marks a branch that died out. Yellow dots: interbreeding. The scale stretches recent times so they fit.</p></div>
+  <div class="tbox"><div id="bush"></div><p class="tlegend">Dashed lines: likely links that scientists still debate. ✕ marks a branch that died out. Gold dots: interbreeding. The scale stretches recent times so they fit.</p></div>
   <h3>Who lived when</h3>
   <div class="gant" id="gantt"></div>
  </section>
@@ -315,13 +319,13 @@ if(document.readyState==="complete")later();else addEventListener("load",later);
    y = "In your body", sp = "Meanwhile in space", w = "Wow" */
 const LIFE = 4.0e9, NOW_YEAR = 2026;
 const CHAPTERS = [
-  {id:"c1", n:1, title:"The spark of life", sub:"Tiny cells learn to eat sunlight, breathe oxygen and team up.", col:"#4fd1c5"},
-  {id:"c2", n:2, title:"Bodies and chemicals", sub:"The first animals, and the chemicals that still run your feelings.", col:"#b794f4"},
-  {id:"c3", n:3, title:"From fins to fur", sub:"Fish crawl out, and our small furry ancestors survive the dinosaurs.", col:"#68d391"},
-  {id:"c4", n:4, title:"The primates", sub:"Hands that grip, eyes that see colour, and apes without tails.", col:"#f6ad55"},
-  {id:"c5", n:5, title:"Standing up", sub:"An African ape starts walking on two legs.", col:"#f6c26b"},
-  {id:"c6", n:6, title:"The first humans", sub:"Bigger brains, stone tools, fire, and many kinds of humans at once.", col:"#fc8181"},
-  {id:"c7", n:7, title:"Us", sub:"Our own species, our bodies, our minds, and the cousins we met.", col:"#63b3ed"}
+  {id:"c1", n:1, title:"The spark of life", sub:"Tiny cells learn to eat sunlight, breathe oxygen and team up.", col:"#28827a"},
+  {id:"c2", n:2, title:"Bodies and chemicals", sub:"The first animals, and the chemicals that still run your feelings.", col:"#8959dd"},
+  {id:"c3", n:3, title:"From fins to fur", sub:"Fish crawl out, and our small furry ancestors survive the dinosaurs.", col:"#2d844e"},
+  {id:"c4", n:4, title:"The primates", sub:"Hands that grip, eyes that see colour, and apes without tails.", col:"#a06721"},
+  {id:"c5", n:5, title:"Standing up", sub:"An African ape starts walking on two legs.", col:"#996c1f"},
+  {id:"c6", n:6, title:"The first humans", sub:"Bigger brains, stone tools, fire, and many kinds of humans at once.", col:"#d63737"},
+  {id:"c7", n:7, title:"Us", sub:"Our own species, our bodies, our minds, and the cousins we met.", col:"#2579b6"}
 ];
 const EVENTS = [
  {c:"c1", t:4.2e9, sc:"vent", g:"C", time:"About 4.2 billion years ago?",
@@ -1309,43 +1313,43 @@ $("#erl").innerHTML=CHAPTERS.map((c,i)=>`<li><button type="button" data-go="${c.
 const TMAX=7.2e6,ty=t=>40+(1-Math.sqrt(Math.max(0,t)/TMAX))*900,gx=t=>(1-Math.sqrt(Math.max(0,t)/TMAX))*100;
 const fmtT=t=>t<=0?"today":t>=1e6?(t/1e6).toFixed(t>=1e7?0:1).replace(/\.0$/,"")+" million":Math.round(t).toLocaleString("en-US");
 const BUSH=[
- {n:"Chimpanzees",x:18,s:TMAX,e:0,c:"#9aa3b5",l:"r",ly:5.2e6},
- {n:"Sahelanthropus",x:140,s:7.0e6,e:6.8e6,c:"#f6c26b",l:"r"},
- {n:"Orrorin",x:118,s:6.1e6,e:5.7e6,c:"#f6c26b",l:"l"},
- {n:"Ardipithecus",x:150,s:5.8e6,e:4.3e6,c:"#f6c26b",l:"r"},
- {n:"Au. anamensis",x:150,s:4.2e6,e:3.8e6,c:"#f6ad55",l:"r"},
- {n:"Au. afarensis (Lucy)",x:150,s:3.9e6,e:2.95e6,c:"#f6ad55",l:"r",ly:3.4e6},
- {n:"Au. africanus",x:106,s:3.0e6,e:2.1e6,c:"#f6ad55",l:"r",ly:2.25e6},
- {n:"Paranthropus",x:62,s:2.7e6,e:1.0e6,c:"#d69e2e",l:"r",ly:1.6e6},
- {n:"early Homo",x:196,s:2.8e6,e:2.4e6,c:"#fc8181",l:"r"},
- {n:"Homo habilis",x:196,s:2.4e6,e:1.4e6,c:"#fc8181",l:"l",ly:1.75e6},
- {n:"Homo erectus",x:290,s:1.9e6,e:1.1e5,c:"#fc8181",l:"r",ly:1.5e6},
- {n:"H. heidelbergensis?",x:176,s:7.0e5,e:2.0e5,c:"#feb2b2",l:"l",ly:5.6e5},
- {n:"Neanderthals",x:110,s:4.3e5,e:4.0e4,c:"#b794f4",l:"l",ly:9e4},
- {n:"Denisovans",x:200,s:3.0e5,e:3.0e4,c:"#b794f4",l:"l",ly:1.3e5},
- {n:"H. naledi",x:42,s:3.35e5,e:2.36e5,c:"#b794f4",l:"r",ly:2.9e5},
- {n:"hobbit",x:300,s:1.0e5,e:5.0e4,c:"#b794f4",l:"r",ly:1.25e5,full:"H. floresiensis"},
- {n:"Luzon",x:322,s:6.7e4,e:5.0e4,c:"#b794f4",l:"r",ly:3.0e4,full:"H. luzonensis"},
- {n:"Homo sapiens: you",x:232,s:3.0e5,e:0,c:"#63b3ed",l:"r",ly:8e3,us:1}];
+ {n:"Chimpanzees",x:18,s:TMAX,e:0,c:"#69748a",l:"r",ly:5.2e6},
+ {n:"Sahelanthropus",x:140,s:7.0e6,e:6.8e6,c:"#996c1f",l:"r"},
+ {n:"Orrorin",x:118,s:6.1e6,e:5.7e6,c:"#996c1f",l:"l"},
+ {n:"Ardipithecus",x:150,s:5.8e6,e:4.3e6,c:"#996c1f",l:"r"},
+ {n:"Au. anamensis",x:150,s:4.2e6,e:3.8e6,c:"#a06721",l:"r"},
+ {n:"Au. afarensis (Lucy)",x:150,s:3.9e6,e:2.95e6,c:"#a06721",l:"r",ly:3.4e6},
+ {n:"Au. africanus",x:106,s:3.0e6,e:2.1e6,c:"#a06721",l:"r",ly:2.25e6},
+ {n:"Paranthropus",x:62,s:2.7e6,e:1.0e6,c:"#936e24",l:"r",ly:1.6e6},
+ {n:"early Homo",x:196,s:2.8e6,e:2.4e6,c:"#d63737",l:"r"},
+ {n:"Homo habilis",x:196,s:2.4e6,e:1.4e6,c:"#d63737",l:"l",ly:1.75e6},
+ {n:"Homo erectus",x:290,s:1.9e6,e:1.1e5,c:"#d63737",l:"r",ly:1.5e6},
+ {n:"H. heidelbergensis?",x:176,s:7.0e5,e:2.0e5,c:"#d63737",l:"l",ly:5.6e5},
+ {n:"Neanderthals",x:110,s:4.3e5,e:4.0e4,c:"#8959dd",l:"l",ly:9e4},
+ {n:"Denisovans",x:200,s:3.0e5,e:3.0e4,c:"#8959dd",l:"l",ly:1.3e5},
+ {n:"H. naledi",x:42,s:3.35e5,e:2.36e5,c:"#8959dd",l:"r",ly:2.9e5},
+ {n:"hobbit",x:300,s:1.0e5,e:5.0e4,c:"#8959dd",l:"r",ly:1.25e5,full:"H. floresiensis"},
+ {n:"Luzon",x:322,s:6.7e4,e:5.0e4,c:"#8959dd",l:"r",ly:3.0e4,full:"H. luzonensis"},
+ {n:"Homo sapiens: you",x:232,s:3.0e5,e:0,c:"#2579b6",l:"r",ly:8e3,us:1}];
 const LINKS=[[-1,0,0],[-1,1,1],[1,2,1],[2,3,1],[3,4,1],[4,5,0],[5,6,1],[5,7,1],[5,8,1],[8,9,0],[9,10,1],[8,14,1],[10,11,1],[10,15,1],[10,16,1],[11,12,1],[11,13,1],[11,17,1]];
 function bushSVG(){const B=BUSH;let g='<svg viewBox="0 0 380 990" role="group" aria-label="The human family bush: a branching chart of human species over the last 7 million years" xmlns="http://www.w3.org/2000/svg">';
-  [[7e6,"7 million years ago"],[5e6,"5 million"],[3e6,"3 million"],[2e6,"2 million"],[1e6,"1 million"],[5e5,"500,000"],[2e5,"200,000"],[0,"today"]].forEach(k=>{const y=ty(k[0]);g+=`<line x1="0" x2="380" y1="${y}" y2="${y}" stroke="rgba(255,255,255,.08)"/><text x="377" y="${y-4}" text-anchor="end" class="tk">${k[1]}</text>`});
-  const top={x:100,y:ty(TMAX)-14};g+=`<circle cx="${top.x}" cy="${top.y}" r="6" fill="#fff"/><text x="${top.x+10}" y="${top.y+4}" class="lb">shared ancestor with chimps</text>`;
+  [[7e6,"7 million years ago"],[5e6,"5 million"],[3e6,"3 million"],[2e6,"2 million"],[1e6,"1 million"],[5e5,"500,000"],[2e5,"200,000"],[0,"today"]].forEach(k=>{const y=ty(k[0]);g+=`<line x1="0" x2="380" y1="${y}" y2="${y}" stroke="rgba(32,33,36,.08)"/><text x="377" y="${y-4}" text-anchor="end" class="tk">${k[1]}</text>`});
+  const top={x:100,y:ty(TMAX)-14};g+=`<circle cx="${top.x}" cy="${top.y}" r="6" fill="#202124"/><text x="${top.x+10}" y="${top.y+4}" class="lb">shared ancestor with chimps</text>`;
   LINKS.forEach(L=>{const a=L[0]<0?{x:top.x,y:top.y}:{x:B[L[0]].x,y:ty(Math.max(B[L[1]].s,B[L[0]].e))},b=B[L[1]],by=ty(b.s);const ay=L[0]<0?top.y:Math.min(ty(B[L[0]].e),Math.max(ty(B[L[0]].s),by-30));
-    g+=`<path d="M${a.x},${ay} C${a.x},${(ay+by)/2} ${b.x},${(ay+by)/2} ${b.x},${by}" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.6" ${L[2]?'stroke-dasharray="4 4"':''}/>`});
-  [[12,17,4.7e4],[13,17,4.4e4]].forEach(f=>{const y=ty(f[2]),a=B[f[0]].x,b=B[f[1]].x;g+=`<path d="M${a},${y} Q${(a+b)/2},${y-26} ${b},${y}" fill="none" stroke="#ffd36b" stroke-width="1.6" stroke-dasharray="2 3"/>`});
+    g+=`<path d="M${a.x},${ay} C${a.x},${(ay+by)/2} ${b.x},${(ay+by)/2} ${b.x},${by}" fill="none" stroke="rgba(32,33,36,.38)" stroke-width="1.6" ${L[2]?'stroke-dasharray="4 4"':''}/>`});
+  [[12,17,4.7e4],[13,17,4.4e4]].forEach(f=>{const y=ty(f[2]),a=B[f[0]].x,b=B[f[1]].x;g+=`<path d="M${a},${y} Q${(a+b)/2},${y-26} ${b},${y}" fill="none" stroke="#b07d00" stroke-width="1.6" stroke-dasharray="2 3"/>`});
   B.forEach((b,i)=>{const y1=ty(b.s),y2=ty(b.e);g+=`<g class="bn" data-sp="${i}" tabindex="0" role="button" aria-label="${b.n}"><rect x="${b.x-(b.us?5:4)}" y="${y1}" width="${b.us?10:8}" height="${Math.max(6,y2-y1)}" rx="4" fill="${b.c}"${b.us?' class="usbar"':''}/>`;
     const ly=b.ly?ty(b.ly):(y1+Math.max(6,y2-y1)/2),tx=b.l==="r"?b.x+9:b.x-9;g+=`<text x="${tx}" y="${ly+4}" text-anchor="${b.l==="r"?"start":"end"}" class="lb${b.us?" us":""}">${b.n}</text>`;
     if(b.e>0&&!b.n.startsWith("Chimp"))g+=`<text x="${b.x}" y="${y2+12}" text-anchor="middle" class="x">✕</text>`;g+=`</g>`});
   g+=`<text x="${(B[12].x+B[17].x)/2}" y="${ty(4.7e4)-30}" text-anchor="middle" class="mix">interbreeding</text></svg>`;return g}
 function ganttHTML(){const ticks=[[7e6,"7M"],[3e6,"3M"],[1e6,"1M"],[3e5,"300k"],[0,"now"]];let h='<div class="gax">'+ticks.map(k=>`<span style="left:${gx(k[0]).toFixed(1)}%">${k[1]}</span>`).join("")+'</div>';
-  SPECIES.slice().sort((a,b)=>b.s-a.s).forEach(sp=>{const col={early:"#f6c26b",austr:"#f6ad55",para:"#d69e2e",homo:"#fc8181",cous:"#b794f4",us:"#63b3ed"}[sp.g];const a=gx(sp.s),b=gx(sp.e);
+  SPECIES.slice().sort((a,b)=>b.s-a.s).forEach(sp=>{const col={early:"#996c1f",austr:"#a06721",para:"#936e24",homo:"#d63737",cous:"#8959dd",us:"#2579b6"}[sp.g];const a=gx(sp.s),b=gx(sp.e);
     h+=`<details class="grow"><summary><span class="gn">${esc(sp.n)}</span><span class="gb"><i style="left:${a.toFixed(1)}%;width:${Math.max(1.2,b-a).toFixed(1)}%;background:${col}"></i></span></summary><p><b>${fmtT(sp.s)} to ${sp.e?fmtT(sp.e)+" years ago":"today"}</b> · ${esc(sp.w)} · brain ${esc(sp.b)}. ${esc(sp.f)}</p></details>`});return h}
 $("#bush").innerHTML=bushSVG();$("#gantt").innerHTML=ganttHTML();
 $("#bush").addEventListener("click",e=>{const g=e.target.closest("[data-sp]");if(!g)return;const b=BUSH[+g.dataset.sp];const M={"Au. afarensis (Lucy)":"Au. afarensis","early Homo":"Early Homo","H. heidelbergensis?":"H. heidelbergensis","H. naledi":"Homo naledi","Homo sapiens: you":"Homo sapiens","hobbit":"H. floresiensis","Luzon":"H. luzonensis"};const sp=SPECIES.find(s=>s.n===(M[b.n]||b.n));
   if(b.n==="Chimpanzees"){toast("Chimpanzees and bonobos","Our closest living cousins, not our ancestors. We shared an ancestor with them about 7 million years ago.");return}
   toast(b.full||b.n,(b.e>0?"Lived about "+fmtT(b.s)+" to "+fmtT(b.e)+" years ago.":"From about "+fmtT(b.s)+" years ago to today.")+(sp?" "+sp.w+". "+sp.f:""))});
-$("#erl").insertAdjacentHTML("beforeend",`<li><button type="button" data-go="tree" style="--cc:#63b3ed"><span class="n">🌳</span><span><b>The human family bush</b><small>Every human species, and when it lived</small></span></button></li>`);
+$("#erl").insertAdjacentHTML("beforeend",`<li><button type="button" data-go="tree" style="--cc:#2579b6"><span class="n">🌳</span><span><b>The human family bush</b><small>Every human species, and when it lived</small></span></button></li>`);
 
 /* ---------- canvas + layout ---------- */
 const cv=$("#sky"),ctx=cv.getContext("2d",{alpha:false});
@@ -1375,10 +1379,10 @@ function drawScene(y){ctx.setTransform(DPR,0,0,DPR,0,0);ctx.globalCompositeOpera
 /* ---------- HUD ---------- */
 const hud=$("#hud"),tv=$("#tv"),tu=$("#tu"),cal=$("#cal"),chip=$("#chip"),fill=$("#fill"),zoom=$("#zoom"),hx=$("#helix"),hctx=hx.getContext("2d");let hxOn=false,hxW=56,hxH=0;
 function sizeHelix(){hxH=cv.clientHeight||innerHeight;const d=Math.min(window.devicePixelRatio||1,2);hx.width=hxW*d;hx.height=Math.round(hxH*d);hctx.setTransform(d,0,0,d,0,0)}
-const BASES=["#ff6b8a","#6bd3ff","#ffd36b","#8affb0"];
+const BASES=["#d6456a","#2b8fc7","#c99410","#2f9e5f"];
 function drawHelix(y){const c=hctx;c.clearRect(0,0,hxW,hxH);if(!hxOn)return;const amp=13,cx=hxW/2,per=150,ph=y*0.012+T*0.4;
   for(let yy=-10;yy<hxH+10;yy+=14){const a=(yy/per)*TAU+ph,x1=cx+Math.sin(a)*amp,x2=cx-Math.sin(a)*amp,fade=CL(Math.min(yy,hxH-yy)/(hxH*0.25),0,1),i=Math.abs(Math.round(yy/14+y/14))%4;c.globalAlpha=0.55*fade;c.strokeStyle=BASES[i];c.lineWidth=2;c.beginPath();c.moveTo(x1,yy);c.lineTo(x2,yy);c.stroke()}
-  for(const sgn of [1,-1]){c.beginPath();for(let yy=-10;yy<hxH+10;yy+=4){const a=(yy/per)*TAU+ph,x=cx+sgn*Math.sin(a)*amp;yy<-9?c.moveTo(x,yy):c.lineTo(x,yy)}c.globalAlpha=0.75;c.strokeStyle=sgn>0?"#e8f4ff":"#ffd8f0";c.lineWidth=2.6;c.stroke()}c.globalAlpha=1}
+  for(const sgn of [1,-1]){c.beginPath();for(let yy=-10;yy<hxH+10;yy+=4){const a=(yy/per)*TAU+ph,x=cx+sgn*Math.sin(a)*amp;yy<-9?c.moveTo(x,yy):c.lineTo(x,yy)}c.globalAlpha=0.75;c.strokeStyle=sgn>0?"#7d8ea6":"#b07a98";c.lineWidth=2.6;c.stroke()}c.globalAlpha=1}
 let lastTxt="",lastCal="",lastCh=-1,lastZoom="",hudOn=false,lastFill=-1;
 function fit(v,u){const avail=Math.min(620,W)-28;let F=W>=700?32:28;const need=v.length*0.6*F+(u?u.length*0.5*15+8:0);if(need>avail)F=Math.max(17,(avail-(u?u.length*0.5*15+8:0))/(v.length*0.6));tv.style.fontSize=F.toFixed(1)+"px"}
 function spanAt(y){const a=stateAt(y),b=stateAt(y+VH);return a.mode==="after"&&b.mode==="after"?Math.abs(b.abb-a.abb):Math.abs(a.t-b.t)}
