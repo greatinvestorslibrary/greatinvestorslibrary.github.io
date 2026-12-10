@@ -2356,7 +2356,7 @@ function glance(p){ const G=(D.profiles||{})[p.id]; if(!G) return "";
   return `<div class="glance"><div class="gl-ava a-${p.id}" aria-hidden="true">${esc(p.mono)}</div><div class="gl-body"><div class="gl-h">At a glance</div>
     <dl>${rows.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}${G.site?`<dt>Website</dt><dd><a href="${esc(G.site[1])}" target="_blank" rel="noopener">${esc(G.site[0])} ↗</a></dd>`:""}</dl></div></div>`; }
 function t30Lines(p){ const b=p.big||{};
-  if(b.map&&b.map.length) return b.map.slice(0,3).map(([a,c])=>`<b>${esc(a)}.</b> ${esc(c)}`);
+  if(b.map&&b.map.length) return b.map.slice(0,3).map(([a,c])=>`<b>${esc(/[.?!]$/.test(a)?a:a+".")}</b> ${esc(c)}`);
   if(b.constant&&b.constant.length) return b.constant.slice(0,3).map(x=>esc(x));
   return p.themes.slice(0,3).map(t=>`<b>${esc(t.title)}.</b>`); }
 /* batch 2: a small picture near the top of every person page, drawn from the page's own data */
@@ -2393,11 +2393,11 @@ function invHero(p){ const n=Object.keys(p.nuggets).length;
 function lifeList(rows){ return `<ul class="life">${rows.map(([y,t])=>`<li><span>${esc(String(y))}</span>${esc(t)}</li>`).join("")}</ul>`; }
 function invFive(p){ const b=p.big||{}; let h="";
   if(p.id==="buffett"){ h+=`<h3>What never changed</h3>${bl(b.constant.map(esc),"plain")}<h3>What changed over thirty years</h3><ul class="pairs">${b.changed.map(([a,c])=>`<li><b>${esc(a)}</b> ${esc(c)}</li>`).join("")}</ul>`; }
-  else if(p.id==="munger"){ h+=`<p>${esc(p.start.lede)}</p><ul class="pairs">${b.map.map(([a,c])=>`<li><b>${esc(a)}.</b> ${esc(c)}</li>`).join("")}</ul>`; }
-  else if(p.id==="lynch"){ h+=`<p>${esc(p.start.lede)}</p><div class="rec">${p.record.map(([a,c],i)=>`<div><b>${esc(a)}</b><span>${esc(c)}${evTag(p,i)}</span></div>`).join("")}</div>
+  else if(p.id==="munger"){ h+=`<p>${esc(p.start.lede)}</p>${b.map.length>3?`<h3>His other ideas, one line each</h3><ul class="pairs">${b.map.slice(3).map(([a,c])=>`<li><b>${esc(/[.?!]$/.test(a)?a:a+".")}</b> ${esc(c)}</li>`).join("")}</ul>`:""}`; }
+  else if(p.id==="lynch"){ h+=`<p>${esc(p.start.lede)}</p>${p.record.length>2?`<div class="rec">${p.record.slice(2).map(([a,c],i)=>`<div><b>${esc(a)}</b><span>${esc(c)}${evTag(p,i+2)}</span></div>`).join("")}</div>`:""}
     <h3>His path, in five steps</h3><ol class="path">${p.stages.map(s=>`<li><b>${esc(s.name)}:</b> ${esc(s.blurb)} <span class="ideas-of">${s.themes.map(n=>goBtn("ideas","idea-"+n,"Idea "+n)).join(" ")}</span></li>`).join("")}</ol>`; }
-  else { h+=`<p>${esc(p.start.lede)}</p>${p.record&&p.record.length>2?`<div class="rec">${p.record.map(([a,c],i)=>`<div><b>${esc(a)}</b><span>${esc(c)}${evTag(p,i)}</span></div>`).join("")}</div>`:""}
-    ${b.map?`<h3>His thinking, one line each</h3><ul class="pairs">${b.map.map(([a,c])=>`<li><b>${esc(a)}.</b> ${esc(c)}</li>`).join("")}</ul>`:""}`; }
+  else { h+=`<p>${esc(p.start.lede)}</p>${p.record&&p.record.length>2?`<div class="rec">${p.record.slice(2).map(([a,c],i)=>`<div><b>${esc(a)}</b><span>${esc(c)}${evTag(p,i+2)}</span></div>`).join("")}</div>`:""}
+    ${b.map&&b.map.length>3?`<h3>${p.id==="raschke"?"Her":"His"} other ideas, one line each</h3><ul class="pairs">${b.map.slice(3).map(([a,c])=>`<li><b>${esc(/[.?!]$/.test(a)?a:a+".")}</b> ${esc(c)}</li>`).join("")}</ul>`:""}`; }
   if(b.timeline) h+=acc("life", sumRow(null,"His life and career in brief", b.timeline.length+" moments"), lifeList(b.timeline), "mini");
   return h; }
 function nuggetLi(n){ return `<li><b>${esc(n.lead)}</b> ${esc(n.text)} <span class="src">${esc(n.tags)}</span></li>`; }
