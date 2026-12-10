@@ -1492,6 +1492,7 @@ html:root[data-pack="timeline"] .aM .dot,html:root[data-pack="timeline"] .aB .do
 .ava.a-matsushita,.gl-ava.a-matsushita{background:#1f4e8c;color:#ffffff}
 .ava.a-hhonda,.gl-ava.a-hhonda{background:#b3261e;color:#ffffff}
 .ava.a-morita,.gl-ava.a-morita{background:#3a3f8f;color:#ffffff}
+.ava.a-musk,.gl-ava.a-musk{background:#2b4a6f;color:#ffffff}
 /* A9 phone polish (Dec 2026): 44px touch targets without changing the look, and a readable heat map */
 .qshare,.golink,.gterm,.sharebtn,.chip,.iod-go,.jl .chip{position:relative}
 .qshare::after,.golink::after,.gterm::after,.sharebtn::after,.iod-go::after,.jl .chip::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}

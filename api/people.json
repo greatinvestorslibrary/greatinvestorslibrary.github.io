@@ -7243,6 +7243,234 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0000313838/000095014401503960/k00178e20-f.htm"
     }
    ]
+  },
+  {
+   "id": "musk",
+   "name": "Elon Musk",
+   "section": "leaders",
+   "region": "the business leaders",
+   "summary": "Put his PayPal money into rockets and electric cars, came within days of losing both in 2008, then landed the first reusable orbital booster and took SpaceX to the largest IPO ever.",
+   "core_idea": "First principles. Price things by their materials, not by habit.",
+   "page": "https://alienspacex.com/musk.html",
+   "markdown": "https://alienspacex.com/md/musk.md",
+   "big_ideas": [
+    {
+     "title": "The boy who sold a game at 12",
+     "idea": "Musk was born in 1971 in Pretoria, South Africa, to a South African father and a Canadian mother. He taught himself to program, and at 12 sold a space game called Blastar to a computer magazine for $500. At 17 he left for Canada, studied at Queen's University, then moved to the University of Pennsylvania for physics and economics.",
+     "page": "https://alienspacex.com/ideas/musk-01-the-boy-who-sold-a-game-at-12.html"
+    },
+    {
+     "title": "Zip2: the first company",
+     "idea": "In 1995 he dropped out of a Stanford PhD programme after barely starting, to found Zip2 with his brother Kimbal and Greg Kouri. Zip2 put city guides and maps online for newspapers. Venture capitalists put in about $3 million and took majority control. In 1999 Compaq bought Zip2 for $307 million, and Musk's share was about $22 million.",
+     "page": "https://alienspacex.com/ideas/musk-02-zip2-the-first-company.html"
+    },
+    {
+     "title": "X.com, PayPal and being fired",
+     "idea": "He put about $12 million of his Zip2 money into X.com, an online bank, in 1999. A year later it merged with its rival Confinity, which ran a payment service called PayPal. He became chief executive, pushed to replace the PayPal name with X, and in September 2000 the board removed him. When eBay bought PayPal in 2002 for $1.5 billion, he received $165 million.",
+     "page": "https://alienspacex.com/ideas/musk-03-x-com-paypal-and-being-fired.html"
+    },
+    {
+     "title": "Pricing a rocket by its metal",
+     "idea": "He wanted to send a small greenhouse to Mars and tried to buy old rockets from Russia, but the price kept rising. So he listed what a rocket is made of, aluminium, titanium, copper and carbon fibre, and priced them on the commodity market. They came to about 2% of a rocket's typical price. He concluded the rest was waste, and in 2002 founded SpaceX to build rockets himself.",
+     "page": "https://alienspacex.com/ideas/musk-04-pricing-a-rocket-by-its-metal.html"
+    },
+    {
+     "title": "Three failures and one last launch",
+     "idea": "SpaceX's first rocket, Falcon 1, caught fire and crashed in 2006. The second, in 2007, reached space but its upper engine shut down early. The third, in August 2008, failed when the stages hit each other. The fourth was, in his words, the last launch SpaceX had money for. On 28 September 2008 it reached orbit, the first privately developed liquid-fuelled rocket to do so. In December NASA ordered 12 cargo flights worth about $1.6 billion.",
+     "page": "https://alienspacex.com/ideas/musk-05-three-failures-and-one-last-launch.html"
+    },
+    {
+     "title": "Christmas Eve, 2008",
+     "idea": "In 2008 the financial crisis hit, SpaceX's rockets were failing and Tesla was running out of cash. He could have saved one company. Instead he split what was left of his PayPal money between both. Tesla's rescue funding closed at 6pm on Christmas Eve, the last hour of the last day possible; otherwise, he said, payroll would have bounced two days later.",
+     "page": "https://alienspacex.com/ideas/musk-06-christmas-eve-2008.html"
+    },
+    {
+     "title": "The secret master plan",
+     "idea": "In 2006, as Tesla's chairman, he published a short blog post with Tesla's plan: build an expensive sports car, use the money to build an affordable car, then an even cheaper one, and offer solar power alongside. The aim was to move the world from a 'mine-and-burn' economy to a solar electric one. In 2014 he said Tesla would not sue anyone using its patents in good faith, because its real rival was petrol cars.",
+     "page": "https://alienspacex.com/ideas/musk-07-the-secret-master-plan.html"
+    },
+    {
+     "title": "Land the rocket, fly it again",
+     "idea": "Rockets had always been thrown away after one flight. SpaceX wanted to land the first stage and fly it again. After two failed attempts on a drone ship at sea, on 21 December 2015 a Falcon 9 booster came back and landed upright at Cape Canaveral, the first time any orbital rocket stage had done so. In 2020 SpaceX became the first company to launch astronauts into orbit, and by June 2026 Falcon 9 had flown 650 times.",
+     "page": "https://alienspacex.com/ideas/musk-08-land-the-rocket-fly-it-again.html"
+    },
+    {
+     "title": "The best part is no part",
+     "idea": "He describes five engineering steps, to be done in order: make the requirements less dumb, delete parts and steps, simplify, speed up, and only then automate. He admits he once did it backwards. At Tesla's Model 3 factory in 2018 he automated too early, and the robots slowed production. He tweeted that excessive automation was his mistake, and Tesla brought in people instead.",
+     "page": "https://alienspacex.com/ideas/musk-09-the-best-part-is-no-part.html"
+    },
+    {
+     "title": "Big promises, late clocks",
+     "idea": "His goals are huge and his dates are often wrong. In 2015 he said fully self-driving cars were about three years away; a decade later they were still not widely available, and in 2023 he called himself the 'boy who cried FSD'. Tesla's sales fell in 2024 and 2025 after years of promised 50% growth. Yet SpaceX, which he once gave less than a 10% chance, listed in June 2026 in the largest IPO in history.",
+     "page": "https://alienspacex.com/ideas/musk-10-big-promises-late-clocks.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Elon Musk",
+     "url": "https://www.britannica.com/money/Elon-Musk"
+    },
+    {
+     "title": "From getting bullied in school to the most interesting man in tech",
+     "url": "https://www.businessinsider.in/transportation/the-incredible-story-of-elon-musk-from-getting-bullied-in-school-to-the-most-interesting-man-in-tech/slidelist/53506069.cms"
+    },
+    {
+     "title": "Zip2",
+     "url": "https://www.britannica.com/money/Zip2"
+    },
+    {
+     "title": "Zip2",
+     "url": "https://en.wikipedia.org/wiki/Zip2"
+    },
+    {
+     "title": "Musk, Elon",
+     "url": "https://www.encyclopedia.com/general/culture-magazines/musk-elon"
+    },
+    {
+     "title": "X.com (bank)",
+     "url": "https://en.wikipedia.org/wiki/X.com_(bank)"
+    },
+    {
+     "title": "Musk's second try at turning a company into X",
+     "url": "https://fortune.com/2023/07/26/elon-musk-second-try-twitter-x-dot-com-paypal/"
+    },
+    {
+     "title": "Elon Musk buys back X.com from PayPal",
+     "url": "https://entrepreneur.com/article/297077"
+    },
+    {
+     "title": "Extended transcript: Elon Musk on the Moon and Mars",
+     "url": "https://www.cbsnews.com/news/extended-transcript-spacex-ceo-elon-musk-on-putting-boots-on-the-moon-and-mars"
+    },
+    {
+     "title": "Elon Musk's mission to Mars",
+     "url": "https://www.wired.com/2012/10/ff-elon-musk-qa/"
+    },
+    {
+     "title": "Profiles in versatility: Elon Musk on physics",
+     "url": "https://www.aps.org/apsnews/2013/10/profiles-in-versatility"
+    },
+    {
+     "title": "SpaceX successfully launches Falcon 1 rocket into orbit",
+     "url": "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html"
+    },
+    {
+     "title": "Falcon 1",
+     "url": "https://en.wikipedia.org/wiki/Falcon_1"
+    },
+    {
+     "title": "Overcoming setbacks and saving Tesla",
+     "url": "https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/overcoming-setbacks-and-saving-tesla-transcript.pdf"
+    },
+    {
+     "title": "NASA calls upon commercial firms to serve space station",
+     "url": "https://spaceflightnow.com/news/n0812/23crsawards/"
+    },
+    {
+     "title": "I gave Tesla the last of my remaining cash in its darkest hour",
+     "url": "https://evannex.com/blogs/news/elon-musk-i-gave-tesla-the-last-of-my-remaining-cash-in-its-darkest-hour"
+    },
+    {
+     "title": "The Secret Tesla Motors Master Plan (just between you and me)",
+     "url": "https://www.tesla.com/secret-master-plan"
+    },
+    {
+     "title": "Elon Musk offers Tesla's patents to everyone",
+     "url": "https://fortune.com/2014/06/12/elon-musk-offers-teslas-patents-to-everyone/"
+    },
+    {
+     "title": "Three steps to think like Elon Musk",
+     "url": "https://insideevs.com/news/509294/tesla-elon-musk-3-steps/"
+    },
+    {
+     "title": "Falcon 9 returns to flight, sticks landing at Cape Canaveral",
+     "url": "https://www.planetary.org/articles/20151221-spacex-rtf-sticks-landing"
+    },
+    {
+     "title": "SpaceX lands orbital rocket successfully in historic first",
+     "url": "https://www.space.com/31420-spacex-rocket-landing-success.html"
+    },
+    {
+     "title": "Crew Dragon's first astronaut flight",
+     "url": "https://www.planetary.org/articles/crew-dragon-astro-flight"
+    },
+    {
+     "title": "Starbase tour and interview with Elon Musk",
+     "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/"
+    },
+    {
+     "title": "Elon Musk's design process starts with making things less dumb",
+     "url": "https://www.entrepreneur.com/business-news/elon-musks-design-process-starts-with-making-things-less/380078"
+    },
+    {
+     "title": "Tesla CEO Elon Musk admits 'humans are underrated'",
+     "url": "https://fortune.com/2018/04/13/tesla-elon-musk-robot-human-model-3/"
+    },
+    {
+     "title": "How and why Elon Musk replaced robots with people",
+     "url": "https://www.cbsnews.com/losangeles/news/how-and-why-elon-musk-replaced-robots-with-people"
+    },
+    {
+     "title": "Elon Musk settles SEC fraud charges",
+     "url": "https://www.sec.gov/news/press-release/2018-226"
+    },
+    {
+     "title": "Elon Musk has closed his $44 billion acquisition of Twitter",
+     "url": "https://techcrunch.com/2022/10/27/elon-musk-bought-twitter/"
+    },
+    {
+     "title": "Factbox: Tesla CEO Elon Musk dreams big but often delivers late",
+     "url": "https://www.aol.com/news/factbox-elon-musks-unfulfilled-tesla-204116016.html"
+    },
+    {
+     "title": "Tesla profit tanked 46% in 2025",
+     "url": "https://techcrunch.com/2026/01/28/tesla-earnings-profit-q4-2025"
+    },
+    {
+     "title": "Tesla revenue slips in 2025 as energy unit grows",
+     "url": "https://finance.yahoo.com/news/tesla-revenue-slips-2025-energy-163645200.html"
+    },
+    {
+     "title": "Tesla annual reports (Form 10-K)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=10-K"
+    },
+    {
+     "title": "Elon Musk is leaving the federal government",
+     "url": "https://www.npr.org/2025/05/30/nx-s1-5415641/musk-leaves-doge-what-comes-next"
+    },
+    {
+     "title": "SpaceX buys xAI ahead of its IPO",
+     "url": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion"
+    },
+    {
+     "title": "SpaceX IPO makes history as largest ever",
+     "url": "https://www.npr.org/2026/06/12/nx-s1-5855004/stock-ai-spacex-ipo-elon-musk"
+    },
+    {
+     "title": "SpaceX shoots 19% higher in first day of trading",
+     "url": "https://axios.com/2026/06/12/spacex-shares-rocket-first-trades"
+    },
+    {
+     "title": "SpaceX set to begin trading after record IPO",
+     "url": "https://www.cbsnews.com/news/spacex-stock-price-ipo-spcx-initial-public-offering/"
+    },
+    {
+     "title": "Delaware Supreme Court restores Musk's 2018 pay package",
+     "url": "https://www.skadden.com/insights/publications/2025/12/delaware-supreme-court-restores-musks-2018-pay-package"
+    },
+    {
+     "title": "Jury finds Musk misled investors during Twitter takeover",
+     "url": "https://www.pbs.org/newshour/nation/jury-finds-musk-misled-investors-during-twitter-takeover-absolves-him-of-some-fraud-claims"
+    },
+    {
+     "title": "SEC v. Elon Musk: litigation release 26548",
+     "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26548"
+    },
+    {
+     "title": "Musk to pay $1.5 million to settle SEC Twitter disclosure suit",
+     "url": "https://au.variety.com/2026/digital/global/elon-musk-settles-sec-lawsuit-twitter-share-purchase-disclosures-36262/"
+    }
+   ]
   }
  ]
 }
