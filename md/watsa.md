@@ -2,7 +2,7 @@
 
 > Called Canada's Warren Buffett: arrived from Hyderabad with almost no money and grew Fairfax's book value about 18.7% a year for 40 years.
 
-Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-04
+Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-10
 
 ## Core idea
 

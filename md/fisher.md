@@ -2,7 +2,7 @@
 
 > Bought Motorola in 1955 and still owned it when he died in 2004: the investor Buffett said made him “15% Fisher”.
 
-Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-04
+Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-10
 
 ## Core idea
 
