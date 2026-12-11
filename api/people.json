@@ -3212,6 +3212,130 @@
    ]
   },
   {
+   "id": "lemaire",
+   "name": "Isaac Le Maire",
+   "section": "investors",
+   "region": "the wider world",
+   "summary": "The VOC's biggest early investor, who in 1609 wrote the first known shareholder complaint, bet against its shares, and lost the bet.",
+   "core_idea": "Read the rules. He held the board to the company's own charter: accounts, and the right to take money out.",
+   "page": "https://alienspacex.com/lemaire.html",
+   "markdown": "https://alienspacex.com/md/lemaire.md",
+   "big_ideas": [
+    {
+     "title": "The biggest investor",
+     "idea": "In 1602 the Dutch merged their rival East India trading firms into one company, the VOC, and let anyone buy a stake. Le Maire, already a rich Amsterdam merchant, put in ƒ85,000, more than any other single investor, and became one of its first directors. Three years later he left the board after a quarrel over the accounts of one voyage.",
+     "page": "https://alienspacex.com/ideas/lemaire-01-the-biggest-investor.html"
+    },
+    {
+     "title": "The first shareholder complaint",
+     "idea": "On 24 January 1609 he sent a long protest to Johan van Oldenbarnevelt, the Republic's leading statesman. The VOC, he wrote, sent too few ships, borrowed after heavy losses, paid no dividends and ignored advice. He asked that it follow its charter and respect investors' right to take their money out after ten years.",
+     "page": "https://alienspacex.com/ideas/lemaire-02-the-first-shareholder-complaint.html"
+    },
+    {
+     "title": "What the charter promised",
+     "idea": "The VOC's 1602 charter promised a full account of the business after ten years, and let investors withdraw their money at that point. The directors wanted to roll the first ten years' accounts into the next ten, which would have taken that right away. Le Maire fought this hard.",
+     "page": "https://alienspacex.com/ideas/lemaire-03-what-the-charter-promised.html"
+    },
+    {
+     "title": "The first bear raid",
+     "idea": "In February 1609 he and about ten other merchants formed a secret syndicate to sell VOC shares for later delivery, betting that the price would fall. They sold many times the shares they held. The directors accused them of spreading bad rumours and offering shares ever cheaper to push the price down.",
+     "page": "https://alienspacex.com/ideas/lemaire-04-the-first-bear-raid.html"
+    },
+    {
+     "title": "How a short sale worked in 1609",
+     "idea": "His tool was the forward contract: he agreed to deliver shares at a fixed price on a future date. If the price fell before then, he could buy cheaper and pocket the difference; if it rose, he had to buy dearer and lose. His first such contract, with a diamond merchant, ran for a year.",
+     "page": "https://alienspacex.com/ideas/lemaire-05-how-a-short-sale-worked-in-1609.html"
+    },
+    {
+     "title": "The squeeze",
+     "idea": "VOC shares hovered around 125–129% of their original value through the winter. Then, in spring 1610, the company declared its first dividend: 75%, paid in mace, a spice. The price began to rise, a rival group pressed the short sellers, and several syndicate members went bankrupt.",
+     "page": "https://alienspacex.com/ideas/lemaire-06-the-squeeze.html"
+    },
+    {
+     "title": "The first ban",
+     "idea": "The directors went to the government, saying many widows and orphans had their savings in VOC shares. On 27 February 1610 the authorities banned selling shares you did not own, and made forward sales register in the company's books. Traders largely ignored it.",
+     "page": "https://alienspacex.com/ideas/lemaire-07-the-first-ban.html"
+    },
+    {
+     "title": "Find another route",
+     "idea": "The VOC had a monopoly on Dutch trade east of the Cape of Good Hope and through the Strait of Magellan. So in 1614 Le Maire founded his own company to look for a different way into the Pacific. His son Jacob and the captain Willem Schouten sailed in 1615 and, in January 1616, rounded the tip of South America.",
+     "page": "https://alienspacex.com/ideas/lemaire-08-find-another-route.html"
+    },
+    {
+     "title": "Seized, then vindicated",
+     "idea": "When the ships reached Batavia (now Jakarta) in October 1616, the VOC's Jan Pieterszoon Coen said they had broken its monopoly, arrested Jacob and Schouten, and took the Eendracht. Jacob died on the voyage home. Le Maire sued, and in 1619 a court ruled the seizure unlawful and ordered compensation.",
+     "page": "https://alienspacex.com/ideas/lemaire-09-seized-then-vindicated.html"
+    },
+    {
+     "title": "Honour excepted",
+     "idea": "He died at Egmond in 1624. His tombstone says that over thirty years he lost more than 1.5 million guilders, honour excepted. Four hundred years after his petition, universities marked it as the start of shareholder activism. And his short? The VOC did collapse, about two centuries too late for him.",
+     "page": "https://alienspacex.com/ideas/lemaire-10-honour-excepted.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Isaac Le Maire",
+     "url": "https://en.wikipedia.org/wiki/Isaac_Le_Maire"
+    },
+    {
+     "title": "Jacob Le Maire",
+     "url": "https://en.wikipedia.org/wiki/Jacob_Le_Maire"
+    },
+    {
+     "title": "Shareholder revolt",
+     "url": "https://en.wikipedia.org/wiki/Shareholder_revolt"
+    },
+    {
+     "title": "Bear raid",
+     "url": "https://en.wikipedia.org/wiki/Bear_raid"
+    },
+    {
+     "title": "The world's first stock exchange: how the Amsterdam market for VOC shares became a modern securities market, 1602–1700",
+     "url": "https://core.ac.uk/download/489629032.pdf"
+    },
+    {
+     "title": "An Admiralty for Asia: Isaac le Maire and conflicting conceptions about the corporate governance of the VOC",
+     "url": "https://repub.eur.nl/pub/19907/ERS-2010-026-FA.pdf"
+    },
+    {
+     "title": "Shareholder Activism at the Dutch East India Company 1622–1625",
+     "url": "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf"
+    },
+    {
+     "title": "The spicy history of short selling stocks",
+     "url": "https://www.npr.org/2015/01/29/382463501/the-spicy-history-of-short-selling-stocks"
+    },
+    {
+     "title": "Short-selling is as old as financial markets",
+     "url": "https://kentclarkcenter.org/shorting-selling-is-as-old-as-financial-markets/"
+    },
+    {
+     "title": "SOM event explores the origins of shareholder activism around the world",
+     "url": "https://news.yale.edu/2009/10/30/som-event-explores-origins-shareholder-activism-around-world"
+    },
+    {
+     "title": "Origins of modern corporate governance: new findings",
+     "url": "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/origins-modern-corporate-governance-new-findings"
+    },
+    {
+     "title": "Le Maire and Schouten",
+     "url": "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/maire-schouten/maire-schouten.html"
+    },
+    {
+     "title": "Isaac Le Maire: entrepreneur, dissident, and pioneer explorer",
+     "url": "https://dutchaustralianculturalcentre.com.au/archive/dutch-australian-history/maritime-history/the-australische-compagnie-1614/"
+    },
+    {
+     "title": "Letter on the tombstone of Isaac Le Maire",
+     "url": "https://dbnl.org/tekst/mult001gstu22_01/mult001gstu22_01_0011.php"
+    },
+    {
+     "title": "Friday 20 September is the 400th anniversary of the death of this well-known Egmonder",
+     "url": "https://www.rodi.nl/bergen/nieuws/411260/vrijdag-20-september-is-de-400e-sterfdag-van-deze-bekende-egm"
+    }
+   ]
+  },
+  {
    "id": "ptj",
    "name": "Paul Tudor Jones",
    "section": "traders",
