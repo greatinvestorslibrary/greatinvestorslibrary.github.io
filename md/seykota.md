@@ -2,7 +2,7 @@
 
 > A pioneer of computer trading: tested ideas on punched cards in 1970 and grew one reported account more than 250,000%.
 
-Source page: https://alienspacex.com/seykota.html · Section: the traders · Updated 2026-12-10
+Source page: https://alienspacex.com/seykota.html · Section: the traders · Updated 2026-12-11
 
 **For adults (18+). Trading is risky.** This page is about a man who pioneered computer-tested trend-following systems in the futures markets. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His famous record is one reported account, not an audited track record.
 

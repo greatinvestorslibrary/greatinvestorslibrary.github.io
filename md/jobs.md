@@ -2,7 +2,7 @@
 
 > Fired from Apple at 30, he came back when it was close to collapse, cut it to four products, then made the iMac, iPod and iPhone.
 
-Source page: https://alienspacex.com/jobs.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/jobs.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 

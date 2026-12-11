@@ -2,7 +2,7 @@
 
 > Started Infosys in 1981 with ₹10,000 borrowed from his wife, refused to sell it for $1 million, and shared its shares with his staff.
 
-Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 

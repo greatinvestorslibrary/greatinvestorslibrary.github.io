@@ -1,8 +1,8 @@
 # Elon Musk
 
-> Put his PayPal money into rockets and electric cars, came within days of losing both in 2008, then landed the first reusable orbital booster and took SpaceX to the largest IPO ever.
+> Put his PayPal money into rockets and electric cars, came within days of losing both in 2008, then landed the first reusable orbital booster.
 
-Source page: https://alienspacex.com/musk.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/musk.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 

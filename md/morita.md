@@ -2,7 +2,7 @@
 
 > Turned down an order for 100,000 radios to keep the Sony name, moved his family to New York, and backed the Walkman when colleagues doubted it.
 
-Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 

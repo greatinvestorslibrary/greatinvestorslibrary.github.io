@@ -2,7 +2,7 @@
 
 > Lost his first store when the landlord took it back. Then he opened the first Walmart in 1962 and built America's biggest retailer on low prices.
 
-Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 

@@ -1,8 +1,8 @@
 # Mo Ibrahim
 
-> Helped build Britain's first mobile network, then built Celtel across Africa when banks would not lend, refused to pay a single bribe, sold it for $3.4 billion and funds a prize for leaders who leave on time.
+> Built Celtel across Africa when no bank would lend, banned bribes, sold it for $3.4 billion and set up a prize for leaders who leave office on time.
 
-Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 

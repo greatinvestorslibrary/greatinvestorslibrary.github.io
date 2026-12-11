@@ -2,7 +2,7 @@
 
 > Averaged 29.2% a year at Fidelity's Magellan Fund, about double the S&P 500, then taught ordinary people to find stocks his way.
 
-Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-12-10
+Source page: https://alienspacex.com/lynch.html · Section: the United States · Updated 2026-12-11
 
 ## Core idea
 
