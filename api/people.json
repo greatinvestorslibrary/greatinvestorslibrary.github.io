@@ -1124,6 +1124,150 @@
    ]
   },
   {
+   "id": "simpson",
+   "name": "Lou Simpson",
+   "section": "investors",
+   "region": "the United States",
+   "summary": "Picked shares for GEICO for 31 years, owned about ten at a time, and for years was the only person besides Buffett investing for Berkshire.",
+   "core_idea": "Think for yourself. Be wary of what everyone believes, and don't ignore unpopular companies.",
+   "page": "https://alienspacex.com/simpson.html",
+   "markdown": "https://alienspacex.com/md/simpson.md",
+   "big_ideas": [
+    {
+     "title": "Think for yourself",
+     "idea": "His first principle was to think independently: be sceptical of what everyone believes, and look hard at companies nobody wants, because that is often where the best chances are. He did his own research and kept the market's noise out of his office.",
+     "page": "https://alienspacex.com/ideas/simpson-01-think-for-yourself.html"
+    },
+    {
+     "title": "Businesses that earn high returns",
+     "idea": "He wanted companies that earn high returns on the money invested in them, year after year, and that are run for their owners. Over time, he said, a share price follows the value the business creates for its shareholders.",
+     "page": "https://alienspacex.com/ideas/simpson-02-businesses-that-earn-high-returns.html"
+    },
+    {
+     "title": "Judge the people",
+     "idea": "Because he owned so few companies, each one had to be run by people he could trust. He asked whether the leaders were honest, whether they kept good people, how they treated employees, and whether they thought in years or in quarters.",
+     "page": "https://alienspacex.com/ideas/simpson-03-judge-the-people.html"
+    },
+    {
+     "title": "A reasonable price, even for a great business",
+     "idea": "A wonderful company can still be a bad buy at the wrong price. He paid only a sensible price, even for the best businesses, and liked to compare the price with the free cash flow the company earns for each share.",
+     "page": "https://alienspacex.com/ideas/simpson-04-a-reasonable-price-even-for-a-great-business.html"
+    },
+    {
+     "title": "Own only a few",
+     "idea": "He believed you can only know so many companies. In 1982 GEICO held 33 shares; he cut that to about ten. When he found a business that met his tests, he made a large commitment, as with the regional Bell telephone companies after AT&T was broken up.",
+     "page": "https://alienspacex.com/ideas/simpson-05-own-only-a-few.html"
+    },
+    {
+     "title": "Make fewer decisions",
+     "idea": "He thought a lot and acted little. Each decision is another chance to be wrong, so he made few, held for years and turned over perhaps 15% to 20% of the portfolio a year. For most people, he said, a low-cost index fund is the sensible base case.",
+     "page": "https://alienspacex.com/ideas/simpson-06-make-fewer-decisions.html"
+    },
+    {
+     "title": "Cut the weeds, water the flowers",
+     "idea": "He sold when the business was not what he thought, when managers turned short-term, or when the price ran too high. He let winners run and cut losers; his biggest mistake, he said, was selling really good companies too soon.",
+     "page": "https://alienspacex.com/ideas/simpson-07-cut-the-weeds-water-the-flowers.html"
+    },
+    {
+     "title": "Hired in a morning",
+     "idea": "In 1979 GEICO, which had nearly gone bankrupt three years earlier, needed a new investment chief. Its chairman, Jack Byrne, sent him to Omaha to meet Warren Buffett, whose Berkshire Hathaway was GEICO's biggest shareholder. After two or three hours one Saturday morning, Buffett called Byrne: stop looking, that's the one.",
+     "page": "https://alienspacex.com/ideas/simpson-08-hired-in-a-morning.html"
+    },
+    {
+     "title": "Trusted with the keys",
+     "idea": "Buffett let him run GEICO's shares alone. He usually learned of Simpson's trades ten days after each month ended and sometimes silently disagreed. In 1995 he wrote that Simpson could step in if anything happened to him and Charlie Munger. Simpson was paid a salary plus a bonus for beating the S&P 500.",
+     "page": "https://alienspacex.com/ideas/simpson-09-trusted-with-the-keys.html"
+    },
+    {
+     "title": "A day of retirement",
+     "idea": "He retired from GEICO at the end of 2010, aged 74. He then retired, he said, for a day, before starting SQ Advisors in Florida with his wife, Kimberly Querrey. He taught at Northwestern, gave generously to Princeton and Northwestern, and died in 2022, aged 85.",
+     "page": "https://alienspacex.com/ideas/simpson-10-a-day-of-retirement.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Berkshire Hathaway letter for 2004: Portrait of a Disciplined Investor",
+     "url": "https://sec.gov/Archives/edgar/data/1067983/000119312505046527/dex991.htm"
+    },
+    {
+     "title": "Berkshire Hathaway letter for 1986",
+     "url": "https://www.berkshirehathaway.com/letters/1986.html"
+    },
+    {
+     "title": "Berkshire Hathaway letter for 1995",
+     "url": "https://berkshirehathaway.com/letters/1995.html"
+    },
+    {
+     "title": "Louis Simpson, 'one of the investment greats,' dies at age 85",
+     "url": "https://link.cnbc.com/public/26376975"
+    },
+    {
+     "title": "Louis Simpson, Buffett's former stock picker, dies at 85",
+     "url": "https://oldpw.fa-mag.com/?p=3286"
+    },
+    {
+     "title": "Louis A. Simpson *60",
+     "url": "https://paw.princeton.edu/memorial/louis-simpson-60"
+    },
+    {
+     "title": "In Memoriam: Louis A. Simpson",
+     "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2022/in-memoriam-louis-a-simpson/"
+    },
+    {
+     "title": "'One of the Investment Greats' explains his portfolio strategy",
+     "url": "https://insight.kellogg.northwestern.edu/article/investment-great-lou-simpson-explains-portfolio-strategy"
+    },
+    {
+     "title": "Concentrated Investing, chapter 1: Lou Simpson, the disciplined investor",
+     "url": "https://catalogimages.wiley.com/images/db/pdf/9781119012023.excerpt.pdf"
+    },
+    {
+     "title": "Washington Post interview, May 1987, as excerpted",
+     "url": "https://www.valuewalk.com/warren-buffett-lou-simpson-successful-investing-strategy/"
+    },
+    {
+     "title": "Buffett's super stock picker starting own investment firm",
+     "url": "https://www.investmentnews.com/?p=33928"
+    },
+    {
+     "title": "CNBC on his retirement from GEICO",
+     "url": "https://www.cnbc.com/id/38807185"
+    },
+    {
+     "title": "Notes on Berkshire Hathaway's 2010 letter",
+     "url": "https://blog.umd.edu/davidkass/?p=174"
+    },
+    {
+     "title": "Berkshire 2010 annual letter highlights",
+     "url": "https://www.gurufocus.com/news/123908/berkshire-2010-annual-letter-highlights"
+    },
+    {
+     "title": "Berkshire's $1.2 billion selling spree",
+     "url": "https://fortune.com/2011/02/15/berkshires-1-2-billion-selling-spree/"
+    },
+    {
+     "title": "Learning from Lou Simpson",
+     "url": "https://mastersinvest.com/newblog/2017/11/14/learning-from-lou-simpson"
+    },
+    {
+     "title": "Northwestern Alumni Medal: Louis A. Simpson",
+     "url": "https://alumni.northwestern.edu/alumni-leaders-recognition/alumni-medal/louis-a-simpson.html"
+    },
+    {
+     "title": "Ex-Berkshire manager Lou Simpson converts firm to family office",
+     "url": "https://www.bloombergquint.com/markets/ex-berkshire-manager-lou-simpson-converts-firm-to-family-office"
+    },
+    {
+     "title": "Trustee, alumnus and benefactor Louis Simpson dies",
+     "url": "https://www.mccormick.northwestern.edu/news/articles/2022/01/trustee-alumnus-and-benefactor-louis-simpson-dies/"
+    },
+    {
+     "title": "Remembering Louis A. Simpson, Princeton alumnus, friend, and supporter",
+     "url": "https://economics.princeton.edu/news/remembering-louis-a-simpson-princeton-alumnus-friend-and-supporter/"
+    }
+   ]
+  },
+  {
    "id": "bolton",
    "name": "Anthony Bolton",
    "section": "investors",

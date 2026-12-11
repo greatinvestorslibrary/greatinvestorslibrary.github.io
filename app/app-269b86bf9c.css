@@ -1325,7 +1325,7 @@ svg[data-kcsvg]{touch-action:pan-y;cursor:crosshair;user-select:none;-webkit-use
 table.ft{border-collapse:separate;border-spacing:0;font-size:.8rem;font-variant-numeric:tabular-nums;min-width:720px;width:100%}
 table.ft th,table.ft td{padding:6px 9px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--rule)}
 table.ft th[scope=row],table.ft thead th:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1;white-space:normal;min-width:8em;max-width:9.5em;font-weight:600;box-shadow:1px 0 0 var(--rule)}
-table.ft thead th{color:var(--muted);font-weight:700}
+table.ft thead th{color:var(--muted);font-weight:700}.ft.ftn{min-width:0}.ft.ftn th[scope=row],table.ft.ftn thead th:first-child{min-width:0;width:34%}
 table.ft tr.ftsec th{text-align:left;background:var(--grey);color:var(--muted);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;position:static;box-shadow:none}
 table.ft td:last-child{font-weight:700;color:var(--accent)}
 table.ft tbody tr:last-child th,table.ft tbody tr:last-child td{border-bottom:0}
@@ -1447,6 +1447,7 @@ html:root[data-pack="timeline"] .aM .dot,html:root[data-pack="timeline"] .aB .do
 .ava.a-marks,.gl-ava.a-marks{background:#8fd6cb;color:#1b1d22}
 .ava.a-klarman,.gl-ava.a-klarman{background:#a7c0cf;color:#1b1d22}
 .ava.a-schloss,.gl-ava.a-schloss{background:#d8c3aa;color:#1b1d22}
+.ava.a-simpson,.gl-ava.a-simpson{background:#3f6e8c;color:#ffffff}
 .ava.a-bolton,.gl-ava.a-bolton{background:#f2a184;color:#1b1d22}
 .ava.a-smith,.gl-ava.a-smith{background:#8cc2f2;color:#1b1d22}
 .ava.a-keynes,.gl-ava.a-keynes{background:#f0a3cf;color:#1b1d22}
