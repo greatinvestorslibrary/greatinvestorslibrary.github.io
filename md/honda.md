@@ -2,7 +2,7 @@
 
 > Saved a quarter of every pay cheque from age 25 and invested it. The poor farmer's son grew rich, then gave almost all of it away.
 
-Source page: https://alienspacex.com/honda.html · Section: Japan · Updated 2026-12-10
+Source page: https://alienspacex.com/honda.html · Section: Japan · Updated 2026-12-11
 
 ## Core idea
 

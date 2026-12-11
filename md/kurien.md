@@ -2,7 +2,7 @@
 
 > Posted against his will to a Gujarat creamery in 1949, he stayed to help farmers build Amul and helped India become the world's largest milk producer.
 
-Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 

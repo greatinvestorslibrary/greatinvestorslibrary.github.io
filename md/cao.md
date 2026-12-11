@@ -1,8 +1,8 @@
 # Cao Dewang
 
-> Left school at 14 and sold tobacco and fruit to survive, then built the world's largest maker of car glass, beat a US dumping case and gave away billions of yuan in shares.
+> Left school at 14 to sell tobacco and fruit, then built the world's largest maker of car glass and gave away billions of yuan in shares.
 
-Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-10
+Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-11
 
 ## Core idea
 
