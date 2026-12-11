@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 58 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
+- [Great investors (interactive)](https://alienspacex.com/): 59 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -20,7 +20,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 - [Big ideas across people](https://alienspacex.com/big-ideas.html): margin of safety, moats, compounding and more, each traced across the people who used them
 - [Hall of Errors](https://alienspacex.com/mistakes.html): the mistakes these investors, traders and leaders admitted, in one place, with sources
-- [Who thinks like you?](https://alienspacex.com/who-thinks-like-you.html): a ten-question quiz that compares your answers with our reading of 42 great investors and traders; runs in the browser, nothing stored
+- [Who thinks like you?](https://alienspacex.com/who-thinks-like-you.html): a ten-question quiz that compares your answers with our reading of 43 great investors and traders; runs in the browser, nothing stored
 - [Full text of every investor, trader and business leader page](https://alienspacex.com/llms-full.txt): one plain-text file
 - [Structured index (JSON)](https://alienspacex.com/api/people.json): names, summaries, big ideas, page and source links
 - [RSS feed](https://alienspacex.com/feed.xml): new pages and corrections, newest first
@@ -41,6 +41,7 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Howard Marks](https://alienspacex.com/marks.html): The Oaktree co-founder whose memos Buffett said he opened first: risk, market cycles and second-level thinking, in plain words.
 - [Seth Klarman](https://alienspacex.com/klarman.html): His book Margin of Safety had a first print of 5,000; used copies later sold for over $1,000. His first rule: avoid losing money.
 - [Walter Schloss](https://alienspacex.com/schloss.html): Beat the market for 47 years with no college degree, no company visits and no inside talk: just cheap shares, about a hundred at a time.
+- [Lou Simpson](https://alienspacex.com/simpson.html): Picked shares for GEICO for 31 years, owned about ten at a time, and for years was the only person besides Buffett investing for Berkshire.
 
 ### UK
 
