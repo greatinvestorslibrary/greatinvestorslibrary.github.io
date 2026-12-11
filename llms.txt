@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 59 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
+- [Great investors (interactive)](https://alienspacex.com/): 60 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -20,7 +20,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 - [Big ideas across people](https://alienspacex.com/big-ideas.html): margin of safety, moats, compounding and more, each traced across the people who used them
 - [Hall of Errors](https://alienspacex.com/mistakes.html): the mistakes these investors, traders and leaders admitted, in one place, with sources
-- [Who thinks like you?](https://alienspacex.com/who-thinks-like-you.html): a ten-question quiz that compares your answers with our reading of 43 great investors and traders; runs in the browser, nothing stored
+- [Who thinks like you?](https://alienspacex.com/who-thinks-like-you.html): a ten-question quiz that compares your answers with our reading of 44 great investors and traders; runs in the browser, nothing stored
 - [Full text of every investor, trader and business leader page](https://alienspacex.com/llms-full.txt): one plain-text file
 - [Structured index (JSON)](https://alienspacex.com/api/people.json): names, summaries, big ideas, page and source links
 - [RSS feed](https://alienspacex.com/feed.xml): new pages and corrections, newest first
@@ -77,6 +77,7 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Luiz Barsi Filho](https://alienspacex.com/barsi.html): From shoeshine boy in São Paulo to Brazil's biggest individual investor, built one dividend share at a time.
 - [Allan Gray](https://alienspacex.com/gray.html): Built South Africa's biggest private fund firm and Orbis, then gave his control to charity. Earlier, his Fidelity fund rose 10% in the 1962 crash.
 - [Cheah Cheng Hye](https://alienspacex.com/cheah.html): Asia's Warren Buffett: sold pineapples as a boy in Penang, spent 17 years as a journalist, then built Value Partners from under US$5 million.
+- [Isaac Le Maire](https://alienspacex.com/lemaire.html): The VOC's biggest early investor, who in 1609 wrote the first known shareholder complaint, bet against its shares, and lost the bet.
 
 ### Traders
 
