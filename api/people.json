@@ -5056,6 +5056,146 @@
    ]
   },
   {
+   "id": "homma",
+   "name": "Munehisa Homma",
+   "section": "traders",
+   "region": "the traders",
+   "summary": "An 18th-century rice merchant of Sakata, credited with candlestick charts and a perfect record; the record shows sensible rules about crowds, and a lot of legend.",
+   "core_idea": "Read the crowd. When everyone is buying on good news, he turned to sell.",
+   "page": "https://alienspacex.com/homma.html",
+   "markdown": "https://alienspacex.com/md/homma.md",
+   "big_ideas": [
+    {
+     "title": "When rice was money",
+     "idea": "In Tokugawa Japan, lords taxed and paid in rice, and merchants turned it into cash. Sakata, a port on the Japan Sea, shipped the rice of the north, and the Homma family grew so rich there that a folk song said: you can't hope to be a Homma, but at least you could be a lord.",
+     "page": "https://alienspacex.com/ideas/homma-01-when-rice-was-money.html"
+    },
+    {
+     "title": "The world's first futures market",
+     "idea": "Osaka's rice market moved to Dojima in 1697, and in 1730 the shogunate licensed it, including standardised futures traded 'on the book' and settled through clearing houses. Historians call it the world's first organised futures exchange.",
+     "page": "https://alienspacex.com/ideas/homma-02-the-worlds-first-futures-market.html"
+    },
+    {
+     "title": "Faster news",
+     "idea": "Prices in Osaka moved prices across Japan, but news took weeks to reach Sakata. Homma is said to have hired picked couriers who brought Osaka prices in about a week instead of two. Later stories grew this into a relay of men every 6 km along the 600 km route.",
+     "page": "https://alienspacex.com/ideas/homma-03-faster-news.html"
+    },
+    {
+     "title": "The uncle who speculated",
+     "idea": "Family tradition makes him a younger son who ran the business while his nephew Mitsuoka, the heir, trained far away. Mitsuoka returned, took over in 1754 and, the story goes, broke with his speculating uncle. Mitsuoka became famous as a careful merchant and public benefactor; the two reconciled decades later.",
+     "page": "https://alienspacex.com/ideas/homma-04-the-uncle-who-speculated.html"
+    },
+    {
+     "title": "Don't rush: wait three days",
+     "idea": "The Sokyu-o hiroku, a set of rules credited to him, opens with the start of a trade: a bad start leads to mistakes, so never hurry. When you feel today is the only chance to buy or sell, wait three days, and think about where prices stand between their ceiling and their floor.",
+     "page": "https://alienspacex.com/ideas/homma-05-dont-rush-wait-three-days.html"
+    },
+    {
+     "title": "When others run west, go east",
+     "idea": "His third rule describes a rising market: one rumour of shortage after another, Osaka prices climbing, everyone bullish, and you too feel like buying. That, it says, is exactly when to turn and sell. If everyone runs west, go east; following them late never pays.",
+     "page": "https://alienspacex.com/ideas/homma-06-when-others-run-west-go-east.html"
+    },
+    {
+     "title": "Wait, act, reset",
+     "idea": "The rules boil his method down to three virtues. Patience: wait for the chance. Courage: when it comes, act. Wisdom: then switch your mind, so one trade's mood does not carry into the next. It reads as a habit of mind more than a system.",
+     "page": "https://alienspacex.com/ideas/homma-07-wait-act-reset.html"
+    },
+    {
+     "title": "Did he invent candlestick charts?",
+     "idea": "Trading books say he did. But Steve Nison, the analyst who brought candlestick charts to the West in 1991, wrote that his own research made it unlikely Homma used them; the charts probably came later, in the Meiji era of the late 1800s. Homma's link to candlesticks is a Western story.",
+     "page": "https://alienspacex.com/ideas/homma-08-did-he-invent-candlestick-charts.html"
+    },
+    {
+     "title": "The book he didn't write",
+     "idea": "He is often said to have written The Fountain of Gold, or San'en kinsen hiroku, in 1755, 'the first book on market psychology'. Japan's national library and Kyoto University both list its author as Ushida Gonzaburo.",
+     "page": "https://alienspacex.com/ideas/homma-09-the-book-he-didnt-write.html"
+    },
+    {
+     "title": "How a legend grows",
+     "idea": "Over two centuries the story grew: a hundred wins in a row, $10 billion in today's money, the father of candlesticks, the 'god of markets'. None of it comes with a source. What survives is a rich merchant family, a market that really was the world's first, and some sensible rules about crowds and patience.",
+     "page": "https://alienspacex.com/ideas/homma-10-how-a-legend-grows.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Honma Munehisa",
+     "url": "https://en.wikipedia.org/wiki/Honma_Munehisa"
+    },
+    {
+     "title": "Candlestick chart",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_chart"
+    },
+    {
+     "title": "The world's first institutional futures exchange: Dojima Rice Exchange",
+     "url": "https://www.jpx.co.jp/english/corporate/about-jpx/history/02-01.html"
+    },
+    {
+     "title": "Dojima Rice Exchange: world's first futures exchange",
+     "url": "https://www.jpx.co.jp/dojima/en/index.html"
+    },
+    {
+     "title": "Forwards and futures in Tokugawa-period Japan: a new perspective on the Dojima rice market",
+     "url": "https://sfu.ca/~poitras/JBF_Tokugawa-Japan_89.pdf"
+    },
+    {
+     "title": "Private ordering at the world's first futures exchange",
+     "url": "https://gwern.net/doc/economics/2000-west.pdf"
+    },
+    {
+     "title": "Homma family's treasured secret book (米界大王…本間家秘蔵宝書), 1894",
+     "url": "https://ndlsearch.ndl.go.jp/en/books/R100000126-I20036164"
+    },
+    {
+     "title": "San'en kinsen hiroku (三猿金泉秘録), 1891 edition",
+     "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000000453146"
+    },
+    {
+     "title": "San'en kinsen hiroku, manuscript copy",
+     "url": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00012360"
+    },
+    {
+     "title": "Sokyu-o hiroku, chapter 1 (相場の神様 本間宗久翁秘録)",
+     "url": "https://www.panrolling.com/books/comics/honma_chapter1.pdf"
+    },
+    {
+     "title": "The life of Honma Sokyu (本間宗久の生涯)",
+     "url": "https://www.panrolling.com/books/comics/honma_interlogue.pdf"
+    },
+    {
+     "title": "The Homma family rises in two generations (公益の祖は本間光丘なり 6)",
+     "url": "https://data-max.co.jp/article/420"
+    },
+    {
+     "title": "Sakata and the Homma family (公益の祖は本間光丘なり 5)",
+     "url": "https://data-max.co.jp/article/419"
+    },
+    {
+     "title": "Homma Museum of Art and the Homma family's old main residence",
+     "url": "https://www.ana.co.jp/ja/jp/japan-travel-planner/yamagata/0000024.html"
+    },
+    {
+     "title": "Were Japan's stock exchanges born from rice?",
+     "url": "https://ddnavi.com/article/d434574/a/"
+    },
+    {
+     "title": "The earliest speculator in history invented the candlestick chart",
+     "url": "https://wallstreetcn.com/articles/3556108"
+    },
+    {
+     "title": "The history of Japanese technical analysis",
+     "url": "https://education.kitco.com/node/43"
+    },
+    {
+     "title": "Tengu teru: the speculator Honma Sokyu, a man beyond the shogun (天狗照る)",
+     "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I023972797"
+    },
+    {
+     "title": "93% of individual traders lost money in equity F&O, FY22 to FY24",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html"
+    }
+   ]
+  },
+  {
    "id": "jobs",
    "name": "Steve Jobs",
    "section": "leaders",

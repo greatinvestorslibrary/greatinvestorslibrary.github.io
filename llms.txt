@@ -6,7 +6,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 ## Sections
 
-- [Great investors (interactive)](https://alienspacex.com/): 60 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
+- [Great investors (interactive)](https://alienspacex.com/): 61 investors, traders and business leaders from the USA, UK, China, India, Japan and the wider world
 - [The Lemonade Stand](https://alienspacex.com/economics/): profit, cash and the three financial reports explained with a children's lemonade stand
 - [The World Economy](https://alienspacex.com/economics/world/): GDP, the 15 biggest economies of 2026 (IMF), GDP per person and PPP, and India vs China since 1975
 - [Money and Prices](https://alienspacex.com/economics/money/): inflation in India and the US since 1975, interest rates and the RBI target, the rupee against the dollar, and PPP
@@ -20,7 +20,7 @@ Every summary is written in the site's own words; exact quotations are short and
 
 - [Big ideas across people](https://alienspacex.com/big-ideas.html): margin of safety, moats, compounding and more, each traced across the people who used them
 - [Hall of Errors](https://alienspacex.com/mistakes.html): the mistakes these investors, traders and leaders admitted, in one place, with sources
-- [Who thinks like you?](https://alienspacex.com/who-thinks-like-you.html): a ten-question quiz that compares your answers with our reading of 44 great investors and traders; runs in the browser, nothing stored
+- [Who thinks like you?](https://alienspacex.com/who-thinks-like-you.html): a ten-question quiz that compares your answers with our reading of 45 great investors and traders; runs in the browser, nothing stored
 - [Full text of every investor, trader and business leader page](https://alienspacex.com/llms-full.txt): one plain-text file
 - [Structured index (JSON)](https://alienspacex.com/api/people.json): names, summaries, big ideas, page and source links
 - [RSS feed](https://alienspacex.com/feed.xml): new pages and corrections, newest first
@@ -93,6 +93,7 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Ed Thorp](https://alienspacex.com/thorp.html): Beat blackjack by counting cards, built the first wearable computer with Claude Shannon, then took the maths to Wall Street.
 - [Bruce Kovner](https://alienspacex.com/kovner.html): A former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
 - [Michael Marcus](https://alienspacex.com/marcus.html): Lost everything several times before Ed Seykota taught him, then reputedly turned $30,000 into $80 million and trained Bruce Kovner.
+- [Munehisa Homma](https://alienspacex.com/homma.html): An 18th-century rice merchant of Sakata, credited with candlestick charts and a perfect record; the record shows sensible rules about crowds, and a lot of legend.
 
 ### Leaders
 
