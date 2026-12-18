@@ -2,7 +2,7 @@
 
 > Left school at 14 to sell tobacco and fruit, then built the world's largest maker of car glass and gave away billions of yuan in shares.
 
-Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-18
 
 ## Core idea
 
