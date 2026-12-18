@@ -25,6 +25,15 @@ function shInsert(){if(!document.querySelector('.shrow')&&!document.querySelecto
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',shInsert);else shInsert();
 
 var n=document.querySelector('nav.sect2');if(!n)return;
+/* Dec 2026: "Back" (or "Back to results") under the header when you came here from another page of this site; the search panel comes back with your search */
+(function(){try{var r=document.referrer;if(!r||history.length<2)return;var ro=new URL(r);if(ro.origin!==location.origin||(ro.pathname===location.pathname&&ro.search===location.search))return;
+ var lab='Back',f=null;try{f=JSON.parse(sessionStorage.getItem('ag_from')||'null');}catch(_){}
+ if(f&&f.k==='search'&&Date.now()-f.t<18e5){var fu=new URL(f.u,location.href);if(fu.origin+fu.pathname+fu.search===ro.origin+ro.pathname+ro.search)lab='Back to results';}
+ var d=document.createElement('div');d.className='nback'+(n.classList.contains('dk')?' dk':'');d.innerHTML='<button type="button" aria-label="'+lab+'">\u2039 '+lab+'</button>';n.insertAdjacentElement('afterend',d);
+ d.firstChild.addEventListener('click',function(){var moved=false,pm=function(){moved=true;};addEventListener('popstate',pm,{once:true});addEventListener('pagehide',pm,{once:true});history.back();setTimeout(function(){if(!moved&&document.visibilityState==='visible')location.href=r;},700);});}catch(_){}})();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a&&!a.closest('#spx')){try{sessionStorage.removeItem('ag_from');}catch(_){}}},true);
+(function(){var st=null;try{st=history.state;}catch(_){}if(!st||!st.spx||!/(^|\.)alienspacex\.com$|^localhost$|^127\./.test(location.hostname))return;var o={restore:true,q:st.spq||'',y:st.spy||0};
+ if(window.openSearch){window.openSearch(o);return;}var sc=document.createElement('script');sc.src='/search-panel.js';sc.onload=function(){if(window.openSearch)window.openSearch(o);};document.head.appendChild(sc);})();
 function shut(e){var d=n.querySelector('details.more[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');}document.addEventListener('pointerdown',shut,true);document.addEventListener('keydown',function(e){if(e.key==='Escape'){var d=n.querySelector('details.more[open]');if(d)d.removeAttribute('open');}});
 document.addEventListener('click',function(e){shut(e);
  var sb=e.target.closest('[data-opensearch]');if(sb&&/(^|\.)alienspacex\.com$|^localhost$|^127\./.test(location.hostname)){e.preventDefault();if(window.openSearch){window.openSearch();}else{var sc=document.createElement('script');sc.src='/search-panel.js';sc.onload=function(){if(window.openSearch)window.openSearch();};sc.onerror=function(){location.href=sb.href;};document.head.appendChild(sc);}return;}

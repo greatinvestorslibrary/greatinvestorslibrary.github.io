@@ -1431,6 +1431,15 @@ figure.heroviz.wart{padding-bottom:10px}
 .ishare>span{margin-right:2px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pa-wa{color:#5fd38d}:root:not([data-theme="light"]) .ifoot .inext{color:#10231a}:root:not([data-theme="light"]) .ifoot .golink.inext{color:var(--accent)}}
 @media print{.rprog,.ifoot,.pacts,.tsh{display:none!important}}
+/* ===== globe section, Dec 2026: the world map moves up and leads with its story ===== */
+.globecard.gl2{margin:34px 0 10px}
+.gleb{margin:0 0 2px;font:700 .8rem system-ui,-apple-system,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#2e6b4f)}
+.globecard.gl2 .sech{font-size:1.5rem;line-height:1.2;margin:0 0 6px}
+.globecard.gl2 .glsub{font-size:.98rem;line-height:1.5;margin:0 0 6px;max-width:62ch}
+.gleb{text-align:left}
+/* Back in the top bar (Dec 2026): on small phones a long "Back to results" takes the title's place */
+.tback{white-space:nowrap}
+@media(max-width:430px){.topbar-in.lb .bt{visibility:hidden}}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint

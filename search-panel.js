@@ -33,9 +33,14 @@ function show(q){ q=(q||"").trim().toLowerCase(); last=q;
   if(!hits.length){ res.innerHTML='<p class="spn">Nothing found for “'+esc(q)+'”. Try a simpler word.</p><div class="spq">'+TRY.slice(0,5).map(function(t){return '<button type="button" data-spq="'+esc(t)+'">'+esc(t)+'</button>';}).join("")+'</div>'; return; }
   res.innerHTML='<p class="spn">'+hits.length+' result'+(hits.length>1?'s':'')+(hits.length>40?', showing the first 40':'')+'</p><ul>'+hits.slice(0,40).map(function(h){ var r=h[2]; return '<li><a href="'+esc(r[3])+'"><span class="spk">'+esc(r[0])+'</span><b>'+mark(r[1])+'</b><span class="spx2">'+mark(r[2])+'</span></a></li>'; }).join("")+'</ul>';
 }
-function close(){ if(!box) return; box.remove(); box=null; document.documentElement.style.overflow=""; document.removeEventListener("keydown",key); }
+/* Dec 2026: the panel is its own step in history. Back closes it; going back from a result opens it again with the same search and scroll. */
+function hs(){ try{ return history.state||{}; }catch(_){ return {}; } }
+function hset(o){ try{ history.replaceState(Object.assign({},hs(),o),""); }catch(_){ } }
+var qT=0;
+function close(fromPop){ if(!box) return; if(!fromPop&&hs().spx){ try{ history.back(); return; }catch(_){ } } box.remove(); box=null; document.documentElement.style.overflow=""; document.removeEventListener("keydown",key); }
+addEventListener("popstate",function(){ var st=hs(); if(box&&!st.spx) close(true); else if(!box&&st.spx) window.openSearch({restore:true,q:st.spq||"",y:st.spy||0}); });
 function key(e){ if(e.key==="Escape") close(); }
-window.openSearch=function(){
+window.openSearch=function(o){ o=o||{};
   if(box){ inp.focus(); return; }
   if(!document.getElementById("spxcss")){ var st=document.createElement("style"); st.id="spxcss"; st.textContent=CSS; document.head.appendChild(st); }
   box=document.createElement("div"); box.id="spx"; box.setAttribute("role","dialog"); box.setAttribute("aria-modal","true"); box.setAttribute("aria-label","Search the library");
@@ -43,11 +48,15 @@ window.openSearch=function(){
   box.innerHTML='<div class="spt"><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Search people, ideas, words…" aria-label="Search the library"><button type="button" class="spc">Close</button></div><div class="spr" aria-live="polite"></div>';
   document.body.appendChild(box); inp=box.querySelector("input"); res=box.querySelector(".spr");
   document.documentElement.style.overflow="hidden";
-  inp.addEventListener("input",function(){ show(inp.value); });
-  box.querySelector(".spc").addEventListener("click",close);
-  box.addEventListener("click",function(e){ var b=e.target.closest("[data-spq]"); if(b){ inp.value=b.getAttribute("data-spq"); show(inp.value); inp.focus(); return; } var a=e.target.closest("a"); if(a){ var h=a.getAttribute("href")||""; if(h.split("#")[0]===location.pathname||h.charAt(0)==="#"){ close(); } } });
+  if(!o.restore){ try{ history.pushState(Object.assign({},hs(),{spx:1,spq:"",spy:0}),""); }catch(_){ } }
+  inp.addEventListener("input",function(){ show(inp.value); clearTimeout(qT); qT=setTimeout(function(){ hset({spq:inp.value}); },400); });
+  box.querySelector(".spc").addEventListener("click",function(){ close(); });
+  box.addEventListener("click",function(e){ var b=e.target.closest("[data-spq]"); if(b){ inp.value=b.getAttribute("data-spq"); show(inp.value); hset({spq:inp.value}); inp.focus(); return; }
+    var a=e.target.closest("a"); if(a){ hset({spx:1,spq:inp.value,spy:res.scrollTop}); try{ sessionStorage.setItem("ag_from",JSON.stringify({k:"search",q:inp.value,u:location.href,t:Date.now()})); }catch(_){ }
+      var h=a.getAttribute("href")||""; if(h.split("#")[0]===location.pathname||h.charAt(0)==="#"){ close(true); } } });
   document.addEventListener("keydown",key);
-  show(""); load().catch(function(){});
-  setTimeout(function(){ try{ inp.focus({preventScroll:true}); }catch(_){ inp.focus(); } },30);
+  inp.value=o.q||""; show(inp.value);
+  load().then(function(){ if(o.restore&&o.q){ show(inp.value); if(o.y) requestAnimationFrame(function(){ res.scrollTop=o.y; }); } }).catch(function(){});
+  if(!o.restore) setTimeout(function(){ try{ inp.focus({preventScroll:true}); }catch(_){ inp.focus(); } },30);
 };
 })();
