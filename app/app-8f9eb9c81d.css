@@ -1412,6 +1412,25 @@ figure.heroviz.wart{padding-bottom:10px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .iodc{background:linear-gradient(135deg,#2a2410,#1d2a24);border-color:#8a7422}:root:not([data-theme="light"]) .iodc-k{color:#f2d27a}:root:not([data-theme="light"]) .home2 .newband i{background:#8a7422;color:#fff6d6}}
 :root[data-theme="dark"] .iodc{background:linear-gradient(135deg,#2a2410,#1d2a24);border-color:#8a7422}:root[data-theme="dark"] .iodc-k{color:#f2d27a}
 .pc .ava,.iodc-p .ava{background:var(--card)!important;color:var(--accent)!important;box-shadow:inset 0 0 0 2px var(--accent);font-family:var(--display)}
+/* ===== person page review, Dec 2026: share in the top bar, reading line, action pills, next idea, shorter lists ===== */
+.topbar-in.sh{grid-template-columns:auto minmax(0,1fr) auto auto auto}
+.tsh{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;background:none;border:0;padding:0;margin:0;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent}
+.tsh svg{width:21px;height:21px;fill:none;stroke:var(--muted,#7a7f87);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:400px){.topbar-in.sh{gap:2px;padding:0 8px}.topbar-in.sh .tsq,.topbar-in.sh .tsh{width:40px}.topbar-in.sh .cbtn{padding:0 12px}}
+.rprog{position:fixed;left:0;right:0;top:0;height:3px;z-index:40;pointer-events:none}
+.rprog i{display:block;height:100%;background:var(--accent,#2e6b4f);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+.pacts{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+.pa{display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border:1px solid var(--rule);border-radius:19px;background:var(--card);font:600 .88rem system-ui,-apple-system,sans-serif;color:var(--accent,#2e6b4f);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pa-wa{color:#0f7a40}
+@media(hover:hover){.pa:hover{border-color:var(--accent,#2e6b4f)}}
+.ifoot{margin:20px 0 6px;padding-top:16px;border-top:1px solid var(--rule)}
+.ifoot .inext{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;width:100%;box-sizing:border-box;margin:0;text-align:left;min-height:60px;padding:11px 16px;border-radius:14px;white-space:normal;line-height:1.3;text-decoration:none;font:600 1rem system-ui,-apple-system,sans-serif;cursor:pointer;background:var(--accent,#2e6b4f);color:#fff;border:1px solid var(--accent,#2e6b4f)}
+.ifoot .inext small{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.85;font-weight:700}
+.ifoot .golink.inext{background:none;color:var(--accent,#2e6b4f);align-items:center;min-height:50px}
+.ishare{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0;font-size:.88rem;color:var(--muted,#6b6f76)}
+.ishare>span{margin-right:2px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pa-wa{color:#5fd38d}:root:not([data-theme="light"]) .ifoot .inext{color:#10231a}:root:not([data-theme="light"]) .ifoot .golink.inext{color:var(--accent)}}
+@media print{.rprog,.ifoot,.pacts,.tsh{display:none!important}}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
