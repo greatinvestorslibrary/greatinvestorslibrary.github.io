@@ -1,6 +1,6 @@
 # Walter Schloss
 
-> Beat the market for 47 years with no college degree, no company visits and no inside talk: just cheap shares, about a hundred at a time.
+> Beat the market over 47 years with no college degree, no company visits and no inside talk: just cheap shares, about a hundred at a time.
 
 Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-21
 
