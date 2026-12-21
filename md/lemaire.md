@@ -2,7 +2,7 @@
 
 > The VOC's biggest early investor, who in 1609 wrote the first known shareholder complaint, bet against its shares, and lost the bet.
 
-Source page: https://alienspacex.com/lemaire.html · Section: the wider world · Updated 2026-12-18
+Source page: https://alienspacex.com/lemaire.html · Section: the wider world · Updated 2026-12-21
 
 ## Core idea
 
