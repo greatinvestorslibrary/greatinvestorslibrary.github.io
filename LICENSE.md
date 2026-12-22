@@ -2,9 +2,9 @@
 
 ## Text
 
-The summaries, explanations and other text written for the Great Investors Library are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The summaries, explanations and other text written for The Alien's Guide to Earth (https://alienspacex.com, called the Great Investors Library until November 2026) are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-You may share and adapt the text for any purpose, provided you give credit to "Great Investors Library" and link to the licence. Short quotations from Warren Buffett, Charlie Munger, Peter Lynch and others remain the copyright of their authors and are not covered by this licence.
+You may share and adapt the text for any purpose, provided you give credit to "The Alien's Guide to Earth", with a link to https://alienspacex.com, and link to the licence. Short quotations from the people featured remain the copyright of their authors and are not covered by this licence.
 
 ## Code
 

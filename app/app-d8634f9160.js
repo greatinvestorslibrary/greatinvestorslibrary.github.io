@@ -2311,22 +2311,52 @@ function iodCardHTML(){ const k=iodPick("inv"); if(!k) return ""; const [pid,num
   <p class="iodc-x"><span class="iod-x" data-iod="${pid}|${esc(num)}">${t.idea?esc(iodShort(t.idea)):""}</span></p>
   <div class="iodc-f"><a class="btn" href="#${pid}-idea-${esc(num)}">Read it · 2 min ›</a><span class="iodc-s"><a href="https://wa.me/?text=${encodeURIComponent(msg+" "+url)}" target="_blank" rel="noopener" aria-label="Share today's idea on WhatsApp">WhatsApp</a><a href="https://x.com/intent/tweet?text=${encodeURIComponent(msg)}&amp;url=${encodeURIComponent(url)}" target="_blank" rel="noopener" aria-label="Share today's idea on X">X</a></span></div></article>`; }
 /* ---------- today's decision (22 Dec 2026): one of the game's real decisions a day, answered on the spot. The name stays
-   hidden until a choice is made. Nothing is stored: the choice lives only in this tab's history entry, so Back shows it again. ---------- */
-function ddToday(){ const T=D.daily; if(!T||!T.l||!T.l.length) return null; const d=new Date(), n=T.l.length, day=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);
-  return ddItem(T.l[(((day-T.d0)%n)+n)%n]); }
+   hidden until a choice is made. The days a visitor answered are kept only on this device (localStorage "ag_days") and are
+   never sent anywhere: d = [day, 1 same call | 0 the other way], n = days answered in all, p = today's own pick. ---------- */
+const dayNo=()=>{ const d=new Date(); return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5); };
+const DAYS={
+  ok(){ if(DAYS._ok===undefined){ try{ localStorage.setItem("ag_t","1"); localStorage.removeItem("ag_t"); DAYS._ok=true; }catch(_){ DAYS._ok=false; } } return DAYS._ok; },
+  get(){ let v=null; try{ v=JSON.parse(localStorage.getItem("ag_days")||"null"); }catch(_){ }
+    const d=(v&&Array.isArray(v.d)?v.d:[]).filter(x=>Array.isArray(x)&&Number.isInteger(x[0])&&(x[1]===0||x[1]===1));
+    return {d, n:Math.max(d.length,v&&Number.isInteger(v.n)?v.n:0), p:v&&Array.isArray(v.p)?v.p:null}; },
+  add(day,same,id,k){ if(!DAYS.ok()) return; const v=DAYS.get(); if(!v.d.some(x=>x[0]===day)){ v.d.push([day,same?1:0]); v.d.sort((a,b)=>a[0]-b[0]); v.d=v.d.slice(-400); v.n++; } v.p=[day,id,k];
+    try{ localStorage.setItem("ag_days",JSON.stringify(v)); }catch(_){ } },
+  /* days in a row up to this one, or up to yesterday while today is still open */
+  run(day){ const s=new Set(DAYS.get().d.map(x=>x[0])); let d=s.has(day)?day:day-1, r=0; while(s.has(d)){ r++; d--; } return r; } };
+function ddToday(){ const T=D.daily; if(!T||!T.l||!T.l.length) return null; const n=T.l.length;
+  return ddItem(T.l[(((dayNo()-T.d0)%n)+n)%n]); }
 function ddItem(t){ return t&&PACKS[t[0]]?{id:t[0]+t[1],pid:t[0],name:PACKS[t[0]].name,q:t[2],o:t[3],a:t[4],w:t[5]}:null; }
-function ddPick(x){ const s=V4.dd||hsGet().dd; return s&&s[0]===x.id&&(s[1]===0||s[1]===1)?s[1]:null; }
-function ddCardHTML(){ const x=ddToday(); return x?`<article class="iodc ddc" id="ddc" data-ddid="${x.id}" aria-labelledby="ddq">${ddInner(x)}</article>`:""; }
+function ddPick(x){ const s=V4.dd||hsGet().dd; if(s&&s[0]===x.id&&(s[1]===0||s[1]===1)) return s[1];
+  const p=DAYS.get().p; return p&&p[0]===dayNo()&&p[1]===x.id&&(p[2]===0||p[2]===1)?p[2]:null; }
+function ddLeft(){ const n=new Date(), m=Math.max(1,Math.ceil((new Date(n.getFullYear(),n.getMonth(),n.getDate()+1)-n)/6e4)), h=Math.floor(m/60); return h?`${h} h${m%60?` ${m%60} min`:""}`:`${m} min`; }
+function ddLabel(done){ if(done) return `Next in ${ddLeft()}`; const r=DAYS.run(dayNo()); return r>1?`${r} days in a row`:"New every day"; }
+/* the last seven days, today on the right, and one line about the run. a missed day never costs the total */
+function ddWeek(){ if(!DAYS.ok()) return ""; const day=dayNo(), v=DAYS.get(), M=new Map(v.d), r=DAYS.run(day); let h="", pl=0, same=0;
+  for(let i=6;i>=0;i--){ const x=M.get(day-i); if(x!==undefined){ pl++; same+=x; } h+=`<i class="${x===undefined?"":x?"y":"o"}">${x?"✓":""}</i>`; }
+  return `<p class="dd-w"><span class="dd-7" role="img" aria-label="Your last seven days: ${pl} played, the same call on ${same}">${h}</span><b class="dd-r">${r>1?`${r} days in a row`:v.n>1?"Welcome back":"Day 1"}</b>${r>1?"":`<small>${v.n>1?`${v.n} days played so far.`:"A new one tomorrow. Kept only on this device."}</small>`}</p>`; }
+/* what a friend receives: the question and the squares, never the answer or the name */
+function ddAsk(x){ const day=dayNo(), M=new Map(DAYS.get().d), same=ddPick(x)===x.a; let sq=""; for(let i=Math.min(7,Math.max(1,DAYS.run(day)))-1;i>=0;i--) sq+=(i?M.get(day-i):same)?"\u{1F7E9}":"\u{1F7E8}";
+  return {t:`Today's decision ${sq}\n\n${x.q}\n\n${same?"I made the same call as the person who faced it.":"The person who faced it did the opposite."} Your turn:`, u:`https://alienspacex.com/you-decide.html#first-${x.id}`}; }
+function ddCardHTML(){ const x=ddToday(); return x?`<article class="iodc ddc" id="ddc" data-ddid="${x.id}" data-day="${dayNo()}" aria-labelledby="ddq">${ddInner(x)}</article>`:""; }
 function ddInner(x){ const j=ddPick(x), done=j!==null, who=`<a href="#${x.pid}-sp-whd">${esc(x.name)}</a>`;
-  return `<div class="iodc-h"><span class="iodc-k">${li("yd")}Today's decision</span><span class="iodc-n">New every day</span></div>
+  return `<div class="iodc-h"><span class="iodc-k">${li("yd")}Today's decision</span><span class="iodc-n"${done?" data-ddn":""}>${ddLabel(done)}</span></div>
   <h2 class="iodc-t" id="ddq">${esc(x.q)}</h2>
   <div class="dd-o" role="group" aria-labelledby="ddq">${x.o.map((t,k)=>`<button type="button" data-dd="${k}"${done?` disabled class="${k===x.a?"ok":k===j?"no":""}"`:""}>${done&&k===x.a?`<span aria-hidden="true">✓</span> `:""}${esc(t)}</button>`).join("")}</div>
-  ${done?`<div class="dd-a"><p class="dd-v" tabindex="-1"><b>${j===x.a?`Same call as ${who}.`:`${who} went the other way.`}</b> ${esc(x.w)}</p><div class="iodc-f"><a class="btn" href="https://alienspacex.com/you-decide.html#after-${x.id}" target="_top">Try five in a row ›</a></div></div>`:`<p class="dd-n">A real decision. Whose was it?</p>`}`; }
+  ${done?`<div class="dd-a"><p class="dd-v" tabindex="-1"><b>${j===x.a?`Same call as ${who}.`:`${who} went the other way.`}</b> ${esc(x.w)}</p>${ddWeek()}<div class="dd-g"><a class="btn" href="https://alienspacex.com/you-decide.html#after-${x.id}" target="_top">Play five more ›</a><button type="button" class="btn ghost" data-ddask>Ask a friend</button></div></div>`:`<p class="dd-n">A real decision. Whose was it?</p>`}`; }
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-dd]"); if(!b||b.disabled) return; const box=b.closest("#ddc"), x=box&&ddItem(D.daily.l.find(t=>t[0]+t[1]===box.dataset.ddid)); if(!x) return;
-  V4.dd=[x.id,+b.dataset.dd]; hsSet({dd:V4.dd}); box.innerHTML=ddInner(x);
+  const k=+b.dataset.dd; V4.dd=[x.id,k]; hsSet({dd:V4.dd}); DAYS.add(+box.dataset.day,k===x.a,x.id,k); box.innerHTML=ddInner(x); box.classList.add("dd-new");
   /* bring the whole answer into view without pushing its first line under the header */
   const v=box.querySelector(".dd-v"), r=box.querySelector(".dd-a").getBoundingClientRect(), need=Math.min(r.bottom-innerHeight+18, r.top-122); if(need>0) window.scrollBy({top:need,behavior:REDUCED?"auto":"smooth"});
   try{ v.focus({preventScroll:true}); }catch(_){} });
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-ddask]"); if(!b) return; const box=b.closest("#ddc"), x=box&&ddItem(D.daily.l.find(t=>t[0]+t[1]===box.dataset.ddid)); if(!x) return;
+  const {t,u}=ddAsk(x), copy=()=>(navigator.clipboard?navigator.clipboard.writeText(t+" "+u):Promise.reject()).then(()=>v4toast("Copied. Paste it to a friend")).catch(()=>{ window.prompt("Copy this:", t+" "+u); });
+  if(navigator.share) navigator.share({text:t,url:u}).catch(er=>{ if(!er||er.name!=="AbortError") copy(); }); else copy(); });
+/* a page left open overnight: the countdown keeps time and the new decision appears by itself */
+function ddTick(){ const box=document.getElementById("ddc"); if(!box) return; if(+box.dataset.day!==dayNo()){ const x=ddToday(); if(x){ box.dataset.ddid=x.id; box.dataset.day=dayNo(); box.classList.remove("dd-new"); box.innerHTML=ddInner(x); } return; }
+  const n=box.querySelector("[data-ddn]"); if(n) n.textContent=ddLabel(true); }
+setInterval(()=>{ if(!document.hidden) ddTick(); },20000); document.addEventListener("visibilitychange",()=>{ if(!document.hidden) ddTick(); }); addEventListener("pageshow",ddTick);
+/* alienspacex.com/#today opens the home page at the card. coming back with Back keeps the old place */
+function todayJump(){ if(location.hash!=="#today"||typeof hsGet().y==="number") return; setTimeout(()=>{ const c=document.getElementById("ddc"), h=document.querySelector(".sect2"); if(c) scrollTo({top:Math.max(0,c.getBoundingClientRect().top+scrollY-((h?h.offsetHeight:60)+12)),behavior:REDUCED?"auto":"smooth"}); },350); }
 /* the way into the soccer match. its name comes from soccer/name.txt (D.game); without it there is no button */
 function soccerBtnHTML(){ return D.game?`<a class="sgo" href="https://alienspacex.com/soccer.html" target="_top" data-bg="#cfe3ea"><svg class="sgo-b" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" fill="#fff"/><path d="M24 15.2l8.4 6.1-3.2 9.9H18.8l-3.2-9.9z" fill="#1c2420"/><path d="M24 15.2V7.6M32.4 21.3l7.1-2.6M29.2 31.2l4.5 6.2M18.8 31.2l-4.5 6.2M15.6 21.3l-7.1-2.6" stroke="#1c2420" stroke-width="2" fill="none"/><path d="M24 7.6l-6-3.9a21.5 21.5 0 0 1 12 0zM39.5 18.7l1.8-7a21.5 21.5 0 0 1 4 11.6zM33.7 37.4l7.2-.6a21.5 21.5 0 0 1-9.8 7.4zM14.3 37.4l2.6 6.8a21.5 21.5 0 0 1-9.8-7.4zM8.5 18.7l-5.8 4.6a21.5 21.5 0 0 1 4-11.6z" fill="#1c2420"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="#1c2420" stroke-width="1.6"/></svg><span><b>Play ${esc(D.game)}</b><small>Answer right. Score a goal.</small></span><i aria-hidden="true">›</i></a>`:""; }
 function homeHTML(){
@@ -2458,7 +2488,7 @@ function invHero(p){ const n=Object.keys(p.nuggets).length;
   return `<div class="phero"><h1>${esc(p.name)}</h1>${memoTop(p)}${st?`<p class="stood" aria-label="What he stood for">${st.map(t=>`<b>• ${esc(t)}</b>`).join(" ")}</p>`:""}<p class="hook">${esc(HOOK[p.id])}</p>${memoNote(p)}
   <div class="t30"><div class="t30h">In 30 seconds</div><ul>${t30Lines(p).map(x=>`<li>${x}</li>`).join("")}</ul>${R.length?`<div class="t30r">${R.map(([a,c],i)=>`<div><b class="cnt">${esc(a)}</b><span>${esc(c)}${evTag(p,i)}</span></div>`).join("")}</div>`:""}
   <div class="t30a">${goBtn("five",null,"5-minute version ↓","btn")}${goBtn("ideas",null,`All ${p.themes.length} ideas ↓`,"ghostbtn")}</div></div>
-  <p class="trust">Edited by <a href="#about">Surya</a> · researched with AI, checked against sources · ${p.upd?`Updated ${fmtDate(p.upd)} · `:""}<b>${p.units.length}</b> ${UNITS_WORD[p.id]} · <b>${p.themes.length}</b> big ideas · <b>${n}</b> lessons · <a href="https://alienspacex.com/corrections.html" target="_top">Corrections</a></p>
+  <p class="trust">Edited by <a href="#about">Surya</a>, a pen name · researched with AI, checked against sources · ${p.upd?`Updated ${fmtDate(p.upd)} · `:""}<b>${p.units.length}</b> ${UNITS_WORD[p.id]} · <b>${p.themes.length}</b> big ideas · <b>${n}</b> lessons · <a href="https://alienspacex.com/corrections.html" target="_top">Corrections</a></p>
   <div class="pacts"><button type="button" class="pa" data-share="page">Share ↗</button><button type="button" class="pa pa-wa" data-share="wa" aria-label="Share this page on WhatsApp">WhatsApp</button><a class="pa" href="https://alienspacex.com/pocket/${p.id}.html" target="_top">Pocket card</a></div>
   ${heroViz(p)}
   ${(D.profiles||{})[p.id]?`<details class="glwrap"><summary>Bio facts: born, education, career</summary>${glance(p)}</details>`:""}</div>`; }
@@ -2727,14 +2757,14 @@ const SITE_DISC=[
 /* ---------- privacy and terms ---------- */
 const PRIVACY=[
  ["The short version","This site does not ask for your name or email, has no accounts, sets no cookies and shows no ads. To count visits, the website uses Cloudflare Web Analytics, which sets no cookies and does not track individual visitors. The site does not sell or share any information about you."],
- ["What your browser keeps","No cookies. Two small notes are kept in your own browser's storage, only so the site can show them back to you: the people pages you have opened (for the \"You've read\" count on the home page) and the countries you have explored on the globe. They never leave your device and are never sent to this site or anyone else. Tap \"Forget\" next to your reading trail on the home page, or clear the site's data in your browser settings, to remove them."],
+ ["What your browser keeps","No cookies. A few small notes are kept in your own browser's storage, only so the site can show them back to you: the people pages you have opened (for the \"You've read\" count on the home page), the countries you have explored on the globe, and the days you answered Today's decision, with your latest answer and how your calls compared. The games keep your progress and settings such as motion, sound and the match clock. An open tab remembers your last search, so Back can return to it. None of this leaves your device or is sent to this site or anyone else. \"Forget\" next to your reading trail on the home page removes the trail; clearing this site's data in your browser settings removes everything."],
  ["Visitor counts","On alienspacex.com, a small script from Cloudflare Web Analytics counts page views and visits in total, for example which pages are read and roughly which countries visitors come from. It sets no cookies, does not follow you across other websites and does not build a profile of you. This is covered by Cloudflare's own privacy policy."],
  ["What the host sees","The site is hosted on GitHub Pages (and a copy on claude.ai). Like any web host, they may record technical information such as your IP address and browser type to keep the service running and secure. This is covered by their own privacy statements: GitHub's Privacy Statement and Anthropic's Privacy Policy."],
  ["Fonts and outside requests","The heading font is served from this site itself; other text uses the fonts already on your device. Apart from the visitor counter described above, the site loads nothing from other websites while you read. Links to original letters, talks and books take you to other sites, which have their own policies."],
  ["Search engines","If you arrive from a search engine, that search engine's own policy applies to your search."],
  ["Children","The site is general educational material and does not knowingly collect information from anyone."],
  ["Changes","If what is collected ever changes, this page will be updated first and will say exactly what is collected."],
- ["Last updated","1 December 2026 (reading trail added)."]];
+ ["Last updated","22 December 2026 (your days on Today's decision added, and the notes the games keep listed in full)."]];
 const TERMS=[
  ["Using this site","The Alien's Guide to Earth is free to read. By using it you agree to these terms. If you do not agree, please do not use the site."],
  ["Education only, not advice","Everything here is for general education and information. It is not investment, financial, legal, tax or accounting advice, and it is not a recommendation to buy, sell or hold any security. It does not consider your objectives or circumstances. Speak to a qualified, registered adviser before making financial decisions. Investing involves risk, including the loss of capital, and past results do not predict future results."],
@@ -2767,7 +2797,7 @@ function mapInv(r,v){
   else if(["five","words","test","glossary","record"].includes(v)) r.sec=v;
 }
 function route(hash){ const h=decodeURIComponent((hash===undefined?location.hash:hash).replace(/^#/,"")); const r={page:"home", pack:null, sec:null, focus:null};
-  if(!h||h==="library"||h==="search") return r;
+  if(!h||h==="library"||h==="search"||h==="today") return r;
   if(h==="about"){ r.page="about"; return r; }
   if(h==="privacy"||h==="terms"){ r.page=h; return r; }
   if(h==="uk"||h==="usa"||h==="china"||h==="india"||h==="japan"||h==="world"||h==="traders"||h==="leaders"){ r.country=h; return r; }
@@ -2928,7 +2958,7 @@ document.addEventListener("input", e=>{ const t=e.target;
 document.addEventListener("change", e=>{ const t=e.target; if(t.id==="drillKind"){ LT.drillKind=t.value; render(); } });
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") closeMenu(); });
 function riskJump(){ if(location.hash!=="#traders-risk") return; setTimeout(()=>{ const b=document.querySelector(".riskban"); if(b){ const hd=document.querySelector(".sect2"); scrollTo({top:Math.max(0,b.getBoundingClientRect().top+scrollY-((hd?hd.offsetHeight:60)+12)),behavior:"smooth"}); } },400); }
-window.addEventListener("hashchange", ()=>{ trackDepth(); closeMenu(); navigate(route()); riskJump(); if(location.hash==="#search") setTimeout(()=>{ const q=document.getElementById("q"); if(q){ try{ q.focus({preventScroll:true}); }catch(_){ q.focus(); } q.scrollIntoView({block:"center"}); } },200); });
+window.addEventListener("hashchange", ()=>{ trackDepth(); closeMenu(); navigate(route()); riskJump(); todayJump(); if(location.hash==="#search") setTimeout(()=>{ const q=document.getElementById("q"); if(q){ try{ q.focus({preventScroll:true}); }catch(_){ q.focus(); } q.scrollIntoView({block:"center"}); } },200); });
 /* ---------- batch 1 (30 Nov 2026): share, motion when in view, count-up, header that tucks away ---------- */
 function v4toast(m){ const t=document.getElementById("toast"); if(!t) return; t.textContent=m; t.classList.add("show"); clearTimeout(v4toast.t); v4toast.t=setTimeout(()=>t.classList.remove("show"),1900); }
 function pageUrl(){ const p=(V4.page||"").startsWith("inv")&&CUR?CUR:null; if(!p&&String(V4.page).startsWith("timeline")) return `https://alienspacex.com/${typeof TL!=="undefined"&&D.timelineUK&&TL===D.timelineUK?"timeline-uk":"timeline"}.html`; return p?`https://alienspacex.com/${p}.html`:"https://alienspacex.com/"; }
@@ -3064,6 +3094,7 @@ navigate(route()); riskJump();
 (function(){ const s=hsGet(); if(!s.spx||!/(^|\.)alienspacex\.com$|^localhost$|^127\./.test(location.hostname)) return;
   const o={restore:true,q:s.spq||"",y:s.spy||0}; if(window.openSearch){ window.openSearch(o); return; } const sc=document.createElement("script"); sc.src="/search-panel.js"; sc.onload=()=>{ if(window.openSearch) window.openSearch(o); }; document.head.appendChild(sc); })();
 /* coming back via "‹ Library" lands at the top of the home page, with that section's tile already selected */
+todayJump();
 if(location.hash==="#search") setTimeout(()=>{ const q=document.getElementById("q"); if(q){ try{ q.focus({preventScroll:true}); }catch(_){ q.focus(); } q.scrollIntoView({block:"center"}); } },150);
 
 /*SECTJS*/(function(){try{if(location.hostname!=="alienspacex.com")return;var c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||"")))return;}catch(e){return}

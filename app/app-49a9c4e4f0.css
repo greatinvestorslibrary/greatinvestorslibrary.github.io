@@ -1405,7 +1405,21 @@ figure.heroviz.wart{padding-bottom:10px}
 .dd-n{margin:11px 0 0;font-size:.84rem;color:var(--muted);text-align:center}
 .dd-v{margin:14px 0;font-size:.98rem;line-height:1.55;color:var(--ink);outline:none}
 .dd-v a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-@media (max-width:339px){.iodc-n{display:none}}
+/* the daily habit: last seven days, the run, and two buttons that mirror the two answers above them */
+.dd-w{display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;margin:0 0 14px;padding-top:13px;border-top:1px solid var(--rule);font-size:.9rem;line-height:1.4;color:var(--ink)}
+.dd-7{display:inline-flex;gap:5px;flex:none}
+.dd-7 i{box-sizing:border-box;width:21px;height:21px;border-radius:50%;border:1.5px solid #cfd6cf;display:grid;place-items:center;font:700 .8rem/1 system-ui,sans-serif;color:#fff}
+.dd-7 i.y{background:#2e6b4f;border-color:#2e6b4f}
+.dd-7 i.o{background:#e6c65a;border-color:#d9b64a}
+.dd-7 i:last-child{box-shadow:0 0 0 2px var(--card),0 0 0 3.5px #b9c9be}
+.dd-new .dd-7 i:last-child{animation:ddpop .5s cubic-bezier(.2,1.5,.4,1) .15s both}
+@keyframes ddpop{from{transform:scale(.3)}to{transform:none}}
+.dd-r{font-weight:700}.dd-w small{flex:1 0 100%;font-size:.82rem;color:var(--muted)}
+.dd-g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dd-g .btn{justify-content:center;text-align:center;min-height:48px;padding:6px 8px;border-radius:999px;font-family:inherit;font-weight:600;font-size:.95rem;line-height:1.2;text-decoration:none}
+.dd-g .btn.ghost{border-width:1.5px}
+@media (prefers-reduced-motion:reduce){.dd-new .dd-7 i:last-child{animation:none}}
+@media (max-width:339px){.iodc-n{display:none}.dd-g .btn{font-size:.86rem;padding:6px 4px}}
 .iodc-s a{font-size:.82rem;font-weight:600;color:var(--accent);text-decoration:none;border:1px solid var(--rule);background:var(--card);border-radius:999px;padding:7px 12px}
 .rail{margin:30px 0 4px;text-align:left}
 .railh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
@@ -1433,6 +1447,8 @@ figure.heroviz.wart{padding-bottom:10px}
  .home2 .browse .explore{grid-template-columns:repeat(12,minmax(0,1fr))}.home2 .browse .explore .big{grid-column:span 4}.home2 .browse .explore .sm{grid-column:span 3}
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .iodc{background:linear-gradient(135deg,#2a2410,#1d2a24);border-color:#8a7422}:root:not([data-theme="light"]) .iodc-k{color:#f2d27a}:root:not([data-theme="light"]) .home2 .newband i{background:#8a7422;color:#fff6d6}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dd-7 i{border-color:#4b5a52;color:#10231a}:root:not([data-theme="light"]) .dd-7 i.y{background:#7fcfa6;border-color:#7fcfa6}:root:not([data-theme="light"]) .dd-7 i.o{background:#c9a53a;border-color:#c9a53a}:root:not([data-theme="light"]) .dd-7 i:last-child{box-shadow:0 0 0 2px var(--card),0 0 0 3.5px #4b5a52}}
+:root[data-theme="dark"] .dd-7 i{border-color:#4b5a52;color:#10231a}:root[data-theme="dark"] .dd-7 i.y{background:#7fcfa6;border-color:#7fcfa6}:root[data-theme="dark"] .dd-7 i.o{background:#c9a53a;border-color:#c9a53a}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dd-o button.ok:disabled{background:#173226;border-color:#5fb487}:root:not([data-theme="light"]) .dd-o button.no:disabled{background:#2e2710;border-color:#8a7422}}
 :root[data-theme="dark"] .dd-o button.ok:disabled{background:#173226;border-color:#5fb487}:root[data-theme="dark"] .dd-o button.no:disabled{background:#2e2710;border-color:#8a7422}
 :root[data-theme="dark"] .iodc{background:linear-gradient(135deg,#2a2410,#1d2a24);border-color:#8a7422}:root[data-theme="dark"] .iodc-k{color:#f2d27a}

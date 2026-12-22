@@ -1,61 +1,39 @@
-# Great Investors Library
+# The Alien's Guide to Earth
 
-Learn investing from the world's great investors, in plain words. Free.
+**Open it: https://alienspacex.com**
 
-Three countries so far: the United States, the United Kingdom and China. More will follow.
+Earth's best ideas, in plain words: 61 great investors, traders and business leaders from 12 countries, 625 short ideas with their sources, and the stories of space, evolution, technology and money. Free. No sign-up, no ads, no cookies.
 
-**USA**
+This project was called the Great Investors Library until November 2026.
 
-- **Warren Buffett:** his 30 letters to Berkshire Hathaway shareholders (1995 to 2024), as 14 big ideas and 127 lessons.
-- **Charlie Munger:** his talks and letters (1982 to 2014), as 14 big ideas, 134 lessons and his 25 mental traps.
-- **Peter Lynch:** his books and talks, as 12 big ideas, 86 lessons and seven hands-on tools.
-- **Benjamin Graham:** his two books, last interview and Senate testimony, as 10 big ideas and 40 lessons, with his seven tests to try on a company.
-- **Philip Fisher:** his four books, as 10 big ideas and 41 lessons, with his fifteen points as a checklist.
-- **John Templeton:** his 16 rules and famous trades, as 10 big ideas and 38 lessons, with the four moods of a market.
-- **John Bogle:** his book, speeches and life, as 10 big ideas and 38 lessons, with a calculator showing what fees cost over time.
-- **Howard Marks:** his memos and books, as 10 big ideas and 37 lessons, with a "take the temperature" pendulum.
-- **Seth Klarman:** his book and interviews, as 10 big ideas and 37 lessons, with a three-way valuation and margin-of-safety tool.
-- **Walter Schloss:** his one-page note and record, as 10 big ideas and 36 lessons, with his 16 factors in our words.
-- **The Timeline:** the lives of Buffett, Munger and Lynch side by side from 1924 to today, every market storm since 1929 and what each of them did, and a "could you have held on?" test.
+## Play
 
-**UK**
+- [The Long Game](https://alienspacex.com/soccer.html): a soccer match between great investors and great traders. Answer right and your team scores.
+- [Today's decision](https://alienspacex.com/#today): one real decision a day. Make your call, then see whose it was.
+- [You decide](https://alienspacex.com/you-decide.html): five real decisions in a row.
+- [Which great investor thinks like you?](https://alienspacex.com/who-thinks-like-you.html): ten quick questions, brain teasers and a bias lab.
+- [The world map](https://alienspacex.com/world-map.html): 400 years of money ideas on a globe.
 
-- **Anthony Bolton:** his book, interviews and articles on contrarian stock picking at Fidelity (1979 to 2007), as 10 big ideas and 44 lessons, with his buying checklist.
-- **Terry Smith:** his Owner's Manual, annual letters, ten rules and books, as 10 big ideas and 40 lessons, with his quality test.
-- **John Maynard Keynes:** his 1938 memo, 1934 letter and The General Theory, plus Cambridge research on his record running King's College's money, as 10 big ideas and 41 lessons.
-- **The UK Timeline:** the three British lives side by side from 1883 to today, every UK market storm and what each of them did, and a "could you have held on?" test.
+## Read
 
-**China**
+- **Investors (32):** [Warren Buffett](https://alienspacex.com/buffett.html), [Charlie Munger](https://alienspacex.com/munger.html), [Peter Lynch](https://alienspacex.com/lynch.html), [Benjamin Graham](https://alienspacex.com/graham.html), [Philip Fisher](https://alienspacex.com/fisher.html), [John Templeton](https://alienspacex.com/templeton.html), [John Bogle](https://alienspacex.com/bogle.html), [Howard Marks](https://alienspacex.com/marks.html), [Seth Klarman](https://alienspacex.com/klarman.html), [Walter Schloss](https://alienspacex.com/schloss.html), [Lou Simpson](https://alienspacex.com/simpson.html), [Anthony Bolton](https://alienspacex.com/bolton.html), [Terry Smith](https://alienspacex.com/smith.html), [John Maynard Keynes](https://alienspacex.com/keynes.html), [Li Lu](https://alienspacex.com/lilu.html), [Duan Yongping](https://alienspacex.com/duan.html), [Qiu Guolu](https://alienspacex.com/qiu.html), [Zhang Lei](https://alienspacex.com/zhanglei.html), [Chandrakant Sampat](https://alienspacex.com/sampat.html), [Parag Parikh](https://alienspacex.com/parikh.html), [Radhakishan Damani](https://alienspacex.com/damani.html), [Seiroku Honda](https://alienspacex.com/honda.html), [Wahei Takeda](https://alienspacex.com/takeda.html), [Atsuto Sawakami](https://alienspacex.com/sawakami.html), [Prem Watsa](https://alienspacex.com/watsa.html), [Francisco García Paramés](https://alienspacex.com/parames.html), [André Kostolany](https://alienspacex.com/kostolany.html), [Peter Cundill](https://alienspacex.com/cundill.html), [Luiz Barsi Filho](https://alienspacex.com/barsi.html), [Allan Gray](https://alienspacex.com/gray.html), [Cheah Cheng Hye](https://alienspacex.com/cheah.html), [Isaac Le Maire](https://alienspacex.com/lemaire.html).
+- **Traders (13, for adults; trading is risky and most individuals who trade lose money):** [Paul Tudor Jones](https://alienspacex.com/ptj.html), [Mark Minervini](https://alienspacex.com/minervini.html), [Stanley Druckenmiller](https://alienspacex.com/druckenmiller.html), [William O'Neil](https://alienspacex.com/oneil.html), [Jesse Livermore](https://alienspacex.com/livermore.html), [Richard Dennis](https://alienspacex.com/dennis.html), [Ed Seykota](https://alienspacex.com/seykota.html), [William Eckhardt](https://alienspacex.com/eckhardt.html), [Linda Raschke](https://alienspacex.com/raschke.html), [Ed Thorp](https://alienspacex.com/thorp.html), [Bruce Kovner](https://alienspacex.com/kovner.html), [Michael Marcus](https://alienspacex.com/marcus.html), [Munehisa Homma](https://alienspacex.com/homma.html).
+- **Business leaders (16):** [Steve Jobs](https://alienspacex.com/jobs.html), [Jeff Bezos](https://alienspacex.com/bezos.html), [Ratan Tata](https://alienspacex.com/ratantata.html), [Andy Grove](https://alienspacex.com/grove.html), [Sam Walton](https://alienspacex.com/walton.html), [Satya Nadella](https://alienspacex.com/nadella.html), [Yvon Chouinard](https://alienspacex.com/chouinard.html), [N. R. Narayana Murthy](https://alienspacex.com/murthy.html), [Verghese Kurien](https://alienspacex.com/kurien.html), [Kazuo Inamori](https://alienspacex.com/inamori.html), [Konosuke Matsushita](https://alienspacex.com/matsushita.html), [Soichiro Honda](https://alienspacex.com/hhonda.html), [Akio Morita](https://alienspacex.com/morita.html), [Elon Musk](https://alienspacex.com/musk.html), [Cao Dewang](https://alienspacex.com/cao.html), [Mo Ibrahim](https://alienspacex.com/ibrahim.html).
+- **Stories:** [From the Big Bang to You](https://alienspacex.com/space/), [From the First Cell to You](https://alienspacex.com/evolution/), [From the First Tool to You](https://alienspacex.com/technology/), and [The Lemonade Stand](https://alienspacex.com/economics/), money and markets for beginners.
+- **Side by side:** [Compare everyone](https://alienspacex.com/compare.html), [Big ideas](https://alienspacex.com/big-ideas.html), [Hall of Errors](https://alienspacex.com/mistakes.html), [Letters and books](https://alienspacex.com/books.html), [Glossary](https://alienspacex.com/glossary.html).
 
-- **Li Lu:** his interview, Peking University lectures, foreword to Poor Charlie's Almanack and 2026 Columbia talk, as 10 big ideas and 49 lessons, with eight questions to ask before buying.
-- **Duan Yongping:** his Stanford talk, interviews and online answers, as 10 big ideas and 49 lessons, with a stop-doing list.
-- **Qiu Guolu:** his two books, lectures and letters, as 10 big ideas and 45 lessons, with his three questions as a checklist.
-- **Zhang Lei:** his book Value, talks and tribute to David Swensen, as 10 big ideas and 44 lessons, with an honest note on a 2023 regulatory matter.
+## How it is made
 
-**India**
+Edited by Surya, a pen name. Researched with AI and checked against the sources listed on each page. When something is wrong it is fixed in public, on the [corrections page](https://alienspacex.com/corrections.html).
 
-- **Chandrakant Sampat:** his rare interviews and the notes of those he taught, as 10 big ideas and 38 lessons, with his screen to try on a company.
-- **Parag Parikh:** his two books, talks and interviews, as 10 big ideas and 36 lessons, with a quiz on six everyday Indian investing mistakes.
-- **Radhakishan Damani:** his record and DMart's own filings, as 10 big ideas and 38 lessons, with the DMart flywheel and an honest note on a 2007 regulatory order.
+## For developers and AI agents
 
-**Japan**
-
-- **Seiroku Honda:** his 1950 book on money and his record as a saver, investor and giver, as 10 big ideas and 35 lessons, with a quarter-rule calculator.
-- **Wahei Takeda:** his interviews and the books about him, as 10 big ideas and 40 lessons, with his "danna" checklist.
-- **Atsuto Sawakami:** his interviews and talks on long-term investing, as 10 big ideas and 37 lessons, with an "investing or money-rolling?" quiz and an honest note on a 2006 regulatory order.
-
-Open the site: https://greatinvestorslibrary.github.io
-
-## What is in this folder
-
-- `index.html` is the interactive library (one file, works offline).
-- `buffett.html`, `munger.html`, `lynch.html`, `graham.html`, `fisher.html`, `templeton.html`, `bogle.html`, `marks.html`, `klarman.html`, `schloss.html`, `bolton.html`, `smith.html`, `keynes.html`, `lilu.html`, `duan.html`, `qiu.html`, `zhanglei.html`, `sampat.html`, `parikh.html`, `damani.html`, `honda.html`, `takeda.html`, `sawakami.html`, `timeline.html`, `timeline-uk.html` and the `ideas/` folder are plain reading pages, one per investor and one per big idea.
-- `sitemap.xml` and `robots.txt` help search engines find every page.
+[llms.txt](https://alienspacex.com/llms.txt), [llms-full.txt](https://alienspacex.com/llms-full.txt), [people.json](https://alienspacex.com/api/people.json), plain-text pages in `md/`, the [RSS feed](https://alienspacex.com/feed.xml) and the [sitemap](https://alienspacex.com/sitemap.xml). This repository holds the finished pages of the website.
 
 ## Licence
 
-The text written for this site is shared under Creative Commons Attribution 4.0 (CC BY 4.0): you may copy, translate and reuse it with credit to "Great Investors Library". Short quotations remain the copyright of their authors. The code is under the MIT licence.
+Text written for this site: Creative Commons Attribution 4.0 (CC BY 4.0). Copy, translate and reuse it with credit to "The Alien's Guide to Earth" and a link to https://alienspacex.com. Short quotations remain the copyright of their authors. Code: MIT. Details in [LICENSE.md](LICENSE.md).
 
 ## Disclaimer
 
-For educational and informational purposes only. Not investment, financial, legal, tax or accounting advice, and not a recommendation to buy, sell or hold any security. Not registered with SEBI, Japan's Financial Services Agency or any other regulator as an investment adviser or research analyst; companies and funds are named for history and education only. The content paraphrases public documents and may contain errors; it is provided as is, without warranty. No liability is accepted for any loss arising from its use. Independent: not affiliated with, endorsed or reviewed by any investor or estate featured, or by Berkshire Hathaway, GEICO, Fisher & Co., Franklin Templeton, the John Templeton Foundation, Vanguard, Oaktree, Baupost, Fidelity, Fundsmith, King's College, Cambridge, Himalaya Capital, BBK, Gaoyi Asset Management, Hillhouse, PPFAS Asset Management, PPFAS Mutual Fund, Avenue Supermarts (DMart), Sawakami Asset Management, Takeda Honsha, Saitama Prefecture, any publisher or any company named. All trademarks and copyrights belong to their owners.
+For educational and informational purposes only. Not investment, financial, legal, tax or medical advice, and not a recommendation to buy, sell or hold anything. Not registered with SEBI or any other regulator. The text paraphrases public documents; it is provided as is, may contain errors, and comes with no warranty of accuracy or completeness. No liability is accepted for any loss from its use. Independent: not affiliated with, sponsored by or endorsed by any person, company or organisation named. All trademarks and copyrights belong to their owners.
