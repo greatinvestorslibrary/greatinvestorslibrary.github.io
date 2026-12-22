@@ -2327,6 +2327,8 @@ document.addEventListener("click", e=>{ const b=e.target.closest("[data-dd]"); i
   /* bring the whole answer into view without pushing its first line under the header */
   const v=box.querySelector(".dd-v"), r=box.querySelector(".dd-a").getBoundingClientRect(), need=Math.min(r.bottom-innerHeight+18, r.top-122); if(need>0) window.scrollBy({top:need,behavior:REDUCED?"auto":"smooth"});
   try{ v.focus({preventScroll:true}); }catch(_){} });
+/* the way into the soccer match. its name comes from soccer/name.txt (D.game); without it there is no button */
+function soccerBtnHTML(){ return D.game?`<a class="sgo" href="https://alienspacex.com/soccer.html" target="_top" data-bg="#cfe3ea"><svg class="sgo-b" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" fill="#fff"/><path d="M24 15.2l8.4 6.1-3.2 9.9H18.8l-3.2-9.9z" fill="#1c2420"/><path d="M24 15.2V7.6M32.4 21.3l7.1-2.6M29.2 31.2l4.5 6.2M18.8 31.2l-4.5 6.2M15.6 21.3l-7.1-2.6" stroke="#1c2420" stroke-width="2" fill="none"/><path d="M24 7.6l-6-3.9a21.5 21.5 0 0 1 12 0zM39.5 18.7l1.8-7a21.5 21.5 0 0 1 4 11.6zM33.7 37.4l7.2-.6a21.5 21.5 0 0 1-9.8 7.4zM14.3 37.4l2.6 6.8a21.5 21.5 0 0 1-9.8-7.4zM8.5 18.7l-5.8 4.6a21.5 21.5 0 0 1 4-11.6z" fill="#1c2420"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="#1c2420" stroke-width="1.6"/></svg><span><b>Play ${esc(D.game)}</b><small>Answer right. Score a goal.</small></span><i aria-hidden="true">›</i></a>`:""; }
 function homeHTML(){
   const C=COUNTRIES.find(c=>c.id===V4.country)||COUNTRIES[0], TRD=C.id==="traders", LDR=C.id==="leaders", MODE=TRD?"trd":LDR?"ldr":"inv"; if(MODE==="inv") V4.lastInv=C.id;
   const tab=(k,t,c)=>(k===MODE&&V4.tabbed)?`<span class="s-${k} on" aria-current="page">${t}</span>`:`<a class="s-${k}" href="#${k==="inv"?"":c}" data-country="${esc(c)}">${t}</a>`;
@@ -2359,8 +2361,9 @@ function homeHTML(){
 <path transform="translate(20 36) scale(0.9)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/><path transform="translate(140 30) scale(1)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/>
 </g></svg></div><p class="bub"><b>Day ${aday} on Earth:</b> ${esc(aline)}</p></div>
   <h1 class="hh" id="hh">Learn from the world's greatest investors.</h1>
+  ${soccerBtnHTML()}
   <p class="hsub">${INV.length} great investors, traders and business leaders. ${nIdeas.toLocaleString("en-US")} short ideas, about 2 minutes each, every one sourced.</p>
-  <div class="hcta">${iod?`<a class="btn hb1" href="#${iod[0]}-idea-${esc(iod[1])}">Read today's idea</a>`:""}<a class="btn ghost hb2" href="https://alienspacex.com/who-thinks-like-you.html" target="_top">Which one are you?</a></div>
+  <div class="hcta">${iod?`<a class="btn ghost hb1" href="#${iod[0]}-idea-${esc(iod[1])}">Read today's idea</a>`:""}<a class="btn ghost hb2" href="https://alienspacex.com/who-thinks-like-you.html" target="_top">Which one are you?</a></div>
   <div class="search hsearch"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search ${INV.length} people and ${nIdeas.toLocaleString("en-US")} ideas" aria-label="Search the library: people, ideas and words" value="${esc(V4.q)}"></div>
   <p class="htry"><span>Try</span>${["Buffett","Sampat","risk","debt"].map(w=>`<button type="button" data-q="${w}">${w}</button>`).join("")}</p>
   <div id="qres">${searchHTML(V4.q)}</div>
@@ -3010,10 +3013,10 @@ window.addEventListener("scroll", ()=>{ if(document.getElementById("gpop")) gpop
 /* home: the "Explore by country" globe loads only when it scrolls near the screen, and only on the live site */
 let GLIO=null;
 function globeWatch(){ const h=document.getElementById("globeHost"); if(!h||h.dataset.gl) return; h.dataset.gl="1";
-  if(!h.style.minHeight) h.style.minHeight=((h.clientWidth||350)>=760?420:Math.min(h.clientWidth||350,360)+190)+"px"; /* hold the globe's space so nothing below it jumps when it loads */
   if(!/(^|\.)alienspacex\.com$|^localhost$|^127\./.test(location.hostname)){ h.innerHTML=`<a class="glout" href="https://alienspacex.com/world-map.html#story" target="_top">${li("map")}Play the 400-year story on alienspacex.com ›</a>`; return; }
+  if(!h.style.minHeight) h.style.minHeight=((h.clientWidth||350)>=760?420:Math.min(h.clientWidth||350,360)+190)+"px"; /* hold the globe's space so nothing below it jumps when it loads */
   const go=()=>{ const run=()=>window.AGGlobe&&window.AGGlobe.mount(h,{data:"/globe-data.json",link:id=>"#"+id});
-    if(window.AGGlobe){ run(); return; } const sc=document.createElement("script"); sc.src="/globe.js"; sc.onload=run; sc.onerror=()=>{ h.innerHTML=`<a class="glout" href="/world-map.html">${li("map")}Open the globe ›</a>`; }; document.head.appendChild(sc); };
+    if(window.AGGlobe){ run(); return; } const sc=document.createElement("script"); sc.src="/globe.js"; sc.onload=run; sc.onerror=()=>{ h.style.minHeight=""; h.innerHTML=`<a class="glout" href="/world-map.html">${li("map")}Open the globe ›</a>`; }; document.head.appendChild(sc); };
   if(!("IntersectionObserver" in window)){ go(); return; }
   if(GLIO) GLIO.disconnect(); GLIO=new IntersectionObserver(es=>{ if(es[0].isIntersecting){ GLIO.disconnect(); go(); } },{rootMargin:"250px 0px"}); GLIO.observe(h); }
 function v4watch(root){ try{ enrich(); }catch(_){ } try{ globeWatch(); }catch(_){ } try{ dtocWatch(); }catch(_){ } try{ shReveal(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }

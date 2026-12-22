@@ -1358,6 +1358,16 @@ figure.heroviz.wart{padding-bottom:10px}
 .bub b{color:var(--accent);font-weight:700}
 .hh{font:600 2.1rem/1.1 var(--display);letter-spacing:-.018em;margin:4px auto 10px;color:var(--ink);max-width:13em}
 .hsub{font-size:1.02rem;line-height:1.5;color:var(--muted);margin:0 auto 18px;max-width:29em}
+/* the way into the soccer match: a strip of mown pitch */
+.sgo{position:relative;display:flex;align-items:center;gap:13px;max-width:430px;min-height:66px;margin:2px auto 15px;padding:9px 16px 9px 13px;border-radius:18px;overflow:hidden;text-align:left;text-decoration:none;color:#fff;background:repeating-linear-gradient(90deg,#1f6a35 0 38px,#267640 38px 76px);box-shadow:0 8px 22px rgba(20,70,35,.24),inset 0 0 0 1px rgba(255,255,255,.14)}
+.sgo::before{content:"";position:absolute;right:-27px;top:50%;width:92px;height:92px;margin-top:-46px;border:2px solid rgba(255,255,255,.34);border-radius:50%}.sgo::after{content:"";position:absolute;right:18px;top:0;bottom:0;border-left:2px solid rgba(255,255,255,.34)}
+.sgo-b{flex:none;width:43px;height:43px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.28));position:relative;z-index:1}
+.sgo span{position:relative;z-index:1;flex:1;min-width:0}.sgo b{display:block;font-size:1.13rem;font-weight:750;line-height:1.2;letter-spacing:-.005em}.sgo small{display:block;font-size:.86rem;line-height:1.3;margin-top:2px;color:#eaf6ec}
+.sgo i{position:relative;z-index:1;font-style:normal;font-size:1.5rem;line-height:1;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#ffd84d;color:#2a2410;padding:0 0 3px 1px;box-sizing:border-box}
+.sgo:active{transform:translateY(1px)}@media (hover:hover){.sgo:hover{box-shadow:0 10px 26px rgba(20,70,35,.32),inset 0 0 0 1px rgba(255,255,255,.24)}}
+@media (prefers-reduced-motion:no-preference){.sgo-b{animation:sgoroll 1.15s cubic-bezier(.2,.7,.3,1) .25s backwards}}@keyframes sgoroll{from{transform:translateX(-64px) rotate(-420deg)}}
+@media (max-width:374px){.sgo{gap:10px;padding-left:10px;padding-right:12px}.sgo b{font-size:1.04rem}}
+@media (max-width:359px){.sgo{gap:10px;padding:8px 11px 8px 10px;min-height:60px}.sgo-b{width:38px;height:38px}.sgo b{font-size:1.02rem}.sgo small{font-size:.8rem}.sgo i{width:30px;height:30px;font-size:1.35rem}}
 .hcta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 4px}
 .hcta .btn{min-height:52px;font-size:.95rem;border-radius:14px;text-decoration:none;padding:8px 10px;line-height:1.2}
 .hcta .btn.ghost{border-width:1.5px}
@@ -1416,7 +1426,7 @@ figure.heroviz.wart{padding-bottom:10px}
 .bychips a{font-size:.84rem;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card);border-radius:999px;padding:7px 13px}
 .home2 .globecard{margin-top:32px}
 @media (min-width:760px){
- .hero2{text-align:left}.hbub{justify-content:flex-start;margin-left:0}.hh{margin-left:0;font-size:2.6rem}.hsub{margin-left:0}
+ .hero2{text-align:left}.sgo{margin-left:0;margin-top:6px}.hbub{justify-content:flex-start;margin-left:0}.hh{margin-left:0;font-size:2.6rem}.hsub{margin-left:0}
  .htry{justify-content:flex-start}
  .home2 .newband{justify-content:flex-start}
  .rails{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:0;padding:14px 0}
