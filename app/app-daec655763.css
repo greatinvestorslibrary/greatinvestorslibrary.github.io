@@ -1295,14 +1295,13 @@ figure.heroviz.wart{padding-bottom:10px}
 .bub::before{content:"";position:absolute;left:-7px;top:50%;width:12px;height:12px;background:var(--card);border-left:1px solid var(--rule);border-bottom:1px solid var(--rule);transform:translateY(-50%) rotate(45deg)}
 .bub b{color:var(--accent);font-weight:700}
 .hh{font:600 2.1rem/1.1 var(--display);letter-spacing:-.018em;margin:4px auto 10px;color:var(--ink);max-width:13em}
-/* the way into the soccer match: a strip of mown pitch */
+/* a wide strip with a round picture (the world map) */
 .sgo{position:relative;display:flex;align-items:center;gap:13px;max-width:430px;min-height:66px;margin:2px auto 15px;padding:9px 16px 9px 13px;border-radius:18px;overflow:hidden;text-align:left;text-decoration:none;color:#fff;background:repeating-linear-gradient(90deg,#1f6a35 0 38px,#267640 38px 76px);box-shadow:0 8px 22px rgba(20,70,35,.24),inset 0 0 0 1px rgba(255,255,255,.14)}
 .sgo::before{content:"";position:absolute;right:-27px;top:50%;width:92px;height:92px;margin-top:-46px;border:2px solid rgba(255,255,255,.34);border-radius:50%}.sgo::after{content:"";position:absolute;right:18px;top:0;bottom:0;border-left:2px solid rgba(255,255,255,.34)}
 .sgo-b{flex:none;width:43px;height:43px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.28));position:relative;z-index:1}
 .sgo span{position:relative;z-index:1;flex:1;min-width:0}.sgo b{display:block;font-size:1.13rem;font-weight:750;line-height:1.2;letter-spacing:-.005em}.sgo small{display:block;font-size:.86rem;line-height:1.3;margin-top:2px;color:#eaf6ec}
 .sgo i{position:relative;z-index:1;font-style:normal;font-size:1.5rem;line-height:1;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#ffd84d;color:#2a2410;padding:0 0 3px 1px;box-sizing:border-box}
 .sgo:active{transform:translateY(1px)}@media (hover:hover){.sgo:hover{box-shadow:0 10px 26px rgba(20,70,35,.32),inset 0 0 0 1px rgba(255,255,255,.24)}}
-@media (prefers-reduced-motion:no-preference){.sgo-b{animation:sgoroll 1.15s cubic-bezier(.2,.7,.3,1) .25s backwards}}@keyframes sgoroll{from{transform:translateX(-64px) rotate(-420deg)}}
 @media (max-width:374px){.sgo{gap:10px;padding-left:10px;padding-right:12px}.sgo b{font-size:1.04rem}}
 @media (max-width:359px){.sgo{gap:10px;padding:8px 11px 8px 10px;min-height:60px}.sgo-b{width:38px;height:38px}.sgo b{font-size:1.02rem}.sgo small{font-size:.8rem}.sgo i{width:30px;height:30px;font-size:1.35rem}}
 .home2 .hsearch{margin-top:14px}
@@ -1416,6 +1415,13 @@ figure.heroviz.wart{padding-bottom:10px}
 .sgo em{display:inline-block;font:800 .8rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:#ffd84d;color:#3a2a00;border-radius:999px;padding:4px 7px;margin-left:4px;vertical-align:2px}
 .sgo-m{background:linear-gradient(100deg,#1c3f66,#2a5c8f)!important;box-shadow:0 8px 22px rgba(20,45,80,.2),inset 0 0 0 1px rgba(255,255,255,.12)}
 .sgo-m::before,.sgo-m::after{display:none}.sgo-m small{color:#dbe9f7}
+/* the sports: two medium tiles side by side; a third and a fourth go underneath */
+.sports{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}
+.sport{position:relative;display:block;height:148px;overflow:hidden;border-radius:20px;color:#fff;text-decoration:none;text-align:left;box-shadow:0 8px 20px rgba(20,60,35,.22);-webkit-tap-highlight-color:transparent;transition:transform .14s}
+.sport:active{transform:scale(.975)}.spa{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sport::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,38,21,0) 38%,rgba(8,38,21,.62) 66%,rgba(8,38,21,.90));box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);border-radius:inherit}
+.sport span{position:absolute;left:13px;right:10px;bottom:10px;z-index:1}.sport b{display:block;font:600 1.5rem/1.05 var(--display);letter-spacing:-.01em}.sport small{display:block;margin-top:3px;font-size:.86rem;line-height:1.25;color:#e6f4ea}
+.sport em{position:absolute;right:10px;top:10px;z-index:1;font:800 .8rem/1 var(--body);font-style:normal;letter-spacing:.07em;text-transform:uppercase;background:#ffd84d;color:#3a2a00;border-radius:999px;padding:5px 8px}
 .toys{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}
 .toy{display:flex;flex-direction:column;overflow:hidden;border-radius:18px;border:1px solid var(--rule);background:var(--card);color:var(--ink);text-decoration:none;box-shadow:0 4px 14px rgba(30,40,30,.05);-webkit-tap-highlight-color:transparent;transition:transform .14s}
 .toy span{display:block;padding:10px 12px 13px}
@@ -1451,14 +1457,14 @@ figure.heroviz.wart{padding-bottom:10px}
  .door b{font-size:2rem}.door span{padding:12px 18px 18px}.door small{font-size:.98rem}
  .room{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:start}
  .room>*{grid-column:1/-1}
- #play .sgo:not(.sgo-m){grid-column:1;grid-row:2}#play .ddc{grid-column:2;grid-row:2/span 2}#play .sgo-m{grid-column:1;grid-row:3}#play .toys{grid-row:4}
+ #play .sports{grid-column:1;grid-row:2;gap:16px}#play .sport{height:186px}#play .sport b{font-size:1.75rem}#play .ddc{grid-column:2;grid-row:2/span 2}#play .sgo-m{grid-column:1;grid-row:3}#play .toys{grid-row:4}
  #play .sgo{min-height:92px;padding-left:20px;padding-right:20px}
  #learn .iodc{grid-column:1;grid-row:4}#learn .starth{grid-column:2;grid-row:4}#learn .roomk{margin-top:4px}#learn .browse{grid-row:5}
  .home2 .room .browse .explore{grid-template-columns:repeat(7,minmax(0,1fr))}.home2 .room .browse .explore .big,.home2 .room .browse .explore .sm{grid-column:span 1;flex-direction:column;align-items:flex-start}
  .ppl{margin:0 0 20px;padding:2px 0 4px;gap:22px}
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .d-learn{background:#f2d98c}:root:not([data-theme="light"]) .toy .art{filter:brightness(.9)}:root:not([data-theme="light"]) .way li a::before{color:#10231a}}
-@media (max-width:359px){.door b{font-size:1.4rem}.door small{font-size:.8rem}.door span{padding:7px 11px 11px}.sgo em{display:none}.toy b{font-size:.94rem}.toy small{font-size:.8rem}}
+@media (max-width:359px){.door b{font-size:1.4rem}.door small{font-size:.8rem}.door span{padding:7px 11px 11px}.sport{height:134px}.sport em{font-size:.58rem;padding:4px 6px;right:8px;top:8px}.sport b{font-size:1.34rem}.sport small{font-size:.8rem}.toy b{font-size:.94rem}.toy small{font-size:.8rem}}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint

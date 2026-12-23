@@ -2,7 +2,7 @@
 
 > Picked shares for GEICO for 31 years, owned about ten at a time, and for years was the only person besides Buffett investing for Berkshire.
 
-Source page: https://alienspacex.com/simpson.html · Section: the United States · Updated 2026-12-23
+Source page: https://alienspacex.com/simpson.html · Section: the United States · Updated 2026-12-11
 
 ## Core idea
 
