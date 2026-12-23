@@ -10,6 +10,7 @@ This project was called the Great Investors Library until November 2026.
 
 - [The Long Game](https://alienspacex.com/soccer.html): a soccer match between great investors and great traders. Answer right and your team scores.
 - [The Long Innings](https://alienspacex.com/cricket.html): a cricket Super Over between the same people. Answer right and you pick the shot, or the ball.
+- [The Long Ball](https://alienspacex.com/baseball.html): extra innings in baseball, with the same people. Answer right and you pick the swing, or the pitch.
 - [Today's decision](https://alienspacex.com/#today): one real decision a day. Make your call, then see whose it was.
 - [You decide](https://alienspacex.com/you-decide.html): five real decisions in a row.
 - [Which great investor thinks like you?](https://alienspacex.com/who-thinks-like-you.html): ten quick questions, brain teasers and a bias lab.

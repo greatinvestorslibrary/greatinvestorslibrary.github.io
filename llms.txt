@@ -23,6 +23,7 @@ Every summary is written in the site's own words; exact quotations are short and
 - [Who thinks like you?](https://alienspacex.com/who-thinks-like-you.html): a ten-question quiz that compares your answers with our reading of 45 great investors and traders; runs in the browser, nothing stored
 - [The Long Game](https://alienspacex.com/soccer.html): a full-screen 3D soccer match with these people as the players; right answers about their decisions keep the ball and score
 - [The Long Innings](https://alienspacex.com/cricket.html): a full-screen 3D cricket Super Over with these people as the players; a right answer about their decisions lets you pick the shot or the ball
+- [The Long Ball](https://alienspacex.com/baseball.html): a full-screen 3D game of extra innings in baseball with these people as the players; a right answer about their decisions lets you pick the swing or the pitch
 - [You decide](https://alienspacex.com/you-decide.html): a two-minute game of five real decisions these people faced; you choose first, then see who it was and what they did
 - [Full text of every investor, trader and business leader page](https://alienspacex.com/llms-full.txt): one plain-text file
 - [Structured index (JSON)](https://alienspacex.com/api/people.json): names, summaries, big ideas, page and source links
