@@ -2,7 +2,7 @@
 
 > Built Celtel across Africa when no bank would lend, banned bribes, sold it for $3.4 billion and set up a prize for leaders who leave office on time.
 
-Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-22
+Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-23
 
 ## Core idea
 

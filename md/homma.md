@@ -2,7 +2,7 @@
 
 > An 18th-century rice merchant of Sakata, credited with candlestick charts and a perfect record; the record shows sensible rules about crowds, and a lot of legend.
 
-Source page: https://alienspacex.com/homma.html · Section: the traders · Updated 2026-12-22
+Source page: https://alienspacex.com/homma.html · Section: the traders · Updated 2026-12-23
 
 **For adults (18+). Trading is risky.** This page is about an 18th-century rice speculator whose life is known mostly through legend. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures can lose more than the money put in. Stories of traders who never lose are stories, not records.
 

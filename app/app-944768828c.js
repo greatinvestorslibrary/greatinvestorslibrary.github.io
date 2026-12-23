@@ -2205,7 +2205,6 @@ const PATHS=[["money","New to money",[["https://alienspacex.com/economics/","The
   ["long","Long-term investing",[["buffett"],["lynch"],["sampat"]]],
   ["trade","Trading, carefully",[["#traders-risk","The risk note"],["ptj"],["minervini"]]]];
 const pathName=s=>s[1]||(PACKS[s[0]]?PACKS[s[0]].name:s[0]), pathHref=s=>/[:#\/]/.test(s[0])?s[0]:"#"+s[0];
-function startHereHTML(){ return `<section class="starth" id="start" aria-label="Start here"><h2 class="sech">Start here</h2><div class="paths">${PATHS.map(([k,t,st])=>`<div class="pathc"><b>${t}</b><ol>${st.map(x=>`<li><a href="${pathHref(x)}"${/^https/.test(x[0])?' target="_top"':""}>${esc(pathName(x))}</a></li>`).join("")}</ol></div>`).join("")}</div></section>`; }
 function pathNextHTML(pid){ for(const [k,t,st] of PATHS){ const i=st.findIndex(x=>x[0]===pid); if(i<0) continue; const nx=st[i+1];
     return `<aside class="pathnext"><small>Start-here path: ${t} · step ${i+1} of ${st.length}</small>${nx?`<a class="btn" href="${pathHref(nx)}">Next in this path: ${esc(pathName(nx))} ›</a>`:`<a class="btn" href="#start">You finished this path. Try another ›</a>`}</aside>`; } return ""; }
 function riskBanner(p){ if(!p.warn) return ""; const L=p.warn.lines;
@@ -2300,14 +2299,12 @@ const slugJ=s=>String(s).toLowerCase().replace(/'/g,"").replace(/[^a-z0-9]+/g,"-
 const secSet=id=>new Set(((COUNTRIES.find(c=>c.id===id)||{}).picks||[]).map(x=>String(x[0]).replace(/^#/,"")));
 function secOfP(pid){ if(secSet("traders").has(pid)) return "Trader"; if(secSet("leaders").has(pid)) return "Business leader"; const c=COUNTRIES.find(c=>c.id===ctryOf(pid)); return "Investor"+(c&&c.id!=="world"?" · "+c.name:""); }
 function monoOf(pid){ const p=PACKS[pid]||{}; return p.mono||String(p.name||pid).split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase(); }
-function pcard(pid){ const p=PACKS[pid]; if(!p) return ""; return `<a class="pc" href="#${pid}"><span class="ava a-${pid}">${esc(monoOf(pid))}</span><b>${esc(p.name)}</b><small>${esc((typeof HOOK!=="undefined"&&HOOK[pid])||"")}</small><em>${esc(secOfP(pid))}</em></a>`; }
-function newBandHTML(){ if(typeof NEWEST==="undefined") return ""; const n=NEWEST.filter(k=>PACKS[k]).slice(0,1); if(!n.length) return ""; return `<p class="newband"><i>New</i><a href="https://alienspacex.com/you-decide.html" target="_top">Game: You decide</a><span>·</span>${n.map(k=>`<a href="#${k}" title="${esc(PACKS[k].name)}">${esc(PACKS[k].short||PACKS[k].name)}</a>`).join("<span>·</span>")}</p>`; }
 function iodCardHTML(){ const k=iodPick("inv"); if(!k) return ""; const [pid,num,title]=k, p=D.packs[pid], t=(p.themes||[]).find(t=>t.num===num)||{};
   setTimeout(()=>iodFill(false),0);
   const url=`https://alienspacex.com/ideas/${pid}-${String(num).padStart(2,"0")}-${slugJ(title)}.html`, msg=`Today's idea from The Alien's Guide to Earth: \u201c${title}\u201d (${p.name}). A 2-minute read:`;
   return `<article class="iodc" id="iodc" aria-labelledby="iodt"><div class="iodc-h"><span class="iodc-k">${li("idea")}Today's idea</span><span class="iodc-n">New idea every day</span></div>
   <a class="iodc-p" href="#${pid}"><span class="ava a-${pid}">${esc(monoOf(pid))}</span><span><b>${esc(p.name)}</b><small>${esc(secOfP(pid))}</small></span></a>
-  <h2 class="iodc-t" id="iodt"><a href="#${pid}-idea-${esc(num)}">${esc(title)}</a></h2>
+  <h3 class="iodc-t" id="iodt"><a href="#${pid}-idea-${esc(num)}">${esc(title)}</a></h3>
   <p class="iodc-x"><span class="iod-x" data-iod="${pid}|${esc(num)}">${t.idea?esc(iodShort(t.idea)):""}</span></p>
   <div class="iodc-f"><a class="btn" href="#${pid}-idea-${esc(num)}">Read it · 2 min ›</a><span class="iodc-s"><a href="https://wa.me/?text=${encodeURIComponent(msg+" "+url)}" target="_blank" rel="noopener" aria-label="Share today's idea on WhatsApp">WhatsApp</a><a href="https://x.com/intent/tweet?text=${encodeURIComponent(msg)}&amp;url=${encodeURIComponent(url)}" target="_blank" rel="noopener" aria-label="Share today's idea on X">X</a></span></div></article>`; }
 /* ---------- today's decision (22 Dec 2026): one of the game's real decisions a day, answered on the spot. The name stays
@@ -2340,7 +2337,7 @@ function ddAsk(x){ const day=dayNo(), M=new Map(DAYS.get().d), same=ddPick(x)===
 function ddCardHTML(){ const x=ddToday(); return x?`<article class="iodc ddc" id="ddc" data-ddid="${x.id}" data-day="${dayNo()}" aria-labelledby="ddq">${ddInner(x)}</article>`:""; }
 function ddInner(x){ const j=ddPick(x), done=j!==null, who=`<a href="#${x.pid}-sp-whd">${esc(x.name)}</a>`;
   return `<div class="iodc-h"><span class="iodc-k">${li("yd")}Today's decision</span><span class="iodc-n"${done?" data-ddn":""}>${ddLabel(done)}</span></div>
-  <h2 class="iodc-t" id="ddq">${esc(x.q)}</h2>
+  <h3 class="iodc-t" id="ddq">${esc(x.q)}</h3>
   <div class="dd-o" role="group" aria-labelledby="ddq">${x.o.map((t,k)=>`<button type="button" data-dd="${k}"${done?` disabled class="${k===x.a?"ok":k===j?"no":""}"`:""}>${done&&k===x.a?`<span aria-hidden="true">✓</span> `:""}${esc(t)}</button>`).join("")}</div>
   ${done?`<div class="dd-a"><p class="dd-v" tabindex="-1"><b>${j===x.a?`Same call as ${who}.`:`${who} went the other way.`}</b> ${esc(x.w)}</p>${ddWeek()}<div class="dd-g"><a class="btn" href="https://alienspacex.com/you-decide.html#after-${x.id}" target="_top">Play five more ›</a><button type="button" class="btn ghost" data-ddask>Ask a friend</button></div></div>`:`<p class="dd-n">A real decision. Whose was it?</p>`}`; }
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-dd]"); if(!b||b.disabled) return; const box=b.closest("#ddc"), x=box&&ddItem(D.daily.l.find(t=>t[0]+t[1]===box.dataset.ddid)); if(!x) return;
@@ -2358,19 +2355,73 @@ setInterval(()=>{ if(!document.hidden) ddTick(); },20000); document.addEventList
 /* alienspacex.com/#today opens the home page at the card. coming back with Back keeps the old place */
 function todayJump(){ if(location.hash!=="#today"||typeof hsGet().y==="number") return; setTimeout(()=>{ const c=document.getElementById("ddc"), h=document.querySelector(".sect2"); if(c) scrollTo({top:Math.max(0,c.getBoundingClientRect().top+scrollY-((h?h.offsetHeight:60)+12)),behavior:REDUCED?"auto":"smooth"}); },350); }
 /* the way into the soccer match. its name comes from soccer/name.txt (D.game); without it there is no button */
-function soccerBtnHTML(){ return D.game?`<a class="sgo" href="https://alienspacex.com/soccer.html" target="_top" data-bg="#cfe3ea"><svg class="sgo-b" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" fill="#fff"/><path d="M24 15.2l8.4 6.1-3.2 9.9H18.8l-3.2-9.9z" fill="#1c2420"/><path d="M24 15.2V7.6M32.4 21.3l7.1-2.6M29.2 31.2l4.5 6.2M18.8 31.2l-4.5 6.2M15.6 21.3l-7.1-2.6" stroke="#1c2420" stroke-width="2" fill="none"/><path d="M24 7.6l-6-3.9a21.5 21.5 0 0 1 12 0zM39.5 18.7l1.8-7a21.5 21.5 0 0 1 4 11.6zM33.7 37.4l7.2-.6a21.5 21.5 0 0 1-9.8 7.4zM14.3 37.4l2.6 6.8a21.5 21.5 0 0 1-9.8-7.4zM8.5 18.7l-5.8 4.6a21.5 21.5 0 0 1 4-11.6z" fill="#1c2420"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="#1c2420" stroke-width="1.6"/></svg><span><b>Play ${esc(D.game)}</b><small>Answer right. Score a goal.</small></span><i aria-hidden="true">›</i></a>`:""; }
+function soccerBtnHTML(){ return D.game?`<a class="sgo" href="https://alienspacex.com/soccer.html" target="_top" data-bg="#cfe3ea"><svg class="sgo-b" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" fill="#fff"/><path d="M24 15.2l8.4 6.1-3.2 9.9H18.8l-3.2-9.9z" fill="#1c2420"/><path d="M24 15.2V7.6M32.4 21.3l7.1-2.6M29.2 31.2l4.5 6.2M18.8 31.2l-4.5 6.2M15.6 21.3l-7.1-2.6" stroke="#1c2420" stroke-width="2" fill="none"/><path d="M24 7.6l-6-3.9a21.5 21.5 0 0 1 12 0zM39.5 18.7l1.8-7a21.5 21.5 0 0 1 4 11.6zM33.7 37.4l7.2-.6a21.5 21.5 0 0 1-9.8 7.4zM14.3 37.4l2.6 6.8a21.5 21.5 0 0 1-9.8-7.4zM8.5 18.7l-5.8 4.6a21.5 21.5 0 0 1 4-11.6z" fill="#1c2420"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="#1c2420" stroke-width="1.6"/></svg><span><b>${esc(D.game)} <em>New</em></b><small>Answer right. Score a goal.</small></span><i aria-hidden="true">›</i></a>`:""; }
+/* ---------- the front door (4B): two doors, two rooms. small original drawings, no outside pictures ---------- */
+const BALLG=`<circle cx="24" cy="24" r="21.5" fill="#fff"/><path d="M24 15.2l8.4 6.1-3.2 9.9H18.8l-3.2-9.9z" fill="#1c2420"/><path d="M24 15.2V7.6M32.4 21.3l7.1-2.6M29.2 31.2l4.5 6.2M18.8 31.2l-4.5 6.2M15.6 21.3l-7.1-2.6" stroke="#1c2420" stroke-width="2" fill="none"/><path d="M24 7.6l-6-3.9a21.5 21.5 0 0 1 12 0zM39.5 18.7l1.8-7a21.5 21.5 0 0 1 4 11.6zM33.7 37.4l7.2-.6a21.5 21.5 0 0 1-9.8 7.4zM14.3 37.4l2.6 6.8a21.5 21.5 0 0 1-9.8-7.4zM8.5 18.7l-5.8 4.6a21.5 21.5 0 0 1 4-11.6z" fill="#1c2420"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="#1c2420" stroke-width="1.6"/>`;
+const art=b=>`<svg class="art" viewBox="0 0 320 176" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">${b}</svg>`;
+const ART={
+ play:art(`<path d="M0 142h320" stroke="#fff" stroke-opacity=".4" stroke-width="3"/>
+<g stroke="#fff" stroke-opacity=".42" stroke-width="1.8" fill="none"><path d="M196 58h100M196 76h100M196 94h100M196 112h100M196 130h100M214 42v100M232 42v100M250 42v100M268 42v100M286 42v100"/></g><path d="M192 142V40h108v102" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 128C96 62 150 34 222 58" fill="none" stroke="#ffd84d" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13"/><circle cx="60" cy="140" r="5" fill="#ffd84d"/><g transform="translate(229 42) scale(1.12) rotate(18 24 24)">${BALLG}</g>`),
+ learn:art(`<path d="M66 92v62c32-7 66-5 94 11 28-16 62-18 94-11V92" fill="#2e6b4f" stroke="#1f5c40" stroke-width="4" stroke-linejoin="round"/><path d="M160 98C136 82 104 79 76 85v60c28-6 60-4 84 11 24-15 56-17 84-11V85c-28-6-60-3-84 13z" fill="#fff" stroke="#1f5c40" stroke-width="4" stroke-linejoin="round"/><path d="M160 98v58" stroke="#1f5c40" stroke-width="4"/>
+<path d="M92 103c18-3 36-1 52 7M92 119c18-3 36-1 52 7M176 110c16-8 34-10 52-7M176 126c12-6 24-8 36-8" fill="none" stroke="#a9d3bd" stroke-width="5" stroke-linecap="round"/>
+<circle cx="98" cy="44" r="19" fill="#ffd84d" stroke="#d99a00" stroke-width="4"/><path d="M104 37c-2-3-11-4-12 1-1 6 13 4 12 10-1 5-11 5-13 1M98 31v26" fill="none" stroke="#a87200" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M160 72V42" stroke="#45a873" stroke-width="5" stroke-linecap="round"/><path d="M160 50c-2-15-14-21-27-19 1 13 12 21 27 19zM160 42c1-16 13-23 27-21-1 14-12 23-27 21z" fill="#a6ecc2" stroke="#45a873" stroke-width="3.6" stroke-linejoin="round"/>
+<circle cx="224" cy="46" r="17" fill="#8ec9f7" stroke="#2f7fd0" stroke-width="4"/><path d="M200 56c-6 7 1 8 14 3 18-6 36-19 34-24-1-3-6-3-11-1" fill="none" stroke="#22304f" stroke-width="4" stroke-linecap="round"/>`),
+ yd:art(`<path fill="#dcedf8" d="M0 0h320v176H0z"/><path d="M0 128c60-22 110-22 160-8s110 12 160-6v62H0z" fill="#cbe6d5"/><path d="M140 176c2-24-8-40-60-56l22-10c40 10 54 22 58 36 4-14 18-26 58-36l22 10c-52 16-62 32-60 56z" fill="#fff"/>
+<path d="M160 158V26" stroke="#a9713a" stroke-width="10" stroke-linecap="round"/><path d="M168 36H80L58 55l22 19h88z" fill="#2e6b4f" stroke="#1f5c40" stroke-width="3.5" stroke-linejoin="round"/><path d="M152 80h88l22 19-22 19h-88z" fill="#ffd84d" stroke="#d99a00" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="118" y="64" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="26" font-weight="700" fill="#fff">Buy</text><text x="200" y="108" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="26" font-weight="700" fill="#3a2a00">Wait</text>`),
+ wtl:art(`<path fill="#e0f3e8" d="M0 0h320v176H0z"/><path d="M36 176c0-46 24-66 64-66s64 20 64 66z" fill="#2e6b4f"/><circle cx="100" cy="70" r="35" fill="#2e6b4f"/><path d="M156 176c0-46 24-66 64-66s64 20 64 66z" fill="#8fd6af"/><circle cx="220" cy="70" r="35" fill="#8fd6af"/>
+<circle cx="160" cy="98" r="35" fill="#ffd84d" stroke="#e0f3e8" stroke-width="7"/><text x="160" y="108" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="27" font-weight="800" fill="#3a2a00">87%</text>`),
+ tease:art(`<path fill="#fdeec0" d="M0 0h320v176H0z"/><g stroke="#e5b53b" stroke-width="6" stroke-linecap="round"><path d="M160 14v10M84 42l9 8M236 42l-9 8M58 92h13M262 92h-13"/></g>
+<path d="M160 34c-34 0-56 24-56 53 0 21 11 32 20 42 5 6 7 11 7 17h58c0-6 2-11 7-17 9-10 20-21 20-42 0-29-22-53-56-53z" fill="#fffaf0" stroke="#c98a00" stroke-width="5" stroke-linejoin="round"/><path d="M134 156h52M140 168h40" stroke="#22304f" stroke-width="7" stroke-linecap="round"/>
+<path d="M142 76c0-26 38-25 37-2-1 15-19 15-19 30" fill="none" stroke="#22304f" stroke-width="8.5" stroke-linecap="round"/><circle cx="160" cy="122" r="5.8" fill="#22304f"/>`),
+ bias:art(`<path fill="#fbe3d8" d="M0 0h320v176H0z"/><path d="M82 30h46M91 32v42l-38 66c-5 9 1 18 11 18h82c10 0 16-9 11-18l-38-66V32" fill="#fffaf6" stroke="#22304f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M74 108h62l18 32c4 7 0 13-7 13H63c-7 0-11-6-7-13z" fill="#ff9d86"/><circle cx="92" cy="128" r="7" fill="#fbe3d8"/><circle cx="118" cy="138" r="5" fill="#fbe3d8"/><circle cx="110" cy="96" r="5" fill="#ff9d86"/><circle cx="104" cy="78" r="3.6" fill="#ff9d86"/>
+<g fill="none" stroke="#22304f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M200 62h76M214 48l-14 14 14 14M262 48l14 14-14 14"/><path d="M200 118h76M186 104l14 14-14 14M290 104l-14 14 14 14"/></g>`),
+ map:`<svg class="sgo-b" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="21.5" fill="#8ec9f7"/><path d="M8 13c6-1 9 3 14 2s3 6-1 8-3 6-8 5-9-4-10-7c1-3 3-6 5-8zM27 27c5-2 10 0 14 1-1 5-4 9-8 12-3-1-3-4-5-6s-4-5-1-7zM30 6c4 1 8 4 10 7-3 2-6 1-9 0s-4-5-1-7z" fill="#7fcf9f"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="#2f7fd0" stroke-width="2.4"/><g fill="#ffd84d" stroke="#a87200" stroke-width="1.2"><circle cx="15" cy="20" r="3"/><circle cx="34" cy="32" r="3"/><circle cx="35" cy="11" r="2.6"/></g></svg>`};
+const door=(id,a,t,s)=>`<a class="door d-${id}" href="#${id}" data-room="${id}">${a}<span><b>${t}</b><small>${s}</small></span></a>`;
+const toy=(h,a,t,s)=>`<a class="toy" href="${h}" target="_top">${a}<span><b>${t}</b><small>${s}</small></span></a>`;
+function doorsHTML(nIdeas){ return `<nav class="doors" aria-label="Play or learn">${door("play",ART.play,"Play","Six quick games")}${door("learn",ART.learn,"Learn",`${nIdeas.toLocaleString("en-US")} short ideas`)}</nav>`; }
+function playRoomHTML(){ return `<section class="room" id="play" aria-labelledby="plh"><h2 class="roomh" id="plh">Play</h2>
+  ${soccerBtnHTML()}
+  ${ddCardHTML()}
+  <div class="toys">
+   ${toy("https://alienspacex.com/you-decide.html",ART.yd,"You decide","Five real moments")}
+   ${toy("https://alienspacex.com/who-thinks-like-you.html",ART.wtl,"Who thinks like you?","Ten quick questions")}
+   ${toy("https://alienspacex.com/who-thinks-like-you.html#teasers",ART.tease,"Brain teasers","Ten quick puzzles")}
+   ${toy("https://alienspacex.com/who-thinks-like-you.html#biaslab",ART.bias,"Bias Lab","Seven traps for your brain")}
+  </div>
+  <a class="sgo sgo-m" href="https://alienspacex.com/world-map.html" target="_top">${ART.map}<span><b>The world map</b><small>400 years of money ideas</small></span><i aria-hidden="true">›</i></a>
+  </section>`; }
+function learnRoomHTML(tiles,nIdeas){ return `<section class="room" id="learn" aria-labelledby="leh"><h2 class="roomh" id="leh">Learn</h2>
+  <p class="roomp">${INV.length} great investors, traders and business leaders. ${nIdeas.toLocaleString("en-US")} short ideas, about 2 minutes each, every one sourced.</p>
+  <nav class="ppl" aria-label="Eight people to meet first">${CLASSICS.filter(k=>PACKS[k]).map(k=>`<a href="#${k}" aria-label="${esc(PACKS[k].name)}"><span class="ava a-${k}">${esc(monoOf(k))}</span><b>${esc(PACKS[k].name.split(" ").pop())}</b></a>`).join("")}</nav>
+  ${iodCardHTML()}
+  <div class="browse"><div class="explore">${tiles}</div></div>
+  <div class="starth" id="start"><h3 class="roomk">Not sure where to start?</h3><div class="ways">${PATHS.map(([k,t,st])=>`<details class="way" name="way"><summary>${t}</summary><ol>${st.map(x=>`<li><a href="${pathHref(x)}"${/^https/.test(x[0])?' target="_top"':""}>${esc(pathName(x))}</a></li>`).join("")}</ol></details>`).join("")}</div></div>
+  </section>`; }
+/* a door walks down to its room. Back returns to the top */
+document.addEventListener("click", e=>{ const a=e.target.closest("a[data-room]"); if(!a) return; const r=document.getElementById(a.dataset.room); if(!r) return; e.preventDefault(); hsSet({y:scrollY}); try{ history.pushState({v4:1},"","#"+a.dataset.room); }catch(_){} roomGo(r); });
+function roomGo(r){ const h=r.querySelector(".roomh"); scrollTo({top:Math.max(0,h.getBoundingClientRect().top+scrollY-20),behavior:REDUCED?"auto":"smooth"}); try{ h.tabIndex=-1; h.focus({preventScroll:true}); }catch(_){} }
 function homeHTML(){
-  const C=COUNTRIES.find(c=>c.id===V4.country)||COUNTRIES[0], TRD=C.id==="traders", LDR=C.id==="leaders", MODE=TRD?"trd":LDR?"ldr":"inv"; if(MODE==="inv") V4.lastInv=C.id;
-  const tab=(k,t,c)=>(k===MODE&&V4.tabbed)?`<span class="s-${k} on" aria-current="page">${t}</span>`:`<a class="s-${k}" href="#${k==="inv"?"":c}" data-country="${esc(c)}">${t}</a>`;
+  const C=COUNTRIES.find(c=>c.id===V4.country)||COUNTRIES[0], TRD=C.id==="traders", LDR=C.id==="leaders", MODE=TRD?"trd":LDR?"ldr":"inv", LISTV=V4.view==="list"; if(MODE==="inv") V4.lastInv=C.id;
+  const tab=(k,t,c)=>(k===MODE&&LISTV)?`<span class="s-${k} on" aria-current="page">${t}</span>`:`<a class="s-${k}" href="#${k==="inv"?"":c}" data-country="${esc(c)}">${t}</a>`;
   const pick=(h,ava,cls,t,sub)=>{ const st=(typeof STOOD!=="undefined"&&STOOD[String(h).replace(/^#/,"")])||null; return `<a class="pick" href="${h}"><span class="ava ${cls}">${ava}</span><span class="pt"><b>${t}</b>${st?`<span class="pstood">${st.map(x=>"• "+esc(x)).join("\u2003")}</span>`:`<span>${sub}</span>`}</span><span class="pgo" aria-hidden="true">›</span></a>`; };
   const tr=secSet("traders"), ld=secSet("leaders"), nTrd=INV.filter(k=>tr.has(k)).length, nLdr=INV.filter(k=>ld.has(k)).length, nInv=INV.length-nTrd-nLdr;
   const nIdeas=INV.reduce((s,pid)=>s+((PACKS[pid].themes||[]).length),0), [aday,aline]=alienLine(), iod=iodPick("inv");
   const tile=(c,ei,t,sub)=>`<button type="button" class="big" data-country="${esc(c)}"><span class="ei">${ei}</span><span><b>${t}</b><small>${sub}</small></span></button>`;
   const sm=(href,ei,t,sub)=>`<a class="sm" href="${href}" target="_top" data-bg="#ffffff"><span class="ei">${ei}</span><span><b>${t}</b><small>${sub}</small></span></a>`;
-  return `<div class="home home2">
-  <nav class="sect sect2" aria-label="Library sections"><div class="sb"><a class="brand" href="#" aria-label="The Alien's Guide to Earth, home">✦ The Alien's Guide <span>to Earth</span></a><button type="button" class="sq" aria-label="Search the library" onclick="var q=document.getElementById('q');if(q){q.focus({preventScroll:true});q.scrollIntoView({block:'center'})}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button></div><div class="st">${tab("inv","Investors",V4.lastInv||"usa")}${tab("trd","Traders","traders")}${tab("ldr","Leaders","leaders")}<details class="more"><summary>More</summary><div class="mm"><a class="s-eco" href="https://alienspacex.com/economics/" target="_top" data-bg="#ffffff">${li("eco")}Economics</a><a class="s-spa" href="https://alienspacex.com/space/" target="_top" data-bg="#ffffff">${li("spa")}Space</a><a class="s-evo" href="https://alienspacex.com/evolution/" target="_top" data-bg="#ffffff">${li("evo")}Evolution</a><a class="s-tec" href="https://alienspacex.com/technology/" target="_top" data-bg="#ffffff">${li("tec")}Technology</a><a class="s-wtl" href="https://alienspacex.com/who-thinks-like-you.html" target="_top">${li("wtl")}Who thinks like you?</a><a class="s-yd" href="https://alienspacex.com/you-decide.html" target="_top">${li("yd")}You decide</a><details class="mmx"><summary>${li("res")}Resources</summary><div class="mmxi"><a href="https://alienspacex.com/world-map.html" target="_top">${li("map")}Explore by country</a><a href="https://alienspacex.com/compare.html" target="_top">${li("cmp")}Compare everyone</a><a href="https://alienspacex.com/big-ideas.html" target="_top">${li("bix")}Big ideas</a><a href="https://alienspacex.com/mistakes.html" target="_top">${li("err")}Hall of Errors</a><a href="https://alienspacex.com/books.html" target="_top">${li("bks")}Letters and books</a><a href="https://alienspacex.com/glossary.html" target="_top">${li("gls")}Glossary</a><a href="https://alienspacex.com/library.html" target="_top">${li("all")}All pages</a></div></details></div></details></div></nav>
-  ${newBandHTML()}
-  <div class="htop"><div class="hcol1">
+  const searchBox=`<div class="search hsearch"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search ${INV.length} people and ${nIdeas.toLocaleString("en-US")} ideas" aria-label="Search the library: people, ideas and words" value="${esc(V4.q)}"></div>`;
+  const listV=()=>`<section class="lview">
+  <h1 class="hh lvh" id="lsth">${TRD?"Great traders":LDR?"Great business leaders":"Great investors"}</h1>
+  ${searchBox}
+  <div id="qres">${searchHTML(V4.q)}</div>
+  ${TRD?`<aside class="riskban" role="note"><b>For adults (18+). Trading is risky.</b><p>Traders take risks most people should not. Most individuals who trade lose money: in India, SEBI found 93% of individual equity F&amp;O traders lost money between FY22 and FY24. These pages are for education, not trading advice.</p></aside>`:LDR?`<p class="ldban">Founders and chief executives chosen for integrity and a public record of their own words and results. Each page charts the company they led and ends with an honest note. Education, not investment advice.</p>`:`<div class="ctry" role="group" aria-label="Choose a country">${COUNTRIES.filter(c=>c.id!=="traders"&&c.id!=="leaders").map(c=>`<a href="${window.__MULTI?"":"https://alienspacex.com/"}${c.id}.html" data-country="${c.id}" class="cb${c.id===C.id?" on":""}"${c.id===C.id?' aria-current="true"':""}><span aria-hidden="true">${c.flag}</span> ${esc(c.name)}</a>`).join("")}</div>`}
+  <nav class="picks" aria-label="${TRD?"Traders":LDR?"Business leaders":"Investors from "+esc(C.name)}">
+    ${C.picks.map(x=>pick(...x)).join("")}
+  </nav>
+  </section>`;
+  const roomsV=()=>`<div class="htop"><div class="hcol1">
   <section class="hero2" aria-labelledby="hh">
   <div class="hbub"><div class="alien-w"><svg class="alien" viewBox="0 0 160 160" role="img" aria-label="A cute green alien with round glasses reading a guide to Earth"><defs>
 <radialGradient id="alh" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#d4f8e2"/><stop offset=".55" stop-color="#a6ecc2"/><stop offset="1" stop-color="#7fd3a2"/></radialGradient>
@@ -2391,39 +2442,24 @@ function homeHTML(){
 <path transform="translate(20 36) scale(0.9)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/><path transform="translate(140 30) scale(1)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/>
 </g></svg></div><p class="bub"><b>Day ${aday} on Earth:</b> ${esc(aline)}</p></div>
   <h1 class="hh" id="hh">Learn from the world's greatest investors.</h1>
-  ${soccerBtnHTML()}
-  <p class="hsub">${INV.length} great investors, traders and business leaders. ${nIdeas.toLocaleString("en-US")} short ideas, about 2 minutes each, every one sourced.</p>
-  <div class="hcta">${iod?`<a class="btn ghost hb1" href="#${iod[0]}-idea-${esc(iod[1])}">Read today's idea</a>`:""}<a class="btn ghost hb2" href="https://alienspacex.com/who-thinks-like-you.html" target="_top">Which one are you?</a></div>
-  <div class="search hsearch"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search ${INV.length} people and ${nIdeas.toLocaleString("en-US")} ideas" aria-label="Search the library: people, ideas and words" value="${esc(V4.q)}"></div>
-  <p class="htry"><span>Try</span>${["Buffett","Sampat","risk","debt"].map(w=>`<button type="button" data-q="${w}">${w}</button>`).join("")}</p>
+  ${doorsHTML(nIdeas)}
+  ${searchBox}
   <div id="qres">${searchHTML(V4.q)}</div>
   <p class="htrust"><a class="hfree" href="#privacy">Free · No sign-up · No ads · No cookies</a></p>${trailHTML()}
   </section>
-  </div><div class="hcol2">
-  ${ddCardHTML()}
-  ${iodCardHTML()}
   </div></div>
-  <section class="rail" aria-labelledby="grh"><div class="railh"><h2 class="sech" id="grh">Meet the greats</h2><a href="#lsth" data-go-list>All ${INV.length} ›</a></div>
-  <div class="rails">${CLASSICS.map(pcard).join("")}</div></section>
-  <section class="globecard gl2" aria-labelledby="glh"><p class="gleb">The world map</p><h2 id="glh" class="sech">Where great money ideas were born</h2><p class="glsub">${INV.length} great minds from ${typeof GLN!=="undefined"?GLN:12} countries, over 400 years. Play the story, or tap a country to see what it taught the world.</p><div id="globeHost"></div></section>
-  ${startHereHTML()}
-  <section class="browse" aria-labelledby="brh"><h2 class="sech" id="brh">Browse the library</h2>
-  <div class="explore">
-   ${tile(V4.lastInv||"usa",li("inv"),"Investors",`${nInv} people, by country`)}
+  ${playRoomHTML()}
+  ${learnRoomHTML(`   ${tile(V4.lastInv||"usa",li("inv"),"Investors",`${nInv} people, by country`)}
    ${tile("traders",li("trd"),"Traders",`${nTrd} people · adults only`)}
    ${tile("leaders",li("ldr"),"Leaders",`${nLdr} business leaders`)}
    ${sm("https://alienspacex.com/economics/",li("eco"),"Economics","Lemonade stand to world GDP")}
    ${sm("https://alienspacex.com/space/",li("spa"),"Space","Big Bang to you")}
    ${sm("https://alienspacex.com/evolution/",li("evo"),"Evolution","First cell to you")}
    ${sm("https://alienspacex.com/technology/",li("tec"),"Technology","First tool to you")}
-  </div>
-  <p class="bychips"><a href="https://alienspacex.com/you-decide.html" target="_top">You decide</a><a href="https://alienspacex.com/who-thinks-like-you.html#teasers" target="_top">Brain teasers</a><a href="https://alienspacex.com/who-thinks-like-you.html#biaslab" target="_top">Bias Lab</a><a href="https://alienspacex.com/big-ideas.html" target="_top">Big ideas</a><a href="https://alienspacex.com/mistakes.html" target="_top">Hall of Errors</a><a href="https://alienspacex.com/compare.html" target="_top">Compare everyone</a><a href="https://alienspacex.com/books.html" target="_top">Letters and books</a><a href="https://alienspacex.com/glossary.html" target="_top">Glossary</a><a href="https://alienspacex.com/timeline.html" target="_top">Timeline</a></p>
-  </section>
-  <h2 class="sech" id="lsth">${TRD?"Great traders":LDR?"Great business leaders":"Great investors"}</h2>
-  ${TRD?`<aside class="riskban" role="note"><b>For adults (18+). Trading is risky.</b><p>Traders take risks most people should not. Most individuals who trade lose money: in India, SEBI found 93% of individual equity F&amp;O traders lost money between FY22 and FY24. These pages are for education, not trading advice.</p></aside>`:LDR?`<p class="ldban">Founders and chief executives chosen for integrity and a public record of their own words and results. Each page charts the company they led and ends with an honest note. Education, not investment advice.</p>`:`<div class="ctry" role="group" aria-label="Choose a country">${COUNTRIES.filter(c=>c.id!=="traders"&&c.id!=="leaders").map(c=>`<a href="${window.__MULTI?"":"https://alienspacex.com/"}${c.id}.html" data-country="${c.id}" class="cb${c.id===C.id?" on":""}"${c.id===C.id?' aria-current="true"':""}><span aria-hidden="true">${c.flag}</span> ${esc(c.name)}</a>`).join("")}</div>`}
-  <nav class="picks" aria-label="${TRD?"Traders":LDR?"Business leaders":"Investors from "+esc(C.name)}">
-    ${C.picks.map(x=>pick(...x)).join("")}
-  </nav>
+`,nIdeas)}`;
+  return `<div class="home home2${LISTV?" lv":""}">
+  <nav class="sect sect2" aria-label="Library sections"><div class="sb"><a class="brand" href="#" aria-label="The Alien's Guide to Earth, home">✦ The Alien's Guide <span>to Earth</span></a><button type="button" class="sq" aria-label="Search the library" onclick="var q=document.getElementById('q');if(q){q.focus({preventScroll:true});q.scrollIntoView({block:'center'})}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button></div><div class="st">${tab("inv","Investors",V4.lastInv||"usa")}${tab("trd","Traders","traders")}${tab("ldr","Leaders","leaders")}<details class="more"><summary>More</summary><div class="mm"><a class="s-eco" href="https://alienspacex.com/economics/" target="_top" data-bg="#ffffff">${li("eco")}Economics</a><a class="s-spa" href="https://alienspacex.com/space/" target="_top" data-bg="#ffffff">${li("spa")}Space</a><a class="s-evo" href="https://alienspacex.com/evolution/" target="_top" data-bg="#ffffff">${li("evo")}Evolution</a><a class="s-tec" href="https://alienspacex.com/technology/" target="_top" data-bg="#ffffff">${li("tec")}Technology</a><a class="s-wtl" href="https://alienspacex.com/who-thinks-like-you.html" target="_top">${li("wtl")}Who thinks like you?</a><a class="s-yd" href="https://alienspacex.com/you-decide.html" target="_top">${li("yd")}You decide</a><details class="mmx"><summary>${li("res")}Resources</summary><div class="mmxi"><a href="https://alienspacex.com/world-map.html" target="_top">${li("map")}Explore by country</a><a href="https://alienspacex.com/compare.html" target="_top">${li("cmp")}Compare everyone</a><a href="https://alienspacex.com/big-ideas.html" target="_top">${li("bix")}Big ideas</a><a href="https://alienspacex.com/mistakes.html" target="_top">${li("err")}Hall of Errors</a><a href="https://alienspacex.com/books.html" target="_top">${li("bks")}Letters and books</a><a href="https://alienspacex.com/glossary.html" target="_top">${li("gls")}Glossary</a><a href="https://alienspacex.com/library.html" target="_top">${li("all")}All pages</a></div></details></div></details></div></nav>
+  ${LISTV?listV():roomsV()}
   ${SHROW}
   <p class="hlinks"><a href="#journey">About me</a><span>·</span><a href="#about">About this site</a></p><p class="fbnote">Suggestions and brickbats welcome<br><a href="https://x.com/sunnylifer" target="_blank" rel="me noopener">@sunnylifer on X <svg class="xi" viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.6l-5.2-6.8L5.2 22H2l7.8-8.9L1.5 2h6.7l4.7 6.2zm-1.2 18h1.8L7.4 3.9H5.5z"/></svg></a></p>
   <p class="fpriv"><svg class="flk" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>No&nbsp;cookies · No&nbsp;sign-up · No&nbsp;ads · Nothing&nbsp;sold.</b> <a href="#privacy">How we count visits</a></p><p class="hdisc">A free study guide, for education only. Not investment, financial, legal or tax advice, and not a recommendation. Not registered with SEBI or any regulator.</p>
@@ -2798,6 +2834,7 @@ function mapInv(r,v){
 }
 function route(hash){ const h=decodeURIComponent((hash===undefined?location.hash:hash).replace(/^#/,"")); const r={page:"home", pack:null, sec:null, focus:null};
   if(!h||h==="library"||h==="search"||h==="today") return r;
+  if(h==="play"||h==="learn"||h==="start"){ r.at=h; return r; } /* the two rooms and the reading paths on the home page */
   if(h==="about"){ r.page="about"; return r; }
   if(h==="privacy"||h==="terms"){ r.page=h; return r; }
   if(h==="uk"||h==="usa"||h==="china"||h==="india"||h==="japan"||h==="world"||h==="traders"||h==="leaders"){ r.country=h; return r; }
@@ -2830,7 +2867,7 @@ function pageKey(r){ return r.page+(r.pack?":"+r.pack:"")+(r.country?":"+r.count
 function buildPage(r){ const app=document.getElementById("app");
   tlStop(); TLS.pop=null; tlPopShow(); if(LT.drillT){ clearInterval(LT.drillT); LT.drillT=null; }
   if(r.page==="timeline"){ tlUse(r.tl||"usa"); document.documentElement.dataset.pack="timeline"; } else document.documentElement.dataset.pack=r.pack||"home";
-  V4.secs=[]; let html; if(r.country) V4.country=r.country;
+  V4.secs=[]; let html; V4.view=r.country?"list":"rooms"; if(r.country) V4.country=r.country;
   if(r.page==="inv") html=invPage(r.pack); else if(r.page==="timeline") html=tlPage(); else if(r.page==="journey") html=journeyPage(); else if(r.page==="about") html=aboutPage(); else if(r.page==="privacy"||r.page==="terms") html=legalPage(r.page); else html=homeHTML();
   app.innerHTML=html; V4.page=pageKey(r);
   const keepT = window.__T0 && ((window.__PID && r.page==="inv" && r.pack===window.__PID) || (!window.__PID && r.page==="home" && window.__MULTI));
@@ -2853,10 +2890,10 @@ function transition(fn, toNight){
 function navigate(r){ const changed = pageKey(r)!==V4.page;
   if(changed){ transition(()=>{ V4.open=new Set(); (r.open||[]).forEach(id=>V4.open.add(id)); if(r.focus) V4.open.add(r.focus);
       buildPage(r); setThemeColor();
-      const el = r.focus ? openEl(r.focus) : r.sec ? document.getElementById("s-"+r.sec) : null;
+      const el = r.focus ? openEl(r.focus) : r.sec ? document.getElementById("s-"+r.sec) : r.at ? document.getElementById(r.at) : null;
       const sy=hsGet().y; if(typeof sy==="number") restoreY(sy); else if(el) el.scrollIntoView({block:"start"}); else window.scrollTo(0,0); }, r.page==="timeline" || (V4.page||"").startsWith("timeline")); return; }
   (r.open||[]).forEach(id=>V4.open.add(id)); if(r.focus) V4.open.add(r.focus); (r.open||[]).forEach(openEl);
-  const el = r.focus ? openEl(r.focus) : r.sec ? document.getElementById("s-"+r.sec) : null;
+  const el = r.focus ? openEl(r.focus) : r.sec ? document.getElementById("s-"+r.sec) : r.at ? document.getElementById(r.at) : null;
   if(el) scrollToEl(el, true); else if(!r.sec) window.scrollTo({top:0, behavior:REDUCED?"auto":"smooth"}); }
 /* old views call render() after a click: refresh only the live sections, keeping the scroll */
 function render(){ if(!V4.page){ navigate(route()); return; }
@@ -2866,11 +2903,6 @@ function fillLazy(d){ const b=d.querySelector(":scope > .accb"); if(!b || b.chil
   let m; if((m=d.id.match(/^yr-(\d{4})$/))) b.innerHTML=tlYearBody(+m[1]);
   else if(d.id==="lives-chart") b.innerHTML=`<figure class="tl-lives">${tlLivesSVG()}<figcaption>${tlLegend("Shaded bands: "+esc(TL.labels.leaders))}</figcaption></figure>`; labelSvgs(b); }
 
-/* ---------- home: after switching Investors/Traders, glide to the list so the change is visible ---------- */
-function toList(){ const h=document.getElementById("lsth"); if(!h) return; /* the people list, not the first heading on the page (the globe has one too) */ const bar=document.querySelector(".home>.sect"), off=(bar?bar.offsetHeight:0)+12;
-  const y=Math.max(0,h.getBoundingClientRect().top+window.scrollY-off), y0=window.scrollY; if(Math.abs(y-y0)<4) return;
-  if(REDUCED){ window.scrollTo(0,y); return; } const t0=performance.now(), D=260;
-  (function f(t){ const k=Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,3); window.scrollTo(0,y0+(y-y0)*e); if(k<1) requestAnimationFrame(f); })(t0); }
 /* ---------- events ---------- */
 document.addEventListener("toggle", e=>{ const d=e.target; if(!d || d.tagName!=="DETAILS" || !d.id) return; if(d.open){ V4.open.add(d.id); fillLazy(d); } else V4.open.delete(d.id); }, true);
 function closeMenu(){ const m=document.getElementById("cMenu"), b=document.getElementById("cBtn"); if(m){ m.hidden=true; } if(b) b.setAttribute("aria-expanded","false"); }
@@ -2889,10 +2921,9 @@ document.addEventListener("click", e=>{
   const tt=e.target.closest("[data-trtab]"); if(tt){ V4.tr.tab=tt.dataset.trtab; const p=P(); if(p&&p.rec){ const f=document.getElementById("trEq"); if(f) f.innerHTML=trEquitySVG(p.rec); document.querySelectorAll("[data-trtab]").forEach(b=>{ const on=b.dataset.trtab===V4.tr.tab; b.classList.toggle("on",on); b.setAttribute("aria-selected",String(on)); }); } return; }
   const cb=e.target.closest("#cBtn"); if(cb){ const m=document.getElementById("cMenu"); m.hidden=!m.hidden; cb.setAttribute("aria-expanded", String(!m.hidden)); return; }
   const g=e.target.closest("[data-go]"); if(g){ e.preventDefault(); closeMenu(); const el = g.dataset.open ? openEl(g.dataset.open) : document.getElementById("s-"+g.dataset.go); scrollToEl(el, true); return; }
-  const cc=e.target.closest("[data-country]"); if(cc){ e.preventDefault(); V4.country=cc.dataset.country; V4.tabbed=true; const app=document.getElementById("app"), oldG=document.getElementById("globeHost"); app.innerHTML=homeHTML();
-    { const nG=document.getElementById("globeHost"); if(oldG&&oldG.dataset.gl&&nG) nG.replaceWith(oldG); } /* keep the globe as it is: rebuilding it would push the list down mid-scroll */
-    try{ history.replaceState(history.state,"",V4.country==="usa"?location.pathname+location.search:"#"+V4.country); }catch(_){}
-    if(cc.closest(".explore,.sect")) toList(); return; }
+  const cc=e.target.closest("[data-country]"); if(cc){ e.preventDefault(); const c=cc.dataset.country, was=V4.view; closeMenu();
+    if(was==="list"){ const y=scrollY; V4.country=c; try{ history.replaceState(history.state,"","#"+c); }catch(_){} buildPage(route("#"+c)); scrollTo(0,cc.closest(".sect")?0:y); return; }
+    hsSet({y:scrollY}); try{ history.pushState({v4:1},"","#"+c); }catch(_){} V4.q=""; buildPage(route("#"+c)); setThemeColor(); scrollTo(0,0); return; }
   const qb=e.target.closest("[data-q]"); if(qb){ const i=document.getElementById("q"); if(i){ i.value=qb.dataset.q; V4.q=i.value; document.getElementById("qres").innerHTML=searchHTML(V4.q); hsSet({q:V4.q}); } return; }
   if(!e.target.closest("#cMenu")) closeMenu();
   const a=e.target.closest('a[href^="#"]'); if(a && !e.defaultPrevented){ const h=a.getAttribute("href"); if(h===location.hash || (h==="#" && !location.hash)){ e.preventDefault(); navigate(route(h)); } }
@@ -3041,15 +3072,7 @@ document.addEventListener("click", e=>{ const t=e.target.closest(".gterm"); if(!
   const below=r.bottom+8, h=g.offsetHeight; g.style.top=((below+h<window.innerHeight-8)?below:Math.max(8,r.top-h-8))+"px"; });
 window.addEventListener("scroll", ()=>{ if(document.getElementById("gpop")) gpopClose(); }, {passive:true});
 /* home: the "Explore by country" globe loads only when it scrolls near the screen, and only on the live site */
-let GLIO=null;
-function globeWatch(){ const h=document.getElementById("globeHost"); if(!h||h.dataset.gl) return; h.dataset.gl="1";
-  if(!/(^|\.)alienspacex\.com$|^localhost$|^127\./.test(location.hostname)){ h.innerHTML=`<a class="glout" href="https://alienspacex.com/world-map.html#story" target="_top">${li("map")}Play the 400-year story on alienspacex.com ›</a>`; return; }
-  if(!h.style.minHeight) h.style.minHeight=((h.clientWidth||350)>=760?420:Math.min(h.clientWidth||350,360)+190)+"px"; /* hold the globe's space so nothing below it jumps when it loads */
-  const go=()=>{ const run=()=>window.AGGlobe&&window.AGGlobe.mount(h,{data:"/globe-data.json",link:id=>"#"+id});
-    if(window.AGGlobe){ run(); return; } const sc=document.createElement("script"); sc.src="/globe.js"; sc.onload=run; sc.onerror=()=>{ h.style.minHeight=""; h.innerHTML=`<a class="glout" href="/world-map.html">${li("map")}Open the globe ›</a>`; }; document.head.appendChild(sc); };
-  if(!("IntersectionObserver" in window)){ go(); return; }
-  if(GLIO) GLIO.disconnect(); GLIO=new IntersectionObserver(es=>{ if(es[0].isIntersecting){ GLIO.disconnect(); go(); } },{rootMargin:"250px 0px"}); GLIO.observe(h); }
-function v4watch(root){ try{ enrich(); }catch(_){ } try{ globeWatch(); }catch(_){ } try{ dtocWatch(); }catch(_){ } try{ shReveal(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
+function v4watch(root){ try{ enrich(); }catch(_){ } try{ dtocWatch(); }catch(_){ } try{ shReveal(); }catch(_){ } if(!V4IO) { (root||document).querySelectorAll("figure.dg, figure.trfig, .ldrec, .rec").forEach(x=>x.classList.add("inview")); return; }
   (root||document).querySelectorAll("figure.dg:not(.inview), figure.trfig:not(.inview), .cnt:not([data-cu])").forEach(x=>V4IO.observe(x)); }
 const _v4mo=new MutationObserver(()=>{ clearTimeout(_v4mo.t); _v4mo.t=setTimeout(()=>v4watch(document.getElementById("app")),60); });
 { const appEl=document.getElementById("app"); if(appEl) _v4mo.observe(appEl,{childList:true,subtree:true}); setTimeout(()=>v4watch(appEl),50); }
@@ -3068,7 +3091,7 @@ if(topBtn) topBtn.addEventListener("click", ()=>window.scrollTo({top:0, behavior
    The single-file claude.ai copy sets neither flag and keeps working as one page. */
 (function(){ const PID=window.__PID||null, MULTI=!!(window.__MULTI||PID); if(!MULTI) return;
   const NV=navigate; let first=true;
-  const homeTok=hh=>hh===""||hh==="library"||hh==="about"||hh==="privacy"||hh==="terms"||COUNTRIES.some(c=>c.id===hh)||hh.startsWith("search-")||hh.startsWith("timeline")||hh.startsWith("journey");
+  const homeTok=hh=>hh===""||hh==="library"||hh==="about"||hh==="privacy"||hh==="terms"||COUNTRIES.some(c=>c.id===hh)||["start","play","learn","today","traders-risk"].includes(hh)||hh.startsWith("search-")||hh.startsWith("timeline")||hh.startsWith("journey");
   const ownTok=hh=>INV.some(x=>hh===x||hh.startsWith(x+"-")||hh.startsWith(x+"/"));
   navigate=function(r){ const hh=decodeURIComponent(location.hash.replace(/^#/,""));
     if(PID){
@@ -3086,7 +3109,7 @@ if(topBtn) topBtn.addEventListener("click", ()=>window.scrollTo({top:0, behavior
     if(pk && pk!==PID){ const rest=t.slice(pk.length+1); a.setAttribute("href",pk+".html"+(rest?"#"+rest:"")); return; }
     if(t==="about"||t==="privacy"||t==="terms"){ a.setAttribute("href",t+".html"); return; }
     if(PID && (t===""||t==="library")) { a.setAttribute("href","./"); return; }
-    if(PID && (t==="traders"||t==="leaders"||t==="about"||t==="journey"||t.startsWith("timeline")||COUNTRIES.some(c=>c.id===t))) a.setAttribute("href","./#"+t); };
+    if(PID && (["start","play","learn","today","traders-risk"].includes(t)||t==="traders"||t==="leaders"||t==="about"||t==="journey"||t.startsWith("timeline")||COUNTRIES.some(c=>c.id===t))) a.setAttribute("href","./#"+t); };
   const run=root=>{ if(root.querySelectorAll) root.querySelectorAll('a[href^="#"]').forEach(fix); };
   run(document); try{ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{ if(n.nodeType===1){ if(n.matches&&n.matches('a[href^="#"]')) fix(n); run(n); } }))).observe(document.body,{childList:true,subtree:true}); }catch(_){}
 })();
