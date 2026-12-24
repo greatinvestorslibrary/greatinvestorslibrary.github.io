@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://alienspacex.com/</loc><lastmod>2026-12-23</lastmod><priority>1.0</priority></url>
+  <url><loc>https://alienspacex.com/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
   <url><loc>https://alienspacex.com/ideas/buffett-02-moats-what-makes-a-business-worth-owning.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://alienspacex.com/ideas/buffett-03-price-value-and-the-margin-of-safety.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://alienspacex.com/ideas/buffett-04-mr-market-and-temperament.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
@@ -93,7 +93,7 @@
   <url><loc>https://alienspacex.com/corrections.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://alienspacex.com/privacy.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://alienspacex.com/terms.html</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://alienspacex.com/library.html</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://alienspacex.com/library.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://alienspacex.com/space/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://alienspacex.com/evolution/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://alienspacex.com/technology/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
@@ -179,5 +179,6 @@
   <url><loc>https://alienspacex.com/soccer.html</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://alienspacex.com/cricket.html</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://alienspacex.com/baseball.html</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
+  <url><loc>https://alienspacex.com/tennis.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
   <url><loc>https://alienspacex.com/world-map.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
 </urlset>

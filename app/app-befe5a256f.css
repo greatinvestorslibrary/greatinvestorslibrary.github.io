@@ -1415,7 +1415,7 @@ figure.heroviz.wart{padding-bottom:10px}
 .sgo em{display:inline-block;font:800 .8rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:#ffd84d;color:#3a2a00;border-radius:999px;padding:4px 7px;margin-left:4px;vertical-align:2px}
 .sgo-m{background:linear-gradient(100deg,#1c3f66,#2a5c8f)!important;box-shadow:0 8px 22px rgba(20,45,80,.2),inset 0 0 0 1px rgba(255,255,255,.12)}
 .sgo-m::before,.sgo-m::after{display:none}.sgo-m small{color:#dbe9f7}
-/* the sports: two medium tiles side by side; a third lies underneath, as wide as both, until a fourth joins it */
+/* the sports: two by two. a third one alone lies underneath, as wide as both */
 .sports{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}
 .sport{position:relative;display:block;height:148px;overflow:hidden;border-radius:20px;color:#fff;text-decoration:none;text-align:left;box-shadow:0 8px 20px rgba(20,60,35,.22);-webkit-tap-highlight-color:transparent;transition:transform .14s}
 .sport:active{transform:scale(.975)}.spa{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -1459,7 +1459,7 @@ figure.heroviz.wart{padding-bottom:10px}
  .room{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:start}
  .room>*{grid-column:1/-1}
  #play .sports{grid-column:1;grid-row:2;gap:16px}#play .sport{height:186px}#play .sport b{font-size:1.75rem}#play .ddc{grid-column:2;grid-row:2/span 2}#play .sgo-m{grid-column:1;grid-row:3}#play .toys{grid-row:4}
- /* three sports: the map moves up beside the wide tile */ #play:has(.sports.n3) .sports{grid-row:2/span 2}#play:has(.sports.n3) .ddc{grid-row:2}#play:has(.sports.n3) .sgo-m{grid-column:2;grid-row:3;align-self:end;margin-bottom:14px}
+ /* two rows of sports: the map moves up beside the second row */ #play:has(:is(.n3,.n4)) .sports{grid-row:2/span 2}#play:has(:is(.n3,.n4)) .ddc{grid-row:2}#play:has(:is(.n3,.n4)) .sgo-m{grid-column:2;grid-row:3;align-self:end;margin-bottom:14px}
  #play .sgo{min-height:92px;padding-left:20px;padding-right:20px}
  #learn .iodc{grid-column:1;grid-row:4}#learn .starth{grid-column:2;grid-row:4}#learn .roomk{margin-top:4px}#learn .browse{grid-row:5}
  .home2 .room .browse .explore{grid-template-columns:repeat(7,minmax(0,1fr))}.home2 .room .browse .explore .big,.home2 .room .browse .explore .sm{grid-column:span 1;flex-direction:column;align-items:flex-start}
