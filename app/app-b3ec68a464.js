@@ -2500,8 +2500,7 @@ function homeHTML(){
   </nav>
   </section>`;
   const ddCard=ddCardHTML(), roomsV=()=>`<div class="tops"><section class="band b-top" id="hello" aria-labelledby="hh">
-  <h1 class="hh" id="hh"><span>I studied Earth's greatest investors.</span> <span>Then I built them ${["no","one","two","three","four","five","six"][SPORTS().length]} stadiums.</span></h1>
-  <p class="hsub">${INV.length} investors, traders and business leaders. <br>Learn how they think, then make their calls.</p>
+  <h1 class="hh" id="hh">Step inside a great investor's mind.</h1>
   ${stageHTML()}
   <p class="htrust"><a class="hfree" href="#privacy">Free · No sign-up · No ads · No cookies</a></p>
   </section>${ddCard?`
