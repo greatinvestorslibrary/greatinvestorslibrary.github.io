@@ -1,0 +1,22 @@
+# The watchman: opens the live site after every publish and once a day, and compares it with this repository.
+# It only reads. If something is wrong the job fails, and GitHub sends the owner an email. No news is good news.
+name: Site check
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-check
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open the live site and compare
+        run: python3 .github/site_check.py ${{ github.event_name == 'schedule' && 'daily' || 'all' }}
