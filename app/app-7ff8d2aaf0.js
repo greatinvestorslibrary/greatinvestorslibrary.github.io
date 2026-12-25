@@ -2301,13 +2301,13 @@ const secSet=id=>new Set(((COUNTRIES.find(c=>c.id===id)||{}).picks||[]).map(x=>S
 function secOfP(pid){ if(secSet("traders").has(pid)) return "Trader"; if(secSet("leaders").has(pid)) return "Business leader"; const c=COUNTRIES.find(c=>c.id===ctryOf(pid)); return "Investor"+(c&&c.id!=="world"?" · "+c.name:""); }
 function monoOf(pid){ const p=PACKS[pid]||{}; return p.mono||String(p.name||pid).split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase(); }
 function iodCardHTML(){ const k=iodPick("inv"); if(!k) return ""; const [pid,num,title]=k, p=D.packs[pid], t=(p.themes||[]).find(t=>t.num===num)||{};
-  setTimeout(()=>iodFill(false),0);
+  setTimeout(iodNear,0);
   const url=`https://alienspacex.com/ideas/${pid}-${String(num).padStart(2,"0")}-${slugJ(title)}.html`, msg=`Today's idea from The Alien's Guide to Earth: \u201c${title}\u201d (${p.name}). A 2-minute read:`;
-  return `<article class="iodc" id="iodc" aria-labelledby="iodt"><div class="iodc-h"><span class="iodc-k">${li("idea")}Today's idea</span><span class="iodc-n">New idea every day</span></div>
-  <a class="iodc-p" href="#${pid}"><span class="ava a-${pid}">${esc(monoOf(pid))}</span><span><b>${esc(p.name)}</b><small>${esc(secOfP(pid))}</small></span></a>
+  return `<article class="iodc" id="iodc" aria-labelledby="iodt"><a class="iodc-p" href="#${pid}"><span class="ava a-${pid}" aria-hidden="true">${esc(monoOf(pid))}</span><span><b>${esc(p.name)}</b>, ${esc(secOfP(pid).replace(/^./,c=>c.toLowerCase()).replace(" · ",", "))}</span></a>
   <h3 class="iodc-t" id="iodt"><a href="#${pid}-idea-${esc(num)}">${esc(title)}</a></h3>
-  <p class="iodc-x"><span class="iod-x" data-iod="${pid}|${esc(num)}">${t.idea?esc(iodShort(t.idea)):""}</span></p>
-  <div class="iodc-f"><a class="btn" href="#${pid}-idea-${esc(num)}">Read it · 2 min ›</a><span class="iodc-s"><a href="https://wa.me/?text=${encodeURIComponent(msg+" "+url)}" target="_blank" rel="noopener" aria-label="Share today's idea on WhatsApp">WhatsApp</a><a href="https://x.com/intent/tweet?text=${encodeURIComponent(msg)}&amp;url=${encodeURIComponent(url)}" target="_blank" rel="noopener" aria-label="Share today's idea on X">X</a></span></div></article>`; }
+  <p class="iodc-x iod-x" data-iod="${pid}|${esc(num)}">${t.idea?esc(iodShort(t.idea)):""}</p>
+  <p class="iodc-q"${t.ask&&t.ask[0]?"":" hidden"}><b>Ask yourself:</b> <span class="iod-q">${t.ask&&t.ask[0]?esc(t.ask[0]):""}</span></p>
+  <p class="iodc-f"><a class="iodc-go" href="#${pid}-idea-${esc(num)}">Read it, 2 minutes ›</a><span class="iodc-s">Share: <a href="https://wa.me/?text=${encodeURIComponent(msg+" "+url)}" target="_blank" rel="noopener" aria-label="Share today's idea on WhatsApp">WhatsApp</a><a href="https://x.com/intent/tweet?text=${encodeURIComponent(msg)}&amp;url=${encodeURIComponent(url)}" target="_blank" rel="noopener" aria-label="Share today's idea on X">X</a></span></p></article>`; }
 /* ---------- today's decision (22 Dec 2026): one of the game's real decisions a day, answered on the spot. The name stays
    hidden until a choice is made. The days a visitor answered are kept only on this device (localStorage "ag_days") and are
    never sent anywhere: d = [day, 1 same call | 0 the other way], n = days answered in all, p = today's own pick. ---------- */
@@ -2442,8 +2442,24 @@ const stgEnough=()=>{ STG.n=3; clearTimeout(STG.t); };  /* the visitor has found
 function stgTrick(){ stgStop(); const at=stgBall([[...HEAD,9],[...HEAD,13],[0,0,6],[0,0,13],[0,0,4]]), all=at[4]; stgJump(all,[at[0],at[1]]); stgPose(".al-e",all,[[at[0]-90,"translate(0px,-4px)"],[at[1],"translate(0px,-4px)"],[at[2],"translate(3px,4px)"]]);
   stgAt(at[0],()=>stgCheer(2)); stgAt(at[2]+60,()=>stgSigns().forEach(b=>stgHit(b,.3))); stageSay(STGASK); }
 document.addEventListener("click", e=>{ if(e.target.closest(".sgn")){ stgEnough(); return; } const S=e.target.closest(".stage"); if(!S||REDUCED||!S.getAnimations||stgBusy()) return; stgTrick(); STG.n++; stgPlan(9000); });
-/* one band of the path: its name (the same word as in the menu) and how long it takes, a heading, one line, the content */
-const band=(id,tag,time,h,p,body)=>`<section class="band b-${id}" id="${id}" aria-labelledby="${id}h">${tag?`<p class="btag"><b>${tag}</b>${time?`<span>${time}</span>`:""}</p>`:""}<h2 class="roomh" id="${id}h">${h}</h2><p class="roomp">${p}</p>${body}</section>`;
+/* below the opening the page is one sheet of paper: no frames, every part a wash of colour, and something flies from each part to
+   the next on a dotted line and comes to rest beside its name. make_passes.py writes the points. a line is drawn in full unless
+   the visitor's device likes movement: then it waits, unseen, until it is on the screen, and flies once on each visit */
+const PASSES={play:[[3,50],[12.6,42.4],[22.7,35.5],[33.2,29.2],[44,23.4],[55,18.3],[66.4,13.7],[78,9.7],[89.7,6.3],[101.6,3.5],[113.6,1.3],[125.8,-0.3],[138,-1.3],[150.2,-1.6],[162.4,-1.2],[174.6,-0.2],[186.7,1.5],[198.7,3.9],[210.5,7.1],[222.1,11],[233.4,15.6],[244.4,20.9],[255.1,27],[265.3,33.7],[275,41.1],[284.2,49.2],[292.9,57.8],[301,66.9],[308.6,76.5],[315.6,86.6],[322,97]],learn:[[3,22],[10.8,31.9],[19.8,40.6],[29.8,48.2],[40.5,54.7],[51.9,60],[63.7,64.2],[75.9,67.3],[88.3,69.1],[100.9,69.8],[113.4,69.2],[125.8,67],[137.8,63.3],[149,57.8],[159,50.2],[166.6,40.2],[170,28.3],[167.1,16.3],[157,9.3],[144.7,10.3],[136.4,19.2],[136.4,31.5],[141.9,42.8],[150.5,51.8],[161.1,58.6],[172.8,63.1],[185.1,65.5],[197.6,66.4],[210.2,66.5],[222.8,66.2],[235.3,65.9],[247.9,65.9],[260.4,66.8],[272.8,68.9],[284.9,72.1],[296.7,76.5],[308.1,81.8],[319,88]],explore:[[3,44],[10,33.8],[18.9,25.3],[29.7,19.4],[41.8,17],[54.1,18.1],[65.7,22.4],[76.1,29],[85.3,37.2],[94.1,45.9],[104,53.3],[115.2,58.5],[127.3,60.2],[139.4,57.8],[150.3,52.1],[160,44.4],[168.5,35.4],[177.3,26.7],[187.4,19.6],[198.8,15],[211.1,13.8],[223.1,16.3],[234.1,21.9],[243.8,29.6],[252.4,38.5],[260.8,47.5],[270,55.7],[280,63.1],[290.4,69.7],[300.8,76.5],[310.7,83.9],[320,92]],again:[[3,64],[9.9,53.8],[17.9,44.5],[26.8,36.1],[36.4,28.5],[46.7,21.8],[57.5,16],[68.7,10.9],[80.2,6.7],[92,3.2],[103.9,0.5],[116.1,-1.5],[128.3,-2.9],[140.5,-3.5],[152.8,-3.4],[165,-2.6],[177.2,-1.2],[189.3,0.9],[201.3,3.8],[213,7.3],[224.6,11.4],[235.8,16.3],[246.8,21.9],[257.4,28.1],[267.6,34.9],[277.3,42.4],[286.5,50.5],[295.3,59.1],[303.4,68.3],[311,77.9],[318,88]]};
+const PASSO={play:`<g transform="scale(.72) translate(-24 -24)">${BALLG}</g>`,
+  learn:'<path class="fold" d="M-21 -13.500L20 0L-21 13.500L-13.500 1z"/><path class="fold" d="M-13.500 1L20 0"/>',
+  explore:'<path d="M-10.500 -4a10.500 11.500 0 0 1 21 0z" fill="#b5f0cc" stroke="#45a873" stroke-width="2"/><ellipse rx="22" ry="7.800" fill="#ffd84d" stroke="#b88300" stroke-width="2.200"/><path d="M-12 .8h.01M0 2.600h.01M12 .8h.01" stroke="#7a5600" stroke-width="3.600" stroke-linecap="round"/>',
+  again:'<path class="ry" d="M0 -20.500v-5.500M0 20.500v5.500M-20.500 0h-5.500M20.500 0h5.500M-14.500 -14.500l-3.900 -3.900M14.500 14.500l3.900 3.900M-14.500 14.500l-3.900 3.900M14.500 -14.500l3.900 -3.900" stroke="#e0a100" stroke-width="3" stroke-linecap="round"/><circle r="14.500" fill="#ffd84d" stroke="#e0a100" stroke-width="2.400"/>'};
+const passAng=(k,P)=>{ let a=0; return P.map((p,i)=>{ if(k==="play") return Math.round((i/(P.length-1)-1)*900); if(k==="again") return 0; const q=P[Math.min(i+1,P.length-1)], o=P[Math.max(i-1,0)]; let b=Math.atan2(q[1]-o[1],q[0]-o[0])*180/Math.PI; while(b-a>180) b-=360; while(b-a<-180) b+=360; a=b; return Math.round(k==="learn"?b:b*.32); }); };
+const passHTML=k=>{ const P=PASSES[k], n=P.length-1, a=passAng(k,P)[n]; return `<svg class="pass" data-p="${k}" viewBox="0 0 345 120" aria-hidden="true" focusable="false">${P.slice(0,-1).map(([x,y],i)=>Math.hypot(P[n][0]-x,P[n][1]-y)<(k==="again"?28:23)?"":`<circle cx="${x}" cy="${y}" r="2.600" style="--i:${i}"/>`).join("")}<g class="po" transform="translate(${P[n].join(" ")}) rotate(${((a%360)+360)%360})">${PASSO[k]}</g></svg>`; };
+const PASSED=new Set();
+function passFly(e){ const k=e.dataset.p, P=PASSES[k], A=passAng(k,P), o=e.querySelector(".po"), T=P.length*36, f=P.map(([x,y],i)=>({transform:`translate(${x}px,${y}px) rotate(${A[i]}deg)`,offset:i/(P.length-1)}));
+  e.classList.remove("arm"); e.classList.add("fly"); PASSED.add(k); const [x,y]=P[P.length-1], a=A[A.length-1], at=(d,s,t,z)=>({transform:`translate(${x}px,${y+d}px) rotate(${a}deg) scale(${s})`,offset:t,easing:z||"ease-in-out"});
+  o.animate(f,{duration:T,easing:"linear"}).onfinish=()=>o.animate(k==="play"?[at(0,1,0,"cubic-bezier(.2,.6,.4,1)"),at(-11,1,.32,"cubic-bezier(.6,0,.8,.4)"),at(0,1,.62,"cubic-bezier(.2,.6,.4,1)"),at(-3,1,.8,"cubic-bezier(.6,0,.8,.4)"),at(0,1,1)]:k==="again"?[at(0,1,0),at(0,1.22,.4),at(0,1,1)]:[at(0,1,0),at(3,1,.45),at(0,1,1)],{duration:k==="play"?560:620}); }
+function passStart(){ if(passStart.o){ passStart.o.disconnect(); passStart.o=null; } const L=[...document.querySelectorAll(".pass")].filter(e=>!PASSED.has(e.dataset.p)); if(!L.length||REDUCED||!L[0].animate||!("IntersectionObserver" in window)) return;
+  passStart.o=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting&&!document.hidden){ passStart.o.unobserve(e.target); passFly(e.target); } }),{rootMargin:"-46px 0px -7% 0px",threshold:.75}); L.forEach(e=>{ e.classList.add("arm"); passStart.o.observe(e); }); }
+/* one part of the page: its name (the same word as in the menu) and how long it takes, a heading, one line, the content */
+const band=(id,tag,time,h,p,body)=>`<section class="band b-${id}" id="${id}" aria-labelledby="${id}h">${passHTML(id)}${tag?`<p class="btag"><b>${tag}</b>${time?`<span>${time}</span>`:""}</p>`:""}<h2 class="roomh" id="${id}h">${h}</h2><p class="roomp">${p}</p>${body}</section>`;
 const toy=([h,a,t,x])=>`<a class="toy" href="${h}" target="_top">${a}<span><b>${t}</b><small>${x}</small></span></a>`;
 function playHTML(){ return band("play","Play","about 4 minutes a match","Now try it with a crowd watching.","Make the right call and your player scores.",
   sportsHTML()+`<h3 class="roomk">No time for a match?</h3><nav class="toys" aria-label="Four shorter games">${[["https://alienspacex.com/you-decide.html",ART.yd,"You decide","Five real moments"],["https://alienspacex.com/who-thinks-like-you.html",ART.wtl,"Who thinks like you?","Ten quick questions"],["https://alienspacex.com/who-thinks-like-you.html#teasers",ART.tease,"Brain teasers","Ten quick puzzles"],["https://alienspacex.com/who-thinks-like-you.html#biaslab",ART.bias,"Bias Lab","Seven brain traps"]].map(toy).join("")}</nav>`); }
@@ -2452,16 +2468,13 @@ const READ=`<svg class="lrgo-a" viewBox="0 0 104 84" aria-hidden="true" focusabl
 function longHTML(){ const L=D.long; if(!L) return ""; const t=(Date.now()-new Date(L.d+"T00:00:00"))/864e5; return `<h3 class="roomk">Or sit down with a long read</h3>
   <a class="lrgo" href="https://alienspacex.com/${L.url}" target="_top">${READ}<span><small>${esc(L.name)} · ${L.m} min</small><b>${esc(L.t)}</b></span>${t>=0&&t<7?'<em>NEW</em>':""}<i aria-hidden="true">›</i></a>`; }
 const longNext=()=>D.long&&new Date()<=new Date(D.long.next+"T23:59:00")?` The next Long Read comes on ${D.long.nd}.`:"";
-function learnHTML(doors,nIdeas,search){ return band("learn","Learn","2 minutes an idea","Meet the people who made the call.",`${INV.length} lives, ${nIdeas.toLocaleString("en-US")} short ideas, all with sources.`,
-  `<h3 class="roomk">Start with a name you know</h3>
+function learnHTML(doors,nIdeas,search){ return band("learn","Learn","2 minutes an idea","Meet the people who made the call.",`${INV.length} lives and ${nIdeas.toLocaleString("en-US")} short ideas, all with sources. Here is today's.`,
+  `<div class="read2">${iodCardHTML()}
+  <div class="names"><h3 class="roomk">Or start with a name you know</h3>
   <nav class="ppl" aria-label="Eight people to meet first">${CLASSICS.filter(k=>PACKS[k]).map(k=>`<a href="#${k}" aria-label="${esc(PACKS[k].name)}"><span class="ava a-${k}" aria-hidden="true">${esc(monoOf(k))}</span><b>${esc(PACKS[k].name.split(" ").pop())}</b></a>`).join("")}</nav>
-  <h3 class="roomk">Or with a group</h3>
-  <div class="browse"><div class="explore">${doors}</div></div>
+  <div class="browse"><div class="explore">${doors}</div></div></div></div>
   ${search}${trailHTML()}
-  <div class="side2"><div><h3 class="roomk">Or with a place on the map</h3>
-  <a class="mapgo" href="https://alienspacex.com/world-map.html" target="_top">${ART.map}<span><b>The world map</b><small>400 years of money ideas</small></span><i aria-hidden="true">›</i></a></div>
-  <div><h3 class="roomk">Or with today's idea</h3>
-  ${iodCardHTML()}</div></div>${longHTML()}
+  <a class="mapgo" href="https://alienspacex.com/world-map.html" target="_top">${ART.map}<span><b>The world map</b><small>400 years of money ideas</small></span><i aria-hidden="true">›</i></a>${longHTML()}
   <details class="starth" id="start"><summary>Or follow a reading path</summary><div class="ways">${PATHS.map(([k,t,st])=>`<details class="way" name="way"><summary>${t}</summary><ol>${st.map(x=>`<li><a href="${pathHref(x)}"${/^https/.test(x[0])?' target="_top"':""}>${esc(pathName(x))}</a></li>`).join("")}</ol></details>`).join("")}</div></details>`); }
 function lookHTML(){ return band("explore","Explore","one scroll each","Then look at the rest of Earth.","Money is only one small corner of it.",
   `<nav class="sports n4" aria-label="The rest of Earth">${LOOK().map(x=>tile4(x)).join("")}</nav>`); }
@@ -2506,11 +2519,11 @@ function homeHTML(){
   </section>${ddCard?`
   <section class="band b-decide" id="decide" aria-labelledby="ddq">${ddCard}</section>`:""}</div>
   ${playHTML()}
-  ${learnHTML(`${tile(V4.lastInv||"usa",li("inv"),"Investors",`${nInv} people, by country`)}${tile("traders",li("trd"),"Traders",`${nTrd} people · adults only`)}${tile("leaders",li("ldr"),"Leaders",`${nLdr} business leaders`)}`,nIdeas,`${searchBox}
+  ${learnHTML(`${tile(V4.lastInv||"usa",li("inv"),"All investors",`${nInv}, by country`)}${tile("traders",li("trd"),"All traders",`${nTrd}, for adults only`)}${tile("leaders",li("ldr"),"All business leaders",`${nLdr}`)}`,nIdeas,`${searchBox}
   <div id="qres">${searchHTML(V4.q)}</div>`)}
   ${lookHTML()}
   ${againHTML()}`;
-  setTimeout(()=>{ bandSpy(); stageStart(); },0);
+  setTimeout(()=>{ bandSpy(); stageStart(); passStart(); },0);
   return `<div class="home home2${LISTV?" lv":""}">
   <nav class="sect sect2" aria-label="Library sections"><div class="sb"><a class="brand" href="#" aria-label="The Alien's Guide to Earth, home">✦ The Alien's Guide <span>to Earth</span></a><button type="button" class="sq" aria-label="Search the library" onclick="var q=document.getElementById('q');if(q){q.focus({preventScroll:true});q.scrollIntoView({block:'center'})}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button></div>${menuHTML(MODE,LISTV)}</nav>
   ${LISTV?listV()+SHROW:roomsV()}
@@ -2527,10 +2540,12 @@ function iodPick(MODE){ const sec=id=>new Set(((COUNTRIES.find(c=>c.id===id)||{}
   const pool=[]; INV.forEach(pid=>{ if((tr.has(pid)?"trd":ld.has(pid)?"ldr":"inv")!==MODE) return; const p=D.packs[pid]; if(p&&p.themes) p.themes.forEach(t=>pool.push([pid,t.num,t.title])); });
   if(!pool.length) return null; const d=new Date(), day=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);
   return pool[(day*7919)%pool.length]; }
+/* the text of today's idea is a small file of its own, and so are its slanted letters: both come when the reader gets near them */
+function iodNear(){ const e=document.getElementById("iodc"); if(!e) return; if(!("IntersectionObserver" in window)) return iodFill(false); if(iodNear.o) iodNear.o.disconnect(); const o=iodNear.o=new IntersectionObserver(v=>{ if(v.some(x=>x.isIntersecting)){ o.disconnect(); iodFill(false); } },{rootMargin:"900px 0px"}); o.observe(e); }
 function iodFill(again){ const el=document.querySelector(".iod-x[data-iod]"); if(!el||el.textContent) return;
-  const [pid,num]=el.dataset.iod.split("|"), t=((D.packs[pid]||{}).themes||[]).find(t=>String(t.num)===num);
-  if(t&&t.idea){ el.textContent=iodShort(t.idea); return; }
-  if(!again && window.__IOD){ fetch(window.__IOD).then(r=>r.json()).then(M=>{ const x=(M[pid]||{})[num]; if(x){ el.textContent=x; } }).catch(()=>{}); return; }
+  const [pid,num]=el.dataset.iod.split("|"), t=((D.packs[pid]||{}).themes||[]).find(t=>String(t.num)===num), put=(x,q)=>{ el.textContent=x; const e=q&&document.querySelector(".iod-q"); if(e){ e.textContent=q; e.parentNode.hidden=false; } };
+  if(t&&t.idea){ put(iodShort(t.idea),(t.ask||[])[0]); return; }
+  if(!again && window.__IOD){ fetch(window.__IOD).then(r=>r.json()).then(M=>{ const x=(M[pid]||{})[num]; if(x) put(x[0],x[1]); }).catch(()=>{}); return; }
   if(!again && window.__fullData){ try{ window.__fullData().then(()=>iodFill(true),()=>{}); }catch(e){} } }
 function iodHTML(MODE){ const k=iodPick(MODE); if(!k) return ""; const [pid,num,title]=k, p=D.packs[pid], t=(p.themes||[]).find(t=>t.num===num)||{};
   setTimeout(()=>iodFill(false),0);
