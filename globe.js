@@ -78,7 +78,7 @@ var CSS='.gl{--gl-acc:#2e6b4f;--gl-land:#dfe4dc;--gl-has:#9fd4b4;--gl-hasS:#2e6b
 +'.gl-x{width:40px;height:40px;border-radius:50%;border:1px solid var(--gl-rule);background:var(--gl-card);color:var(--gl-ink);font-size:1.3rem;line-height:1;cursor:pointer}'
 +'.gl-f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.gl-list,.gl-bh{display:grid;gap:8px}.gl-bh{margin-top:14px}.gl-bht{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gl-mut)}'
 +'.gl-card{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border:1px solid var(--gl-rule);border-radius:12px;background:var(--gl-card);color:var(--gl-ink);text-decoration:none}.gl-card[hidden]{display:none}'
-+'.gl-ava{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--gl-acc);color:var(--gl-acc);display:flex;align-items:center;justify-content:center;font:700 .8rem system-ui,sans-serif}'
++'.gl-ava{flex:none;width:50px;height:50px;margin:2px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 0 0 2px var(--gl-acc)}.gl-ava img{display:block;width:100%;height:100%}'
 +'.gl-ct{display:flex;flex-direction:column;gap:2px;min-width:0}.gl-ct b{font-size:1rem}.gl-ct small{font-size:.84rem;line-height:1.4;color:var(--gl-mut)}.gl-ct em{font-style:normal;font-size:.76rem;font-weight:600;color:var(--gl-acc)}'
 +'@media (prefers-color-scheme:dark){.gl-shine{opacity:.18}}'
 +'@media (prefers-reduced-motion:reduce){.gl-panel,.gl-panel>div,.gl-lift,.gl-land path{transition:none}}'
@@ -236,7 +236,7 @@ function build(host,G,link,opt){
     (function step(t){ if(id!==spinId) return; var u=Math.min(1,(t-t0)/T), e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; lam=l0+dl*e; phi=p0+(p1-p0)*e; draw(); if(u<1) requestAnimationFrame(step); else { anim=null; if(done) done(); } })(t0); }
   function spinTo(c,done){ var k=K[c]; if(!k){ if(done) done(); return; } spinLL(k[2],k[3],done); }
   function progress(){ var n=career.filter(function(c){return seen.indexOf(c)>=0;}).length; prog.textContent=n>=career.length?"You've explored every country on the globe so far.":"Countries explored: "+n+" of "+career.length; }
-  function card(p,showKind){ return '<a class="gl-card" href="'+esc(link(p[0]))+'" target="_top"><span class="gl-ava">'+esc(p[6])+'</span><span class="gl-ct"><b>'+esc(p[1])+'</b><small>'+(showKind?esc(p[2].replace(/s$/,""))+' · ':'')+esc(p[7]||p[3])+'</small>'+(p[5]&&p[5]!==p[4]&&K[p[5]]?'<em>Born in '+esc(K[p[5]][0])+'</em>':'')+'</span></a>'; }
+  function card(p,showKind){ return '<a class="gl-card" href="'+esc(link(p[0]))+'" target="_top"><span class="gl-ava" aria-hidden="true"><img src="pics/'+esc(p[0])+'.svg" alt="" width="96" height="96" loading="lazy"></span><span class="gl-ct"><b>'+esc(p[1])+'</b><small>'+(showKind?esc(p[2].replace(/s$/,""))+' · ':'')+esc(p[7]||p[3])+'</small>'+(p[5]&&p[5]!==p[4]&&K[p[5]]?'<em>Born in '+esc(K[p[5]][0])+'</em>':'')+'</span></a>'; }
   function showPanel(c){ var k=K[c], list=by[c]||[], bh=(born[c]||[]).filter(function(p){return p[4]!==c;}), kinds={};
     list.forEach(function(p){ kinds[p[2]]=(kinds[p[2]]||0)+1; });
     var ks=["Investors","Traders","Leaders"].filter(function(x){return kinds[x];});
@@ -264,7 +264,7 @@ function build(host,G,link,opt){
         +'<div class="gl-snav"><button type="button" class="gl-sb" data-st="-1">‹ Back</button><button type="button" class="gl-sb gl-sre" data-st="restart">Start again</button></div>'; }
     var s=ST[i], p=pById(s[4])||[s[4],s[4],"","","","",""], href=link(s[4]);
     return head(esc(s[0])+' · '+esc(s[1]))
-      +'<a class="gl-sp" href="'+esc(href)+'" target="_top"><span class="gl-ava">'+esc(p[6])+'</span><span class="gl-ct"><b>'+esc(p[1])+'</b><small>'+esc(String(p[2]).replace(/s$/,""))+(p[5]&&p[5]!==p[4]&&K[p[5]]?' · born in '+esc(K[p[5]][0]):'')+'</small></span></a>'
+      +'<a class="gl-sp" href="'+esc(href)+'" target="_top"><span class="gl-ava" aria-hidden="true"><img src="pics/'+esc(p[0])+'.svg" alt="" width="96" height="96" loading="lazy"></span><span class="gl-ct"><b>'+esc(p[1])+'</b><small>'+esc(String(p[2]).replace(/s$/,""))+(p[5]&&p[5]!==p[4]&&K[p[5]]?' · born in '+esc(K[p[5]][0]):'')+'</small></span></a>'
       +'<p class="gl-stx">'+esc(s[5])+'</p>'
       +'<div class="gl-snav"><button type="button" class="gl-sb" data-st="-1"'+(i?'':' disabled')+'>‹ Back</button><a class="gl-sr" href="'+esc(href)+'" target="_top">Read more</a><button type="button" class="gl-sf" data-st="1">Next ›</button></div>'; }
   function storyGo(i){ si=Math.max(0,Math.min(ST.length,i)); storyBox.innerHTML=storyHTML(si);
