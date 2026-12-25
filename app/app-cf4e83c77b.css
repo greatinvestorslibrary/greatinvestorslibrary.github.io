@@ -1408,7 +1408,7 @@ figure.heroviz.wart{padding-bottom:10px}
 .sgn::after{content:"";position:absolute;inset:-9px -5px -8px}.sgn:active{filter:brightness(1.35)}@media(hover:hover){.sgn:hover{filter:brightness(1.25)}}
 .sgn:focus-visible{outline:3px solid #17643f;outline-offset:3px}
 /* the ball lies on the grass: 241 and 139 are its place in the 360 x 172 drawing */
-.bl{position:absolute;z-index:3;left:calc(241/360*100%);top:calc(139/172*100%);width:5.900%;margin:-2.950% 0 0 -2.950%;pointer-events:none}.bl svg{display:block;width:100%;height:auto;overflow:visible}
+.stage .bl{position:absolute;z-index:3;left:calc(241/360*100%);top:calc(139/172*100%);width:5.900%;margin:-2.950% 0 0 -2.950%;pointer-events:none}.stage .bl svg{display:block;width:100%;height:auto;overflow:visible}
 .sc-l{opacity:0}
 .home2 .b-top .htrust{margin:3px 0 0;text-align:center;font-size:.84rem}.b-top .htrust a{display:inline-block;padding:3px 8px;color:var(--bt)}
 /* 2. today's decision (now inside the headline near the end) */
@@ -1547,7 +1547,23 @@ figure.heroviz.wart{padding-bottom:10px}
 :root[data-theme="dark"] .band,:root[data-theme="dark"] .home2:not(.lv)>.hfoot{--bb:var(--paper);--bl:#3b443e;--bm:#b3beb6}:root[data-theme="dark"] .b-top,:root[data-theme="dark"] .b-again{--bb:linear-gradient(180deg,#2a2614,#342c12);--bl:#6f5e29;--bt:#f2d27a;--bm:#d5cba4}:root[data-theme="dark"] .b-again{--bb:#2f2913}:root[data-theme="dark"] .sports{--ln:#0f1311}:root[data-theme="dark"] .b-learn{--bd:#7d5b47}:root[data-theme="dark"] .iodc{--bt:#f0a48c;--bm:#d6c4b9}:root[data-theme="dark"] .dayb .b-decide{--bl:#6f5e29}:root[data-theme="dark"] .b-decide{--bb:#231e33;--bl:#574a84;--bt:#cbbdf4;--bm:#c6bfdc}:root[data-theme="dark"] .b-play{--bb:#17291e;--bl:#3d6d50;--bt:#7fcfa6;--bm:#b4c7bb}:root[data-theme="dark"] .b-learn{--bb:#2a1f19;--bl:#704e3a;--bt:#f0a48c;--bm:#d6c4b9}:root[data-theme="dark"] .b-explore{--bb:#172333;--bl:#3f6088;--bt:#9cc4ee;--bm:#b4c2d4}:root[data-theme="dark"] .lrgo i{background:#7fcfa6;color:#10231a}:root[data-theme="dark"] .btag b{color:#14201a}:root[data-theme="dark"] .toy .art{filter:brightness(.9)}:root[data-theme="dark"] .sc-l{opacity:.13}:root[data-theme="dark"] .sc-a{fill:#57491d}:root[data-theme="dark"] .sc-b{fill:#6b5a26}:root[data-theme="dark"] .way li a::before{color:#10231a}:root[data-theme="dark"] .b-decide .dd-o button:not(:disabled){color:#10231a}:root[data-theme="dark"] .sect2 .st>.more.on>summary{color:#7fcfa6;box-shadow:inset 0 -3px 0 #7fcfa6}:root[data-theme="dark"] .sect2 .mm .cur{color:#7fcfa6}
 @media (max-width:379px){.sport b{font-size:1.38rem}}
 @media (max-width:359px){.sport em{font-size:.58rem;padding:4px 6px;right:8px;top:8px}.sport b{font-size:1.24rem}.mapgo b{font-size:1.14rem}.sgn::after{inset:-11px -8px -10px}.sport small{font-size:.8rem}.toy b{font-size:.86rem;white-space:normal}.toy small{font-size:.8rem}.ppl b{font-size:.82rem}}
-
+/* the people's pages, Dec 2026: the site's own header, then the picture you tapped, the name beside it and one line on why it is there */
+.sect.sect2.pgh{margin:0}.pgh .st{padding:0 max(0px,calc(50% - 450px))}.pgh .sbr{display:inline-flex;align-items:center;gap:2px}.pgh .sq.shr{margin-right:-4px}.pgh .sq.shr svg{width:22px;height:22px;stroke-linejoin:round}
+.pgh .mm .sel{color:var(--accent);font-weight:700}
+.topbar.fx{position:fixed;left:0;right:0;top:0}.topbar.fx.hid{visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+.nback{max-width:680px;margin:0 auto;padding:12px 18px 0;text-align:left;box-sizing:border-box}
+.nback button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px 0 12px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:var(--card);color:var(--accent);font:600 15px/1 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pgh~.wrap .phero{padding-top:20px}.nback~.wrap .phero{padding-top:14px}.pgh~.wrap .riskban{margin-top:16px}.pgh~.wrap .riskban+.phero{padding-top:16px}
+.pobj{display:flex;align-items:center;gap:18px;margin:0 0 16px}.pobj>div{min-width:0}
+.pobj-o{flex:none;width:clamp(84px,25.4vw,112px);height:clamp(84px,25.4vw,112px);margin:3px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 0 0 3px var(--accent)}.pobj-o svg,.pobj-o img{display:block;width:100%;height:100%}
+.phero .pobj h1{margin:0;font-size:min(2rem,7.5vw);line-height:1.12;text-wrap:balance}.phero .pobj .stood{margin:.35em 0 0}.pobj .memo-g{margin-top:6px}
+.pwhy{margin:0 0 14px;padding:12px 14px;border:1px solid var(--rule);border-radius:14px;background:var(--card);line-height:1.5}.pwhy b{color:var(--accent)}.pwhy .golink{font-size:1em;white-space:nowrap}.pwhy a{color:var(--accent);font-weight:600;white-space:nowrap}
+details.otp{border:1px solid var(--rule);border-radius:12px;margin:12px 0 8px;background:var(--card)}details.otp>summary{cursor:pointer;list-style:none;padding:11px 14px;font-weight:600;min-height:24px}details.otp>summary::-webkit-details-marker{display:none}
+details.otp>summary::after{content:"\25BE";float:right;color:var(--muted)}details.otp[open]>summary::after{content:"\25B4"}details.otp ol{margin:0;padding:0 14px 10px 36px}details.otp li{margin:2px 0}
+details.otp li button{border:0;background:none;padding:6px 0;font:inherit;text-align:left;color:var(--accent);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+@media (min-width:760px){.pobj{gap:24px}.pobj-o{width:128px;height:128px}.phero .pobj h1{font-size:2.5rem}}
+@media (min-width:1100px){.phero details.otp{display:none}.pgh~.dtoc,.pgh~.dsrc{top:132px}}
+@media print{.nback,details.otp{display:none!important}}
 
 /* ================= TIMELINE · daytime astronomy (light lemon) =================
    In light mode the Timeline uses the same light ground as the rest of the site: a pale lemon sky with faint
