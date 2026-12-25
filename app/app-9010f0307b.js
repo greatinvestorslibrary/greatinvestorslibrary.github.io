@@ -2301,10 +2301,12 @@ function alienLine(){ const d=new Date(), day=Math.floor(Date.UTC(d.getFullYear(
 const slugJ=s=>String(s).toLowerCase().replace(/'/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,60);
 const secSet=id=>new Set(((COUNTRIES.find(c=>c.id===id)||{}).picks||[]).map(x=>String(x[0]).replace(/^#/,"")));
 function secOfP(pid){ if(secSet("traders").has(pid)) return "Trader"; if(secSet("leaders").has(pid)) return "Business leader"; const c=COUNTRIES.find(c=>c.id===ctryOf(pid)); return "Investor"+(c&&c.id!=="world"?" · "+c.name:""); }
+/* the object of a person instead of the initials. the eight of the home page are in the page itself, the one-file copy carries all of them, on the website the rest are small files of their own (make_pics.py) */
+function objOf(k){ const o=OBJ[k]||(D.obj||{})[k]; return o?`<svg viewBox="0 0 96 96" focusable="false">${o}</svg>`:window.__MULTI&&PACKS[k]?`<img src="pics/${k}.svg" alt="" width="96" height="96" loading="lazy" decoding="async">`:esc(monoOf(k)); }
 function monoOf(pid){ const p=PACKS[pid]||{}; return p.mono||String(p.name||pid).split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase(); }
 function iodCardHTML(){ const k=iodPick("inv"); if(!k) return ""; const [pid,num,title]=k, p=D.packs[pid], t=(p.themes||[]).find(t=>t.num===num)||{};
   const url=`https://alienspacex.com/ideas/${pid}-${String(num).padStart(2,"0")}-${slugJ(title)}.html`, msg=`Today's idea from The Alien's Guide to Earth: \u201c${title}\u201d (${p.name}). A 2-minute read:`;
-  return `<article class="iodc" id="iodc" aria-labelledby="iodt"><p class="btag"><b>Today's idea</b></p><a class="iodc-p" href="#${pid}"><span class="ava a-${pid}" aria-hidden="true">${esc(monoOf(pid))}</span><span><b>${esc(p.name)}</b>, ${esc(secOfP(pid).replace(/^./,c=>c.toLowerCase()).replace(" · ",", "))}</span></a>
+  return `<article class="iodc" id="iodc" aria-labelledby="iodt"><p class="btag"><b>Today's idea</b></p><a class="iodc-p" href="#${pid}"><span class="ava a-${pid}" aria-hidden="true">${objOf(pid)}</span><span><b>${esc(p.name)}</b>, ${esc(secOfP(pid).replace(/^./,c=>c.toLowerCase()).replace(" · ",", "))}</span></a>
   <h3 class="iodc-t" id="iodt"><a href="#${pid}-idea-${esc(num)}">${esc(title)}</a></h3>
   <p class="iodc-x iod-x" data-iod="${pid}|${esc(num)}">${t.idea?esc(iodShort(t.idea)):""}</p>
   <p class="iodc-q"${t.ask&&t.ask[0]?"":" hidden"}><b>Ask yourself:</b> <span class="iod-q">${t.ask&&t.ask[0]?esc(t.ask[0]):""}</span></p>
@@ -2469,7 +2471,7 @@ function longHTML(){ const L=D.long; if(!L) return ""; const t=(Date.now()-new D
   <a class="lrgo" href="https://alienspacex.com/${L.url}" target="_top">${READ}<span><small>${esc(L.name)} · ${L.m} min</small><b>${esc(L.t)}</b></span>${t>=0&&t<7?'<em>NEW</em>':""}<i aria-hidden="true">›</i></a>${new Date()<=new Date(L.next+"T23:59:00")?`<p class="lrn">The next one comes on ${L.nd}.</p>`:""}`; }
 function learnHTML(doors,nIdeas,search){ return band("learn","Learn","2 minutes an idea","Meet the people who made the call.",`${INV.length} lives, ${nIdeas.toLocaleString("en-US")} short ideas, all with sources.`,
   `<div class="read2"><div class="names"><h3 class="roomk">Start with a name you know</h3>
-  <nav class="ppl" aria-label="Eight people to meet first">${CLASSICS.filter(k=>PACKS[k]).map(k=>`<a href="#${k}" aria-label="${esc(PACKS[k].name)}"><span class="ava a-${k}" aria-hidden="true">${OBJ[k]?`<svg viewBox="0 0 96 96" focusable="false">${OBJ[k]}</svg>`:esc(monoOf(k))}</span><b>${esc(PACKS[k].name.split(" ").pop())}</b></a>`).join("")}</nav></div>
+  <nav class="ppl" aria-label="Eight people to meet first">${CLASSICS.filter(k=>PACKS[k]).map(k=>`<a href="#${k}" aria-label="${esc(PACKS[k].name)}"><span class="ava a-${k}" aria-hidden="true">${objOf(k)}</span><b>${esc(PACKS[k].name.split(" ").pop())}</b></a>`).join("")}</nav></div>
   <div class="groups"><div class="browse"><div class="explore">${doors}</div></div>
   ${search}${trailHTML()}</div></div>
   <a class="mapgo" href="https://alienspacex.com/world-map.html" target="_top">${ART.map}<span><b>The world map</b><small>400 years of money ideas</small></span><i aria-hidden="true">›</i></a>${longHTML()}
@@ -2501,7 +2503,7 @@ function menuHTML(MODE,LISTV){ const U="https://alienspacex.com/", it=(h,ic,t)=>
    g("explore","Explore",it("economics/","eco","Economics")+it("space/","spa","Space")+it("evolution/","evo","Evolution")+it("technology/","tec","Technology")+it("library.html","all","All pages"))}</div>`; }
 function homeHTML(){
   const C=COUNTRIES.find(c=>c.id===V4.country)||COUNTRIES[0], TRD=C.id==="traders", LDR=C.id==="leaders", MODE=TRD?"trd":LDR?"ldr":"inv", LISTV=V4.view==="list"; if(MODE==="inv") V4.lastInv=C.id;
-  const pick=(h,ava,cls,t,sub)=>{ const st=(typeof STOOD!=="undefined"&&STOOD[String(h).replace(/^#/,"")])||null; return `<a class="pick" href="${h}"><span class="ava ${cls}">${ava}</span><span class="pt"><b>${t}</b>${st?`<span class="pstood">${st.map(x=>"• "+esc(x)).join("\u2003")}</span>`:`<span>${sub}</span>`}</span><span class="pgo" aria-hidden="true">›</span></a>`; };
+  const pick=(h,ava,cls,t,sub)=>{ const st=(typeof STOOD!=="undefined"&&STOOD[String(h).replace(/^#/,"")])||null; const k=String(h).replace(/^#/,""); return `<a class="pick" href="${h}"><span class="ava ${cls}" aria-hidden="true">${PACKS[k]?objOf(k):ava}</span><span class="pt"><b>${t}</b>${st?`<span class="pstood">${st.map(x=>`<i>• ${esc(x)}</i>`).join(" ")}</span>`:`<span>${sub}</span>`}</span><span class="pgo" aria-hidden="true">›</span></a>`; };
   const tr=secSet("traders"), ld=secSet("leaders"), nTrd=INV.filter(k=>tr.has(k)).length, nLdr=INV.filter(k=>ld.has(k)).length, nInv=INV.length-nTrd-nLdr;
   const nIdeas=INV.reduce((s,pid)=>s+((PACKS[pid].themes||[]).length),0), [aday,aline]=alienLine(), iod=iodPick("inv");
   const tile=(c,ei,t,sub)=>`<button type="button" class="big" data-country="${esc(c)}"><span class="ei">${ei}</span><span><b>${t}</b><small>${sub}</small></span></button>`;
@@ -2559,7 +2561,7 @@ function glance(p){ const G=(D.profiles||{})[p.id]; if(!G) return "";
   const d=G.died, ageRow = d ? ["Died", `${d[2]} ${MON[d[1]-1]} ${d[0]}${G.diedAt?", "+G.diedAt:""}, aged ${G.diedAge||(G.bm?d[0]-G.by-((d[1]<G.bm||(d[1]===G.bm&&d[2]<G.bd))?1:0):(()=>{ const c=(G.bc||[[1,1],[12,31]]).map(([m,dd])=>d[0]-G.by-((d[1]<m||(d[1]===m&&d[2]<dd))?1:0)), lo=Math.min(...c), hi=Math.max(...c); return lo===hi?lo:lo+" or "+hi; })())}`]
     : !G.by ? null : G.bm ? ["Age", String(ageNow(G.by,G.bm,G.bd))] : (()=>{ const c=(G.bc||[[1,1],[12,31]]).map(([m,dd])=>ageNow(G.by,m,dd)), lo=Math.min(...c), hi=Math.max(...c); return ["Age", lo===hi?String(lo):`${lo} or ${hi}`]; })();
   const rows=[G.rows[0], ...(ageRow?[ageRow]:[]), ...G.rows.slice(1)];
-  return `<div class="glance"><div class="gl-ava a-${p.id}" aria-hidden="true">${esc(p.mono)}</div><div class="gl-body"><div class="gl-h">At a glance</div>
+  return `<div class="glance"><div class="gl-ava a-${p.id}" aria-hidden="true">${objOf(p.id)}</div><div class="gl-body"><div class="gl-h">At a glance</div>
     <dl>${rows.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}${G.site?`<dt>Website</dt><dd><a href="${esc(G.site[1])}" target="_blank" rel="noopener">${esc(G.site[0])} ↗</a></dd>`:""}</dl></div></div>`; }
 function t30Lines(p){ const b=p.big||{};
   if(b.map&&b.map.length) return b.map.slice(0,3).map(([a,c])=>`<b>${esc(/[.?!]$/.test(a)?a:a+".")}</b> ${esc(c)}`);
