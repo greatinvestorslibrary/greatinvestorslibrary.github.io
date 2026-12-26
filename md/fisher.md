@@ -2,11 +2,15 @@
 
 > Bought Motorola in 1955 and still owned it when he died in 2004: the investor Buffett said made him “15% Fisher”.
 
-Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-02
+Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-26
 
 ## Core idea
 
 Scuttlebutt. Learn about a company from its customers, suppliers, rivals and former staff.
+
+## One real decision
+
+August 1929. You have just warned your bank of the worst bear market in 25 years. Buy shares that still look cheap? **What he did: Buy.** He bought, and lost money in the crash. He had seen the danger and still acted against his own warning (his 1980 book).
 
 ## Summary
 

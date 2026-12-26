@@ -2,11 +2,15 @@
 
 > Beat the market over 47 years with no college degree, no company visits and no inside talk: just cheap shares, about a hundred at a time.
 
-Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-21
+Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-26
 
 ## Core idea
 
 Price first. Price, compared with value, is what matters most.
+
+## One real decision
+
+1955. Nineteen investors trust you with $100,000. Charge them a fee every year, win or lose? **What he did: Only if they gain.** He charged no yearly fee, only a quarter of the profits. No gain for them, no pay for him.
 
 ## Summary
 

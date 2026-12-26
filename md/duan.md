@@ -2,11 +2,15 @@
 
 > Built the companies behind OPPO and vivo, paid $620,100 for lunch with Buffett, and keeps a list of things he will never do.
 
-Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-02
+Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-26
 
 ## Core idea
 
 Buying a stock is buying the company. A company is worth the cash it will produce in future, discounted. Full stop.
+
+## One real decision
+
+The early 2000s. NetEase shares have crashed so far that the whole company costs less than the cash it holds. Buy heavily? **What he did: Buy heavily.** He bought heavily. The shares later rose more than a hundredfold, though he says he sold too soon.
 
 ## Summary
 

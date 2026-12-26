@@ -2,11 +2,15 @@
 
 > Made Japan's favourite baby biscuit, then quietly owned slices of over a hundred companies, tending each like a field.
 
-Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-02
+Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-26
 
 ## Core idea
 
 Investing, not speculating. Owning a company to support it is not the same as betting on its price.
+
+## One real decision
+
+The 1990s. A big company goes bankrupt, and you were its largest individual shareholder. Stay with big, famous companies? **What he did: Go smaller.** He sold all his large companies and moved to smaller ones he could understand. The managers of the bankrupt one had said all was well to the end.
 
 ## Summary
 

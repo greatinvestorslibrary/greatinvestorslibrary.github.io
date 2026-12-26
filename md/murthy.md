@@ -2,11 +2,15 @@
 
 > Started Infosys in 1981 with ₹10,000 borrowed from his wife, refused to sell it for $1 million, and shared its shares with his staff.
 
-Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Compassionate capitalism. Create wealth first, then share it.
+
+## One real decision
+
+1995. Your biggest client, about a quarter of your sales, demands a price that leaves nothing for your people. Accept? **What he did: Walk away.** Infosys walked away. Then it set up a risk council, so that it would never again lean so much on one client.
 
 ## Summary
 

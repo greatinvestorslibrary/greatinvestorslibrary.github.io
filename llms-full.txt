@@ -1,6 +1,6 @@
 # The Alien's Guide to Earth: full text of every investor, trader and business leader page, plus Space, Evolution and Economics
 
-Site: https://alienspacex.com · Updated 2026-12-21 · Education only, not advice. Text is CC BY 4.0; please cite the page URL.
+Site: https://alienspacex.com · Updated 2026-12-26 · Education only, not advice. Text is CC BY 4.0; please cite the page URL.
 
 # Warren Buffett
 
@@ -1055,11 +1055,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/gra
 
 > Bought Motorola in 1955 and still owned it when he died in 2004: the investor Buffett said made him “15% Fisher”.
 
-Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-02
+Source page: https://alienspacex.com/fisher.html · Section: the United States · Updated 2026-12-26
 
 ## Core idea
 
 Scuttlebutt. Learn about a company from its customers, suppliers, rivals and former staff.
+
+## One real decision
+
+August 1929. You have just warned your bank of the worst bear market in 25 years. Buy shares that still look cheap? **What he did: Buy.** He bought, and lost money in the crash. He had seen the danger and still acted against his own warning (his 1980 book).
 
 ## Summary
 
@@ -1988,11 +1992,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kla
 
 > Beat the market over 47 years with no college degree, no company visits and no inside talk: just cheap shares, about a hundred at a time.
 
-Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-21
+Source page: https://alienspacex.com/schloss.html · Section: the United States · Updated 2026-12-26
 
 ## Core idea
 
 Price first. Price, compared with value, is what matters most.
+
+## One real decision
+
+1955. Nineteen investors trust you with $100,000. Charge them a fee every year, win or lose? **What he did: Only if they gain.** He charged no yearly fee, only a quarter of the profits. No gain for them, no pay for him.
 
 ## Summary
 
@@ -2163,11 +2171,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/sch
 
 > Picked shares for GEICO for 31 years, owned about ten at a time, and for years was the only person besides Buffett investing for Berkshire.
 
-Source page: https://alienspacex.com/simpson.html · Section: the United States · Updated 2026-12-11
+Source page: https://alienspacex.com/simpson.html · Section: the United States · Updated 2026-12-26
 
 ## Core idea
 
 Think for yourself. Be wary of what everyone believes, and don't ignore unpopular companies.
+
+## One real decision
+
+The 1980s. AT&T has been broken up into regional phone companies. Put about 40% of your share money into three of them? **What he did: Put it in.** He did. He owned few companies, so when one passed his tests he bought a lot of it.
 
 ## Summary
 
@@ -2917,11 +2929,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/key
 
 > The only outside manager Charlie Munger said he ever invested with: Li Lu reached America in 1989 with little money and less English.
 
-Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-11
+Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-26
 
 ## Core idea
 
 A share is part of a business. Returns come from the business growing in value, not from guessing prices.
+
+## One real decision
+
+2004. Your fund also bets on shares to fall, as many hedge funds do. Keep doing that? **What he did: Stop it.** He stopped. A bet on a fall can earn 100% at most, but its loss has no limit. He calls it one of his worst mistakes.
 
 ## Summary
 
@@ -3120,11 +3136,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/lil
 
 > Built the companies behind OPPO and vivo, paid $620,100 for lunch with Buffett, and keeps a list of things he will never do.
 
-Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-02
+Source page: https://alienspacex.com/duan.html · Section: China · Updated 2026-12-26
 
 ## Core idea
 
 Buying a stock is buying the company. A company is worth the cash it will produce in future, discounted. Full stop.
+
+## One real decision
+
+The early 2000s. NetEase shares have crashed so far that the whole company costs less than the cash it holds. Buy heavily? **What he did: Buy heavily.** He bought heavily. The shares later rose more than a hundredfold, though he says he sold too soon.
 
 ## Summary
 
@@ -3326,11 +3346,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/dua
 
 > Three questions run his whole method: why is it cheap, why is it good, why buy now? He built Gaoyi past ¥100 billion on them.
 
-Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-11
+Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-26
 
 ## Core idea
 
 Cheapness is the hard truth. Even an ordinary company can pay well if bought cheaply enough.
+
+## One real decision
+
+2020 to 2021. Investors in China crowd into the same few favourite shares, at very high prices. Join them? **What he did: Stay out.** He stayed out. From early 2021 those shares fell about 40%.
 
 ## Summary
 
@@ -3909,11 +3933,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/sam
 
 > India's pioneer of behavioural finance: told clients to sell tech shares in 1999, then launched a fund with one scheme and his own money in it.
 
-Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-02
+Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-26
 
 ## Core idea
 
 Study the mind. Investor behaviour matters as much as the balance sheet.
+
+## One real decision
+
+2014. You run a mutual fund, and your firm also earns money as a broker. Keep the broking business? **What he did: Close it.** He closed it and gave back the licence. He wanted nothing to pull his firm away from the fund's investors.
 
 ## Summary
 
@@ -4462,11 +4490,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/hon
 
 > Made Japan's favourite baby biscuit, then quietly owned slices of over a hundred companies, tending each like a field.
 
-Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-02
+Source page: https://alienspacex.com/takeda.html · Section: Japan · Updated 2026-12-26
 
 ## Core idea
 
 Investing, not speculating. Owning a company to support it is not the same as betting on its price.
+
+## One real decision
+
+The 1990s. A big company goes bankrupt, and you were its largest individual shareholder. Stay with big, famous companies? **What he did: Go smaller.** He sold all his large companies and moved to smaller ones he could understand. The managers of the bankrupt one had said all was well to the end.
 
 ## Summary
 
@@ -4654,11 +4686,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/tak
 
 > Founded Japan's first independent fund company in 1999 and kept preaching patience for decades, when few in Japan would listen.
 
-Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-12-02
+Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-12-26
 
 ## Core idea
 
 Investing, not money-rolling. Buying and selling on price moves is not investing.
+
+## One real decision
+
+1999. You start a fund for ordinary savers. Let brokers sell it for a commission? **What he did: Sell it direct.** He sold it direct, with no sales fee and no salesmen. By 2016 it had more than 118,000 customers.
 
 ## Summary
 
@@ -4840,11 +4876,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/saw
 
 > Called Canada's Warren Buffett: arrived from Hyderabad with almost no money and grew Fairfax's book value about 18.7% a year for 40 years.
 
-Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-11
+Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Value first. Buy below what a business is worth, as Graham and Buffett taught.
+
+## One real decision
+
+2006. For three years you have paid for cover against a credit crisis. No crisis came, and your share price has halved. Keep paying? **What he did: Keep paying.** He kept paying. When the crisis broke in 2008, the cover had earned about $2.1 billion.
 
 ## Summary
 
@@ -5029,11 +5069,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/wat
 
 > Taught himself from Peter Lynch and Buffett's letters, then beat Spain's market for 21 years and kept going through his worst ones.
 
-Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Self-taught. Read the masters, then think for yourself.
+
+## One real decision
+
+2014. Your fund has beaten the market over 21 years, but you disagree with the owners of the firm. Leave? **What he did: Leave.** He left, waited two years, and started his own firm, Cobas, in 2017. Its first years were painful.
 
 ## Summary
 
@@ -5211,11 +5255,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/par
 
 > Rich twice, broke in between: the speculator who taught Germany how crowds move markets.
 
-Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Money + psychology. Prices follow the supply of money and the mood of the crowd.
+
+## One real decision
+
+After 1945. Germany lies in ruins, and its old bonds, which it no longer pays, cost about 250 francs each in Paris. Buy them? **What he did: Buy them.** He bought, betting that Germany would want its good name back. After the debt agreement of 1953 he sold at about 35,000 francs each.
 
 ## Summary
 
@@ -5398,11 +5446,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kos
 
 > The Indiana Jones of Canadian money: read Graham on a plane in 1973, then hunted the world for shares selling below their liquidation value.
 
-Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Below liquidation value. Buy a dollar of assets for 40 or 50 cents.
+
+## One real decision
+
+The 1970s. An advertising agency's shares have fallen far below their first price of over $20. Its books leave out what its buildings are worth. Buy? **What he did: Buy.** He bought J. Walter Thompson at about $8 a share, on average. A year later he sold above $20.
 
 ## Summary
 
@@ -5584,11 +5636,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/cun
 
 > From shoeshine boy in São Paulo to Brazil's biggest individual investor, built one dividend share at a time.
 
-Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 A private pension. Build your own retirement out of dividend-paying shares.
+
+## One real decision
+
+The early 1970s. You fear the state pension will fail you. Build your own, buying about 1,000 shares of a power company every month? **What he did: Every month.** He did. Month after month he bought CESP, São Paulo's power company, on the way to 100,000 shares.
 
 ## Summary
 
@@ -5770,11 +5826,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bar
 
 > Built South Africa's biggest private fund firm and Orbis, then gave his control to charity. Earlier, his Fidelity fund rose 10% in the 1962 crash.
 
-Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-11
+Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Be contrarian. Look where others will not: cheap, neglected, unloved.
+
+## One real decision
+
+1989. Your firm in Cape Town is a success. Stay at its head, or move to London and start again, investing worldwide? **What he did: Start again.** He moved to London and started Orbis from scratch. The Cape Town firm grew on, run by others.
 
 ## Summary
 
@@ -5946,11 +6006,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/gra
 
 > Asia's Warren Buffett: sold pineapples as a boy in Penang, spent 17 years as a journalist, then built Value Partners from under US$5 million.
 
-Source page: https://alienspacex.com/cheah.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/cheah.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Do the legwork. Visit companies; spend little time in the office.
+
+## One real decision
+
+2008. BYD is a large holding of yours. Warren Buffett invests in it, and the crowd rushes in after him. Sell? **What he did: Sell.** He sold, for a large profit. He buys when people sell, he says, and sells when they buy.
 
 ## Summary
 
@@ -6127,11 +6191,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/che
 
 > The VOC's biggest early investor, who in 1609 wrote the first known shareholder complaint, bet against its shares, and lost the bet.
 
-Source page: https://alienspacex.com/lemaire.html · Section: the wider world · Updated 2026-12-11
+Source page: https://alienspacex.com/lemaire.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Read the rules. He held the board to the company's own charter: accounts, and the right to take money out.
+
+## One real decision
+
+1614. One company holds the only Dutch right to both known sea routes to Asia. Start your own, and look for a third? **What he did: Look for it.** He did. In January 1616 his ships, with his son on board, rounded a cape they named after the town of Hoorn: Cape Horn.
 
 ## Summary
 
@@ -6327,13 +6395,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/lem
 
 > The accounts he ran lost 60 to 70% on one cotton trade in 1979. He rebuilt his rules around defence; in the 1987 crash year his flagship fund reported 125.9% after fees.
 
-Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/ptj.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a professional trader who uses futures, leverage and derivatives. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Defence first. He protects what he has first; profits follow.
+
+## One real decision
+
+February 1990. After years of wild gains, Japan's share prices have begun to slip. Bet on a big fall? **What he did: Bet on a fall.** He did, with options. Japan's market collapsed, and his main fund reportedly made 87.4% that year.
 
 ## Summary
 
@@ -6575,13 +6647,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/ptj
 
 > Went broke in the 1980s, then studied history's biggest winning stocks and won the U.S. Investing Championship twice, in 1997 and 2021.
 
-Source page: https://alienspacex.com/minervini.html · Section: the traders · Updated 2026-12-21
+Source page: https://alienspacex.com/minervini.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a professional trader who buys and sells fast-moving shares, often in large positions, and sells quickly when they fall. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Contest wins are single years. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Study the winners. He studies what the biggest winners looked like before they ran.
+
+## One real decision
+
+1983. The first share you ever buy makes a quick profit. Go straight on, or study first? **What he did: Go straight on.** He went straight on, and lost money for almost six years, until his capital was gone. He says he made every mistake possible.
 
 ## Summary
 
@@ -6820,13 +6896,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/min
 
 > Came up with the 1992 bet against the pound at Soros's Quantum Fund, then reported about 30% a year at his own fund without a losing year.
 
-Source page: https://alienspacex.com/druckenmiller.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/druckenmiller.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a professional who traded currencies, bonds and shares with borrowed money and very large positions. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Big, concentrated bets can win big and lose big. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Look ahead. He pictures the world 18 months from now; the present is already in the price.
+
+## One real decision
+
+March 2000. You sold your technology shares in January, and they keep soaring without you. Buy back in? **What he did: Buy back in.** He did, almost exactly at the top. By late April the fund was down 22% for the year, and he resigned.
 
 ## Summary
 
@@ -7073,13 +7153,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/dru
 
 > Turned $5,000 into $200,000 in 1962 and 1963, then founded Investor's Business Daily to teach his method, CAN SLIM.
 
-Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a man who bought fast-growing shares as they broke out to new highs, and sold quickly when they did not work. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Growth shares can fall very fast. A fund built on his newspaper's list lost 51% in 2022. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Study the winners. He studied what the biggest winners had in common before they rose.
+
+## One real decision
+
+1963. Syntex, a drug maker you own, is up about 40% after eight weeks. Take the profit, or hold? **What he did: Hold.** He held. He had once been shaken out of a winner too early, so he made a rule: give the fastest risers at least eight weeks.
 
 ## Summary
 
@@ -7333,13 +7417,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/one
 
 > Made about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
 
-Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a speculator who made and lost several fortunes, much of it with borrowed money and bets against the market. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. He went broke four times. Big, borrowed bets can wipe you out even if you are often right. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Nothing new. Markets repeat because people repeat: hope, fear and greed.
+
+## One real decision
+
+October 1907. Banks are failing, and your bets on falling prices are paying off. J.P. Morgan asks you to stop selling. Stop? **What he did: Stop.** He stopped, and bought as prices recovered. He is reported to have ended the panic worth about $3 million.
 
 ## Summary
 
@@ -7585,13 +7673,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/liv
 
 > Started with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners: the Turtles.
 
-Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a man who traded futures by following price trends, and who taught his rules to beginners. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His own public funds lost nearly half their value in one year.
 
 ## Core idea
 
 Follow the trend. The Turtles bought what broke out above its range and sold what broke below.
+
+## One real decision
+
+1988. The public funds you run have lost nearly half their value in a year. Carry on, or give up? **What he did: Give up.** He gave up managing money for the public. Investors sued, and in 1990 nearly 6,000 of them shared $2.5 million. He came back later, and closed again after losses in 2000.
 
 ## Summary
 
@@ -8027,13 +8119,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/sey
 
 > Bet Richard Dennis that great traders are born, not made, and lost. Then ran a fund with a public record since 1991.
 
-Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/eckhardt.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a mathematician who trades futures with systematic, computer-tested rules. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. Even his fund has had losing years and a fall of 27% from a peak.
 
 ## Core idea
 
 Cut losses, not profits. Amateurs lose on big losses; professionals on small profits.
+
+## One real decision
+
+2006. Your firm manages about $1 billion, and still more investors want in. Take their money? **What he did: Close the door.** He closed the firm to new money, in 2006 and again in 2008.
 
 ## Summary
 
@@ -8275,13 +8371,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/eck
 
 > The first woman in the Market Wizards books: traded options on the floor from 1981 and published setups such as Turtle Soup.
 
-Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a short-term trader who reads chart patterns in futures and stocks. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Short-term trading is costly and fast, and futures can lose more than you put in. Her published setups have no reliable, independently tested win rate.
 
 ## Core idea
 
 Read the patterns. Markets repeat, like themes in music.
+
+## One real decision
+
+1986. A riding accident keeps you away from the trading floor. Give up trading, or try it from an office? **What she did: Try an office.** She tried, and found she preferred it to the floor.
 
 ## Summary
 
@@ -8497,13 +8597,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/ras
 
 > Beat blackjack by counting cards, built the first wearable computer with Claude Shannon, then took the maths to Wall Street.
 
-Source page: https://alienspacex.com/thorp.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/thorp.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a mathematician who beat blackjack with card counting and then ran hedge funds built on mathematics. It is for education, not a trading course, a gambling guide or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Casinos are built so that almost every player loses over time, and they now guard against the methods described here. His fund used hedging and borrowed money that ordinary investors should not copy.
 
 ## Core idea
 
 Find a real edge. He played only when the odds were on his side.
+
+## One real decision
+
+1991. Your client owns a fund that gains a smooth 1% to 2% almost every month. Tell him to keep it? **What he did: Check the trades.** He checked, and many of the trades had never happened. His client pulled out. The fund was Bernie Madoff's, exposed 17 years later.
 
 ## Summary
 
@@ -8720,13 +8824,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/tho
 
 > A former cab driver who started with $3,000 on a credit card, learned from Michael Marcus, and ran Caxton Associates for 28 years.
 
-Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/kovner.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a global macro trader who traded currencies, interest rates and commodities with borrowed money. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures and currencies are traded with leverage and can lose more than you put in. His lessons are mostly about how not to lose too much.
 
 ## Core idea
 
 Imagine other worlds. He pictured how things could change, and believed it could happen.
+
+## One real decision
+
+October 1987. Markets crash, and nothing fits your picture of the world any more. Hold your positions? **What he did: Close them all.** He closed every one of them. When something did not fit his view of the world, he got out.
 
 ## Summary
 
@@ -8934,13 +9042,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kov
 
 > Lost everything several times before Ed Seykota taught him, then reputedly turned $30,000 into $80 million and trained Bruce Kovner.
 
-Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a commodities and currency trader who lost everything several times before he succeeded. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. He borrowed to trade early on and lost it.
 
 ## Core idea
 
 Survive the start. He lost it all, several times, before it worked.
+
+## One real decision
+
+About 1970. Your first bets have paid off. Borrow $20,000 from your mother and bet far more, on corn and wheat? **What he did: Borrow and bet.** He did. One newspaper story turned the market, and $42,000 was gone.
 
 ## Summary
 
@@ -9142,13 +9254,17 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mar
 
 > An 18th-century rice merchant of Sakata, credited with candlestick charts and a perfect record; the record shows sensible rules about crowds, and a lot of legend.
 
-Source page: https://alienspacex.com/homma.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/homma.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about an 18th-century rice speculator whose life is known mostly through legend. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures can lose more than the money put in. Stories of traders who never lose are stories, not records.
 
 ## Core idea
 
 Read the crowd. When everyone is buying on good news, he turned to sell.
+
+## One real decision
+
+1750. The young heir leaves for three years of training, and you run the family business. Speculate in rice with its money? **What he did: Speculate.** He did, so the family story goes. The heir, a careful merchant, came back, took over and broke with his speculating uncle. How much is legend, nobody knows.
 
 ## Summary
 
@@ -9589,11 +9705,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/job
 
 > Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and built one of the world's largest companies.
 
-Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-21
+Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Regret minimisation. At 80, which choice would you regret not trying?
+
+## One real decision
+
+2000. Your company has lost money every year, and now loses $1.41 billion. Critics call it a bubble. Cut back, or keep investing? **What he did: Keep investing.** He kept investing. The first profitable year came in 2003: $35 million.
 
 ## Summary
 
@@ -9842,11 +9962,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/bez
 
 > Started on the Tata Steel shop floor, led the group for 21 years, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
 
-Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Think big. An Indian group can compete with the best in the world.
+
+## One real decision
+
+October 2008. Protests will not stop at the site of your factory for the Nano, a tiny, cheap car. Stay, or move it across the country? **What he did: Move it.** He moved it, from West Bengal to Gujarat. The car sold badly all the same, and in the end it failed.
 
 ## Summary
 
@@ -10002,9 +10126,6 @@ He retired on his 75th birthday in 2012, handing over to Cyrus Mistry. Four year
 
 Nothing on this page is a recommendation to buy, sell or hold any share. Figures are as reported by the press and companies, and are not audited by us.
 
-## In their own words (short quotes)
-
-
 ## Read the originals
 
 Start with the Tata Group's profile of him, then read a report on his 2012 retirement and an account of how he ran global acquisitions with a 'feather touch'.
@@ -10062,11 +10183,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/rat
 
 > A refugee from Hungary who was at Intel from day one, moved it from memory chips to microprocessors, and wrote Only the Paranoid Survive.
 
-Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Face reality. Ask what a new boss would do, then do it yourself.
+
+## One real decision
+
+December 1994. A rare flaw in your new chip upsets customers. Explain that it hardly matters, or replace every chip? **What he did: Replace them.** First Intel explained. Then it replaced every flawed chip on request, at a cost of $475 million.
 
 ## Summary
 
@@ -10317,11 +10442,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/gro
 
 > Lost his first store when the landlord took it back. Then he opened the first Walmart in 1962 and built America's biggest retailer on low prices.
 
-Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Cut the price. Half the profit per item, three times the sales.
+
+## One real decision
+
+1984. You promised to dance the hula on Wall Street if Walmart's profit before tax reached 8%. It does. Do you dance? **What he did: Dance.** He danced on Wall Street, in a grass skirt. Celebrating success was one of his ten rules.
 
 ## Summary
 
@@ -10820,11 +10949,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/wal
 
 > Took over Microsoft in 2014 when it looked like a fading giant, made peace with old rivals, wrote off a failed phone business and bet on the cloud and AI.
 
-Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Hit refresh. Keep what matters; change the rest.
+
+## One real decision
+
+March 2014. You are Microsoft's new chief executive. Put Word and Excel on the iPad, a rival's tablet? **What he did: Put them there.** He did, at his first press event in the job. The work had begun under his predecessor.
 
 ## Summary
 
@@ -11079,11 +11212,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/nad
 
 > Told climbers to stop buying his best seller, built Patagonia almost by accident, and in 2022 gave the company away to fight climate change.
 
-Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Climb clean. Stop selling what does harm, even if it sells best.
+
+## One real decision
+
+1994. Your cotton is grown the usual way, with chemicals. Switch every cotton garment you make to organic, within two years? **What he did: Switch it all.** He did. By 1996 every cotton garment Patagonia made was organic.
 
 ## Summary
 
@@ -11327,11 +11464,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/cho
 
 > Started Infosys in 1981 with ₹10,000 borrowed from his wife, refused to sell it for $1 million, and shared its shares with his staff.
 
-Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/murthy.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Compassionate capitalism. Create wealth first, then share it.
+
+## One real decision
+
+1995. Your biggest client, about a quarter of your sales, demands a price that leaves nothing for your people. Accept? **What he did: Walk away.** Infosys walked away. Then it set up a risk council, so that it would never again lean so much on one client.
 
 ## Summary
 
@@ -11606,11 +11747,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mur
 
 > Posted against his will to a Gujarat creamery in 1949, he stayed to help farmers build Amul and helped India become the world's largest milk producer.
 
-Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Farmers own it. Those who make the milk own the business.
+
+## One real decision
+
+1965. The Prime Minister asks you to build a national dairy board. Run it from the capital? **What he did: Stay in Anand.** He agreed to lead it only if it stayed independent, and in Anand, among the farmers. He chaired it for 33 years.
 
 ## Summary
 
@@ -11865,11 +12010,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/kur
 
 > Founded Kyocera at 27 and ran it as small teams that each knew their own profit. At 78, he rescued Japan Airlines without pay.
 
-Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 People first. A company exists for its employees' happiness.
+
+## One real decision
+
+1961. Eleven young workers hand you a note: guarantee our pay, or we all resign. Let them go? **What he did: Talk to them.** He talked with them for three days and nights, until they stayed. From that came his idea of what a company is for: the well-being of its people.
 
 ## Summary
 
@@ -12118,11 +12267,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/ina
 
 > Left school at nine, refused to sack anyone in the Depression, and gave the company now called Panasonic a 250-year mission.
 
-Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 A mission. Goods as plentiful as tap water.
+
+## One real decision
+
+1964. The partners who sell your products are losing money, and blame you. Your own managers blame them. Who is at fault? **What he did: We are.** After three days of talks at Atami he said it: the fault is ours. He came back from retirement to run sales himself.
 
 ## Summary
 
@@ -12365,11 +12518,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mat
 
 > Toyota rejected his first piston rings, and a bomb and an earthquake wrecked his factories. He still built Honda and the Super Cub, the most-produced motor vehicle ever.
 
-Source page: https://alienspacex.com/hhonda.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/hhonda.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Fail, then reflect. Success is the 1% left after 99% failure.
+
+## One real decision
+
+March 1954. Your scooter sells badly, and the company is close to ruin. Promise to win the world's toughest motorcycle race? **What he did: Promise it.** He did. Honda first raced on the Isle of Man in 1959. In 1961 it took the top five places in two classes.
 
 ## Summary
 
@@ -12613,11 +12770,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/hho
 
 > Turned down an order for 100,000 radios to keep the Sony name, moved his family to New York, and backed the Walkman when colleagues doubted it.
 
-Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Own your name. Sell under your brand, even when it costs you.
+
+## One real decision
+
+January 1958. Your company's name, Tokyo Tsushin Kogyo, is known at home, but foreigners cannot say it. Give it up? **What he did: Give it up.** He did, though few liked it, inside or outside the company. The new name was one that anyone could say: Sony.
 
 ## Summary
 
@@ -12862,11 +13023,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mor
 
 > Put his PayPal money into rockets and electric cars, came within days of losing both in 2008, then landed the first reusable orbital booster.
 
-Source page: https://alienspacex.com/musk.html · Section: the business leaders · Updated 2026-12-21
+Source page: https://alienspacex.com/musk.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 First principles. Price things by their materials, not by habit.
+
+## One real decision
+
+April 2018. The robots on your new car line keep slowing it down. Add more robots, or take some out? **What he did: Take some out.** He took some out and brought in people. So much automation had been his own mistake, he said in public.
 
 ## Summary
 
@@ -13131,11 +13296,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/mus
 
 > Left school at 14 to sell tobacco and fruit, then built the world's largest maker of car glass and gave away billions of yuan in shares.
 
-Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 One thing, done well. Make a piece of glass, and make it better than anyone.
+
+## One real decision
+
+2002. The United States says your windscreens are sold too cheaply, and puts an extra duty on them. Pay, or fight the case? **What he did: Fight it.** Fuyao went to the US courts with its real costs. By 2004 its rate was cut from 11.8% to 0.13%.
 
 ## Summary
 
@@ -13394,11 +13563,15 @@ Text written for this site is CC BY 4.0. Please cite https://alienspacex.com/cao
 
 > Built Celtel across Africa when no bank would lend, banned bribes, sold it for $3.4 billion and set up a prize for leaders who leave office on time.
 
-Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Not a single dollar. Pay no bribes, and make the board guard the rule.
+
+## One real decision
+
+2006. Your customers pay extra the moment they cross from Kenya into Uganda or Tanzania. Drop the roaming charges? **What he did: Drop them.** He dropped them. With One Network, people in three countries paid local rates and received calls free.
 
 ## Summary
 

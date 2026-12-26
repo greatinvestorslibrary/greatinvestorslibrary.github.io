@@ -2,13 +2,17 @@
 
 > The first woman in the Market Wizards books: traded options on the floor from 1981 and published setups such as Turtle Soup.
 
-Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/raschke.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a short-term trader who reads chart patterns in futures and stocks. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Short-term trading is costly and fast, and futures can lose more than you put in. Her published setups have no reliable, independently tested win rate.
 
 ## Core idea
 
 Read the patterns. Markets repeat, like themes in music.
+
+## One real decision
+
+1986. A riding accident keeps you away from the trading floor. Give up trading, or try it from an office? **What she did: Try an office.** She tried, and found she preferred it to the floor.
 
 ## Summary
 

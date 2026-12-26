@@ -2,11 +2,15 @@
 
 > Started on the Tata Steel shop floor, led the group for 21 years, bought Tetley, Corus and Jaguar Land Rover, and kept charities as its main owner.
 
-Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/ratantata.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Think big. An Indian group can compete with the best in the world.
+
+## One real decision
+
+October 2008. Protests will not stop at the site of your factory for the Nano, a tiny, cheap car. Stay, or move it across the country? **What he did: Move it.** He moved it, from West Bengal to Gujarat. The car sold badly all the same, and in the end it failed.
 
 ## Summary
 
@@ -161,9 +165,6 @@ He retired on his 75th birthday in 2012, handing over to Cyrus Mistry. Four year
 **An honest note.** His record has misses as well as hits. He admitted Tata overpaid for Corus, which struggled. The Nano, his personal project, failed, and its first factory in West Bengal was abandoned after protests. His chosen successor, Cyrus Mistry, was removed in 2016 in a bitter fight; India's Supreme Court upheld the removal in 2021. Figures for the group in 1991 differ between sources, and the group's growth was the work of many companies and people. We found no finding of personal dishonesty against him. We include this because the library puts integrity first.
 
 Nothing on this page is a recommendation to buy, sell or hold any share. Figures are as reported by the press and companies, and are not audited by us.
-
-## In their own words (short quotes)
-
 
 ## Read the originals
 

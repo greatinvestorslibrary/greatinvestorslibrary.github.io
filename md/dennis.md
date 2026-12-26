@@ -2,13 +2,17 @@
 
 > Started with $400, built a fortune estimated at $200 million, then bet a friend that trading could be taught and trained 23 beginners: the Turtles.
 
-Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/dennis.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a man who traded futures by following price trends, and who taught his rules to beginners. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. His own public funds lost nearly half their value in one year.
 
 ## Core idea
 
 Follow the trend. The Turtles bought what broke out above its range and sold what broke below.
+
+## One real decision
+
+1988. The public funds you run have lost nearly half their value in a year. Carry on, or give up? **What he did: Give up.** He gave up managing money for the public. Investors sued, and in 1990 nearly 6,000 of them shared $2.5 million. He came back later, and closed again after losses in 2000.
 
 ## Summary
 

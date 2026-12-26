@@ -2,11 +2,15 @@
 
 > Built Celtel across Africa when no bank would lend, banned bribes, sold it for $3.4 billion and set up a prize for leaders who leave office on time.
 
-Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/ibrahim.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Not a single dollar. Pay no bribes, and make the board guard the rule.
+
+## One real decision
+
+2006. Your customers pay extra the moment they cross from Kenya into Uganda or Tanzania. Drop the roaming charges? **What he did: Drop them.** He dropped them. With One Network, people in three countries paid local rates and received calls free.
 
 ## Summary
 

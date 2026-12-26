@@ -2,13 +2,17 @@
 
 > Made about $100 million in the 1929 crash, went broke four times, and left rules traders still quote.
 
-Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/livermore.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a speculator who made and lost several fortunes, much of it with borrowed money and bets against the market. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. He went broke four times. Big, borrowed bets can wipe you out even if you are often right. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Nothing new. Markets repeat because people repeat: hope, fear and greed.
+
+## One real decision
+
+October 1907. Banks are failing, and your bets on falling prices are paying off. J.P. Morgan asks you to stop selling. Stop? **What he did: Stop.** He stopped, and bought as prices recovered. He is reported to have ended the panic worth about $3 million.
 
 ## Summary
 

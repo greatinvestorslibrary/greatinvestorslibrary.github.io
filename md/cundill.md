@@ -2,11 +2,15 @@
 
 > The Indiana Jones of Canadian money: read Graham on a plane in 1973, then hunted the world for shares selling below their liquidation value.
 
-Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/cundill.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Below liquidation value. Buy a dollar of assets for 40 or 50 cents.
+
+## One real decision
+
+The 1970s. An advertising agency's shares have fallen far below their first price of over $20. Its books leave out what its buildings are worth. Buy? **What he did: Buy.** He bought J. Walter Thompson at about $8 a share, on average. A year later he sold above $20.
 
 ## Summary
 

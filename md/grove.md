@@ -2,11 +2,15 @@
 
 > A refugee from Hungary who was at Intel from day one, moved it from memory chips to microprocessors, and wrote Only the Paranoid Survive.
 
-Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/grove.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Face reality. Ask what a new boss would do, then do it yourself.
+
+## One real decision
+
+December 1994. A rare flaw in your new chip upsets customers. Explain that it hardly matters, or replace every chip? **What he did: Replace them.** First Intel explained. Then it replaced every flawed chip on request, at a cost of $475 million.
 
 ## Summary
 

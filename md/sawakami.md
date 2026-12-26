@@ -2,11 +2,15 @@
 
 > Founded Japan's first independent fund company in 1999 and kept preaching patience for decades, when few in Japan would listen.
 
-Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-12-02
+Source page: https://alienspacex.com/sawakami.html · Section: Japan · Updated 2026-12-26
 
 ## Core idea
 
 Investing, not money-rolling. Buying and selling on price moves is not investing.
+
+## One real decision
+
+1999. You start a fund for ordinary savers. Let brokers sell it for a commission? **What he did: Sell it direct.** He sold it direct, with no sales fee and no salesmen. By 2016 it had more than 118,000 customers.
 
 ## Summary
 

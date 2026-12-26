@@ -2,11 +2,15 @@
 
 > From shoeshine boy in São Paulo to Brazil's biggest individual investor, built one dividend share at a time.
 
-Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/barsi.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 A private pension. Build your own retirement out of dividend-paying shares.
+
+## One real decision
+
+The early 1970s. You fear the state pension will fail you. Build your own, buying about 1,000 shares of a power company every month? **What he did: Every month.** He did. Month after month he bought CESP, São Paulo's power company, on the way to 100,000 shares.
 
 ## Summary
 

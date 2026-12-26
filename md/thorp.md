@@ -2,13 +2,17 @@
 
 > Beat blackjack by counting cards, built the first wearable computer with Claude Shannon, then took the maths to Wall Street.
 
-Source page: https://alienspacex.com/thorp.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/thorp.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a mathematician who beat blackjack with card counting and then ran hedge funds built on mathematics. It is for education, not a trading course, a gambling guide or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Casinos are built so that almost every player loses over time, and they now guard against the methods described here. His fund used hedging and borrowed money that ordinary investors should not copy.
 
 ## Core idea
 
 Find a real edge. He played only when the odds were on his side.
+
+## One real decision
+
+1991. Your client owns a fund that gains a smooth 1% to 2% almost every month. Tell him to keep it? **What he did: Check the trades.** He checked, and many of the trades had never happened. His client pulled out. The fund was Bernie Madoff's, exposed 17 years later.
 
 ## Summary
 

@@ -2,13 +2,17 @@
 
 > Lost everything several times before Ed Seykota taught him, then reputedly turned $30,000 into $80 million and trained Bruce Kovner.
 
-Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-12-11
+Source page: https://alienspacex.com/marcus.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a commodities and currency trader who lost everything several times before he succeeded. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Futures are traded with borrowed money and can lose more than you put in. He borrowed to trade early on and lost it.
 
 ## Core idea
 
 Survive the start. He lost it all, several times, before it worked.
+
+## One real decision
+
+About 1970. Your first bets have paid off. Borrow $20,000 from your mother and bet far more, on corn and wheat? **What he did: Borrow and bet.** He did. One newspaper story turned the market, and $42,000 was gone.
 
 ## Summary
 

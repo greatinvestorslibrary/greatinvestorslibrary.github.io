@@ -1,7 +1,7 @@
 {
  "site": "The Alien's Guide to Earth",
  "url": "https://alienspacex.com",
- "updated": "2026-12-21",
+ "updated": "2026-12-26",
  "license": "CC BY 4.0 for text written for this site",
  "disclaimer": "Education only; not investment advice.",
  "people": [
@@ -576,7 +576,7 @@
    "core_idea": "Scuttlebutt. Learn about a company from its customers, suppliers, rivals and former staff.",
    "page": "https://alienspacex.com/fisher.html",
    "markdown": "https://alienspacex.com/md/fisher.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Scuttlebutt",
@@ -1049,7 +1049,7 @@
    "core_idea": "Price first. Price, compared with value, is what matters most.",
    "page": "https://alienspacex.com/schloss.html",
    "markdown": "https://alienspacex.com/md/schloss.md",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Price comes first",
@@ -1142,7 +1142,7 @@
    "core_idea": "Think for yourself. Be wary of what everyone believes, and don't ignore unpopular companies.",
    "page": "https://alienspacex.com/simpson.html",
    "markdown": "https://alienspacex.com/md/simpson.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Think for yourself",
@@ -1570,7 +1570,7 @@
    "core_idea": "A share is part of a business. Returns come from the business growing in value, not from guessing prices.",
    "page": "https://alienspacex.com/lilu.html",
    "markdown": "https://alienspacex.com/md/lilu.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A share is a piece of a business",
@@ -1663,7 +1663,7 @@
    "core_idea": "Buying a stock is buying the company. A company is worth the cash it will produce in future, discounted. Full stop.",
    "page": "https://alienspacex.com/duan.html",
    "markdown": "https://alienspacex.com/md/duan.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Buying a stock is buying the company",
@@ -1760,7 +1760,7 @@
    "core_idea": "Cheapness is the hard truth. Even an ordinary company can pay well if bought cheaply enough.",
    "page": "https://alienspacex.com/qiu.html",
    "markdown": "https://alienspacex.com/md/qiu.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Three questions",
@@ -2055,7 +2055,7 @@
    "core_idea": "Study the mind. Investor behaviour matters as much as the balance sheet.",
    "page": "https://alienspacex.com/parikh.html",
    "markdown": "https://alienspacex.com/md/parikh.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "From toothpaste tubes to shares",
@@ -2358,7 +2358,7 @@
    "core_idea": "Investing, not speculating. Owning a company to support it is not the same as betting on its price.",
    "page": "https://alienspacex.com/takeda.html",
    "markdown": "https://alienspacex.com/md/takeda.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "The biscuit maker",
@@ -2451,7 +2451,7 @@
    "core_idea": "Investing, not money-rolling. Buying and selling on price moves is not investing.",
    "page": "https://alienspacex.com/sawakami.html",
    "markdown": "https://alienspacex.com/md/sawakami.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "The outsider from Pictet",
@@ -2548,7 +2548,7 @@
    "core_idea": "Value first. Buy below what a business is worth, as Graham and Buffett taught.",
    "page": "https://alienspacex.com/watsa.html",
    "markdown": "https://alienspacex.com/md/watsa.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Eight dollars and a degree",
@@ -2657,7 +2657,7 @@
    "core_idea": "Self-taught. Read the masters, then think for yourself.",
    "page": "https://alienspacex.com/parames.html",
    "markdown": "https://alienspacex.com/md/parames.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "An uninspired start",
@@ -2762,7 +2762,7 @@
    "core_idea": "Money + psychology. Prices follow the supply of money and the mood of the crowd.",
    "page": "https://alienspacex.com/kostolany.html",
    "markdown": "https://alienspacex.com/md/kostolany.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "From Budapest to the Paris bourse",
@@ -2859,7 +2859,7 @@
    "core_idea": "Below liquidation value. Buy a dollar of assets for 40 or 50 cents.",
    "page": "https://alienspacex.com/cundill.html",
    "markdown": "https://alienspacex.com/md/cundill.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A $500 lesson",
@@ -2956,7 +2956,7 @@
    "core_idea": "A private pension. Build your own retirement out of dividend-paying shares.",
    "page": "https://alienspacex.com/barsi.html",
    "markdown": "https://alienspacex.com/md/barsi.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A tenement childhood",
@@ -3045,7 +3045,7 @@
    "core_idea": "Be contrarian. Look where others will not: cheap, neglected, unloved.",
    "page": "https://alienspacex.com/gray.html",
    "markdown": "https://alienspacex.com/md/gray.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Butterworth to Harvard",
@@ -3142,7 +3142,7 @@
    "core_idea": "Do the legwork. Visit companies; spend little time in the office.",
    "page": "https://alienspacex.com/cheah.html",
    "markdown": "https://alienspacex.com/md/cheah.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Pineapples in Penang",
@@ -3251,7 +3251,7 @@
    "core_idea": "Read the rules. He held the board to the company's own charter: accounts, and the right to take money out.",
    "page": "https://alienspacex.com/lemaire.html",
    "markdown": "https://alienspacex.com/md/lemaire.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "The biggest investor",
@@ -3376,7 +3376,7 @@
    "core_idea": "Defence first. He protects what he has first; profits follow.",
    "page": "https://alienspacex.com/ptj.html",
    "markdown": "https://alienspacex.com/md/ptj.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "From Memphis to the cotton pit",
@@ -3533,7 +3533,7 @@
    "core_idea": "Study the winners. He studies what the biggest winners looked like before they ran.",
    "page": "https://alienspacex.com/minervini.html",
    "markdown": "https://alienspacex.com/md/minervini.md",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A musician who lost it all",
@@ -3690,7 +3690,7 @@
    "core_idea": "Look ahead. He pictures the world 18 months from now; the present is already in the price.",
    "page": "https://alienspacex.com/druckenmiller.html",
    "markdown": "https://alienspacex.com/md/druckenmiller.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "From a PhD to a bank in Pittsburgh",
@@ -3879,7 +3879,7 @@
    "core_idea": "Study the winners. He studied what the biggest winners had in common before they rose.",
    "page": "https://alienspacex.com/oneil.html",
    "markdown": "https://alienspacex.com/md/oneil.md",
-   "updated": "2026-12-03",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A Depression childhood, then a broker's desk",
@@ -4052,7 +4052,7 @@
    "core_idea": "Nothing new. Markets repeat because people repeat: hope, fear and greed.",
    "page": "https://alienspacex.com/livermore.html",
    "markdown": "https://alienspacex.com/md/livermore.md",
-   "updated": "2026-12-03",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "The quotation-board boy",
@@ -4209,7 +4209,7 @@
    "core_idea": "Follow the trend. The Turtles bought what broke out above its range and sold what broke below.",
    "page": "https://alienspacex.com/dennis.html",
    "markdown": "https://alienspacex.com/md/dennis.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A runner at 17",
@@ -4463,7 +4463,7 @@
    "core_idea": "Cut losses, not profits. Amateurs lose on big losses; professionals on small profits.",
    "page": "https://alienspacex.com/eckhardt.html",
    "markdown": "https://alienspacex.com/md/eckhardt.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A mathematician on the trading floor",
@@ -4588,7 +4588,7 @@
    "core_idea": "Read the patterns. Markets repeat, like themes in music.",
    "page": "https://alienspacex.com/raschke.html",
    "markdown": "https://alienspacex.com/md/raschke.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Charts at her father's table",
@@ -4729,7 +4729,7 @@
    "core_idea": "Find a real edge. He played only when the odds were on his side.",
    "page": "https://alienspacex.com/thorp.html",
    "markdown": "https://alienspacex.com/md/thorp.md",
-   "updated": "2026-12-03",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A boy who tested everything",
@@ -4898,7 +4898,7 @@
    "core_idea": "Imagine other worlds. He pictured how things could change, and believed it could happen.",
    "page": "https://alienspacex.com/kovner.html",
    "markdown": "https://alienspacex.com/md/kovner.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "From politics to markets",
@@ -5015,7 +5015,7 @@
    "core_idea": "Survive the start. He lost it all, several times, before it worked.",
    "page": "https://alienspacex.com/marcus.html",
    "markdown": "https://alienspacex.com/md/marcus.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A judge's son from Providence",
@@ -5108,7 +5108,7 @@
    "core_idea": "Read the crowd. When everyone is buying on good news, he turned to sell.",
    "page": "https://alienspacex.com/homma.html",
    "markdown": "https://alienspacex.com/md/homma.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "When rice was money",
@@ -5382,7 +5382,7 @@
    "core_idea": "Regret minimisation. At 80, which choice would you regret not trying?",
    "page": "https://alienspacex.com/bezos.html",
    "markdown": "https://alienspacex.com/md/bezos.md",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Princeton, then Wall Street",
@@ -5527,7 +5527,7 @@
    "core_idea": "Think big. An Indian group can compete with the best in the world.",
    "page": "https://alienspacex.com/ratantata.html",
    "markdown": "https://alienspacex.com/md/ratantata.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "An architect on the shop floor",
@@ -5672,7 +5672,7 @@
    "core_idea": "Face reality. Ask what a new boss would do, then do it yourself.",
    "page": "https://alienspacex.com/grove.html",
    "markdown": "https://alienspacex.com/md/grove.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A childhood in hiding",
@@ -5849,7 +5849,7 @@
    "core_idea": "Cut the price. Half the profit per item, three times the sales.",
    "page": "https://alienspacex.com/walton.html",
    "markdown": "https://alienspacex.com/md/walton.md",
-   "updated": "2026-12-03",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "An Oklahoma farm boy",
@@ -6159,7 +6159,7 @@
    "core_idea": "Hit refresh. Keep what matters; change the rest.",
    "page": "https://alienspacex.com/nadella.html",
    "markdown": "https://alienspacex.com/md/nadella.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "From India to Wisconsin",
@@ -6356,7 +6356,7 @@
    "core_idea": "Climb clean. Stop selling what does harm, even if it sells best.",
    "page": "https://alienspacex.com/chouinard.html",
    "markdown": "https://alienspacex.com/md/chouinard.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A French-Canadian boy",
@@ -6537,7 +6537,7 @@
    "core_idea": "Compassionate capitalism. Create wealth first, then share it.",
    "page": "https://alienspacex.com/murthy.html",
    "markdown": "https://alienspacex.com/md/murthy.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "An engineer from Mysore",
@@ -6754,7 +6754,7 @@
    "core_idea": "Farmers own it. Those who make the milk own the business.",
    "page": "https://alienspacex.com/kurien.html",
    "markdown": "https://alienspacex.com/md/kurien.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Sent where he did not want to go",
@@ -6955,7 +6955,7 @@
    "core_idea": "People first. A company exists for its employees' happiness.",
    "page": "https://alienspacex.com/inamori.html",
    "markdown": "https://alienspacex.com/md/inamori.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A boy who kept failing",
@@ -7156,7 +7156,7 @@
    "core_idea": "A mission. Goods as plentiful as tap water.",
    "page": "https://alienspacex.com/matsushita.html",
    "markdown": "https://alienspacex.com/md/matsushita.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "Apprentice at nine",
@@ -7357,7 +7357,7 @@
    "core_idea": "Fail, then reflect. Success is the 1% left after 99% failure.",
    "page": "https://alienspacex.com/hhonda.html",
    "markdown": "https://alienspacex.com/md/hhonda.md",
-   "updated": "2026-12-02",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "The boy who chased a car",
@@ -7538,7 +7538,7 @@
    "core_idea": "Own your name. Sell under your brand, even when it costs you.",
    "page": "https://alienspacex.com/morita.html",
    "markdown": "https://alienspacex.com/md/morita.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "The heir who chose physics",
@@ -7719,7 +7719,7 @@
    "core_idea": "First principles. Price things by their materials, not by habit.",
    "page": "https://alienspacex.com/musk.html",
    "markdown": "https://alienspacex.com/md/musk.md",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "The boy who sold a game at 12",
@@ -7948,7 +7948,7 @@
    "core_idea": "One thing, done well. Make a piece of glass, and make it better than anyone.",
    "page": "https://alienspacex.com/cao.html",
    "markdown": "https://alienspacex.com/md/cao.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A rich family made poor",
@@ -8161,7 +8161,7 @@
    "core_idea": "Not a single dollar. Pay no bribes, and make the board guard the rule.",
    "page": "https://alienspacex.com/ibrahim.html",
    "markdown": "https://alienspacex.com/md/ibrahim.md",
-   "updated": "2026-12-11",
+   "updated": "2026-12-26",
    "big_ideas": [
     {
      "title": "A Nubian boy who loved science",

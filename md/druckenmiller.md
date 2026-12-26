@@ -2,13 +2,17 @@
 
 > Came up with the 1992 bet against the pound at Soros's Quantum Fund, then reported about 30% a year at his own fund without a losing year.
 
-Source page: https://alienspacex.com/druckenmiller.html · Section: the traders · Updated 2026-12-02
+Source page: https://alienspacex.com/druckenmiller.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a professional who traded currencies, bonds and shares with borrowed money and very large positions. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Big, concentrated bets can win big and lose big. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Look ahead. He pictures the world 18 months from now; the present is already in the price.
+
+## One real decision
+
+March 2000. You sold your technology shares in January, and they keep soaring without you. Buy back in? **What he did: Buy back in.** He did, almost exactly at the top. By late April the fund was down 22% for the year, and he resigned.
 
 ## Summary
 

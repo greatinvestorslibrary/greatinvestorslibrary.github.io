@@ -2,11 +2,15 @@
 
 > Three questions run his whole method: why is it cheap, why is it good, why buy now? He built Gaoyi past ¥100 billion on them.
 
-Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-11
+Source page: https://alienspacex.com/qiu.html · Section: China · Updated 2026-12-26
 
 ## Core idea
 
 Cheapness is the hard truth. Even an ordinary company can pay well if bought cheaply enough.
+
+## One real decision
+
+2020 to 2021. Investors in China crowd into the same few favourite shares, at very high prices. Join them? **What he did: Stay out.** He stayed out. From early 2021 those shares fell about 40%.
 
 ## Summary
 

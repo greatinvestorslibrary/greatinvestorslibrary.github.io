@@ -2,11 +2,15 @@
 
 > Toyota rejected his first piston rings, and a bomb and an earthquake wrecked his factories. He still built Honda and the Super Cub, the most-produced motor vehicle ever.
 
-Source page: https://alienspacex.com/hhonda.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/hhonda.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Fail, then reflect. Success is the 1% left after 99% failure.
+
+## One real decision
+
+March 1954. Your scooter sells badly, and the company is close to ruin. Promise to win the world's toughest motorcycle race? **What he did: Promise it.** He did. Honda first raced on the Isle of Man in 1959. In 1961 it took the top five places in two classes.
 
 ## Summary
 

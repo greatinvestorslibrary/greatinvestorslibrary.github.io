@@ -2,11 +2,15 @@
 
 > India's pioneer of behavioural finance: told clients to sell tech shares in 1999, then launched a fund with one scheme and his own money in it.
 
-Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-02
+Source page: https://alienspacex.com/parikh.html · Section: India · Updated 2026-12-26
 
 ## Core idea
 
 Study the mind. Investor behaviour matters as much as the balance sheet.
+
+## One real decision
+
+2014. You run a mutual fund, and your firm also earns money as a broker. Keep the broking business? **What he did: Close it.** He closed it and gave back the licence. He wanted nothing to pull his firm away from the fund's investors.
 
 ## Summary
 

@@ -2,11 +2,15 @@
 
 > Lost his first store when the landlord took it back. Then he opened the first Walmart in 1962 and built America's biggest retailer on low prices.
 
-Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-03
+Source page: https://alienspacex.com/walton.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Cut the price. Half the profit per item, three times the sales.
+
+## One real decision
+
+1984. You promised to dance the hula on Wall Street if Walmart's profit before tax reached 8%. It does. Do you dance? **What he did: Dance.** He danced on Wall Street, in a grass skirt. Celebrating success was one of his ten rules.
 
 ## Summary
 

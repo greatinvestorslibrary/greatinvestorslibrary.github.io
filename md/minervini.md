@@ -2,13 +2,17 @@
 
 > Went broke in the 1980s, then studied history's biggest winning stocks and won the U.S. Investing Championship twice, in 1997 and 2021.
 
-Source page: https://alienspacex.com/minervini.html · Section: the traders · Updated 2026-12-21
+Source page: https://alienspacex.com/minervini.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a professional trader who buys and sells fast-moving shares, often in large positions, and sells quickly when they fall. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Contest wins are single years. Past results, his or anyone's, do not predict future ones. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Study the winners. He studies what the biggest winners looked like before they ran.
+
+## One real decision
+
+1983. The first share you ever buy makes a quick profit. Go straight on, or study first? **What he did: Go straight on.** He went straight on, and lost money for almost six years, until his capital was gone. He says he made every mistake possible.
 
 ## Summary
 

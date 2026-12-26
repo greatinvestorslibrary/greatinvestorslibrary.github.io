@@ -2,11 +2,15 @@
 
 > Put his PayPal money into rockets and electric cars, came within days of losing both in 2008, then landed the first reusable orbital booster.
 
-Source page: https://alienspacex.com/musk.html · Section: the business leaders · Updated 2026-12-21
+Source page: https://alienspacex.com/musk.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 First principles. Price things by their materials, not by habit.
+
+## One real decision
+
+April 2018. The robots on your new car line keep slowing it down. Add more robots, or take some out? **What he did: Take some out.** He took some out and brought in people. So much automation had been his own mistake, he said in public.
 
 ## Summary
 

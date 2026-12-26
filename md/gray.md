@@ -2,11 +2,15 @@
 
 > Built South Africa's biggest private fund firm and Orbis, then gave his control to charity. Earlier, his Fidelity fund rose 10% in the 1962 crash.
 
-Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-11
+Source page: https://alienspacex.com/gray.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Be contrarian. Look where others will not: cheap, neglected, unloved.
+
+## One real decision
+
+1989. Your firm in Cape Town is a success. Stay at its head, or move to London and start again, investing worldwide? **What he did: Start again.** He moved to London and started Orbis from scratch. The Cape Town firm grew on, run by others.
 
 ## Summary
 

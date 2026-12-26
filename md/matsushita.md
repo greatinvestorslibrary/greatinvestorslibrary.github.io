@@ -2,11 +2,15 @@
 
 > Left school at nine, refused to sack anyone in the Depression, and gave the company now called Panasonic a 250-year mission.
 
-Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/matsushita.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 A mission. Goods as plentiful as tap water.
+
+## One real decision
+
+1964. The partners who sell your products are losing money, and blame you. Your own managers blame them. Who is at fault? **What he did: We are.** After three days of talks at Atami he said it: the fault is ours. He came back from retirement to run sales himself.
 
 ## Summary
 

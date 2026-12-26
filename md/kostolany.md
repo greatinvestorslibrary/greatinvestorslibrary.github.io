@@ -2,11 +2,15 @@
 
 > Rich twice, broke in between: the speculator who taught Germany how crowds move markets.
 
-Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/kostolany.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Money + psychology. Prices follow the supply of money and the mood of the crowd.
+
+## One real decision
+
+After 1945. Germany lies in ruins, and its old bonds, which it no longer pays, cost about 250 francs each in Paris. Buy them? **What he did: Buy them.** He bought, betting that Germany would want its good name back. After the debt agreement of 1953 he sold at about 35,000 francs each.
 
 ## Summary
 

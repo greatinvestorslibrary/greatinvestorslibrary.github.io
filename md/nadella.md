@@ -2,11 +2,15 @@
 
 > Took over Microsoft in 2014 when it looked like a fading giant, made peace with old rivals, wrote off a failed phone business and bet on the cloud and AI.
 
-Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/nadella.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Hit refresh. Keep what matters; change the rest.
+
+## One real decision
+
+March 2014. You are Microsoft's new chief executive. Put Word and Excel on the iPad, a rival's tablet? **What he did: Put them there.** He did, at his first press event in the job. The work had begun under his predecessor.
 
 ## Summary
 

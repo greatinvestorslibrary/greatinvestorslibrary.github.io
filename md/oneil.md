@@ -2,13 +2,17 @@
 
 > Turned $5,000 into $200,000 in 1962 and 1963, then founded Investor's Business Daily to teach his method, CAN SLIM.
 
-Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-03
+Source page: https://alienspacex.com/oneil.html · Section: the traders · Updated 2026-12-26
 
 **For adults (18+). Trading is risky.** This page is about a man who bought fast-growing shares as they broke out to new highs, and sold quickly when they did not work. It is for education, not a trading course or a recommendation. Most individuals who trade lose money. In India, SEBI found that 93% of individual equity F&O traders lost money between FY22 and FY24. Growth shares can fall very fast. A fund built on his newspaper's list lost 51% in 2022. Never trade with money you cannot afford to lose.
 
 ## Core idea
 
 Study the winners. He studied what the biggest winners had in common before they rose.
+
+## One real decision
+
+1963. Syntex, a drug maker you own, is up about 40% after eight weeks. Take the profit, or hold? **What he did: Hold.** He held. He had once been shaken out of a winner too early, so he made a rule: give the fastest risers at least eight weeks.
 
 ## Summary
 

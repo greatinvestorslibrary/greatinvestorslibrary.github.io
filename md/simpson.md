@@ -2,11 +2,15 @@
 
 > Picked shares for GEICO for 31 years, owned about ten at a time, and for years was the only person besides Buffett investing for Berkshire.
 
-Source page: https://alienspacex.com/simpson.html · Section: the United States · Updated 2026-12-11
+Source page: https://alienspacex.com/simpson.html · Section: the United States · Updated 2026-12-26
 
 ## Core idea
 
 Think for yourself. Be wary of what everyone believes, and don't ignore unpopular companies.
+
+## One real decision
+
+The 1980s. AT&T has been broken up into regional phone companies. Put about 40% of your share money into three of them? **What he did: Put it in.** He did. He owned few companies, so when one passed his tests he bought a lot of it.
 
 ## Summary
 

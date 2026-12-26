@@ -2,11 +2,15 @@
 
 > Told climbers to stop buying his best seller, built Patagonia almost by accident, and in 2022 gave the company away to fight climate change.
 
-Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/chouinard.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Climb clean. Stop selling what does harm, even if it sells best.
+
+## One real decision
+
+1994. Your cotton is grown the usual way, with chemicals. Switch every cotton garment you make to organic, within two years? **What he did: Switch it all.** He did. By 1996 every cotton garment Patagonia made was organic.
 
 ## Summary
 

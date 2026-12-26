@@ -2,11 +2,15 @@
 
 > Left school at 14 to sell tobacco and fruit, then built the world's largest maker of car glass and gave away billions of yuan in shares.
 
-Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/cao.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 One thing, done well. Make a piece of glass, and make it better than anyone.
+
+## One real decision
+
+2002. The United States says your windscreens are sold too cheaply, and puts an extra duty on them. Pay, or fight the case? **What he did: Fight it.** Fuyao went to the US courts with its real costs. By 2004 its rate was cut from 11.8% to 0.13%.
 
 ## Summary
 

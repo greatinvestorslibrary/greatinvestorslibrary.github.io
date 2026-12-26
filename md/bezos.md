@@ -2,11 +2,15 @@
 
 > Left Wall Street at 30 to sell books online, wrote to Amazon's owners every year about the long term, and built one of the world's largest companies.
 
-Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-21
+Source page: https://alienspacex.com/bezos.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Regret minimisation. At 80, which choice would you regret not trying?
+
+## One real decision
+
+2000. Your company has lost money every year, and now loses $1.41 billion. Critics call it a bubble. Cut back, or keep investing? **What he did: Keep investing.** He kept investing. The first profitable year came in 2003: $35 million.
 
 ## Summary
 

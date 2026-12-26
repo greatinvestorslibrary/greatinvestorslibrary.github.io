@@ -2,11 +2,15 @@
 
 > Asia's Warren Buffett: sold pineapples as a boy in Penang, spent 17 years as a journalist, then built Value Partners from under US$5 million.
 
-Source page: https://alienspacex.com/cheah.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/cheah.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Do the legwork. Visit companies; spend little time in the office.
+
+## One real decision
+
+2008. BYD is a large holding of yours. Warren Buffett invests in it, and the crowd rushes in after him. Sell? **What he did: Sell.** He sold, for a large profit. He buys when people sell, he says, and sells when they buy.
 
 ## Summary
 

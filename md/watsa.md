@@ -2,11 +2,15 @@
 
 > Called Canada's Warren Buffett: arrived from Hyderabad with almost no money and grew Fairfax's book value about 18.7% a year for 40 years.
 
-Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-11
+Source page: https://alienspacex.com/watsa.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Value first. Buy below what a business is worth, as Graham and Buffett taught.
+
+## One real decision
+
+2006. For three years you have paid for cover against a credit crisis. No crisis came, and your share price has halved. Keep paying? **What he did: Keep paying.** He kept paying. When the crisis broke in 2008, the cover had earned about $2.1 billion.
 
 ## Summary
 

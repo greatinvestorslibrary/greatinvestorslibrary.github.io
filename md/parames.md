@@ -2,11 +2,15 @@
 
 > Taught himself from Peter Lynch and Buffett's letters, then beat Spain's market for 21 years and kept going through his worst ones.
 
-Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-02
+Source page: https://alienspacex.com/parames.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Self-taught. Read the masters, then think for yourself.
+
+## One real decision
+
+2014. Your fund has beaten the market over 21 years, but you disagree with the owners of the firm. Leave? **What he did: Leave.** He left, waited two years, and started his own firm, Cobas, in 2017. Its first years were painful.
 
 ## Summary
 

@@ -2,11 +2,15 @@
 
 > The only outside manager Charlie Munger said he ever invested with: Li Lu reached America in 1989 with little money and less English.
 
-Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-11
+Source page: https://alienspacex.com/lilu.html · Section: China · Updated 2026-12-26
 
 ## Core idea
 
 A share is part of a business. Returns come from the business growing in value, not from guessing prices.
+
+## One real decision
+
+2004. Your fund also bets on shares to fall, as many hedge funds do. Keep doing that? **What he did: Stop it.** He stopped. A bet on a fall can earn 100% at most, but its loss has no limit. He calls it one of his worst mistakes.
 
 ## Summary
 

@@ -2,11 +2,15 @@
 
 > Founded Kyocera at 27 and ran it as small teams that each knew their own profit. At 78, he rescued Japan Airlines without pay.
 
-Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/inamori.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 People first. A company exists for its employees' happiness.
+
+## One real decision
+
+1961. Eleven young workers hand you a note: guarantee our pay, or we all resign. Let them go? **What he did: Talk to them.** He talked with them for three days and nights, until they stayed. From that came his idea of what a company is for: the well-being of its people.
 
 ## Summary
 

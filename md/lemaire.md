@@ -2,11 +2,15 @@
 
 > The VOC's biggest early investor, who in 1609 wrote the first known shareholder complaint, bet against its shares, and lost the bet.
 
-Source page: https://alienspacex.com/lemaire.html · Section: the wider world · Updated 2026-12-11
+Source page: https://alienspacex.com/lemaire.html · Section: the wider world · Updated 2026-12-26
 
 ## Core idea
 
 Read the rules. He held the board to the company's own charter: accounts, and the right to take money out.
+
+## One real decision
+
+1614. One company holds the only Dutch right to both known sea routes to Asia. Start your own, and look for a third? **What he did: Look for it.** He did. In January 1616 his ships, with his son on board, rounded a cape they named after the town of Hoorn: Cape Horn.
 
 ## Summary
 

@@ -2,11 +2,15 @@
 
 > Posted against his will to a Gujarat creamery in 1949, he stayed to help farmers build Amul and helped India become the world's largest milk producer.
 
-Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-02
+Source page: https://alienspacex.com/kurien.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Farmers own it. Those who make the milk own the business.
+
+## One real decision
+
+1965. The Prime Minister asks you to build a national dairy board. Run it from the capital? **What he did: Stay in Anand.** He agreed to lead it only if it stayed independent, and in Anand, among the farmers. He chaired it for 33 years.
 
 ## Summary
 

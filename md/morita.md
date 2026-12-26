@@ -2,11 +2,15 @@
 
 > Turned down an order for 100,000 radios to keep the Sony name, moved his family to New York, and backed the Walkman when colleagues doubted it.
 
-Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-11
+Source page: https://alienspacex.com/morita.html · Section: the business leaders · Updated 2026-12-26
 
 ## Core idea
 
 Own your name. Sell under your brand, even when it costs you.
+
+## One real decision
+
+January 1958. Your company's name, Tokyo Tsushin Kogyo, is known at home, but foreigners cannot say it. Give it up? **What he did: Give it up.** He did, though few liked it, inside or outside the company. The new name was one that anyone could say: Sony.
 
 ## Summary
 
