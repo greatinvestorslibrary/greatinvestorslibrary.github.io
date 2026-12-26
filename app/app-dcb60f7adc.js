@@ -1907,7 +1907,7 @@ function ldGridInner(B){ const on=V4.ld.grid;
   if(!on) return `<div class="ldtangle">${B.before.map((t,i)=>`<span class="ldchip" style="transform:rotate(${((i*37)%9)-4}deg)">${esc(t)}</span>`).join("")}</div>
     <p class="small">Dozens of models, and no simple answer to which one to buy.</p><div class="bwnav"><span></span><button type="button" class="btn" data-ldgrid="1">Apply his rule ›</button></div>`;
   const cell=(a,c)=>{ const x=B.after.find(r=>r[0]===a&&r[1]===c); return `<td><b>${esc(x?x[2]:"")}</b></td>`; };
-  return `<div class="tw"><table class="t ldgrid"><thead><tr><th scope="col"></th><th scope="col">Consumer</th><th scope="col">Pro</th></tr></thead><tbody>
+  return `<div class="tw"><table class="t ldgrid"><thead><tr><th scope="col"><span class="vh">Where</span></th><th scope="col">Consumer</th><th scope="col">Pro</th></tr></thead><tbody>
     <tr><th scope="row">Desktop</th>${cell("Consumer","Desktop")}${cell("Pro","Desktop")}</tr><tr><th scope="row">Portable</th>${cell("Consumer","Portable")}${cell("Pro","Portable")}</tr></tbody></table></div>
     <div class="tstats trtiles"><div class="stat"><b>15 → 4</b><span>computer platforms, as The Register reported</span></div><div class="stat"><b>About 70%</b><span>of Apple's products cut</span></div></div>
     <div class="bwnav"><button type="button" data-ldgrid="0">‹ Show the tangle</button><span></span></div>`; }
@@ -1962,7 +1962,7 @@ function kcInner(B){ const k=Math.min(V4.kc.tab[B.id]||0,B.sets.length-1), S=B.s
     <p class="small kcout" aria-live="polite">${kcOut(B,k)}</p>${S.note?`<p class="note">${esc(S.note)}</p>`:""}`; }
 function kchartHTML(p,B){ return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3>${B.text?`<p>${esc(B.text)}</p>`:""}<div id="kcBox-${esc(B.id)}" class="kcbox">${kcInner(B)}</div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
 function ftableHTML(p,B){ const N=B.cols.length;
-  const head=`<tr><th scope="col">${esc(B.corner||"")}</th>${B.cols.map(c=>`<th scope="col">${esc(c)}</th>`).join("")}</tr>`;
+  const head=`<tr><th scope="col">${B.corner?esc(B.corner):`<span class="vh">Line</span>`}</th>${B.cols.map(c=>`<th scope="col">${esc(c)}</th>`).join("")}</tr>`;
   const body=B.rows.map(r=>r.sec?`<tr class="ftsec"><th colspan="${N+1}" scope="colgroup">${esc(r.sec)}</th></tr>`:`<tr><th scope="row">${esc(r.l)}</th>${r.v.map(v=>`<td>${kcFmt(v,r.f)}</td>`).join("")}</tr>`).join("");
   return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3>${B.text?`<p>${esc(B.text)}</p>`:""}<div class="ftw" tabindex="0" role="region" aria-label="${esc(B.title)}, slides sideways"><table class="ft${B.narrow?" ftn":""}"><thead>${head}</thead><tbody>${body}</tbody></table></div>${B.note?`<p class="note">${esc(B.note)}</p>`:""}`; }
 function artHTML(p,B){ return `<h3${B.id?` id="${B.id}"`:""}>${esc(B.title)}</h3><figure class="dg wart">${B.svg}<figcaption>${esc(B.cap||"")}</figcaption></figure>`; }
@@ -2670,7 +2670,7 @@ function spSmith(p){ const Q=p.quality;
   const rows=Q.rows.map(r=>`<tr><th scope="row">${esc(r[0])}</th><td><b>${r[2]}${r[5]}</b></td><td>${r[3]}${r[5]}</td><td>${r[4]}${r[5]}</td></tr>`).join("");
   const tool=Q.rows.map(r=>`<div class="qcrow"><label for="qc-${r[1]}">${esc(r[0].replace(" (median)",""))}${r[5]==="x"?" (times)":" (%)"}</label><input id="qc-${r[1]}" type="number" inputmode="decimal" step="any" value="${esc(V4.qc[r[1]]??"")}" placeholder="e.g. ${r[3]}"><span id="qco-${r[1]}">${qcMark(r, V4.qc[r[1]])}</span></div>`).join("");
   return `<p>Every January he publishes the same few numbers for the companies he owns, beside the market's. These are the ${Q.year} figures.</p>
-  <div class="tw"><table class="t qtab"><thead><tr><th scope="col"></th><th scope="col">His fund</th><th scope="col">S&amp;P 500</th><th scope="col">FTSE 100</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="tw"><table class="t qtab"><thead><tr><th scope="col"><span class="vh">Measure</span></th><th scope="col">His fund</th><th scope="col">S&amp;P 500</th><th scope="col">FTSE 100</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="small muted">Weighted averages, except interest cover (median). Source: Fundsmith annual letter, ${Q.year}.</p>
   <h3>Check a company you know</h3><p class="small">Type a number from its annual report. Each line compares it with his fund and with the S&amp;P 500.</p><div class="qctool">${tool}</div>
   ${acc("sp-rules", sumRow(null,"His ten rules, in our words","From the Financial Times, 2013"), `<ol class="test">${p.rules10.map(r=>`<li>${esc(r)}</li>`).join("")}</ol>`, "mini")}
@@ -2778,21 +2778,21 @@ const visItem=p=>VIS(p.id).it||p.whd.items[VIS(p.id).d];
 function visGet(id){ const v=VIS(id); return v.it?(V4.vd||{})[id]:rvS(id)[v.d]; }
 function visPut(id,k){ const v=VIS(id); if(v.it) (V4.vd=V4.vd||{})[id]=k; else rvS(id)[v.d]=k; }
 function visitDecide(p){ const v=VIS(p.id), it=visItem(p), [w,to,at]=v.more;
-  return `<p class="vt vq" id="vQ">${esc(v.q)}</p><div class="vopt" role="group" aria-labelledby="vQ">${it.opts.map((o,j)=>`<button type="button" class="vbtn" data-vd="${j}" aria-pressed="false">${esc(o)}</button>`).join("")}</div><p class="vout" id="vOut" aria-live="polite" aria-atomic="true">Tap one, then see what he did.</p><p class="vmore" id="vMore" hidden>${goBtn(to,at,esc(w)+"&nbsp;›")}</p>`; }
+  return `<p class="vt vq" id="vQ">${esc(v.q)}</p><div class="vopt" role="group" aria-labelledby="vQ">${it.opts.map((o,j)=>`<button type="button" class="vbtn" data-vd="${j}" aria-pressed="false">${esc(o)}</button>`).join("")}</div><p class="vout" id="vOut" aria-live="polite" aria-atomic="true">Tap one, then see what ${v.she?"she":"he"} did.</p><p class="vmore" id="vMore" hidden>${goBtn(to,at,esc(w)+"&nbsp;›")}</p>`; }
 /* the buttons stay as they are for the keyboard and the screen reader */
 function visitSync(){ const p=CUR&&PACKS[CUR], v=p&&VIS(p.id), B=document.querySelectorAll("[data-vd]"), o=document.getElementById("vOut"); if(!v||!B.length||!o) return; const it=visItem(p), k=visGet(p.id), done=k!==undefined;
   B.forEach((b,j)=>{ b.className="vbtn"+(done?(j===k?" on":"")+(j===it.a?" ok":" no"):""); b.setAttribute("aria-pressed",String(k===j)); if(done) b.setAttribute("aria-disabled","true"); else b.removeAttribute("aria-disabled"); b.textContent=(done&&j===it.a?"✓ ":"")+it.opts[j]; });
-  const t=done?`<b>${k===it.a?`Same call as ${esc(p.name)}.`:"He went the other way."}</b> ${esc(it.why)}`:"Tap one, then see what he did."; if(o.dataset.k!==String(k)){ o.dataset.k=String(k); o.innerHTML=t; } document.getElementById("vMore").hidden=!done; }
+  const t=done?`<b>${k===it.a?`Same call as ${esc(p.name)}.`:`${v.she?"She":"He"} went the other way.`}</b> ${esc(it.why)}`:`Tap one, then see what ${v.she?"she":"he"} did.`; if(o.dataset.k!==String(k)){ o.dataset.k=String(k); o.innerHTML=t; } document.getElementById("vMore").hidden=!done; }
 function visitRead(p){ const b=p.big||{}, L=(b.map||[]).map(([a,c])=>`<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`), dl=x=>x.length?`<dl class="vi">${x.join("")}</dl>`:"";
   const own=p.id==="buffett"?`<h3>What never changed</h3>${bl(b.constant.map(esc),"plain")}<h3>What changed over thirty years</h3>${dl(b.changed.map(([a,c])=>`<dt>${esc(a.replace(/\.$/,""))}</dt><dd>${esc(c)}</dd>`))}`
     :p.id==="lynch"?`<h3>His path, in five steps</h3><ol class="path">${p.stages.map(s=>`<li><b>${esc(s.name)}:</b> ${esc(s.blurb)} <span class="ideas-of">${s.themes.map(n=>goBtn("ideas","idea-"+n,"Idea "+n)).join(" ")}</span></li>`).join("")}</ol>`:"";
   return `<p>${esc(p.start.lede)}</p>${dl(L.slice(0,1))}${heroViz(p)}${dl(L.slice(1))}${own}${(p.record||[]).length?`<div class="rec">${p.record.map(([a,c],i)=>`<div><b>${esc(a)}</b><span>${esc(c)}${evTag(p,i)}</span></div>`).join("")}</div>`:""}${p.fuh?`<aside class="fuh" aria-label="From up here"><span class="fuhk">From up here</span><p>${esc(p.fuh)}</p></aside>`:""}`; }
-function visitLife(p){ const T=(p.big||{}).timeline; return glance(p)+(T?`<h3>His life and career in ${T.length} moments</h3>${lifeList(T)}`:""); }
+function visitLife(p){ const T=(p.big||{}).timeline; return glance(p)+(T?`<h3>${VIS(p.id).she?"Her":"His"} life and career in ${T.length} moments</h3>${lifeList(T)}`:""); }
 function visitStep(n,s,label){ return `<section class="psec vst" id="s-${s.id}"><h2 class="vn"><span>${n}</span>${esc(label||s.title)}${label?`<i class="vh">: ${esc(s.title.split(": ")[1]||"")}</i>`:""}</h2><div class="sb" id="sb-${s.id}">${s.html()}</div></section>`; }
 function visitFold(s){ return `<details class="vf" id="f-${s.id}"${isOpen("f-"+s.id)?" open":""}><summary><h2>${esc(s.title)}</h2><span class="chev" aria-hidden="true"></span></summary><section class="psec" id="s-${s.id}" aria-label="${esc(s.title)}">${s.sub?`<p class="ssub">${esc(s.sub)}</p>`:""}<div class="sb" id="sb-${s.id}">${s.html()}</div></section></details>`; }
 function visitPage(p,nx){ const v=VIS(p.id), st=(typeof STOOD!=="undefined"&&STOOD[p.id])||null, deep=V4.secs.filter(s=>s.id!=="five").map(s=>Object.assign(s,{title:v.names[s.id]||s.title,sub:v.subs[s.id]||s.sub})), n=Object.keys(p.nuggets).length;
   const first=id=>{ const i=deep.findIndex(s=>s.id===id); if(i>0) deep.unshift(deep.splice(i,1)[0]); }; first("whd"); first("ideas");  /* the big ideas and the decisions before the charts */
-  deep.splice(Math.max(0,deep.findIndex(s=>s.id==="originals")),0,sec("life","His life and career","",()=>visitLife(p)));
+  deep.splice(Math.max(0,deep.findIndex(s=>s.id==="originals")),0,sec("life",(v.she?"Her":"His")+" life and career","",()=>visitLife(p)));
   const look=sec("look","Look: "+v.alt,"",()=>visitLook(p)), dec=sec("decide","Decide: "+v.dt,"",()=>visitDecide(p)), five=sec("five","Read, five minutes","",()=>visitRead(p)); V4.secs=[look,dec,five,...deep];
   return topbar(p.name,true,"learn")+`<div class="rprog" aria-hidden="true"><i></i></div><div class="wrap visit">${riskBanner(p)}<div class="phero"><h1>${esc(p.name)}</h1>${memoTop(p)}${st?`<p class="stood" aria-label="What he stood for">${st.map(t=>`<b>• ${esc(t)}</b>`).join(" ")}</p>`:""}<p class="hook">${esc(HOOK[p.id])}</p>${memoNote(p)}</div>
     ${visitStep(1,look,"Look")}${visitStep(2,dec,"Decide")}${visitStep(3,five)}
