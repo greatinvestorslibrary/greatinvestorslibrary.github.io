@@ -387,7 +387,7 @@ Object.assign(DIAG, {
     b+=T(z+4,18,"Worst case, any stock","s b")+`<rect x="${z-100*sc*0.15}" y="24" width="${100*sc*0.15}" height="18" class="bad gxr"/>`+T(z+8,38,"−100%","b");
     b+=T(z+4,64,"A ten-bagger","s b")+`<rect x="${z}" y="70" width="${900*sc}" height="18" class="acc gx" style="animation-delay:.3s"/>`+T(z+900*sc-6,84,"+900%","b w","end");
     return svg(100,b); },
-  highlow(){ const sc=28; let b=""; [["Every year at the high",10.6,"soft"],["Every year at the low",11.7,"acc"]].forEach(([l,v,c],i)=>{ const y=i*46; b+=T(0,y+13,l,"s b")+`<rect x="0" y="${y+18}" width="${v*sc}" height="18" class="${c} gx" ${delay(i,.3)}/>`+T(v*sc+6,y+32,v+"% a year","b"); }); return svg(92,b); },
+  highlow(){ const sc=27; let b=""; [["Every year at the high",10.6,"soft"],["Every year at the low",11.7,"acc"]].forEach(([l,v,c],i)=>{ const y=i*46; b+=T(0,y+13,l,"s b")+`<rect x="0" y="${y+18}" width="${v*sc}" height="18" class="${c} gx" ${delay(i,.3)}/>`+T(v*sc+6,y+32,v+"% a year","b"); }); return svg(92,b); },
   stages(){ const d="M10 160 C 120 158, 150 30, 250 30 S 380 28, 392 28"; let b=`<path d="${d}" class="la dr" pathLength="1000"/>`;
     [["Start-up",30,150],["Fast growth",165,90],["Maturity",270,22],["Saturation",345,22]].forEach(([l,x,y],i)=>{ b+=`<circle cx="${x}" cy="${i===0?156:i===1?96:30}" r="5" class="card pp" stroke="var(--accent)" stroke-width="2" ${delay(i+2,.15)}/>`+T(x,y-(i>1?0:8)+(i>1?-8:0),l,"s b","middle"); });
     b+=T(10,186,"Which stage is your company in now?","s");
@@ -1198,9 +1198,9 @@ Object.assign(DIAG,{
     b+=T(14,14,"Shares (bars) and yearly dividends (dots), all reinvested","s");
     return svg(166,b); },
   crowd(){ let b=""; for(let i=0;i<14;i++){ const x=40+(i%7)*26, y=46+Math.floor(i/7)*34; b+=`<circle cx="${x}" cy="${y}" r="9" class="ink pp" style="opacity:.35" ${delay(i%7)}/>`; }
-    b+=`<line x1="230" y1="62" x2="196" y2="62" class="ln"/><path d="M190,62 l9,-5 v10 z" class="ink"/>`+T(120,112,"The crowd rushes to the popular","s","middle");
-    b+=`<circle cx="330" cy="62" r="11" class="acc pp"/>`+`<line x1="262" y1="62" x2="312" y2="62" class="la"/><path d="M318,62 l-9,-5 v10 z" class="acc"/>`+T(330,112,"The contrarian goes where it left","s b a","middle");
-    return svg(124,b); },
+    b+=`<line x1="230" y1="62" x2="196" y2="62" class="ln"/><path d="M190,62 l9,-5 v10 z" class="ink"/>`+T(120,106,"The crowd rushes to the popular","s","middle");
+    b+=`<circle cx="330" cy="62" r="11" class="acc pp"/>`+`<line x1="262" y1="62" x2="312" y2="62" class="la"/><path d="M318,62 l-9,-5 v10 z" class="acc"/>`+T(330,106,"The contrarian goes","s b a","middle")+T(330,119,"where it left","s b a","middle");
+    return svg(128,b); },
   asym(){ let b=`<line x1="14" y1="120" x2="160" y2="120" class="lr"/>`;
     b+=`<rect x="34" y="104" width="34" height="16" rx="4" class="ink pp" style="opacity:.55"/>`+T(51,98,"risk 1","s b","middle");
     b+=`<rect x="98" y="40" width="34" height="80" rx="4" class="acc pp"/>`+T(115,34,"aim for 5","s b a","middle")+T(84,140,"One trade","s","middle");
@@ -1286,7 +1286,7 @@ function trBarsSVG(rec){ const A=rec.annual, Bm=rec.bench, ys=Object.keys(Bm).so
 function trHeat(rec){ const Mo=rec.monthly, ys=Object.keys(Mo).sort();
   const cell=r=>{ if(r===null) return `<td class="hm0"></td>`; const a=Math.min(Math.abs(r)/12,1), c=r>=0?`rgba(46,107,79,${0.12+0.48*a})`:`rgba(178,58,46,${0.12+0.48*a})`;
     return `<td style="background:${c}" title="${r}%">${r.toFixed(1)}</td>`; };
-  return `<div class="tw hmw"><table class="hm"><thead><tr><th></th>${MON3.map(m=>`<th>${m[0]}</th>`).join("")}<th>Yr</th></tr></thead><tbody>${ys.map(y=>`<tr><th>'${y.slice(2)}</th>${Mo[y].map(cell).join("")}<td class="hmy">${rec.annual[y]!=null?rec.annual[y].toFixed(1):"…"}</td></tr>`).join("")}</tbody></table></div>`; }
+  return `<div class="tw hmw" tabindex="0" role="region" aria-label="Every month's return, slides sideways"><table class="hm"><thead><tr><th scope="col"><span class="vh">Year</span></th>${MON3.map(m=>`<th scope="col">${m[0]}</th>`).join("")}<th scope="col">Yr</th></tr></thead><tbody>${ys.map(y=>`<tr><th scope="row">'${y.slice(2)}</th>${Mo[y].map(cell).join("")}<td class="hmy">${rec.annual[y]!=null?rec.annual[y].toFixed(1):"…"}</td></tr>`).join("")}</tbody></table></div>`; }
 function trCrashSVG(pts){ const W=400, H=170, L=40, R=10, Tp=16, B=30, vs=pts.map(p=>p[1]), hi=Math.max(...vs)*1.04, lo=Math.min(...vs)*0.88, Y=v=>Tp+(H-Tp-B)*(hi-v)/(hi-lo), X=i=>L+(W-L-R)*i/(pts.length-1);
   let b=""; [1800,2200,2600].forEach(v=>{ if(v<hi&&v>lo) b+=`<line x1="${L}" y1="${Y(v)}" x2="${W-R}" y2="${Y(v)}" class="lr" style="opacity:.5"/>`+T(L-4,Y(v)+3,v.toLocaleString("en-US"),"s","end"); });
   const n=pts.length, an=i=>i===0?"start":i===n-1?"end":"middle";
@@ -2585,7 +2585,7 @@ function hvBars(ys,vals){ const W=400,H=118,L=6,R=6,T=10,B=18, n=vals.length, bw
   b+=`<text x="${L}" y="${H-3}" class="hvt">${ys[0]}</text><text x="${W-R}" y="${H-3}" text-anchor="end" class="hvt">${ys[ys.length-1]}</text>`;
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Yearly returns, ${ys[0]} to ${ys[ys.length-1]}">${b}</svg>`; }
 function heroViz(p){ const r=p.rec, more=goBtn("record",null,"Full chart and sources ↓","btnlink");
-  const art=(p.sp||[]).find(b=>b.k==="art"&&b.hero); if(art) return `<figure class="dg heroviz wart"><div class="hvh">${esc(art.heroHead||art.title)}</div>${art.svg}<figcaption>${esc(art.cap||"")} ${goBtn(art.heroGo||"record",art.heroOpen||null,art.heroLink?esc(art.heroLink):"His record and Walmart's accounts in charts ↓","btnlink")}</figcaption></figure>`;
+  const art=(p.sp||[]).find(b=>b.k==="art"&&b.hero); if(art) return `<figure class="dg heroviz wart"${art.id?` id="${art.id}"`:""}><div class="hvh">${esc(art.heroHead||art.title)}</div>${art.svg}<figcaption>${esc(art.cap||"")} ${goBtn(art.heroGo||"record",art.heroOpen||null,art.heroLink?esc(art.heroLink):"His record and Walmart's accounts in charts ↓","btnlink")}</figcaption></figure>`;
   if(r&&r.kind==="company"&&(r.vals||[]).length>2) return `<figure class="dg heroviz trfig"><div class="hvh">${esc(r.label)}</div>${hvLine(r)}<figcaption>${more}</figcaption></figure>`;
   if(r&&r.kind==="cta"&&(r.rets||[]).length>2) return `<figure class="dg heroviz trfig"><div class="hvh">Every year since 1991, after fees${r.partial?" (first and last years are part-years)":""}</div>${hvBars(r.years,r.rets)}<figcaption>${more}</figcaption></figure>`;
   if(r&&!r.kind&&r.annual){ const ys=Object.keys(r.annual).sort(); return `<figure class="dg heroviz trfig"><div class="hvh">Every year of the fund he managed alone, after fees: ${ys[0]} (from July) to ${ys[ys.length-1]}</div>${hvBars(ys,ys.map(y=>r.annual[y]))}<figcaption>${more}</figcaption></figure>`; }
