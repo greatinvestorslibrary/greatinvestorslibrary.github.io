@@ -2763,40 +2763,43 @@ function invPage(pid){ CUR=pid; TRAIL.add(pid); V4.country=ctryOf(pid); const p=
     sec("glossary","Words to know","",()=>invGlossary(p)),
     sec("sources","Sources and disclaimer","",()=>invSources(p)),
   ];
-  if(VISIT[pid]) return visitPage(p,nx);
+  if(VIS(pid)) return visitPage(p,nx);
   const SI=V4.secs.findIndex(s=>s.id==="sources"), S1=SI<0?V4.secs:V4.secs.slice(0,SI), S2=SI<0?[]:V4.secs.slice(SI);
   return topbar(p.name,true,"learn")+`<div class="rprog" aria-hidden="true"><i></i></div><div class="wrap">${riskBanner(p)}${invHero(p)}${p.fuh?`<aside class="fuh" aria-label="From up here"><span class="fuhk">From up here</span><p>${esc(p.fuh)}</p></aside>`:""}${renderSecs(S1)}
     ${SHROW}${pathNextHTML(pid)}${upNext(pid,nx)}${xlinksHTML(p)}${renderSecs(S2,S1.length)}<nav class="nextp"><a class="ghost" href="#">‹ Back to the library</a></nav>${footNote(true)}</div>${deskRails(p)}`; }
 /* ---------- a person's page as a visit: look, decide, read, and go deeper only if you want (his go of 25 Dec 2026, after a sketch he could tap) ----------
    nothing is left out: the folded parts hold the same as every other person's page. a link, a search result or Contents opens the fold it leads to.
-   pic = the object, drawn large, which moves once and then stands still; d = which of the real decisions is asked here, q = asked shorter; names and subs = what the folds are called here */
-const VISIT={marks:{pic:visitPend, alt:"why a pendulum", again:"Swing it once more", d:2, dt:"autumn 2008", q:"Autumn 2008. Lehman Brothers has failed and markets are in panic. Invest heavily?", more:"Three more of his decisions",
-  names:{ideas:"All 10 big ideas",whd:"Would he do it? Four real choices",originals:"Memos and books to read"},subs:{whd:"Make your call, then see what he actually did."}}};
-/* the same pendulum as in the small picture: it starts where the small one stands, on the side of greed */
-function visitPend(){ const w=(x,t)=>`<text x="${x}" y="134" text-anchor="middle" class="vpt">${t}</text>`;
-  return `<svg viewBox="0 0 360 186" role="img" aria-label="A pendulum that swings between fear and greed"><path d="M96 22h168" fill="none" stroke="#5b4630" stroke-width="12" stroke-linecap="round"/><path d="M97 150A150 150 0 0 0 263 150" fill="none" stroke="#8d7fc0" stroke-width="4" stroke-dasharray=".1 11" stroke-linecap="round"/>${w(50,"Fear")}${w(310,"Greed")}<g transform="translate(180 25)"><g class="vpg" transform="rotate(32)"><path d="M0 6V100" stroke="#b7abdc" stroke-width="4.500" stroke-dasharray="9 9" fill="none"/><circle cy="118" r="15" fill="#cfc6ec" stroke="#a79ad4" stroke-width="3.500"/></g><g class="vpb"><path d="M0 0V100" stroke="#4d5b66" stroke-width="5.500" stroke-linecap="round" fill="none"/><circle cy="118" r="20" fill="#f4b942" stroke="#8f6410" stroke-width="5"/><path d="M-10 111c1.800-4.500 5.500-6.400 9-6.700" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g><circle r="6.500" fill="#22304f"/></g></svg>`; }
-function visitLook(p){ const v=VISIT[p.id], w=(D.why||{})[p.id]||["","",0], to=w[2];
-  return `<figure class="vpic">${v.pic()}</figure><p class="vt">${esc(w[1])} ${typeof to==="number"&&to?goBtn("ideas","idea-"+to,`Idea&nbsp;${to}&nbsp;›`):""}</p>${REDUCED?"":`<button type="button" class="vbtn" data-vswing>${esc(v.again)}</button>`}`; }
-function visitDecide(p){ const v=VISIT[p.id], it=p.whd.items[v.d];
-  return `<p class="vt vq" id="vQ">${esc(v.q||it.q)}</p><div class="vopt" role="group" aria-labelledby="vQ">${it.opts.map((o,j)=>`<button type="button" class="vbtn" data-vd="${j}" aria-pressed="false">${esc(o)}</button>`).join("")}</div><p class="vout" id="vOut" aria-live="polite" aria-atomic="true">Tap one, then see what he did.</p><p class="vmore" id="vMore" hidden>${goBtn("whd",null,esc(v.more)+"&nbsp;›")}</p>`; }
-/* the same answer as in "Would he do it?" below: one state, shown in both places. the buttons stay as they are for the keyboard and the screen reader */
-function visitSync(){ const p=CUR&&PACKS[CUR], v=p&&VISIT[p.id], B=document.querySelectorAll("[data-vd]"), o=document.getElementById("vOut"); if(!v||!B.length||!o) return; const it=p.whd.items[v.d], k=rvS(p.id)[v.d], done=k!==undefined;
+   who has one, the large picture that moves once, the decision and the names of the folds: visit.py */
+const VIS=id=>(D.visit||{})[id];
+function visitLook(p){ const v=VIS(p.id), [,t,to]=(D.why||{})[p.id]||["","",0];
+  return `<figure class="vpic${REDUCED?" end":""}" style="background:${v.bg}"><style>${v.css}</style>${v.svg}</figure><p class="vt">${esc(t)} ${typeof to==="number"?goBtn("ideas","idea-"+to,`Idea&nbsp;${to}&nbsp;›`):`<a href="${esc(to[1])}" target="_blank" rel="noopener">${esc(to[0])}&nbsp;›</a>`}</p>${REDUCED?"":`<button type="button" class="vbtn" data-vswing>${esc(v.again)}</button>`}`; }
+/* the decision is one of those in "Would he do it?" further down (then both places share one answer), or one of its own */
+const visItem=p=>VIS(p.id).it||p.whd.items[VIS(p.id).d];
+function visGet(id){ const v=VIS(id); return v.it?(V4.vd||{})[id]:rvS(id)[v.d]; }
+function visPut(id,k){ const v=VIS(id); if(v.it) (V4.vd=V4.vd||{})[id]=k; else rvS(id)[v.d]=k; }
+function visitDecide(p){ const v=VIS(p.id), it=visItem(p), [w,to,at]=v.more;
+  return `<p class="vt vq" id="vQ">${esc(v.q)}</p><div class="vopt" role="group" aria-labelledby="vQ">${it.opts.map((o,j)=>`<button type="button" class="vbtn" data-vd="${j}" aria-pressed="false">${esc(o)}</button>`).join("")}</div><p class="vout" id="vOut" aria-live="polite" aria-atomic="true">Tap one, then see what he did.</p><p class="vmore" id="vMore" hidden>${goBtn(to,at,esc(w)+"&nbsp;›")}</p>`; }
+/* the buttons stay as they are for the keyboard and the screen reader */
+function visitSync(){ const p=CUR&&PACKS[CUR], v=p&&VIS(p.id), B=document.querySelectorAll("[data-vd]"), o=document.getElementById("vOut"); if(!v||!B.length||!o) return; const it=visItem(p), k=visGet(p.id), done=k!==undefined;
   B.forEach((b,j)=>{ b.className="vbtn"+(done?(j===k?" on":"")+(j===it.a?" ok":" no"):""); b.setAttribute("aria-pressed",String(k===j)); if(done) b.setAttribute("aria-disabled","true"); else b.removeAttribute("aria-disabled"); b.textContent=(done&&j===it.a?"✓ ":"")+it.opts[j]; });
   const t=done?`<b>${k===it.a?`Same call as ${esc(p.name)}.`:"He went the other way."}</b> ${esc(it.why)}`:"Tap one, then see what he did."; if(o.dataset.k!==String(k)){ o.dataset.k=String(k); o.innerHTML=t; } document.getElementById("vMore").hidden=!done; }
-function visitRead(p){ const b=p.big||{}, L=(b.map||[]).map(([a,c])=>`<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`);
-  return `<p>${esc(p.start.lede)}</p><dl class="vi">${L.slice(0,1).join("")}</dl>${heroViz(p)}<dl class="vi">${L.slice(1).join("")}</dl>${(p.record||[]).length?`<div class="rec">${p.record.map(([a,c],i)=>`<div><b>${esc(a)}</b><span>${esc(c)}${evTag(p,i)}</span></div>`).join("")}</div>`:""}${p.fuh?`<aside class="fuh" aria-label="From up here"><span class="fuhk">From up here</span><p>${esc(p.fuh)}</p></aside>`:""}`; }
+function visitRead(p){ const b=p.big||{}, L=(b.map||[]).map(([a,c])=>`<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`), dl=x=>x.length?`<dl class="vi">${x.join("")}</dl>`:"";
+  const own=p.id==="buffett"?`<h3>What never changed</h3>${bl(b.constant.map(esc),"plain")}<h3>What changed over thirty years</h3>${dl(b.changed.map(([a,c])=>`<dt>${esc(a.replace(/\.$/,""))}</dt><dd>${esc(c)}</dd>`))}`
+    :p.id==="lynch"?`<h3>His path, in five steps</h3><ol class="path">${p.stages.map(s=>`<li><b>${esc(s.name)}:</b> ${esc(s.blurb)} <span class="ideas-of">${s.themes.map(n=>goBtn("ideas","idea-"+n,"Idea "+n)).join(" ")}</span></li>`).join("")}</ol>`:"";
+  return `<p>${esc(p.start.lede)}</p>${dl(L.slice(0,1))}${heroViz(p)}${dl(L.slice(1))}${own}${(p.record||[]).length?`<div class="rec">${p.record.map(([a,c],i)=>`<div><b>${esc(a)}</b><span>${esc(c)}${evTag(p,i)}</span></div>`).join("")}</div>`:""}${p.fuh?`<aside class="fuh" aria-label="From up here"><span class="fuhk">From up here</span><p>${esc(p.fuh)}</p></aside>`:""}`; }
 function visitLife(p){ const T=(p.big||{}).timeline; return glance(p)+(T?`<h3>His life and career in ${T.length} moments</h3>${lifeList(T)}`:""); }
 function visitStep(n,s,label){ return `<section class="psec vst" id="s-${s.id}"><h2 class="vn"><span>${n}</span>${esc(label||s.title)}${label?`<i class="vh">: ${esc(s.title.split(": ")[1]||"")}</i>`:""}</h2><div class="sb" id="sb-${s.id}">${s.html()}</div></section>`; }
 function visitFold(s){ return `<details class="vf" id="f-${s.id}"${isOpen("f-"+s.id)?" open":""}><summary><h2>${esc(s.title)}</h2><span class="chev" aria-hidden="true"></span></summary><section class="psec" id="s-${s.id}" aria-label="${esc(s.title)}">${s.sub?`<p class="ssub">${esc(s.sub)}</p>`:""}<div class="sb" id="sb-${s.id}">${s.html()}</div></section></details>`; }
-function visitPage(p,nx){ const v=VISIT[p.id], deep=V4.secs.filter(s=>s.id!=="five").map(s=>Object.assign(s,{title:v.names[s.id]||s.title,sub:v.subs[s.id]||s.sub})), n=Object.keys(p.nuggets).length;
+function visitPage(p,nx){ const v=VIS(p.id), st=(typeof STOOD!=="undefined"&&STOOD[p.id])||null, deep=V4.secs.filter(s=>s.id!=="five").map(s=>Object.assign(s,{title:v.names[s.id]||s.title,sub:v.subs[s.id]||s.sub})), n=Object.keys(p.nuggets).length;
+  const first=id=>{ const i=deep.findIndex(s=>s.id===id); if(i>0) deep.unshift(deep.splice(i,1)[0]); }; first("whd"); first("ideas");  /* the big ideas and the decisions before the charts */
   deep.splice(Math.max(0,deep.findIndex(s=>s.id==="originals")),0,sec("life","His life and career","",()=>visitLife(p)));
   const look=sec("look","Look: "+v.alt,"",()=>visitLook(p)), dec=sec("decide","Decide: "+v.dt,"",()=>visitDecide(p)), five=sec("five","Read, five minutes","",()=>visitRead(p)); V4.secs=[look,dec,five,...deep];
-  return topbar(p.name,true,"learn")+`<div class="rprog" aria-hidden="true"><i></i></div><div class="wrap visit"><div class="phero"><h1>${esc(p.name)}</h1>${memoTop(p)}<p class="hook">${esc(HOOK[p.id])}</p>${memoNote(p)}</div>
+  return topbar(p.name,true,"learn")+`<div class="rprog" aria-hidden="true"><i></i></div><div class="wrap visit">${riskBanner(p)}<div class="phero"><h1>${esc(p.name)}</h1>${memoTop(p)}${st?`<p class="stood" aria-label="What he stood for">${st.map(t=>`<b>• ${esc(t)}</b>`).join(" ")}</p>`:""}<p class="hook">${esc(HOOK[p.id])}</p>${memoNote(p)}</div>
     ${visitStep(1,look,"Look")}${visitStep(2,dec,"Decide")}${visitStep(3,five)}
     <section class="vst vdeep" aria-labelledby="vDeep"><h2 class="vn" id="vDeep"><span>4</span>Go deeper, only if you want</h2><div class="vfs">${deep.map(visitFold).join("")}<a class="vfl" href="https://alienspacex.com/pocket/${p.id}.html" target="_top"><b>Pocket card</b><span>one page to keep or print ›</span></a></div><button type="button" class="vbtn" data-vall aria-expanded="false">Open everything</button></section>
     <p class="vtrust">Edited by <a href="#about">Surya</a>, a pen name · researched with AI, checked against sources · ${p.upd?`Updated ${fmtDate(p.upd)} · `:""}<b>${p.units.length}</b> ${UNITS_WORD[p.id]} · <b>${p.themes.length}</b> big ideas · <b>${n}</b> lessons · <a href="https://alienspacex.com/corrections.html" target="_top">Corrections</a></p>
     ${SHROW}${pathNextHTML(p.id)}${upNext(p.id,nx)}${xlinksHTML(p)}<nav class="nextp"><a class="ghost" href="#">‹ Back to the library</a></nav>${footNote(true)}</div>${deskRails(p)}`; }
-const visitOn=()=>String(V4.page).startsWith("inv:")&&!!VISIT[CUR];
+const visitOn=()=>String(V4.page).startsWith("inv:")&&!!VIS(CUR);
 /* the picture moves once, the first time it is on the screen, and then stands still. a tap moves it again */
 function visitStart(){ if(visitStart.o){ visitStart.o.disconnect(); visitStart.o=null; } visitSync(); visitAll(); const f=document.querySelector(".vpic"); if(!f||REDUCED||window.V4_NOANIM||!("IntersectionObserver" in window)) return;
   const o=visitStart.o=new IntersectionObserver(es=>{ if(!es.some(e=>e.isIntersecting)) return; o.disconnect(); visitStart.o=null; const go=()=>setTimeout(()=>f.classList.add("go"),300); if(!document.hidden) go(); else document.addEventListener("visibilitychange",go,{once:true}); },{threshold:.6}); o.observe(f); }
@@ -2807,7 +2810,7 @@ function secEl(id){ const s=document.getElementById("s-"+id), f=s&&s.closest("de
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-vswing],[data-vd],[data-vall]"); if(!b||!visitOn()) return;
   if(b.hasAttribute("data-vswing")){ const f=document.querySelector(".vpic"); f.classList.remove("go"); void f.offsetWidth; f.classList.add("go"); return; }
   if(b.hasAttribute("data-vall")){ const F=[...document.querySelectorAll("details.vf")], on=!F.every(d=>d.open); F.forEach(d=>{ d.open=on; }); return; }
-  const v=VISIT[CUR], S=rvS(CUR), it=PACKS[CUR].whd.items[v.d]; if(S[v.d]!==undefined) return; S[v.d]=+b.dataset.vd; hsSet({vd:S[v.d]}); render(); if(S[v.d]===it.a) ddPop(document.getElementById("s-decide")); });
+  if(visGet(CUR)!==undefined) return; const k=+b.dataset.vd; visPut(CUR,k); hsSet({vd:k}); render(); if(k===visItem(PACKS[CUR]).a&&!VIS(CUR).calm) ddPop(document.getElementById("s-decide")); });
 document.addEventListener("toggle", e=>{ if(visitOn()&&e.target.tagName==="DETAILS"&&e.target.id) setTimeout(()=>{ if(visitOn()){ hsSet({vo:[...V4.open]}); visitAll(); } },0); }, true);
 /* on paper every fold is open */
 addEventListener("beforeprint", ()=>{ visitStart.p=[...document.querySelectorAll("details.vf:not([open])")]; visitStart.p.forEach(d=>{ d.open=true; }); });
@@ -3013,7 +3016,7 @@ function transition(fn, toNight){
   c.style.background = getComputedStyle(document.body).backgroundColor || "#fff";
   c.classList.add("on"); setTimeout(()=>{ fn(); requestAnimationFrame(()=>c.classList.remove("on")); }, 220); }
 function navigate(r){ const changed = pageKey(r)!==V4.page;
-  if(changed){ transition(()=>{ V4.open=new Set(); (r.open||[]).forEach(id=>V4.open.add(id)); if(r.focus) V4.open.add(r.focus); const was=hsGet(), vis=r.page==="inv"&&VISIT[r.pack]; if(vis){ if(Array.isArray(was.vo)) was.vo.forEach(id=>V4.open.add(id)); if(was.vd===0||was.vd===1) rvS(r.pack)[vis.d]=was.vd; }
+  if(changed){ transition(()=>{ V4.open=new Set(); (r.open||[]).forEach(id=>V4.open.add(id)); if(r.focus) V4.open.add(r.focus); const was=hsGet(), vis=r.page==="inv"&&VIS(r.pack); if(vis){ if(Array.isArray(was.vo)) was.vo.forEach(id=>V4.open.add(id)); if(was.vd===0||was.vd===1) visPut(r.pack,was.vd); }
       buildPage(r); if(vis) visitStart(); setThemeColor();
       const el = r.focus ? openEl(r.focus) : r.sec ? secEl(r.sec) : r.at ? openEl(r.at) : null;
       const sy=hsGet().y; V4.landT=typeof sy==="number"||el?Date.now():0; if(typeof sy==="number") restoreY(sy); else if(el) el.scrollIntoView({block:"start"}); else window.scrollTo(0,0); }, r.page==="timeline" || (V4.page||"").startsWith("timeline")); return; }
