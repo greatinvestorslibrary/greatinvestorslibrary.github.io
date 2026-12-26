@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 4 144 152" role="img" aria-label="A cute green alien with round glasses reading a guide to Earth"><defs>
+<radialGradient id="alh" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#d4f8e2"/><stop offset=".55" stop-color="#a6ecc2"/><stop offset="1" stop-color="#7fd3a2"/></radialGradient>
+<radialGradient id="ale" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#3b4f86"/><stop offset="1" stop-color="#1b2542"/></radialGradient>
+<radialGradient id="alw" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9fdcff"/><stop offset=".7" stop-color="#4aa3f0"/><stop offset="1" stop-color="#2f7fd0"/></radialGradient>
+</defs><g class="al-b">
+<ellipse cx="80" cy="153" rx="40" ry="5" fill="#000" opacity=".07"/>
+<ellipse cx="62" cy="147" rx="11" ry="6.5" fill="#8fdcae" stroke="#45a873" stroke-width="2.2"/><ellipse cx="98" cy="147" rx="11" ry="6.5" fill="#8fdcae" stroke="#45a873" stroke-width="2.2"/>
+<ellipse cx="80" cy="128" rx="26" ry="19" fill="url(#alh)" stroke="#45a873" stroke-width="2.4"/>
+<path d="M62 24 Q56 12 48 8" fill="none" stroke="#45a873" stroke-width="3" stroke-linecap="round"/><path d="M98 24 Q104 12 112 8" fill="none" stroke="#45a873" stroke-width="3" stroke-linecap="round"/>
+<circle cx="47" cy="7" r="5.5" fill="#ffd84d" stroke="#e0b100" stroke-width="1.4"/><circle cx="113" cy="7" r="5.5" fill="#ffd84d" stroke="#e0b100" stroke-width="1.4"/><circle cx="45.5" cy="5.5" r="1.6" fill="#fff"/><circle cx="111.5" cy="5.5" r="1.6" fill="#fff"/><path d="M80 18 C124 18 140 50 132 76 C126 96 100 112 80 114 C60 112 34 96 28 76 C20 50 36 18 80 18 Z" fill="url(#alh)" stroke="#45a873" stroke-width="2.6" /><ellipse cx="56" cy="64" rx="14" ry="16" fill="url(#ale)"/><path d="M45 69 Q56 82 67 69 Q56 75 45 69 Z" fill="#6f8fe8" opacity=".55"/><circle cx="51" cy="58" r="5.9" fill="#fff"/><circle cx="62" cy="70" r="2.4" fill="#fff"/><ellipse cx="104" cy="64" rx="14" ry="16" fill="url(#ale)"/><path d="M93 69 Q104 82 115 69 Q104 75 93 69 Z" fill="#6f8fe8" opacity=".55"/><circle cx="99" cy="58" r="5.9" fill="#fff"/><circle cx="110" cy="70" r="2.4" fill="#fff"/>
+<circle cx="56" cy="64" r="19" fill="none" stroke="#c0712b" stroke-width="3"/><circle cx="104" cy="64" r="19" fill="none" stroke="#c0712b" stroke-width="3"/><path d="M75 62 Q80 58 85 62" fill="none" stroke="#c0712b" stroke-width="3"/>
+<ellipse cx="40" cy="88" rx="8" ry="5" fill="#ff8fab" opacity=".55"/><ellipse cx="120" cy="88" rx="8" ry="5" fill="#ff8fab" opacity=".55"/><path d="M74 92 Q80 97 86 92" fill="none" stroke="#22304f" stroke-width="2.8" stroke-linecap="round"/>
+<g transform="rotate(-4 80 124)"><path d="M48 106 L80 112 L112 106 L112 142 L80 148 L48 142 Z" fill="#ffd84d" stroke="#d99a00" stroke-width="2.4" stroke-linejoin="round"/><path d="M80 112 L80 148" stroke="#d99a00" stroke-width="2"/>
+<circle cx="64" cy="127" r="9" fill="url(#alw)"/><path d="M60 122 C63 120 66 123 64 126 C62 129 65 131 62 133 C59 132 58 126 60 122 Z" fill="#6fd38a"/>
+<path d="M86 121 L105 118 M86 128 L105 125 M86 135 L99 133" stroke="#b07a00" stroke-width="2.2" stroke-linecap="round"/></g>
+<circle cx="48" cy="120" r="6" fill="#a6ecc2" stroke="#45a873" stroke-width="2"/><circle cx="112" cy="120" r="6" fill="#a6ecc2" stroke="#45a873" stroke-width="2"/>
+<path transform="translate(20 36) scale(0.9)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/><path transform="translate(140 30) scale(1)" d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#ffcf4d"/>
+</g></svg>
