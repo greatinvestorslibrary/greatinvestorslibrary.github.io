@@ -7,7 +7,7 @@ MODE = sys.argv[1] if len(sys.argv) > 1 else "daily"
 HOST = "alienspacex.com"; BASE = os.environ.get("SITE_BASE", f"https://{HOST}"); LOCAL = BASE.startswith("http://localhost")
 WAIT = float(os.environ.get("SITE_WAIT", "45"))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KIND = (".html", ".css", ".js", ".json", ".xml", ".txt", ".md", ".svg", ".png", ".jpg", ".ico", ".woff2", ".webmanifest")
+KIND = (".html", ".css", ".js", ".json", ".xml", ".txt", ".md", ".svg", ".png", ".jpg", ".ico", ".woff2", ".webmanifest", ".mp3")
 MAIN = ["index.html", "library.html", "investors.html", "world-map.html", "you-decide.html", "who-thinks-like-you.html", "soccer.html", "cricket.html", "baseball.html", "tennis.html",
         "buffett.html", "space/index.html", "evolution/index.html", "economics/index.html", "technology/index.html", "about.html", "privacy.html", "style.css", "sitemap.xml", "feed.xml", "robots.txt", "llms.txt"]
 bad, notes = [], []
