@@ -14444,11 +14444,11 @@ Skip to content
 
  They never match, because of three things:
 
- 🍋Lemons waitingCash paid now, cost counted when used
+ Lemons waitingCash paid now, cost counted when used
 
- ✍️IOUsSale counted now, cash comes later
+ IOUsSale counted now, cash comes later
 
- 🛠️Things that lastCash paid once, cost spread over years
+ Things that lastCash paid once, cost spread over years
 
  Remember: profit tells you whether the stand is a good business. Cash tells you whether it can open again tomorrow. Plenty of real businesses with profits have closed because they ran out of cash.
 
@@ -14456,28 +14456,28 @@ Skip to content
 
  Sunny opened on weekends all year. Here is everything that happened, including the first three days.
 
- 🥤 Sold 900 glasses at $2$1,800
- 🍋 Lemons, sugar and cups for those glasses ($1 each)−$900
- 🚰 Lemonade poured away over the year−$60
- 🐰 Paid Bea the bunny for helping−$300
- 🦉 Borrowed from Mr Owl, the banker, to buy a cooler$40
- 🧊 Bought the cooler (lasts 4 years)$40
- 🦉 Paid back part of the loan$10
- 🦉 Paid Mr Owl interest (his fee for lending)−$2
- 🏠 Sunny took some money home$200
- ✍️ Friends still owe Sunny (IOUs) on 31 Dec$8
- 🧾 Sunny still owes the shop for sugar on 31 Dec$12
- 🍋 Lemons left in the cooler on 31 Dec$6
+ Sold 900 glasses at $2$1,800
+ Lemons, sugar and cups for those glasses ($1 each)−$900
+ Lemonade poured away over the year−$60
+ Paid Bea the bunny for helping−$300
+ Borrowed from Mr Owl, the banker, to buy a cooler$40
+ Bought the cooler (lasts 4 years)$40
+ Paid back part of the loan$10
+ Paid Mr Owl interest (his fee for lending)−$2
+ Sunny took some money home$200
+ Friends still owe Sunny (IOUs) on 31 Dec$8
+ Sunny still owes the shop for sugar on 31 Dec$12
+ Lemons left in the cooler on 31 Dec$6
 
  Messy, right? That's why every business sorts its year into three reports. Each one answers a different question.
 
- 🎬Profit & lossThe movie: did we make money this year?
+ Profit & lossThe movie: did we make money this year?
 
- 📸Balance sheetThe photo: what do we own and owe today?
+ Balance sheetThe photo: what do we own and owe today?
 
- 📔Cash flowThe jar's diary: where did every coin go?
+ Cash flowThe jar's diary: where did every coin go?
 
- 🎬 Report 1: Profit & loss
+ Report 1: Profit & loss
 
  The movie of the year, from 1 January to 31 December. Grown-ups also call it the income statement.
 
@@ -14492,7 +14492,7 @@ Skip to content
 
  Real companies also pay tax on profit. We left it out to keep things simple.
 
- 📸 Report 2: Balance sheet
+ Report 2: Balance sheet
 
  A photo taken on one day, 31 December. It always balances: everything Sunny owns was paid for either by others (what Sunny owes) or by Sunny (Sunny's share).
 
@@ -14510,7 +14510,7 @@ Skip to content
  Profit kept in the businessRetained earnings: $524 profit − $200 taken home$324
  Total owed + Sunny's share$396
 
- 📔 Report 3: Cash flow
+ Report 3: Cash flow
 
  The jar's diary: every coin that came in or went out, sorted into three piles.
 
@@ -14545,12 +14545,12 @@ Skip to content
 
  3Cash at the end of the diary is the cash in the photo.
 
- 🎮 Run the stand yourself
+ Run the stand yourself
 
  Pick the weather, a price and how many glasses to make. Each glass costs $1 to make. Unsold glasses are poured away.
 
  Weather
- 🔥 Hot☀️ Warm🌧️ Rainy
+ HotWarmRainy
 
  Price per glass
  $1$2$3$4
@@ -14567,13 +14567,13 @@ Cash after$30
 
  Profit $15
 
- Challenge: on a 🔥 hot day, can you make more than $30 profit? Hint: higher prices mean fewer customers, but each glass earns more.
+ Challenge: on a hot day, can you make more than $30 profit? Hint: higher prices mean fewer customers, but each glass earns more.
 
- 🧩 Puzzles
+ Puzzles
 
  Type your answer and press Check. Stuck? Tap "Show a hint".
 
- 📖 Grown-up words
+ Grown-up words
 
  Same ideas, the names you'll see in real company reports.
 
@@ -14596,7 +14596,7 @@ Cash after$30
 
  Great investors read these same three reports for every company they think about buying. See how they do it in the Investors section, starting with Warren Buffett's letters.
 
- You can now read a business 🍋
+ You can now read a business 
 
  Sales, profit, cash, and the three reports every company uses. Big companies use exactly the same ideas, just with bigger numbers.
 
@@ -14654,7 +14654,7 @@ Skip to content
  Start ↓Jump to India vs China
 
  Chapter 1
- What is GDP? 🍋
+ What is GDP? 
 
  GDP (gross domestic product) is the value of everything a country makes and sells to final buyers in one year.
 
@@ -14668,15 +14668,15 @@ Skip to content
 
  Each business adds something: the farmer adds $20, the mill $10, and Sunny's squeezing, mixing and selling adds $30. Add those up and you get $60, the same as the final price. Economists call each step value added.
 
- 🛒SpendingWhat people, companies and the government spend on final goods, plus exports minus imports
-💵IncomeWages, profits and rents everyone earns from making those goods
-🏭ProductionThe value added at every step, from farm to shop
+ SpendingWhat people, companies and the government spend on final goods, plus exports minus imports
+IncomeWages, profits and rents everyone earns from making those goods
+ProductionThe value added at every step, from farm to shop
 
  Three ways, one answer. Every dollar spent on lemonade is a dollar earned by someone who helped make it, so all three ways should give the same GDP. In real life the numbers differ a little, and statisticians reconcile them.
 
  To compare how well off people are, we divide GDP by the number of people. That is GDP per person (or per capita). A town that makes $60 with 3 people makes $20 per person.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 2
  The world's 15 biggest economies
@@ -14691,12 +14691,12 @@ Skip to content
 
  India's economy (about $4.06 trillion) is almost as big as the UK's ($4.27 trillion). But India has about 1.48 billion people and the UK about 70 million, so the UK makes about 22 times more per person.
 
- 🇬🇧 United Kingdom
+ United Kingdom
 GDP$4.27tn
 People70 million
 Per person$61,108
 
-🇮🇳 India
+India
 GDP$4.06tn
 People1.48 billion
 Per person$2,750
@@ -14711,7 +14711,7 @@ Per person$2,750
 
  Our calculation from IMF October 2026 estimates.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 3
  The great race: India vs China
@@ -14721,7 +14721,7 @@ Per person$2,750
  Total GDPPer personWorld share
 
  1975
-🇨🇳 China –🇮🇳 India –
+China –India –
 
  ▶ Play Ratio scale
 
@@ -14729,20 +14729,20 @@ Per person$2,750
 
  What the race shows
 
- 🤝A close startIn 1978 China's economy was $150 billion and India's $137 billion. In 1987 India was even slightly ahead in dollars.
+ A close startIn 1978 China's economy was $150 billion and India's $137 billion. In 1987 India was even slightly ahead in dollars.
 
- 🔁A surpriseFrom 1977 to 1990, the average Indian had a higher income in dollars than the average Chinese.
+ A surpriseFrom 1977 to 1990, the average Indian had a higher income in dollars than the average Chinese.
 
- 🚀The great divergenceBy 2023 China's economy was about 5 times India's. In dollars it grew about 11% a year from 1978, India about 7.5%.
+ The great divergenceBy 2023 China's economy was about 5 times India's. In dollars it grew about 11% a year from 1978, India about 7.5%.
 
- ⏱️MilestonesIndia passed $1 trillion in 2007, $2 trillion in 2014 and $3 trillion in 2021. China passed $1 trillion in 1998.
+ MilestonesIndia passed $1 trillion in 2007, $2 trillion in 2014 and $3 trillion in 2021. China passed $1 trillion in 1998.
 
  Why did China pull ahead? Economists still argue. Common explanations include very high saving and investment, a huge push into factories making goods for export, and an earlier start on reforms (1978, against India's 1991). India's growth has been faster than China's in recent years, which is why the race is not over.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 4
- The magic of growth 📈
+ The magic of growth 
 
  Small differences in growth, repeated every year, become huge differences. This is compounding, the same force that grows savings.
 
@@ -14750,7 +14750,7 @@ Per person$2,750
 
  Divide 70 by the growth rate to get the years it takes to double.
 
- 🇮🇳 India 7%🇨🇳 China 4.5%🇺🇸 US 2.3%🇯🇵 Japan 0.7%
+ India 7%China 4.5%US 2.3%Japan 0.7%
 
  Growth a year
 Years to double
@@ -14775,36 +14775,36 @@ Town B, 9%
 
  Growth "in dollars" includes real growth, inflation and currency moves. This is not a forecast: real growth rates change over time.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 5
  What GDP misses
 
  GDP is the best single measure of an economy's size, but it is not a measure of happiness.
 
- 🍳Unpaid workCooking for your family counts as zero. Hire a cook to make the same meal and GDP goes up.
+ Unpaid workCooking for your family counts as zero. Hire a cook to make the same meal and GDP goes up.
 
- ⚖️Who gets whatAn average hides inequality. A few very rich people can lift GDP per person while most incomes stay flat.
+ Who gets whatAn average hides inequality. A few very rich people can lift GDP per person while most incomes stay flat.
 
- 🌳NatureCutting down a forest to sell the wood adds to GDP. The lost forest is not subtracted.
+ NatureCutting down a forest to sell the wood adds to GDP. The lost forest is not subtracted.
 
- 🧾Hidden tradeCash work that is never recorded is only partly estimated, and in some countries it is large.
+ Hidden tradeCash work that is never recorded is only partly estimated, and in some countries it is large.
 
- 🧩 Puzzles
+ Puzzles
 
  Type a number and press Check. A hint is there if you need it.
 
- 📝 Take-home assignment
+ Take-home assignment
 
  Do these over a week. Tick them off as you go (your ticks stay on this phone).
 
- 🏁 Final test
+ Final test
 
  Ten questions on the whole page. Aim for 8 or more.
 
  Test yourself
 
- 📖 Grown-up words
+ Grown-up words
 
  GDP (gross domestic product)The value of all final goods and services a country makes in a year
  Value addedWhat each business adds: its sales minus what it bought from others
@@ -14869,7 +14869,7 @@ Skip to content
  Start ↓Jump to the rupee
 
  Chapter 1
- Inflation: why prices creep up 🍋
+ Inflation: why prices creep up 
 
  Inflation is the rise in the general level of prices. When it is 5%, the same basket of things costs 5% more than a year ago.
 
@@ -14881,23 +14881,23 @@ Skip to content
 
  Yearly inflationPrice level
 
- 2024🇮🇳 India –🇺🇸 US –
+ 2024India –US –
 
  Source: World Bank consumer-price inflation, via FRED; the price level (1975 = 100) is our calculation from those yearly rates. Touch and drag across the chart to read any year.
 
- 📉When prices fellIn 1976 Indian prices fell by 7.6% after a record 28.6% jump in 1974.
+ When prices fellIn 1976 Indian prices fell by 7.6% after a record 28.6% jump in 1974.
 
- 🎯A targetSince August 2016 the Reserve Bank of India must aim for 4% inflation, within a band of 2% to 6%. The target was renewed in 2026.
+ A targetSince August 2016 the Reserve Bank of India must aim for 4% inflation, within a band of 2% to 6%. The target was renewed in 2026.
 
- 📊Did it work?The RBI says average inflation fell from 7.4% (April 2012 to August 2016) to 4.7% (September 2016 to December 2025).
+ Did it work?The RBI says average inflation fell from 7.4% (April 2012 to August 2016) to 4.7% (September 2016 to December 2025).
 
- 🇺🇸America tooUS inflation hit 13.5% in 1980 and 8% in 2022, then fell back to about 3% in 2024.
+ America tooUS inflation hit 13.5% in 1980 and 8% in 2022, then fell back to about 3% in 2024.
 
  The price machine
 
  What money from an earlier year is worth in 2024 prices.
 
- Country🇮🇳 India (₹)🇺🇸 America ($)
+ CountryIndia (₹)America ($)
 
  Amount
 
@@ -14909,7 +14909,7 @@ Skip to content
 
  Inflation this year (%)
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 2
  Interest rates: the price of money
@@ -14922,14 +14922,14 @@ Skip to content
 
  The Reserve Bank of India sets a key rate (the repo rate) at which banks borrow from it. Raise it, and loans across the country slowly get dearer:
 
- 🏦Repo rate upRBI raises its rate
-💳Loans cost moreHome and business loans
-🛍️Less spendingPeople and firms borrow less
-🌡️Prices coolInflation eases
+ Repo rate upRBI raises its rate
+Loans cost moreHome and business loans
+Less spendingPeople and firms borrow less
+Prices coolInflation eases
 
  Cut the rate and the chain runs the other way: cheaper loans, more spending, a faster economy, and a risk of higher prices. Remember Stanley Druckenmiller's lesson in the investors library: for the whole stock market, central banks and money flows often matter more than company profits.
 
- 🎮 You are the central bank
+ You are the central bank
 
  Pick a move for each situation.
 
@@ -14955,10 +14955,10 @@ Of which interest
 
  Before tax. Tax on interest lowers the real return further.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 3
- The rupee and the dollar 💱
+ The rupee and the dollar 
 
  An exchange rate is the price of one currency in another. "₹95 to the dollar" means one US dollar costs 95 rupees.
 
@@ -14974,7 +14974,7 @@ Of which interest
 
  What a $1,000 trip cost in rupees
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 4
  The lemonade price index
@@ -15001,23 +15001,23 @@ India's price
 
  The IMF's version. In 2026 the IMF puts India's GDP per person at $2,750 at market rates but about $13,000 at PPP. That ratio (about 4.7 times) means that, across everything people buy, prices in India are on average roughly a fifth of American prices.
 
- ⚡ Pop quiz
+ Pop quiz
 
- 🧩 Puzzles
+ Puzzles
 
  Type a number and press Check.
 
- 📝 Take-home assignment
+ Take-home assignment
 
  Tick them off as you go (your ticks stay on this phone).
 
- 🏁 Final test
+ Final test
 
  Ten questions on the whole page. Aim for 8 or more.
 
  Test yourself
 
- 📖 Grown-up words
+ Grown-up words
 
  InflationThe rise in the general level of prices, usually per year
  Consumer price index (CPI)The price of a typical basket of things households buy
@@ -15084,7 +15084,7 @@ Skip to content
  Start ↓Jump to Mr. Market
 
  Chapter 1
- Supply and demand 🍋
+ Supply and demand 
 
  A market price is where the number of glasses people want to buy meets the number sellers want to sell.
 
@@ -15092,7 +15092,7 @@ Skip to content
 
  Set the price of a glass
 
- ☀️ Heatwave🥀 Lemon crop fails
+ HeatwaveLemon crop fails
 
  Price of a glass
 
@@ -15100,17 +15100,17 @@ Skip to content
 
  Made-up numbers for teaching. Blue line: how many glasses people want at each price. Gold line: how many Sunny will make.
 
- ⬆️Price too highGlasses are left over. To sell them, Sunny cuts the price.
+ Price too highGlasses are left over. To sell them, Sunny cuts the price.
 
- ⬇️Price too lowA queue forms and Sunny runs out. Sunny can raise the price and still sell out.
+ Price too lowA queue forms and Sunny runs out. Sunny can raise the price and still sell out.
 
- ☀️Demand shiftsA heatwave means more people want lemonade at every price. The price and the number sold both rise.
+ Demand shiftsA heatwave means more people want lemonade at every price. The price and the number sold both rise.
 
- 🥀Supply shiftsA bad lemon crop makes each glass dearer to make. The price rises but fewer glasses are sold.
+ Supply shiftsA bad lemon crop makes each glass dearer to make. The price rises but fewer glasses are sold.
 
  Real life: tomatoes in 2023. NABARD, India's farm-development bank, reported that retail tomato prices roughly tripled in July 2023, from about ₹30 a kilo in June to ₹109 by the end of July. July and August are always a lean season for tomatoes, and that year heat and heavy rain also damaged crops. On 2 August the government's own price tracker showed ₹203 a kilo in Delhi. That is a supply shift: same appetite for tomatoes, far fewer tomatoes.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 2
  Opportunity cost and why trade helps
@@ -15138,16 +15138,16 @@ Against no plan
 
  This is comparative advantage. Each person should do the job where their opportunity cost is lowest, then trade. The economist David Ricardo explained it in 1817 with England, Portugal, cloth and wine: even if one country is better at making everything, both can end up with more by specialising and trading. It is why India sells software services and buys oil, and why most of us buy our bread instead of baking it.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 3
- Competition and moats 🏰
+ Competition and moats 
 
  Rivals push prices down towards cost. A "moat" is whatever stops them.
 
  Each glass costs Sunny $5 in lemons, sugar and cups, plus $100 a day for the stall. Charge too little and there is no margin; charge too much and customers walk away. Find the most profitable price, then see what a rival does to it.
 
- 🎮 Pick your price
+ Pick your price
 
  Only standRival at $8Rival + your secret recipe
 
@@ -15159,7 +15159,7 @@ Against no plan
 
  Warren Buffett calls a lasting advantage a moat, like the water around a castle: a brand people trust, a secret recipe, the best spot on the street, or customers who find it a pain to switch. In the game, the secret recipe lets Sunny charge more than the rival and still keep customers. Investors look for moats because without one, competition slowly eats the profit away. See Buffett's page in the investors library.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 4
  Booms and busts
@@ -15172,26 +15172,26 @@ Against no plan
 
  Real growth every year: India and America, 1975 to 2025
 
- 2025🇮🇳 India –🇺🇸 US –
+ 2025India –US –
 
  Below the zero line, the economy shrank. India shrank in only two of these 51 years; America in six. Over the whole period India's economy grew about 17 times in real terms (about 5.8% a year), America's about 4 times (about 2.7% a year).
 
  Real GDP growth, after inflation. India: World Bank, calendar years (our calculation from World Bank GDP per person in constant dollars and population, which matches the World Bank's published growth rates). United States: Bureau of Economic Analysis. Both via FRED. Touch and drag to read any year.
 
- 🌾India 1979: −5.2%A severe drought hit farming, at the same time as a second world oil-price shock.
+ India 1979: −5.2%A severe drought hit farming, at the same time as a second world oil-price shock.
 
- 💸India 1991: +1.1%India nearly ran out of foreign currency to pay for imports. The crisis led to the 1991 reforms and faster growth afterwards.
+ India 1991: +1.1%India nearly ran out of foreign currency to pay for imports. The crisis led to the 1991 reforms and faster growth afterwards.
 
- 🏚️America 2009: −2.6%A housing bubble burst and big banks failed: the global financial crisis.
+ America 2009: −2.6%A housing bubble burst and big banks failed: the global financial crisis.
 
- 😷2020: CovidLockdowns shrank India's economy by 5.8% and America's by 2.1%. Both bounced back in 2021.
+ 2020: CovidLockdowns shrank India's economy by 5.8% and America's by 2.1%. Both bounced back in 2021.
 
  Remember the lever from Part 3: in a bust, central banks usually cut interest rates to make borrowing cheaper and get spending going again. In a boom they raise rates to cool things down.
 
- ⚡ Pop quiz
+ Pop quiz
 
  Chapter 5
- The stock market and Mr. Market 📈
+ The stock market and Mr. Market 
 
  A share is a small slice of a business. Its price is set, second by second, by supply and demand.
 
@@ -15199,11 +15199,9 @@ Against no plan
 
  Benjamin Graham, Buffett's teacher, described the market as a business partner called Mr. Market. Every day he offers to buy your share or sell you his. Some days he is gloomy and offers a silly low price; some days he is excited and offers a silly high one. You do not have to trade with him. You can wait for a good offer. See Graham's page.
 
- 🎮 Deal with Mr. Market
+ Deal with Mr. Market
 
  The stand is worth about $10,000. Buy when he is cheap, sell when he is dear, otherwise wait.
-
- 🙂
 
  BuyWaitSell
 
@@ -15211,35 +15209,35 @@ Against no plan
 
  A bubble is when prices rise far above what the businesses are worth, because people buy simply because prices are rising. When the mood turns, prices can fall a long way.
 
- 🇺🇸 Nasdaq
+ Nasdaq
 2000–2002−78%
 
- 🇮🇳 Sensex
+ Sensex
 2008–2009−61%
 
- 💻The dot-com bubbleAmerica's tech-heavy Nasdaq index closed at 5,048.62 on 10 March 2000 and fell to 1,114.11 by October 2002. It took until April 2015 to close at a new high.
+ The dot-com bubbleAmerica's tech-heavy Nasdaq index closed at 5,048.62 on 10 March 2000 and fell to 1,114.11 by October 2002. It took until April 2015 to close at a new high.
 
- 🏦The 2008 crashIndia's Sensex closed at 20,873 on 8 January 2008 and fell to about 8,160 in March 2009. It closed above 21,000 for the first time in November 2010.
+ The 2008 crashIndia's Sensex closed at 20,873 on 8 January 2008 and fell to about 8,160 in March 2009. It closed above 21,000 for the first time in November 2010.
 
  Graham's lesson: over short periods the market behaves like a vote on what is popular; over long periods it works more like a scale that weighs what businesses actually earn. The great investors in the library mostly got rich by keeping calm when Mr. Market did not.
 
- ⚡ Pop quiz
+ Pop quiz
 
- 🧩 Puzzles
+ Puzzles
 
  Type a number and press Check.
 
- 📝 Take-home assignment
+ Take-home assignment
 
  Tick them off as you go (your ticks stay on this phone).
 
- 🏁 Final test
+ Final test
 
  Ten questions on the whole page. Aim for 8 or more.
 
  Test yourself
 
- 📖 Grown-up words
+ Grown-up words
 
  DemandHow much people want to buy at each price
  SupplyHow much sellers want to sell at each price
@@ -15252,7 +15250,7 @@ Against no plan
  RecessionA period when the economy produces less than before
  BubblePrices rising far above value because people expect them to keep rising
 
- 🎓 You finished the Economics course
+ You finished the Economics course
 
  Four parts, from one lemonade stand to the whole world: the three money reports, the world economy, money and prices, and now how markets work. Next, see how the great investors used these ideas.
 
